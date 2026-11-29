@@ -1,0 +1,1384 @@
+{
+ "meta": {
+  "executed_at_utc": "2026-11-29T13:48:31.891153+00:00",
+  "anchor_canonical": "参照実装 v4 の22点アンカー（3 M☉ = +0.30、P&M EEM）",
+  "hashes": {
+   "colour_correction_audit5.py": "b0f32f086b2f39b7d38631613f0c6a2c6f4f173db45a5f330f8fb44c1ee5e167",
+   "dr4_apply_rules_v4.py": "29ad8e916c0ab5e03b43a264311ea6127fb0a7a216afd0cba43e74de12e079da",
+   "dr4_m1m2_table.py": "9ad3ad01cfce0b27b7459dd809b67c8c182cc990b123bf44a539eb31026f976c",
+   "gaia_gspphot_13.csv": "6e4045b0aefe0936feeb84b441a7e3c58714d844d0f19fe7301b5816f812d206"
+  }
+ },
+ "A_unified_M1": [
+  {
+   "num": 1,
+   "M1_frozen_ROWS": [
+    0.58,
+    0.95
+   ],
+   "M1_unified_anchor": [
+    0.58,
+    0.95
+   ],
+   "m1_extinction": "GSP欠落のため補正なし",
+   "label_A_frozen": "軌道解なし",
+   "label_A_unified_M1": "軌道解なし"
+  },
+  {
+   "num": 2,
+   "M1_frozen_ROWS": [
+    0.66,
+    1.11
+   ],
+   "M1_unified_anchor": [
+    0.66,
+    1.11
+   ],
+   "m1_extinction": "GSP",
+   "label_A_frozen": "軌道解なし",
+   "label_A_unified_M1": "軌道解なし"
+  },
+  {
+   "num": 3,
+   "M1_frozen_ROWS": [
+    0.67,
+    1.18
+   ],
+   "M1_unified_anchor": [
+    0.67,
+    1.18
+   ],
+   "m1_extinction": "GSP",
+   "label_A_frozen": "軌道解なし",
+   "label_A_unified_M1": "軌道解なし"
+  },
+  {
+   "num": 4,
+   "M1_frozen_ROWS": [
+    1.06,
+    1.87
+   ],
+   "M1_unified_anchor": [
+    1.06,
+    1.87
+   ],
+   "m1_extinction": "GSP",
+   "label_A_frozen": "BH非支持",
+   "label_A_unified_M1": "BH非支持"
+  },
+  {
+   "num": 5,
+   "M1_frozen_ROWS": [
+    1.23,
+    2.2
+   ],
+   "M1_unified_anchor": [
+    1.23,
+    2.2
+   ],
+   "m1_extinction": "GSP",
+   "label_A_frozen": "軌道解なし",
+   "label_A_unified_M1": "軌道解なし"
+  },
+  {
+   "num": 6,
+   "M1_frozen_ROWS": [
+    0.74,
+    1.31
+   ],
+   "M1_unified_anchor": [
+    0.74,
+    1.31
+   ],
+   "m1_extinction": "GSP",
+   "label_A_frozen": "BH候補",
+   "label_A_unified_M1": "BH候補"
+  },
+  {
+   "num": 7,
+   "M1_frozen_ROWS": [
+    0.81,
+    1.48
+   ],
+   "M1_unified_anchor": [
+    0.81,
+    1.48
+   ],
+   "m1_extinction": "GSP",
+   "label_A_frozen": "BH非支持",
+   "label_A_unified_M1": "BH非支持"
+  },
+  {
+   "num": 8,
+   "M1_frozen_ROWS": [
+    0.63,
+    1.03
+   ],
+   "M1_unified_anchor": [
+    0.63,
+    1.03
+   ],
+   "m1_extinction": "GSP欠落のため補正なし",
+   "label_A_frozen": "判定保留",
+   "label_A_unified_M1": "判定保留"
+  },
+  {
+   "num": 9,
+   "M1_frozen_ROWS": [
+    0.9,
+    1.57
+   ],
+   "M1_unified_anchor": [
+    0.9,
+    1.57
+   ],
+   "m1_extinction": "GSP",
+   "label_A_frozen": "BH非支持",
+   "label_A_unified_M1": "BH非支持"
+  },
+  {
+   "num": 10,
+   "M1_frozen_ROWS": [
+    0.77,
+    1.25
+   ],
+   "M1_unified_anchor": [
+    0.77,
+    1.25
+   ],
+   "m1_extinction": "GSP欠落のため補正なし",
+   "label_A_frozen": "判定保留",
+   "label_A_unified_M1": "判定保留"
+  },
+  {
+   "num": 11,
+   "M1_frozen_ROWS": [
+    0.75,
+    1.35
+   ],
+   "M1_unified_anchor": [
+    0.75,
+    1.35
+   ],
+   "m1_extinction": "GSP",
+   "label_A_frozen": "軌道解なし",
+   "label_A_unified_M1": "軌道解なし"
+  },
+  {
+   "num": 12,
+   "M1_frozen_ROWS": [
+    0.48,
+    0.95
+   ],
+   "M1_unified_anchor": [
+    0.44,
+    0.95
+   ],
+   "m1_extinction": "追記7の規則（TGE a0）",
+   "label_A_frozen": "判定保留",
+   "label_A_unified_M1": "判定保留"
+  },
+  {
+   "num": 13,
+   "M1_frozen_ROWS": [
+    1.0,
+    3.45
+   ],
+   "M1_unified_anchor": [
+    1.74,
+    4.01
+   ],
+   "m1_extinction": "GSP",
+   "label_A_frozen": "判定保留",
+   "label_A_unified_M1": "判定保留"
+  }
+ ],
+ "B_pipelines": [
+  {
+   "num": 1,
+   "pipelines": {
+    "G": "構成不可（GSP欠落）",
+    "T": {
+     "M1_range": [
+      0.58,
+      1.1
+     ],
+     "M_G_corr": 6.004324,
+     "dcolour": 0.08251766800000016,
+     "label": "軌道解なし",
+     "margins": {}
+    },
+    "M": {
+     "M1_range": [
+      0.58,
+      0.95
+     ],
+     "M_G_corr": 6.004324,
+     "dcolour": 0.08251766800000016,
+     "label": "軌道解なし",
+     "margins": {}
+    }
+   }
+  },
+  {
+   "num": 2,
+   "pipelines": {
+    "G": {
+     "M1_range": [
+      0.66,
+      1.11
+     ],
+     "M_G_corr": 5.963,
+     "dcolour": 0.05,
+     "label": "軌道解なし",
+     "margins": {}
+    },
+    "T": {
+     "M1_range": [
+      0.66,
+      1.22
+     ],
+     "M_G_corr": 5.290688,
+     "dcolour": -0.18208575797101456,
+     "label": "軌道解なし",
+     "margins": {}
+    },
+    "M": {
+     "M1_range": [
+      0.66,
+      1.11
+     ],
+     "M_G_corr": 5.290688,
+     "dcolour": -0.18208575797101456,
+     "label": "軌道解なし",
+     "margins": {}
+    }
+   }
+  },
+  {
+   "num": 3,
+   "pipelines": {
+    "G": {
+     "M1_range": [
+      0.67,
+      1.18
+     ],
+     "M_G_corr": 5.5058,
+     "dcolour": 0.03,
+     "label": "軌道解なし",
+     "margins": {}
+    },
+    "T": {
+     "M1_range": [
+      0.67,
+      1.23
+     ],
+     "M_G_corr": 5.208927999999999,
+     "dcolour": -0.07349307704476593,
+     "label": "軌道解なし",
+     "margins": {}
+    },
+    "M": {
+     "M1_range": [
+      0.67,
+      1.18
+     ],
+     "M_G_corr": 5.208927999999999,
+     "dcolour": -0.07349307704476593,
+     "label": "軌道解なし",
+     "margins": {}
+    }
+   }
+  },
+  {
+   "num": 4,
+   "pipelines": {
+    "G": {
+     "M1_range": [
+      1.06,
+      1.87
+     ],
+     "M_G_corr": 3.2058,
+     "dcolour": 0.24,
+     "label": "BH非支持",
+     "margins": {
+      "A_G_max": 0.4042,
+      "margin_cand": -5.58,
+      "flip_margin": 2.91,
+      "M2_lo": 0.504,
+      "M2_hi": 0.916,
+      "colour_flag": "弱い注意"
+     }
+    },
+    "T": {
+     "M1_range": [
+      1.06,
+      2.04
+     ],
+     "M_G_corr": 2.785876,
+     "dcolour": 0.07905650315685309,
+     "label": "BH非支持",
+     "margins": {
+      "A_G_max": 0.8241,
+      "margin_cand": -6.0,
+      "flip_margin": 2.49,
+      "M2_lo": 0.504,
+      "M2_hi": 0.963,
+      "colour_flag": "なし"
+     }
+    },
+    "M": {
+     "M1_range": [
+      1.06,
+      1.87
+     ],
+     "M_G_corr": 2.785876,
+     "dcolour": 0.07905650315685309,
+     "label": "BH非支持",
+     "margins": {
+      "A_G_max": 0.8241,
+      "margin_cand": -6.0,
+      "flip_margin": 2.49,
+      "M2_lo": 0.504,
+      "M2_hi": 0.916,
+      "colour_flag": "なし"
+     }
+    }
+   }
+  },
+  {
+   "num": 5,
+   "pipelines": {
+    "G": {
+     "M1_range": [
+      1.23,
+      2.2
+     ],
+     "M_G_corr": 2.3435,
+     "dcolour": 0.38,
+     "label": "軌道解なし",
+     "margins": {}
+    },
+    "T": {
+     "M1_range": [
+      1.23,
+      2.33
+     ],
+     "M_G_corr": 1.9619680000000002,
+     "dcolour": 0.24067377524651812,
+     "label": "軌道解なし",
+     "margins": {}
+    },
+    "M": {
+     "M1_range": [
+      1.23,
+      2.2
+     ],
+     "M_G_corr": 1.9619680000000002,
+     "dcolour": 0.24067377524651812,
+     "label": "軌道解なし",
+     "margins": {}
+    }
+   }
+  },
+  {
+   "num": 6,
+   "pipelines": {
+    "G": {
+     "M1_range": [
+      0.74,
+      1.31
+     ],
+     "M_G_corr": 4.7924999999999995,
+     "dcolour": 0.13,
+     "label": "BH候補",
+     "margins": {
+      "A_G_max": 0.5575,
+      "margin_cand": 7.53,
+      "flip_margin": 4.49,
+      "M2_lo": 8.894,
+      "M2_hi": 20.529,
+      "colour_flag": "なし"
+     }
+    },
+    "T": {
+     "M1_range": [
+      0.74,
+      1.53
+     ],
+     "M_G_corr": 4.1414919999999995,
+     "dcolour": -0.12629630663677116,
+     "label": "BH候補",
+     "margins": {
+      "A_G_max": 1.2085,
+      "margin_cand": 6.88,
+      "flip_margin": 3.84,
+      "M2_lo": 8.894,
+      "M2_hi": 20.894,
+      "colour_flag": "なし"
+     }
+    },
+    "M": {
+     "M1_range": [
+      0.74,
+      1.31
+     ],
+     "M_G_corr": 4.1414919999999995,
+     "dcolour": -0.12629630663677116,
+     "label": "BH候補",
+     "margins": {
+      "A_G_max": 1.2085,
+      "margin_cand": 6.88,
+      "flip_margin": 3.84,
+      "M2_lo": 8.894,
+      "M2_hi": 20.529,
+      "colour_flag": "なし"
+     }
+    }
+   }
+  },
+  {
+   "num": 7,
+   "pipelines": {
+    "G": {
+     "M1_range": [
+      0.81,
+      1.48
+     ],
+     "M_G_corr": 4.2661999999999995,
+     "dcolour": 0.23,
+     "label": "BH非支持",
+     "margins": {
+      "A_G_max": 0.5238,
+      "margin_cand": -5.67,
+      "flip_margin": 3.97,
+      "M2_lo": 0.368,
+      "M2_hi": 0.677,
+      "colour_flag": "弱い注意"
+     }
+    },
+    "T": {
+     "M1_range": [
+      0.81,
+      1.63
+     ],
+     "M_G_corr": 3.854324,
+     "dcolour": 0.07003390728522352,
+     "label": "BH非支持",
+     "margins": {
+      "A_G_max": 0.9357,
+      "margin_cand": -6.08,
+      "flip_margin": 3.55,
+      "M2_lo": 0.368,
+      "M2_hi": 0.716,
+      "colour_flag": "なし"
+     }
+    },
+    "M": {
+     "M1_range": [
+      0.81,
+      1.48
+     ],
+     "M_G_corr": 3.854324,
+     "dcolour": 0.07003390728522352,
+     "label": "BH非支持",
+     "margins": {
+      "A_G_max": 0.9357,
+      "margin_cand": -6.08,
+      "flip_margin": 3.55,
+      "M2_lo": 0.368,
+      "M2_hi": 0.677,
+      "colour_flag": "なし"
+     }
+    }
+   }
+  },
+  {
+   "num": 8,
+   "pipelines": {
+    "G": "構成不可（GSP欠落）",
+    "T": {
+     "M1_range": [
+      0.63,
+      1.2
+     ],
+     "M_G_corr": 5.402524,
+     "dcolour": 0.050606969538461444,
+     "label": "BH非支持",
+     "margins": {
+      "A_G_max": 1.0575,
+      "margin_cand": -5.43,
+      "flip_margin": 5.1,
+      "M2_lo": 0.272,
+      "M2_hi": 0.637,
+      "colour_flag": "なし"
+     }
+    },
+    "M": {
+     "M1_range": [
+      0.63,
+      1.03
+     ],
+     "M_G_corr": 5.402524,
+     "dcolour": 0.050606969538461444,
+     "label": "BH非支持",
+     "margins": {
+      "A_G_max": 1.0575,
+      "margin_cand": -5.43,
+      "flip_margin": 5.1,
+      "M2_lo": 0.272,
+      "M2_hi": 0.584,
+      "colour_flag": "なし"
+     }
+    }
+   }
+  },
+  {
+   "num": 9,
+   "pipelines": {
+    "G": {
+     "M1_range": [
+      0.9,
+      1.57
+     ],
+     "M_G_corr": 4.0164,
+     "dcolour": 0.12,
+     "label": "BH非支持",
+     "margins": {
+      "A_G_max": 0.3036,
+      "margin_cand": -6.85,
+      "flip_margin": 3.72,
+      "M2_lo": 0.268,
+      "M2_hi": 0.47,
+      "colour_flag": "なし"
+     }
+    },
+    "T": {
+     "M1_range": [
+      0.9,
+      1.92
+     ],
+     "M_G_corr": 3.0882240000000003,
+     "dcolour": -0.22868089837944666,
+     "label": "BH非支持",
+     "margins": {
+      "A_G_max": 1.2318,
+      "margin_cand": -7.77,
+      "flip_margin": 2.79,
+      "M2_lo": 0.268,
+      "M2_hi": 0.531,
+      "colour_flag": "弱い注意"
+     }
+    },
+    "M": {
+     "M1_range": [
+      0.9,
+      1.57
+     ],
+     "M_G_corr": 3.0882240000000003,
+     "dcolour": -0.22868089837944666,
+     "label": "BH非支持",
+     "margins": {
+      "A_G_max": 1.2318,
+      "margin_cand": -7.77,
+      "flip_margin": 2.79,
+      "M2_lo": 0.268,
+      "M2_hi": 0.47,
+      "colour_flag": "弱い注意"
+     }
+    }
+   }
+  },
+  {
+   "num": 10,
+   "pipelines": {
+    "G": "構成不可（GSP欠落）",
+    "T": {
+     "M1_range": [
+      0.77,
+      1.49
+     ],
+     "M_G_corr": 4.239664,
+     "dcolour": -0.12955251200000006,
+     "label": "判定保留",
+     "margins": {
+      "A_G_max": 0.8403,
+      "margin_cand": NaN,
+      "flip_margin": 3.94,
+      "M2_lo": 0.033,
+      "M2_hi": null,
+      "colour_flag": "なし"
+     }
+    },
+    "M": {
+     "M1_range": [
+      0.77,
+      1.25
+     ],
+     "M_G_corr": 4.239664,
+     "dcolour": -0.12955251200000006,
+     "label": "判定保留",
+     "margins": {
+      "A_G_max": 0.8403,
+      "margin_cand": NaN,
+      "flip_margin": 3.94,
+      "M2_lo": 0.033,
+      "M2_hi": null,
+      "colour_flag": "なし"
+     }
+    }
+   }
+  },
+  {
+   "num": 11,
+   "pipelines": {
+    "G": {
+     "M1_range": [
+      0.75,
+      1.35
+     ],
+     "M_G_corr": 4.665,
+     "dcolour": 0.21,
+     "label": "軌道解なし",
+     "margins": {}
+    },
+    "T": {
+     "M1_range": [
+      0.75,
+      1.42
+     ],
+     "M_G_corr": 4.455876,
+     "dcolour": 0.13114578682926814,
+     "label": "軌道解なし",
+     "margins": {}
+    },
+    "M": {
+     "M1_range": [
+      0.75,
+      1.35
+     ],
+     "M_G_corr": 4.455876,
+     "dcolour": 0.13114578682926814,
+     "label": "軌道解なし",
+     "margins": {}
+    }
+   }
+  },
+  {
+   "num": 12,
+   "pipelines": {
+    "G": {
+     "M1_range": [
+      0.44,
+      1.14
+     ],
+     "M_G_corr": 5.7387,
+     "dcolour": -0.32,
+     "label": "判定保留",
+     "margins": {
+      "A_G_max": 2.6713,
+      "margin_cand": -4.17,
+      "flip_margin": 5.44,
+      "M2_lo": 0.372,
+      "M2_hi": 92.539,
+      "colour_flag": "要注意"
+     }
+    },
+    "T": {
+     "M1_range": [
+      0.44,
+      0.91
+     ],
+     "M_G_corr": 7.178224,
+     "dcolour": 0.1910089643501558,
+     "label": "判定保留",
+     "margins": {
+      "A_G_max": 1.2318,
+      "margin_cand": -2.73,
+      "flip_margin": 6.88,
+      "M2_lo": 0.372,
+      "M2_hi": 92.093,
+      "colour_flag": "弱い注意"
+     }
+    },
+    "M": {
+     "M1_range": [
+      0.48,
+      0.95
+     ],
+     "M_G_corr": 5.7387,
+     "dcolour": 0.1910089643501558,
+     "label": "判定保留",
+     "margins": {
+      "A_G_max": 2.6713,
+      "margin_cand": -4.02,
+      "flip_margin": 5.44,
+      "M2_lo": 0.389,
+      "M2_hi": 92.171,
+      "colour_flag": "弱い注意"
+     }
+    }
+   }
+  },
+  {
+   "num": 13,
+   "pipelines": {
+    "G": {
+     "M1_range": [
+      1.74,
+      4.01
+     ],
+     "M_G_corr": 0.17689999999999995,
+     "dcolour": 1.01,
+     "label": "判定保留",
+     "margins": {
+      "A_G_max": 0.5131,
+      "margin_cand": -7.74,
+      "flip_margin": -0.12,
+      "M2_lo": 0.619,
+      "M2_hi": 1.26,
+      "colour_flag": "不適"
+     }
+    },
+    "T": {
+     "M1_range": [
+      1.74,
+      4.25
+     ],
+     "M_G_corr": -0.0903600000000001,
+     "dcolour": 0.8684466609822648,
+     "label": "判定保留",
+     "margins": {
+      "A_G_max": 0.7804,
+      "margin_cand": -8.01,
+      "flip_margin": -0.39,
+      "M2_lo": 0.619,
+      "M2_hi": 1.305,
+      "colour_flag": "不適"
+     }
+    },
+    "M": {
+     "M1_range": [
+      1.0,
+      3.45
+     ],
+     "M_G_corr": -0.0903600000000001,
+     "dcolour": 0.8684466609822648,
+     "label": "判定保留",
+     "margins": {
+      "A_G_max": 0.7804,
+      "margin_cand": -9.34,
+      "flip_margin": -0.39,
+      "M2_lo": 0.447,
+      "M2_hi": 1.151,
+      "colour_flag": "不適"
+     }
+    }
+   }
+  }
+ ],
+ "C_partition_M": [
+  {
+   "num": 1,
+   "subintervals": [
+    {
+     "kG_interval": [
+      0.8,
+      0.88
+     ],
+     "ranges": {
+      "dcolour": [
+       0.06670380215384608,
+       0.09731025999999998
+      ],
+      "M_G_corr": [
+       5.959768,
+       6.0488800000000005
+      ],
+      "flip_margin": null,
+      "margin_cand": null
+     }
+    }
+   ],
+   "at_critical_points": [
+    {
+     "kG": 0.8,
+     "dcolour": 0.09731025999999998,
+     "M_G_corr": 6.0488800000000005,
+     "flip_margin": null,
+     "margin_cand": null
+    },
+    {
+     "kG": 0.88,
+     "dcolour": 0.06670380215384608,
+     "M_G_corr": 5.959768,
+     "flip_margin": null,
+     "margin_cand": null
+    }
+   ]
+  },
+  {
+   "num": 2,
+   "subintervals": [
+    {
+     "kG_interval": [
+      0.8,
+      0.88
+     ],
+     "ranges": {
+      "dcolour": [
+       -0.1959419512077294,
+       -0.1682295647342995
+      ],
+      "M_G_corr": [
+       5.248816,
+       5.33256
+      ],
+      "flip_margin": null,
+      "margin_cand": null
+     }
+    }
+   ],
+   "at_critical_points": [
+    {
+     "kG": 0.8,
+     "dcolour": -0.1682295647342995,
+     "M_G_corr": 5.33256,
+     "flip_margin": null,
+     "margin_cand": null
+    },
+    {
+     "kG": 0.88,
+     "dcolour": -0.1959419512077294,
+     "M_G_corr": 5.248816,
+     "flip_margin": null,
+     "margin_cand": null
+    }
+   ]
+  },
+  {
+   "num": 3,
+   "subintervals": [
+    {
+     "kG_interval": [
+      0.8,
+      0.88
+     ],
+     "ranges": {
+      "dcolour": [
+       -0.08805078071356431,
+       -0.05893537337596777
+      ],
+      "M_G_corr": [
+       5.1664959999999995,
+       5.25136
+      ],
+      "flip_margin": null,
+      "margin_cand": null
+     }
+    }
+   ],
+   "at_critical_points": [
+    {
+     "kG": 0.8,
+     "dcolour": -0.05893537337596777,
+     "M_G_corr": 5.25136,
+     "flip_margin": null,
+     "margin_cand": null
+    },
+    {
+     "kG": 0.88,
+     "dcolour": -0.08805078071356431,
+     "M_G_corr": 5.1664959999999995,
+     "flip_margin": null,
+     "margin_cand": null
+    }
+   ]
+  },
+  {
+   "num": 4,
+   "subintervals": [
+    {
+     "kG_interval": [
+      0.8,
+      0.88
+     ],
+     "ranges": {
+      "dcolour": [
+       0.06440689854527454,
+       0.09370610776843147
+      ],
+      "M_G_corr": [
+       2.746632,
+       2.82512
+      ],
+      "flip_margin": [
+       2.45,
+       2.53
+      ],
+      "margin_cand": [
+       -6.04,
+       -5.96
+      ]
+     }
+    }
+   ],
+   "at_critical_points": [
+    {
+     "kG": 0.8,
+     "dcolour": 0.09370610776843147,
+     "M_G_corr": 2.82512,
+     "flip_margin": 2.53,
+     "margin_cand": -5.96
+    },
+    {
+     "kG": 0.88,
+     "dcolour": 0.06440689854527454,
+     "M_G_corr": 2.746632,
+     "flip_margin": 2.45,
+     "margin_cand": -6.04
+    }
+   ]
+  },
+  {
+   "num": 5,
+   "subintervals": [
+    {
+     "kG_interval": [
+      0.8,
+      0.8055756698044895
+     ],
+     "ranges": {
+      "dcolour": [
+       0.2557864401646843,
+       0.25807679917657816
+      ],
+      "M_G_corr": [
+       2.0,
+       2.00616
+      ],
+      "flip_margin": null,
+      "margin_cand": null
+     }
+    },
+    {
+     "kG_interval": [
+      0.8055756698044895,
+      0.88
+     ],
+     "ranges": {
+      "dcolour": [
+       0.22311332909423592,
+       0.2557864401646843
+      ],
+      "M_G_corr": [
+       1.9177760000000001,
+       2.0
+      ],
+      "flip_margin": null,
+      "margin_cand": null
+     }
+    }
+   ],
+   "at_critical_points": [
+    {
+     "kG": 0.8,
+     "dcolour": 0.25807679917657816,
+     "M_G_corr": 2.00616,
+     "flip_margin": null,
+     "margin_cand": null
+    },
+    {
+     "kG": 0.8055756698044895,
+     "dcolour": 0.2557864401646843,
+     "M_G_corr": 2.0,
+     "flip_margin": null,
+     "margin_cand": null
+    },
+    {
+     "kG": 0.88,
+     "dcolour": 0.22311332909423592,
+     "M_G_corr": 1.9177760000000001,
+     "flip_margin": null,
+     "margin_cand": null
+    }
+   ]
+  },
+  {
+   "num": 6,
+   "subintervals": [
+    {
+     "kG_interval": [
+      0.8,
+      0.88
+     ],
+     "ranges": {
+      "dcolour": [
+       -0.14908583076233173,
+       -0.1035067825112107
+      ],
+      "M_G_corr": [
+       4.083944,
+       4.199039999999999
+      ],
+      "flip_margin": [
+       3.78,
+       3.9
+      ],
+      "margin_cand": [
+       6.82,
+       6.94
+      ]
+     }
+    }
+   ],
+   "at_critical_points": [
+    {
+     "kG": 0.8,
+     "dcolour": -0.1035067825112107,
+     "M_G_corr": 4.199039999999999,
+     "flip_margin": 3.9,
+     "margin_cand": 6.94
+    },
+    {
+     "kG": 0.88,
+     "dcolour": -0.14908583076233173,
+     "M_G_corr": 4.083944,
+     "flip_margin": 3.78,
+     "margin_cand": 6.82
+    }
+   ]
+  },
+  {
+   "num": 7,
+   "subintervals": [
+    {
+     "kG_interval": [
+      0.8,
+      0.88
+     ],
+     "ranges": {
+      "dcolour": [
+       0.05351007906071026,
+       0.08655773550973656
+      ],
+      "M_G_corr": [
+       3.809768,
+       3.89888
+      ],
+      "flip_margin": [
+       3.51,
+       3.6
+      ],
+      "margin_cand": [
+       -6.13,
+       -6.04
+      ]
+     }
+    }
+   ],
+   "at_critical_points": [
+    {
+     "kG": 0.8,
+     "dcolour": 0.08655773550973656,
+     "M_G_corr": 3.89888,
+     "flip_margin": 3.6,
+     "margin_cand": -6.04
+    },
+    {
+     "kG": 0.88,
+     "dcolour": 0.05351007906071026,
+     "M_G_corr": 3.809768,
+     "flip_margin": 3.51,
+     "margin_cand": -6.13
+    }
+   ]
+  },
+  {
+   "num": 8,
+   "subintervals": [
+    {
+     "kG_interval": [
+      0.8,
+      0.88
+     ],
+     "ranges": {
+      "dcolour": [
+       0.03261050984615377,
+       0.06860342923076901
+      ],
+      "M_G_corr": [
+       5.352168,
+       5.45288
+      ],
+      "flip_margin": [
+       5.05,
+       5.15
+      ],
+      "margin_cand": [
+       -5.48,
+       -5.38
+      ]
+     }
+    }
+   ],
+   "at_critical_points": [
+    {
+     "kG": 0.8,
+     "dcolour": 0.06860342923076901,
+     "M_G_corr": 5.45288,
+     "flip_margin": 5.15,
+     "margin_cand": -5.38
+    },
+    {
+     "kG": 0.88,
+     "dcolour": 0.03261050984615377,
+     "M_G_corr": 5.352168,
+     "flip_margin": 5.05,
+     "margin_cand": -5.48
+    }
+   ]
+  },
+  {
+   "num": 9,
+   "subintervals": [
+    {
+     "kG_interval": [
+      0.8,
+      0.88
+     ],
+     "ranges": {
+      "dcolour": [
+       -0.250413757826087,
+       -0.20694803893280628
+      ],
+      "M_G_corr": [
+       3.0295680000000003,
+       3.1468800000000003
+      ],
+      "flip_margin": [
+       2.73,
+       2.85
+      ],
+      "margin_cand": [
+       -7.83,
+       -7.72
+      ]
+     }
+    }
+   ],
+   "at_critical_points": [
+    {
+     "kG": 0.8,
+     "dcolour": -0.20694803893280628,
+     "M_G_corr": 3.1468800000000003,
+     "flip_margin": 2.85,
+     "margin_cand": -7.72
+    },
+    {
+     "kG": 0.88,
+     "dcolour": -0.250413757826087,
+     "M_G_corr": 3.0295680000000003,
+     "flip_margin": 2.73,
+     "margin_cand": -7.83
+    }
+   ]
+  },
+  {
+   "num": 10,
+   "subintervals": [
+    {
+     "kG_interval": [
+      0.8,
+      0.88
+     ],
+     "ranges": {
+      "dcolour": [
+       -0.1452387839999999,
+       -0.11386624000000001
+      ],
+      "M_G_corr": [
+       4.199648,
+       4.27968
+      ],
+      "flip_margin": [
+       3.9,
+       3.98
+      ],
+      "margin_cand": [
+       NaN,
+       NaN
+      ]
+     }
+    }
+   ],
+   "at_critical_points": [
+    {
+     "kG": 0.8,
+     "dcolour": -0.11386624000000001,
+     "M_G_corr": 4.27968,
+     "flip_margin": 3.98,
+     "margin_cand": NaN
+    },
+    {
+     "kG": 0.88,
+     "dcolour": -0.1452387839999999,
+     "M_G_corr": 4.199648,
+     "flip_margin": 3.9,
+     "margin_cand": NaN
+    }
+   ]
+  },
+  {
+   "num": 11,
+   "subintervals": [
+    {
+     "kG_interval": [
+      0.8,
+      0.88
+     ],
+     "ranges": {
+      "dcolour": [
+       0.11591720048780485,
+       0.14637437317073165
+      ],
+      "M_G_corr": [
+       4.416632,
+       4.49512
+      ],
+      "flip_margin": null,
+      "margin_cand": null
+     }
+    }
+   ],
+   "at_critical_points": [
+    {
+     "kG": 0.8,
+     "dcolour": 0.14637437317073165,
+     "M_G_corr": 4.49512,
+     "flip_margin": null,
+     "margin_cand": null
+    },
+    {
+     "kG": 0.88,
+     "dcolour": 0.11591720048780485,
+     "M_G_corr": 4.416632,
+     "flip_margin": null,
+     "margin_cand": null
+    }
+   ]
+  },
+  {
+   "num": 12,
+   "subintervals": [
+    {
+     "kG_interval": [
+      0.8,
+      0.88
+     ],
+     "ranges": {
+      "dcolour": [
+       0.17140242523757832,
+       0.2106155034627335
+      ],
+      "M_G_corr": [
+       5.7387,
+       5.7387
+      ],
+      "flip_margin": [
+       5.44,
+       5.44
+      ],
+      "margin_cand": [
+       -4.02,
+       -4.02
+      ]
+     }
+    }
+   ],
+   "at_critical_points": [
+    {
+     "kG": 0.8,
+     "dcolour": 0.2106155034627335,
+     "M_G_corr": 5.7387,
+     "flip_margin": 5.44,
+     "margin_cand": -4.02
+    },
+    {
+     "kG": 0.88,
+     "dcolour": 0.17140242523757832,
+     "M_G_corr": 5.7387,
+     "flip_margin": 5.44,
+     "margin_cand": -4.02
+    }
+   ]
+  },
+  {
+   "num": 13,
+   "subintervals": [
+    {
+     "kG_interval": [
+      0.8,
+      0.88
+     ],
+     "ranges": {
+      "dcolour": [
+       0.8487187638861821,
+       0.8881745580783473
+      ],
+      "M_G_corr": [
+       -0.12752000000000008,
+       -0.053200000000000136
+      ],
+      "flip_margin": [
+       -0.43,
+       -0.35
+      ],
+      "margin_cand": [
+       -9.38,
+       -9.3
+      ]
+     }
+    }
+   ],
+   "at_critical_points": [
+    {
+     "kG": 0.8,
+     "dcolour": 0.8881745580783473,
+     "M_G_corr": -0.053200000000000136,
+     "flip_margin": -0.35,
+     "margin_cand": -9.3
+    },
+    {
+     "kG": 0.88,
+     "dcolour": 0.8487187638861821,
+     "M_G_corr": -0.12752000000000008,
+     "flip_margin": -0.43,
+     "margin_cand": -9.38
+    }
+   ]
+  }
+ ],
+ "D_toy_12": {
+  "q=0.3": [
+   0.004903206040578922,
+   0.008914920073779859
+  ],
+  "q=0.5": [
+   0.02072884020568211,
+   0.03768880037396747
+  ],
+  "q=0.7": [
+   0.05474544808208548,
+   0.0995371783310645
+  ],
+  "q=0.9": [
+   0.049488388386319415,
+   0.0899788879751262
+  ],
+  "q=1.0": [
+   0.0,
+   0.0
+  ]
+ }
+}
