@@ -1,0 +1,813 @@
+{
+ "meta": {
+  "names": {
+   "G": "GSPのみ",
+   "T": "TGE減光量+GSP由来変換係数",
+   "M": "天井max(GSP,TGE変換)+色はTGE変換(係数はGSP由来)"
+  },
+  "note": "GSP非依存の変換は本監査に含まれない(12/2以降の課題)"
+ },
+ "full_recomputation": [
+  {
+   "num": 1,
+   "M1_range_frozen_GSP": [
+    0.58,
+    0.95
+   ],
+   "label_frozen": "軌道解なし",
+   "M1_range_TGE_full": [
+    0.58,
+    1.1
+   ],
+   "label_TGE_full": "軌道解なし",
+   "margins_TGE_full": {}
+  },
+  {
+   "num": 2,
+   "M1_range_frozen_GSP": [
+    0.66,
+    1.11
+   ],
+   "label_frozen": "軌道解なし",
+   "M1_range_TGE_full": [
+    0.66,
+    1.22
+   ],
+   "label_TGE_full": "軌道解なし",
+   "margins_TGE_full": {}
+  },
+  {
+   "num": 3,
+   "M1_range_frozen_GSP": [
+    0.67,
+    1.18
+   ],
+   "label_frozen": "軌道解なし",
+   "M1_range_TGE_full": [
+    0.67,
+    1.23
+   ],
+   "label_TGE_full": "軌道解なし",
+   "margins_TGE_full": {}
+  },
+  {
+   "num": 4,
+   "M1_range_frozen_GSP": [
+    1.06,
+    1.87
+   ],
+   "label_frozen": "BH非支持",
+   "M1_range_TGE_full": [
+    1.06,
+    2.04
+   ],
+   "label_TGE_full": "BH非支持",
+   "margins_TGE_full": {
+    "A_G_max": 0.8241,
+    "margin_cand": -6.0,
+    "flip_margin": 2.49,
+    "M2_lo": 0.504,
+    "M2_hi": 0.963,
+    "colour_flag": "なし"
+   }
+  },
+  {
+   "num": 5,
+   "M1_range_frozen_GSP": [
+    1.23,
+    2.2
+   ],
+   "label_frozen": "軌道解なし",
+   "M1_range_TGE_full": [
+    1.23,
+    2.33
+   ],
+   "label_TGE_full": "軌道解なし",
+   "margins_TGE_full": {}
+  },
+  {
+   "num": 6,
+   "M1_range_frozen_GSP": [
+    0.74,
+    1.31
+   ],
+   "label_frozen": "BH候補",
+   "M1_range_TGE_full": [
+    0.74,
+    1.53
+   ],
+   "label_TGE_full": "BH候補",
+   "margins_TGE_full": {
+    "A_G_max": 1.2085,
+    "margin_cand": 6.88,
+    "flip_margin": 3.84,
+    "M2_lo": 8.894,
+    "M2_hi": 20.894,
+    "colour_flag": "なし"
+   }
+  },
+  {
+   "num": 7,
+   "M1_range_frozen_GSP": [
+    0.81,
+    1.48
+   ],
+   "label_frozen": "BH非支持",
+   "M1_range_TGE_full": [
+    0.81,
+    1.63
+   ],
+   "label_TGE_full": "BH非支持",
+   "margins_TGE_full": {
+    "A_G_max": 0.9357,
+    "margin_cand": -6.08,
+    "flip_margin": 3.55,
+    "M2_lo": 0.368,
+    "M2_hi": 0.716,
+    "colour_flag": "なし"
+   }
+  },
+  {
+   "num": 8,
+   "M1_range_frozen_GSP": [
+    0.63,
+    1.03
+   ],
+   "label_frozen": "判定保留",
+   "M1_range_TGE_full": [
+    0.63,
+    1.2
+   ],
+   "label_TGE_full": "BH非支持",
+   "margins_TGE_full": {
+    "A_G_max": 1.0575,
+    "margin_cand": -5.43,
+    "flip_margin": 5.1,
+    "M2_lo": 0.272,
+    "M2_hi": 0.637,
+    "colour_flag": "なし"
+   }
+  },
+  {
+   "num": 9,
+   "M1_range_frozen_GSP": [
+    0.9,
+    1.57
+   ],
+   "label_frozen": "BH非支持",
+   "M1_range_TGE_full": [
+    0.9,
+    1.92
+   ],
+   "label_TGE_full": "BH非支持",
+   "margins_TGE_full": {
+    "A_G_max": 1.2318,
+    "margin_cand": -7.77,
+    "flip_margin": 2.79,
+    "M2_lo": 0.268,
+    "M2_hi": 0.531,
+    "colour_flag": "弱い注意"
+   }
+  },
+  {
+   "num": 10,
+   "M1_range_frozen_GSP": [
+    0.77,
+    1.25
+   ],
+   "label_frozen": "判定保留",
+   "M1_range_TGE_full": [
+    0.77,
+    1.49
+   ],
+   "label_TGE_full": "判定保留",
+   "margins_TGE_full": {
+    "A_G_max": 0.8403,
+    "margin_cand": NaN,
+    "flip_margin": 3.94,
+    "M2_lo": 0.033,
+    "M2_hi": null,
+    "colour_flag": "なし"
+   }
+  },
+  {
+   "num": 11,
+   "M1_range_frozen_GSP": [
+    0.75,
+    1.35
+   ],
+   "label_frozen": "軌道解なし",
+   "M1_range_TGE_full": [
+    0.75,
+    1.42
+   ],
+   "label_TGE_full": "軌道解なし",
+   "margins_TGE_full": {}
+  },
+  {
+   "num": 12,
+   "M1_range_frozen_GSP": [
+    0.48,
+    0.95
+   ],
+   "label_frozen": "判定保留",
+   "M1_range_TGE_full": [
+    0.48,
+    0.91
+   ],
+   "label_TGE_full": "判定保留",
+   "margins_TGE_full": {
+    "A_G_max": 2.6713,
+    "margin_cand": -4.02,
+    "flip_margin": 5.44,
+    "M2_lo": 0.389,
+    "M2_hi": 92.093,
+    "colour_flag": "弱い注意"
+   }
+  },
+  {
+   "num": 13,
+   "M1_range_frozen_GSP": [
+    1.0,
+    3.45
+   ],
+   "label_frozen": "判定保留",
+   "M1_range_TGE_full": [
+    1.74,
+    3.88
+   ],
+   "label_TGE_full": "判定保留",
+   "margins_TGE_full": {
+    "A_G_max": 0.7804,
+    "margin_cand": -8.01,
+    "flip_margin": -0.39,
+    "M2_lo": 0.619,
+    "M2_hi": 1.235,
+    "colour_flag": "不適"
+   }
+  }
+ ],
+ "partition_quantities_M": [
+  {
+   "num": 1,
+   "subintervals": [
+    {
+     "kG_interval": [
+      0.8,
+      0.88
+     ],
+     "quantity_ranges": {
+      "dcolour": [
+       0.06670380215384608,
+       0.09731025999999998
+      ],
+      "M_G_corr": [
+       5.959768,
+       6.0488800000000005
+      ],
+      "flip": [
+       5.659768000000001,
+       5.748880000000001
+      ]
+     }
+    }
+   ],
+   "boundary_tests": [
+    {
+     "kG": 0.8,
+     "labels": {
+      "at": "軌道解なし",
+      "plus": "軌道解なし"
+     }
+    },
+    {
+     "kG": 0.88,
+     "labels": {
+      "minus": "軌道解なし",
+      "at": "軌道解なし"
+     }
+    }
+   ]
+  },
+  {
+   "num": 2,
+   "subintervals": [
+    {
+     "kG_interval": [
+      0.8,
+      0.88
+     ],
+     "quantity_ranges": {
+      "dcolour": [
+       -0.1959419512077294,
+       -0.1682295647342995
+      ],
+      "M_G_corr": [
+       5.248816,
+       5.33256
+      ],
+      "flip": [
+       4.948816,
+       5.03256
+      ]
+     }
+    }
+   ],
+   "boundary_tests": [
+    {
+     "kG": 0.8,
+     "labels": {
+      "at": "軌道解なし",
+      "plus": "軌道解なし"
+     }
+    },
+    {
+     "kG": 0.88,
+     "labels": {
+      "minus": "軌道解なし",
+      "at": "軌道解なし"
+     }
+    }
+   ]
+  },
+  {
+   "num": 3,
+   "subintervals": [
+    {
+     "kG_interval": [
+      0.8,
+      0.88
+     ],
+     "quantity_ranges": {
+      "dcolour": [
+       -0.08805078071356431,
+       -0.05893537337596777
+      ],
+      "M_G_corr": [
+       5.1664959999999995,
+       5.25136
+      ],
+      "flip": [
+       4.866496,
+       4.95136
+      ]
+     }
+    }
+   ],
+   "boundary_tests": [
+    {
+     "kG": 0.8,
+     "labels": {
+      "at": "軌道解なし",
+      "plus": "軌道解なし"
+     }
+    },
+    {
+     "kG": 0.88,
+     "labels": {
+      "minus": "軌道解なし",
+      "at": "軌道解なし"
+     }
+    }
+   ]
+  },
+  {
+   "num": 4,
+   "subintervals": [
+    {
+     "kG_interval": [
+      0.8,
+      0.88
+     ],
+     "quantity_ranges": {
+      "dcolour": [
+       0.06440689854527454,
+       0.09370610776843147
+      ],
+      "M_G_corr": [
+       2.746632,
+       2.82512
+      ],
+      "flip": [
+       2.446632,
+       2.5251200000000003
+      ]
+     }
+    }
+   ],
+   "boundary_tests": [
+    {
+     "kG": 0.8,
+     "labels": {
+      "at": "BH非支持",
+      "plus": "BH非支持"
+     }
+    },
+    {
+     "kG": 0.88,
+     "labels": {
+      "minus": "BH非支持",
+      "at": "BH非支持"
+     }
+    }
+   ]
+  },
+  {
+   "num": 5,
+   "subintervals": [
+    {
+     "kG_interval": [
+      0.8,
+      0.8055756698044895
+     ],
+     "quantity_ranges": {
+      "dcolour": [
+       0.2557864401646843,
+       0.25807679917657816
+      ],
+      "M_G_corr": [
+       2.0,
+       2.00616
+      ],
+      "flip": [
+       1.7,
+       1.70616
+      ]
+     }
+    },
+    {
+     "kG_interval": [
+      0.8055756698044895,
+      0.88
+     ],
+     "quantity_ranges": {
+      "dcolour": [
+       0.22311332909423592,
+       0.2557864401646843
+      ],
+      "M_G_corr": [
+       1.9177760000000001,
+       2.0
+      ],
+      "flip": [
+       1.617776,
+       1.7
+      ]
+     }
+    }
+   ],
+   "boundary_tests": [
+    {
+     "kG": 0.8,
+     "labels": {
+      "at": "軌道解なし",
+      "plus": "軌道解なし"
+     }
+    },
+    {
+     "kG": 0.8055756698044895,
+     "labels": {
+      "minus": "軌道解なし",
+      "at": "軌道解なし",
+      "plus": "軌道解なし"
+     }
+    },
+    {
+     "kG": 0.88,
+     "labels": {
+      "minus": "軌道解なし",
+      "at": "軌道解なし"
+     }
+    }
+   ]
+  },
+  {
+   "num": 6,
+   "subintervals": [
+    {
+     "kG_interval": [
+      0.8,
+      0.88
+     ],
+     "quantity_ranges": {
+      "dcolour": [
+       -0.14908583076233173,
+       -0.1035067825112107
+      ],
+      "M_G_corr": [
+       4.083944,
+       4.199039999999999
+      ],
+      "flip": [
+       3.783944,
+       3.8990399999999994
+      ]
+     }
+    }
+   ],
+   "boundary_tests": [
+    {
+     "kG": 0.8,
+     "labels": {
+      "at": "BH候補",
+      "plus": "BH候補"
+     }
+    },
+    {
+     "kG": 0.88,
+     "labels": {
+      "minus": "BH候補",
+      "at": "BH候補"
+     }
+    }
+   ]
+  },
+  {
+   "num": 7,
+   "subintervals": [
+    {
+     "kG_interval": [
+      0.8,
+      0.88
+     ],
+     "quantity_ranges": {
+      "dcolour": [
+       0.05351007906071026,
+       0.08655773550973656
+      ],
+      "M_G_corr": [
+       3.809768,
+       3.89888
+      ],
+      "flip": [
+       3.509768,
+       3.5988800000000003
+      ]
+     }
+    }
+   ],
+   "boundary_tests": [
+    {
+     "kG": 0.8,
+     "labels": {
+      "at": "BH非支持",
+      "plus": "BH非支持"
+     }
+    },
+    {
+     "kG": 0.88,
+     "labels": {
+      "minus": "BH非支持",
+      "at": "BH非支持"
+     }
+    }
+   ]
+  },
+  {
+   "num": 8,
+   "subintervals": [
+    {
+     "kG_interval": [
+      0.8,
+      0.88
+     ],
+     "quantity_ranges": {
+      "dcolour": [
+       0.03261050984615377,
+       0.06860342923076901
+      ],
+      "M_G_corr": [
+       5.352168,
+       5.45288
+      ],
+      "flip": [
+       5.052168,
+       5.152880000000001
+      ]
+     }
+    }
+   ],
+   "boundary_tests": [
+    {
+     "kG": 0.8,
+     "labels": {
+      "at": "BH非支持",
+      "plus": "BH非支持"
+     }
+    },
+    {
+     "kG": 0.88,
+     "labels": {
+      "minus": "BH非支持",
+      "at": "BH非支持"
+     }
+    }
+   ]
+  },
+  {
+   "num": 9,
+   "subintervals": [
+    {
+     "kG_interval": [
+      0.8,
+      0.88
+     ],
+     "quantity_ranges": {
+      "dcolour": [
+       -0.250413757826087,
+       -0.20694803893280628
+      ],
+      "M_G_corr": [
+       3.0295680000000003,
+       3.1468800000000003
+      ],
+      "flip": [
+       2.7295680000000004,
+       2.8468800000000005
+      ]
+     }
+    }
+   ],
+   "boundary_tests": [
+    {
+     "kG": 0.8,
+     "labels": {
+      "at": "BH非支持",
+      "plus": "BH非支持"
+     }
+    },
+    {
+     "kG": 0.88,
+     "labels": {
+      "minus": "BH非支持",
+      "at": "BH非支持"
+     }
+    }
+   ]
+  },
+  {
+   "num": 10,
+   "subintervals": [
+    {
+     "kG_interval": [
+      0.8,
+      0.88
+     ],
+     "quantity_ranges": {
+      "dcolour": [
+       -0.1452387839999999,
+       -0.11386624000000001
+      ],
+      "M_G_corr": [
+       4.199648,
+       4.27968
+      ],
+      "flip": [
+       3.899648,
+       3.97968
+      ]
+     }
+    }
+   ],
+   "boundary_tests": [
+    {
+     "kG": 0.8,
+     "labels": {
+      "at": "判定保留",
+      "plus": "判定保留"
+     }
+    },
+    {
+     "kG": 0.88,
+     "labels": {
+      "minus": "判定保留",
+      "at": "判定保留"
+     }
+    }
+   ]
+  },
+  {
+   "num": 11,
+   "subintervals": [
+    {
+     "kG_interval": [
+      0.8,
+      0.88
+     ],
+     "quantity_ranges": {
+      "dcolour": [
+       0.11591720048780485,
+       0.14637437317073165
+      ],
+      "M_G_corr": [
+       4.416632,
+       4.49512
+      ],
+      "flip": [
+       4.116632,
+       4.19512
+      ]
+     }
+    }
+   ],
+   "boundary_tests": [
+    {
+     "kG": 0.8,
+     "labels": {
+      "at": "軌道解なし",
+      "plus": "軌道解なし"
+     }
+    },
+    {
+     "kG": 0.88,
+     "labels": {
+      "minus": "軌道解なし",
+      "at": "軌道解なし"
+     }
+    }
+   ]
+  },
+  {
+   "num": 12,
+   "subintervals": [
+    {
+     "kG_interval": [
+      0.8,
+      0.88
+     ],
+     "quantity_ranges": {
+      "dcolour": [
+       0.17140242523757832,
+       0.2106155034627335
+      ],
+      "M_G_corr": [
+       5.7387,
+       5.7387
+      ],
+      "flip": [
+       5.4387,
+       5.4387
+      ]
+     }
+    }
+   ],
+   "boundary_tests": [
+    {
+     "kG": 0.8,
+     "labels": {
+      "at": "判定保留",
+      "plus": "判定保留"
+     }
+    },
+    {
+     "kG": 0.88,
+     "labels": {
+      "minus": "判定保留",
+      "at": "判定保留"
+     }
+    }
+   ]
+  },
+  {
+   "num": 13,
+   "subintervals": [
+    {
+     "kG_interval": [
+      0.8,
+      0.88
+     ],
+     "quantity_ranges": {
+      "dcolour": [
+       0.8487187638861821,
+       0.8881745580783473
+      ],
+      "M_G_corr": [
+       -0.12752000000000008,
+       -0.053200000000000136
+      ],
+      "flip": [
+       -0.42752000000000007,
+       -0.3532000000000001
+      ]
+     }
+    }
+   ],
+   "boundary_tests": [
+    {
+     "kG": 0.8,
+     "labels": {
+      "at": "判定保留",
+      "plus": "判定保留"
+     }
+    },
+    {
+     "kG": 0.88,
+     "labels": {
+      "minus": "判定保留",
+      "at": "判定保留"
+     }
+    }
+   ]
+  }
+ ]
+}
