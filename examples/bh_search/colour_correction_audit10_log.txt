@@ -1,0 +1,5 @@
+q_min (mass anchor) = 0.11364 | q_color_min = 0.63194 (companion 0.5561 Msun)
+A full domain (colour clamped): max A_G = 0.26305 at gamma rows [(0.4, 1.0), (0.45, 1.0), (0.5, 1.0), (0.55, 1.0), (0.6, 1.0)]
+B colour-valid domain: max A_G = 0.26305 at gamma rows [(0.4, 1.0), (0.45, 1.0), (0.5, 1.0), (0.55, 1.0), (0.6, 1.0)]
+C extended locus (assumption): max A_G = 0.26305 at gamma rows [(0.4, 1.0), (0.45, 1.0), (0.5, 1.0), (0.55, 1.0), (0.6, 1.0)]
+saved: colour_correction_audit10.json (strict JSON verified)
