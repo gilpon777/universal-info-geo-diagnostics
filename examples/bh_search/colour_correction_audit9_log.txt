@@ -1,0 +1,7 @@
+gamma=0.4: grid max E=0.14468 at q=1.0000 | analytic 0.14468 | diff -3.33e-16
+gamma=0.45: grid max E=0.14468 at q=1.0000 | analytic 0.14468 | diff +0.00e+00
+gamma=0.5: grid max E=0.14468 at q=1.0000 | analytic 0.14468 | diff -3.33e-16
+gamma=0.55: grid max E=0.14468 at q=1.0000 | analytic 0.14468 | diff +0.00e+00
+gamma=0.6: grid max E=0.14468 at q=1.0000 | analytic 0.14468 | diff -4.44e-16
+analytic A_G = 0.26305
+saved: colour_correction_audit9.json (strict JSON verified)

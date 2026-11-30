@@ -1,0 +1,70 @@
+{
+ "status": "確定版（定義・定義域・数値・限界を明示）",
+ "domain": {
+  "q_min": 0.11363636363636365,
+  "q_max": 1.0,
+  "primary_Msun": 0.88,
+  "anchor_mass_min_Msun": 0.1
+ },
+ "grid": {
+  "q_step": 0.0005,
+  "q1_included_explicitly": true,
+  "n_points": 1774
+ },
+ "gamma_scan": {
+  "values": [
+   0.4,
+   0.45,
+   0.5,
+   0.55,
+   0.6
+  ],
+  "note": "5点の走査であり、γ の連続範囲に対する最大値の証明ではない"
+ },
+ "gamma_independence_at_q1": "q=1 では2星が同質量・同色で合成色が主星の色に一致するため、E は γ を含まない式で書ける（解析的に確認）",
+ "analytic_E_q1": 0.14467786218279832,
+ "analytic_AG_q1": 0.26305065851417875,
+ "rows": [
+  {
+   "gamma": 0.4,
+   "grid_max_E": 0.144677862182798,
+   "grid_max_at_q": 1.0,
+   "analytic_E_q1": 0.14467786218279832,
+   "difference": -3.3306690738754696e-16,
+   "numeric_E_at_q1": 0.144677862182798
+  },
+  {
+   "gamma": 0.45,
+   "grid_max_E": 0.14467786218279832,
+   "grid_max_at_q": 1.0,
+   "analytic_E_q1": 0.14467786218279832,
+   "difference": 0.0,
+   "numeric_E_at_q1": 0.14467786218279832
+  },
+  {
+   "gamma": 0.5,
+   "grid_max_E": 0.144677862182798,
+   "grid_max_at_q": 1.0,
+   "analytic_E_q1": 0.14467786218279832,
+   "difference": -3.3306690738754696e-16,
+   "numeric_E_at_q1": 0.144677862182798
+  },
+  {
+   "gamma": 0.55,
+   "grid_max_E": 0.14467786218279832,
+   "grid_max_at_q": 1.0,
+   "analytic_E_q1": 0.14467786218279832,
+   "difference": 0.0,
+   "numeric_E_at_q1": 0.14467786218279832
+  },
+  {
+   "gamma": 0.6,
+   "grid_max_E": 0.14467786218279788,
+   "grid_max_at_q": 1.0,
+   "analytic_E_q1": 0.14467786218279832,
+   "difference": -4.440892098500626e-16,
+   "numeric_E_at_q1": 0.14467786218279788
+  }
+ ],
+ "limits": "簡易モデル（主系列軌跡と代表係数 γ）による見かけの減光換算値。Gaia の透過曲線・恒星スペクトル・GSP-Phot の同時フィットは再現していない"
+}
