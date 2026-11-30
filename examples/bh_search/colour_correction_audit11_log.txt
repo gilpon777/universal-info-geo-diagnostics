@@ -1,0 +1,7 @@
+C_end=1.5: max A_G = 0.26305 (all gamma at q=1.0)
+C_end=2.0: max A_G = 0.26305 (all gamma at q=1.0)
+C_end=2.4: max A_G = 0.26305 (all gamma at q=1.0)
+C_end=2.8: max A_G = 0.26305 (all gamma at q=1.0)
+C_end=3.2: max A_G = 0.26305 (all gamma at q=1.0)
+C_end=3.6: max A_G = 0.26305 (all gamma at q=1.0)
+saved: colour_correction_audit11.json (strict JSON verified)
