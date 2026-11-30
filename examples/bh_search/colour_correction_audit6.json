@@ -1,0 +1,103 @@
+{
+ "part1_13_union": {
+  "computed_branch_unified_anchor": [
+   1.74,
+   4.01
+  ],
+  "fixed_branch_supp3_s5": [
+   1.0,
+   3.0
+  ],
+  "union_unified_anchor": [
+   1.0,
+   4.01
+  ],
+  "union_frozen_ROWS": [
+   1.0,
+   3.45
+  ],
+  "label_frozen": "判定保留",
+  "label_unified_union": "判定保留"
+ },
+ "part2_toy_v2": {
+  "primary_colour": 0.9200456277903075,
+  "rows": [
+   {
+    "gamma_GRP_over_colour": 0.4,
+    "max_E_spurious": 0.061388697415604154,
+    "at_q": 0.79,
+    "max_E_in_anchor_range": 0.061388697415604154,
+    "max_AG_spurious": 0.11161581348291663
+   },
+   {
+    "gamma_GRP_over_colour": 0.45,
+    "max_E_spurious": 0.0621008254310661,
+    "at_q": 0.79,
+    "max_E_in_anchor_range": 0.0621008254310661,
+    "max_AG_spurious": 0.11291059169284744
+   },
+   {
+    "gamma_GRP_over_colour": 0.5,
+    "max_E_spurious": 0.06281914062727023,
+    "at_q": 0.79,
+    "max_E_in_anchor_range": 0.06281914062727023,
+    "max_AG_spurious": 0.1142166193223095
+   },
+   {
+    "gamma_GRP_over_colour": 0.55,
+    "max_E_spurious": 0.063543648812455,
+    "at_q": 0.79,
+    "max_E_in_anchor_range": 0.063543648812455,
+    "max_AG_spurious": 0.11553390693173636
+   },
+   {
+    "gamma_GRP_over_colour": 0.6,
+    "max_E_spurious": 0.06427435460763897,
+    "at_q": 0.79,
+    "max_E_in_anchor_range": 0.06427435460763897,
+    "max_AG_spurious": 0.11686246292297994
+   }
+  ],
+  "worst_AG_spurious": 0.11686246292297994,
+  "rigorous_bound": "合成色は2星の色の間に収まるため E <= c_companion - c_primary。主系列の最も赤い端（色 1.50）でも E <= 約0.58、A_G では約1.05 等が絶対上限",
+  "caveat": "G-RP と色の関係は係数 gamma の走査で代表させた近似。GSP の同時フィット（温度・重力・金属量・距離の縮退）は含まない"
+ },
+ "part4_triple_mc": {
+  "#9": {
+   "P_out": 1431.088553654799,
+   "P_out_err": 59.02601,
+   "e_out": 0.9401567359700274,
+   "e_out_err": 0.015011769,
+   "P_in_max_point_days": 1.2798832563287905,
+   "e_only_median": 1.2863428463238087,
+   "e_only_16_84": [
+    0.7753171774468679,
+    1.9366871174940135
+   ],
+   "both_median": 1.2907728720584881,
+   "both_16_84": [
+    0.7734055911652756,
+    1.939188262141468
+   ],
+   "note": "独立ガウス近似（共分散なし）。質量は Claude v8 のスポット解で固定"
+  },
+  "#4": {
+   "P_out": 1129.9571488461536,
+   "P_out_err": 71.02881,
+   "e_out": 0.40845262858496895,
+   "e_out_err": 0.044082556,
+   "P_in_max_point_days": 75.8862939649112,
+   "e_only_median": 75.67320990471259,
+   "e_only_16_84": [
+    64.47120445364712,
+    88.37534354666789
+   ],
+   "both_median": 75.55480448498216,
+   "both_16_84": [
+    63.85118450250539,
+    88.99317575119281
+   ],
+   "note": "独立ガウス近似（共分散なし）。質量は Claude v8 のスポット解で固定"
+  }
+ }
+}

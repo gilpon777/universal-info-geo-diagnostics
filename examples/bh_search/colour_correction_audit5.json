@@ -1,9 +1,9 @@
 {
  "meta": {
-  "executed_at_utc": "2026-11-29T13:48:31.891153+00:00",
+  "executed_at_utc": "2026-11-30T22:45:29.067581+00:00",
   "anchor_canonical": "参照実装 v4 の22点アンカー（3 M☉ = +0.30、P&M EEM）",
   "hashes": {
-   "colour_correction_audit5.py": "b0f32f086b2f39b7d38631613f0c6a2c6f4f173db45a5f330f8fb44c1ee5e167",
+   "colour_correction_audit5.py": "b62441879b7c72da85c892e09f17e5b5ec2ccf5331c0a99f15d5e3aa638bafa2",
    "dr4_apply_rules_v4.py": "29ad8e916c0ab5e03b43a264311ea6127fb0a7a216afd0cba43e74de12e079da",
    "dr4_m1m2_table.py": "9ad3ad01cfce0b27b7459dd809b67c8c182cc990b123bf44a539eb31026f976c",
    "gaia_gspphot_13.csv": "6e4045b0aefe0936feeb84b441a7e3c58714d844d0f19fe7301b5816f812d206"
@@ -603,7 +603,7 @@
      "label": "判定保留",
      "margins": {
       "A_G_max": 0.8403,
-      "margin_cand": NaN,
+      "margin_cand": null,
       "flip_margin": 3.94,
       "M2_lo": 0.033,
       "M2_hi": null,
@@ -620,7 +620,7 @@
      "label": "判定保留",
      "margins": {
       "A_G_max": 0.8403,
-      "margin_cand": NaN,
+      "margin_cand": null,
       "flip_margin": 3.94,
       "M2_lo": 0.033,
       "M2_hi": null,
@@ -1206,8 +1206,8 @@
        3.98
       ],
       "margin_cand": [
-       NaN,
-       NaN
+       null,
+       null
       ]
      }
     }
@@ -1218,14 +1218,14 @@
      "dcolour": -0.11386624000000001,
      "M_G_corr": 4.27968,
      "flip_margin": 3.98,
-     "margin_cand": NaN
+     "margin_cand": null
     },
     {
      "kG": 0.88,
      "dcolour": -0.1452387839999999,
      "M_G_corr": 4.199648,
      "flip_margin": 3.9,
-     "margin_cand": NaN
+     "margin_cand": null
     }
    ]
   },

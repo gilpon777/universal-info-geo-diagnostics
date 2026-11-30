@@ -183,7 +183,7 @@
    "label_TGE_full": "判定保留",
    "margins_TGE_full": {
     "A_G_max": 0.8403,
-    "margin_cand": NaN,
+    "margin_cand": null,
     "flip_margin": 3.94,
     "M2_lo": 0.033,
     "M2_hi": null,

@@ -147,9 +147,15 @@ meta = {"executed_at_utc": datetime.datetime.now(datetime.timezone.utc).isoforma
         "hashes": {fn: sha(fn) for fn in ("colour_correction_audit5.py",
                                           "dr4_apply_rules_v4.py", "dr4_m1m2_table.py",
                                           "gaia_gspphot_13.csv")}}
-json.dump({"meta": meta, "A_unified_M1": rowsA, "B_pipelines": rowsB,
-           "C_partition_M": partition, "D_toy_12": toy},
-          open("colour_correction_audit5.json", "w"), ensure_ascii=False, indent=1)
+import math as _math
+def _san(x):
+    if isinstance(x, float) and not _math.isfinite(x): return None
+    if isinstance(x, dict): return {k: _san(v) for k, v in x.items()}
+    if isinstance(x, (list, tuple)): return [_san(v) for v in x]
+    return x
+json.dump(_san({"meta": meta, "A_unified_M1": rowsA, "B_pipelines": rowsB,
+           "C_partition_M": partition, "D_toy_12": toy}),
+          open("colour_correction_audit5.json", "w"), ensure_ascii=False, indent=1, allow_nan=False)
 for r in rowsA:
     flag = "" if r["M1_frozen_ROWS"] == r["M1_unified_anchor"] else "  <- M1 差分"
     print(f"#{r['num']:>2} frozen={r['M1_frozen_ROWS']} unified={r['M1_unified_anchor']} "
