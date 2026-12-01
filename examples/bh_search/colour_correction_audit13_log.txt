@@ -1,0 +1,6 @@
+shape=linear: C* interval = [11.611398696899414, 11.611507415771484]
+shape=quadratic: C* interval = [11.611398696899414, 11.611507415771484]
+shape=sqrt: C* interval = [6.282325744628906, 6.282434463500977]
+shape=step: C* interval = [2.3000621795654297, 2.3001708984375]
+deltaE profiles saved (q_min included)
+saved: colour_correction_audit13.json (strict JSON verified)
