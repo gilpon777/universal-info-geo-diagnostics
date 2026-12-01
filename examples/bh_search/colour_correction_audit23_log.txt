@@ -1,0 +1,26 @@
+test on_grid: [(6.0, 'ON_GRID')] near=0 cand=0
+test sign_change: [(6.0004, 'SIGN_CHANGE')] near=0 cand=0
+test exact_tangent: [] near=0 cand=1
+test tangency_impostor: [] near=1 cand=0
+test near_miss: [] near=1 cand=0
+test near_miss_small: [] near=1 cand=0
+test two_close_0.005: [(5.0002, 'SIGN_CHANGE'), (5.0052, 'SIGN_CHANGE')] near=0 cand=0
+test two_close_0.001: [(5.0002, 'SIGN_CHANGE'), (5.0012, 'SIGN_CHANGE')] near=0 cand=0
+test two_close_0.0006: [(5.0002, 'SIGN_CHANGE'), (5.0008, 'SIGN_CHANGE')] near=0 cand=0
+test two_close_0.0004_grid: [(5.0, 'ON_GRID'), (5.0004, 'SIGN_CHANGE')] near=0 cand=0
+test two_close_0.0002: [(5.0004, 'SIGN_CHANGE'), (5.0006, 'SIGN_CHANGE')] near=0 cand=0
+test two_close_shifted: [(5.0005, 'SIGN_CHANGE'), (5.0011, 'SIGN_CHANGE')] near=0 cand=0
+test scaled_small: [(6.0004, 'SIGN_CHANGE')] near=0 cand=0
+test scaled_large_tangent: [] near=0 cand=1
+test oscillatory_window: [(5.0002, 'SIGN_CHANGE'), (5.0003, 'SIGN_CHANGE'), (5.0007, 'SIGN_CHANGE'), (5.0008, 'SIGN_CHANGE')] near=0 cand=0
+test nan_span: [] near=0 cand=0
+test inf_span: [] near=0 cand=0
+test no_root: [] near=0 cand=0
+battery: 18/18 passed
+A_K0V M_G2=6.0: empirical-endpoint=FOUND[5.98], linear-extrapolation=NO_PHYSICAL_ROOT_IN_RANGE[], fixed-0.25=FOUND[8.08], fixed-0.35=FOUND[5.88], fixed-0.45=FOUND[4.76], fixed-0.60=FOUND[3.87]
+A_K0V M_G2=7.0: empirical-endpoint=FOUND[9.01], linear-extrapolation=NO_PHYSICAL_ROOT_IN_RANGE[], fixed-0.25=NO_PHYSICAL_ROOT_IN_RANGE[], fixed-0.35=FOUND[8.85], fixed-0.45=FOUND[6.92], fixed-0.60=FOUND[5.29]
+B_12_endpoint M_G2=6.0: empirical-endpoint=FOUND[6.29], linear-extrapolation=NO_PHYSICAL_ROOT_IN_RANGE[], fixed-0.25=FOUND[8.54], fixed-0.35=FOUND[6.18], fixed-0.45=FOUND[4.97], fixed-0.60=FOUND[4.01]
+B_12_endpoint M_G2=7.0: empirical-endpoint=FOUND[9.34], linear-extrapolation=NO_PHYSICAL_ROOT_IN_RANGE[], fixed-0.25=NO_PHYSICAL_ROOT_IN_RANGE[], fixed-0.35=FOUND[9.18], fixed-0.45=FOUND[7.16], fixed-0.60=FOUND[5.46]
+real-case boundary test: passed
+diff vs audit22: 0 entries changed
+saved: colour_correction_audit23.json (strict JSON verified)
