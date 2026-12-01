@@ -1,0 +1,264 @@
+{
+ "classified_results": {
+  "A_K0V": {
+   "6.0": {
+    "empirical-endpoint": {
+     "status": "FOUND",
+     "value": [
+      5.98
+     ],
+     "reliability": "UNCONSTRAINED",
+     "gamma_provenance": "empirical-endpoint",
+     "tangent_suspect": false,
+     "unphysical_colour_fraction": 0.0
+    },
+    "linear-extrapolation": {
+     "status": "NO_ROOT_IN_RANGE",
+     "value": null,
+     "reliability": "UNPHYSICAL_SCENARIO",
+     "gamma_provenance": "linear-extrapolation",
+     "tangent_suspect": false,
+     "unphysical_colour_fraction": 0.205
+    },
+    "fixed-0.25": {
+     "status": "FOUND",
+     "value": [
+      8.08
+     ],
+     "reliability": "ASSUMPTION_DEPENDENT",
+     "gamma_provenance": "fixed-0.25",
+     "tangent_suspect": false,
+     "unphysical_colour_fraction": 0.0
+    },
+    "fixed-0.35": {
+     "status": "FOUND",
+     "value": [
+      5.88
+     ],
+     "reliability": "ASSUMPTION_DEPENDENT",
+     "gamma_provenance": "fixed-0.35",
+     "tangent_suspect": false,
+     "unphysical_colour_fraction": 0.0
+    },
+    "fixed-0.45": {
+     "status": "FOUND",
+     "value": [
+      4.76
+     ],
+     "reliability": "ASSUMPTION_DEPENDENT",
+     "gamma_provenance": "fixed-0.45",
+     "tangent_suspect": false,
+     "unphysical_colour_fraction": 0.0
+    },
+    "fixed-0.60": {
+     "status": "FOUND",
+     "value": [
+      3.87
+     ],
+     "reliability": "ASSUMPTION_DEPENDENT",
+     "gamma_provenance": "fixed-0.60",
+     "tangent_suspect": false,
+     "unphysical_colour_fraction": 0.0
+    }
+   },
+   "7.0": {
+    "empirical-endpoint": {
+     "status": "FOUND",
+     "value": [
+      9.01
+     ],
+     "reliability": "UNCONSTRAINED",
+     "gamma_provenance": "empirical-endpoint",
+     "tangent_suspect": false,
+     "unphysical_colour_fraction": 0.0
+    },
+    "linear-extrapolation": {
+     "status": "NO_ROOT_IN_RANGE",
+     "value": null,
+     "reliability": "UNPHYSICAL_SCENARIO",
+     "gamma_provenance": "linear-extrapolation",
+     "tangent_suspect": false,
+     "unphysical_colour_fraction": 0.205
+    },
+    "fixed-0.25": {
+     "status": "NO_ROOT_IN_RANGE",
+     "value": null,
+     "reliability": "ASSUMPTION_DEPENDENT",
+     "gamma_provenance": "fixed-0.25",
+     "tangent_suspect": false,
+     "unphysical_colour_fraction": 0.0
+    },
+    "fixed-0.35": {
+     "status": "FOUND",
+     "value": [
+      8.85
+     ],
+     "reliability": "ASSUMPTION_DEPENDENT",
+     "gamma_provenance": "fixed-0.35",
+     "tangent_suspect": false,
+     "unphysical_colour_fraction": 0.0
+    },
+    "fixed-0.45": {
+     "status": "FOUND",
+     "value": [
+      6.92
+     ],
+     "reliability": "ASSUMPTION_DEPENDENT",
+     "gamma_provenance": "fixed-0.45",
+     "tangent_suspect": false,
+     "unphysical_colour_fraction": 0.0
+    },
+    "fixed-0.60": {
+     "status": "FOUND",
+     "value": [
+      5.29
+     ],
+     "reliability": "ASSUMPTION_DEPENDENT",
+     "gamma_provenance": "fixed-0.60",
+     "tangent_suspect": false,
+     "unphysical_colour_fraction": 0.0
+    }
+   }
+  },
+  "B_12_endpoint": {
+   "6.0": {
+    "empirical-endpoint": {
+     "status": "FOUND",
+     "value": [
+      6.29
+     ],
+     "reliability": "UNCONSTRAINED",
+     "gamma_provenance": "empirical-endpoint",
+     "tangent_suspect": false,
+     "unphysical_colour_fraction": 0.0
+    },
+    "linear-extrapolation": {
+     "status": "NO_ROOT_IN_RANGE",
+     "value": null,
+     "reliability": "UNPHYSICAL_SCENARIO",
+     "gamma_provenance": "linear-extrapolation",
+     "tangent_suspect": false,
+     "unphysical_colour_fraction": 0.205
+    },
+    "fixed-0.25": {
+     "status": "FOUND",
+     "value": [
+      8.54
+     ],
+     "reliability": "ASSUMPTION_DEPENDENT",
+     "gamma_provenance": "fixed-0.25",
+     "tangent_suspect": false,
+     "unphysical_colour_fraction": 0.0
+    },
+    "fixed-0.35": {
+     "status": "FOUND",
+     "value": [
+      6.18
+     ],
+     "reliability": "ASSUMPTION_DEPENDENT",
+     "gamma_provenance": "fixed-0.35",
+     "tangent_suspect": false,
+     "unphysical_colour_fraction": 0.0
+    },
+    "fixed-0.45": {
+     "status": "FOUND",
+     "value": [
+      4.97
+     ],
+     "reliability": "ASSUMPTION_DEPENDENT",
+     "gamma_provenance": "fixed-0.45",
+     "tangent_suspect": false,
+     "unphysical_colour_fraction": 0.0
+    },
+    "fixed-0.60": {
+     "status": "FOUND",
+     "value": [
+      4.01
+     ],
+     "reliability": "ASSUMPTION_DEPENDENT",
+     "gamma_provenance": "fixed-0.60",
+     "tangent_suspect": false,
+     "unphysical_colour_fraction": 0.0
+    }
+   },
+   "7.0": {
+    "empirical-endpoint": {
+     "status": "FOUND",
+     "value": [
+      9.34
+     ],
+     "reliability": "UNCONSTRAINED",
+     "gamma_provenance": "empirical-endpoint",
+     "tangent_suspect": false,
+     "unphysical_colour_fraction": 0.0
+    },
+    "linear-extrapolation": {
+     "status": "NO_ROOT_IN_RANGE",
+     "value": null,
+     "reliability": "UNPHYSICAL_SCENARIO",
+     "gamma_provenance": "linear-extrapolation",
+     "tangent_suspect": false,
+     "unphysical_colour_fraction": 0.205
+    },
+    "fixed-0.25": {
+     "status": "NO_ROOT_IN_RANGE",
+     "value": null,
+     "reliability": "ASSUMPTION_DEPENDENT",
+     "gamma_provenance": "fixed-0.25",
+     "tangent_suspect": false,
+     "unphysical_colour_fraction": 0.0
+    },
+    "fixed-0.35": {
+     "status": "FOUND",
+     "value": [
+      9.18
+     ],
+     "reliability": "ASSUMPTION_DEPENDENT",
+     "gamma_provenance": "fixed-0.35",
+     "tangent_suspect": false,
+     "unphysical_colour_fraction": 0.0
+    },
+    "fixed-0.45": {
+     "status": "FOUND",
+     "value": [
+      7.16
+     ],
+     "reliability": "ASSUMPTION_DEPENDENT",
+     "gamma_provenance": "fixed-0.45",
+     "tangent_suspect": false,
+     "unphysical_colour_fraction": 0.0
+    },
+    "fixed-0.60": {
+     "status": "FOUND",
+     "value": [
+      5.46
+     ],
+     "reliability": "ASSUMPTION_DEPENDENT",
+     "gamma_provenance": "fixed-0.60",
+     "tangent_suspect": false,
+     "unphysical_colour_fraction": 0.0
+    }
+   }
+  }
+ },
+ "gamma_at_12_linear": -0.1478642557651988,
+ "gamma_zero_crossing_colour": 9.64,
+ "gamma_physical_range": [
+  0.0,
+  1.0
+ ],
+ "gamma_range_basis": "γ=(G−RP)/(BP−RP)。対象の色域では両色差とも正で、G−RP < BP−RP（BP−G>0）のため 0<γ<1。実測系列では 0.34〜0.57",
+ "reliability_classes": {
+  "OBSERVED_CALIBRATION": "実測校正範囲内の関係のみで得た結果（本監査の必要色には現れない。目標到達には色 4.16 超が要るため）",
+  "ASSUMPTION_DEPENDENT": "固定 γ や外挿など、仮定に依存する結果",
+  "UNCONSTRAINED": "校正範囲外に依存し、現在の資料では拘束できない",
+  "UNPHYSICAL_SCENARIO": "シナリオが γ の物理的許容範囲を外れた",
+  "NO_ROOT_IN_RANGE": "指定探索範囲内に解がない（状態であって信頼性分類とは別軸）"
+ },
+ "root_detection": {
+  "grid_step": 0.001,
+  "tangent_tolerance": 0.005,
+  "limit": "格子分解能より狭い構造と許容差未満の接点は検出できない。完全な検出の証明ではない"
+ },
+ "note": "直線外挿シナリオの『解なし』は、色 9.63 超で γ が負になる非物理領域を含むため、物理的な解なしの根拠には使わない"
+}
