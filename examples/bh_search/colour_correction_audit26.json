@@ -1,0 +1,957 @@
+{
+ "provenance": {
+  "script": "colour_correction_audit26.py",
+  "executed_at": "2026-12-02T08:00:03.937840+09:00",
+  "working_dir": "/home/hatch/workspace/bh_search",
+  "input_file": "colour_correction_audit25.json",
+  "input_sha256": "f0d4a5e3bb8e5865034a8a170d135bbf30aac2028cd7c9d151d813d66d15b4de",
+  "output_file": "colour_correction_audit26.json"
+ },
+ "classified_results": {
+  "A_K0V": {
+   "6.0": {
+    "empirical-endpoint": {
+     "roots": [
+      {
+       "colour": 5.9772855157519995,
+       "kind": "SIGN_CHANGE",
+       "residual": 0.0,
+       "numerical_bracket": [
+        5.9772855157519995,
+        5.9772855157519995
+       ],
+       "grid_resolution": 0.001,
+       "recovered_via": "grid",
+       "calibration": "CLAMPED",
+       "physical_domain": "PHYSICAL",
+       "reliability": "UNCONSTRAINED",
+       "colour_rounded": 5.98
+      }
+     ],
+     "roots_before_merge": 1,
+     "near_misses": [],
+     "tangency_candidates": [],
+     "physical_domain_limit": 12.0,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "status": "FOUND",
+     "model_uncertainty": null,
+     "measurement_uncertainty": null
+    },
+    "linear-extrapolation": {
+     "roots": [],
+     "roots_before_merge": 0,
+     "near_misses": [],
+     "tangency_candidates": [],
+     "physical_domain_limit": 9.6419,
+     "scenario_attribute": "PARTIALLY_UNPHYSICAL",
+     "status": "NO_PHYSICAL_ROOT_IN_RANGE",
+     "model_uncertainty": null,
+     "measurement_uncertainty": null
+    },
+    "fixed-0.25": {
+     "roots": [
+      {
+       "colour": 8.083989030601153,
+       "kind": "SIGN_CHANGE",
+       "residual": 0.0,
+       "numerical_bracket": [
+        8.083989030601153,
+        8.083989030601153
+       ],
+       "grid_resolution": 0.001,
+       "recovered_via": "grid",
+       "calibration": "ASSUMED",
+       "physical_domain": "PHYSICAL",
+       "reliability": "ASSUMPTION_DEPENDENT",
+       "colour_rounded": 8.08
+      }
+     ],
+     "roots_before_merge": 1,
+     "near_misses": [],
+     "tangency_candidates": [],
+     "physical_domain_limit": 12.0,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "status": "FOUND",
+     "model_uncertainty": null,
+     "measurement_uncertainty": null
+    },
+    "fixed-0.35": {
+     "roots": [
+      {
+       "colour": 5.881138908776598,
+       "kind": "SIGN_CHANGE",
+       "residual": 0.0,
+       "numerical_bracket": [
+        5.881138908776598,
+        5.881138908776598
+       ],
+       "grid_resolution": 0.001,
+       "recovered_via": "grid",
+       "calibration": "ASSUMED",
+       "physical_domain": "PHYSICAL",
+       "reliability": "ASSUMPTION_DEPENDENT",
+       "colour_rounded": 5.88
+      }
+     ],
+     "roots_before_merge": 1,
+     "near_misses": [],
+     "tangency_candidates": [],
+     "physical_domain_limit": 12.0,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "status": "FOUND",
+     "model_uncertainty": null,
+     "measurement_uncertainty": null
+    },
+    "fixed-0.45": {
+     "roots": [
+      {
+       "colour": 4.75767649430583,
+       "kind": "SIGN_CHANGE",
+       "residual": 0.0,
+       "numerical_bracket": [
+        4.75767649430583,
+        4.75767649430583
+       ],
+       "grid_resolution": 0.001,
+       "recovered_via": "grid",
+       "calibration": "ASSUMED",
+       "physical_domain": "PHYSICAL",
+       "reliability": "ASSUMPTION_DEPENDENT",
+       "colour_rounded": 4.76
+      }
+     ],
+     "roots_before_merge": 1,
+     "near_misses": [],
+     "tangency_candidates": [],
+     "physical_domain_limit": 12.0,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "status": "FOUND",
+     "model_uncertainty": null,
+     "measurement_uncertainty": null
+    },
+    "fixed-0.60": {
+     "roots": [
+      {
+       "colour": 3.87198049524941,
+       "kind": "SIGN_CHANGE",
+       "residual": 0.0,
+       "numerical_bracket": [
+        3.87198049524941,
+        3.87198049524941
+       ],
+       "grid_resolution": 0.001,
+       "recovered_via": "grid",
+       "calibration": "ASSUMED",
+       "physical_domain": "PHYSICAL",
+       "reliability": "ASSUMPTION_DEPENDENT",
+       "colour_rounded": 3.87
+      }
+     ],
+     "roots_before_merge": 1,
+     "near_misses": [],
+     "tangency_candidates": [],
+     "physical_domain_limit": 12.0,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "status": "FOUND",
+     "model_uncertainty": null,
+     "measurement_uncertainty": null
+    }
+   },
+   "7.0": {
+    "empirical-endpoint": {
+     "roots": [
+      {
+       "colour": 9.011670663258455,
+       "kind": "SIGN_CHANGE",
+       "residual": 0.0,
+       "numerical_bracket": [
+        9.011670663258455,
+        9.011670663258455
+       ],
+       "grid_resolution": 0.001,
+       "recovered_via": "grid",
+       "calibration": "CLAMPED",
+       "physical_domain": "PHYSICAL",
+       "reliability": "UNCONSTRAINED",
+       "colour_rounded": 9.01
+      }
+     ],
+     "roots_before_merge": 1,
+     "near_misses": [],
+     "tangency_candidates": [],
+     "physical_domain_limit": 12.0,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "status": "FOUND",
+     "model_uncertainty": null,
+     "measurement_uncertainty": null
+    },
+    "linear-extrapolation": {
+     "roots": [],
+     "roots_before_merge": 0,
+     "near_misses": [],
+     "tangency_candidates": [],
+     "physical_domain_limit": 9.6419,
+     "scenario_attribute": "PARTIALLY_UNPHYSICAL",
+     "status": "NO_PHYSICAL_ROOT_IN_RANGE",
+     "model_uncertainty": null,
+     "measurement_uncertainty": null
+    },
+    "fixed-0.25": {
+     "roots": [],
+     "roots_before_merge": 0,
+     "near_misses": [],
+     "tangency_candidates": [],
+     "physical_domain_limit": 12.0,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "status": "NO_PHYSICAL_ROOT_IN_RANGE",
+     "model_uncertainty": null,
+     "measurement_uncertainty": null
+    },
+    "fixed-0.35": {
+     "roots": [
+      {
+       "colour": 8.851876556974695,
+       "kind": "SIGN_CHANGE",
+       "residual": 0.0,
+       "numerical_bracket": [
+        8.851876556974695,
+        8.851876556974695
+       ],
+       "grid_resolution": 0.001,
+       "recovered_via": "grid",
+       "calibration": "ASSUMED",
+       "physical_domain": "PHYSICAL",
+       "reliability": "ASSUMPTION_DEPENDENT",
+       "colour_rounded": 8.85
+      }
+     ],
+     "roots_before_merge": 1,
+     "near_misses": [],
+     "tangency_candidates": [],
+     "physical_domain_limit": 12.0,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "status": "FOUND",
+     "model_uncertainty": null,
+     "measurement_uncertainty": null
+    },
+    "fixed-0.45": {
+     "roots": [
+      {
+       "colour": 6.916717747087199,
+       "kind": "SIGN_CHANGE",
+       "residual": 0.0,
+       "numerical_bracket": [
+        6.916717747087199,
+        6.916717747087199
+       ],
+       "grid_resolution": 0.001,
+       "recovered_via": "grid",
+       "calibration": "ASSUMED",
+       "physical_domain": "PHYSICAL",
+       "reliability": "ASSUMPTION_DEPENDENT",
+       "colour_rounded": 6.92
+      }
+     ],
+     "roots_before_merge": 1,
+     "near_misses": [],
+     "tangency_candidates": [],
+     "physical_domain_limit": 12.0,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "status": "FOUND",
+     "model_uncertainty": null,
+     "measurement_uncertainty": null
+    },
+    "fixed-0.60": {
+     "roots": [
+      {
+       "colour": 5.290989133443966,
+       "kind": "SIGN_CHANGE",
+       "residual": 0.0,
+       "numerical_bracket": [
+        5.290989133443966,
+        5.290989133443966
+       ],
+       "grid_resolution": 0.001,
+       "recovered_via": "grid",
+       "calibration": "ASSUMED",
+       "physical_domain": "PHYSICAL",
+       "reliability": "ASSUMPTION_DEPENDENT",
+       "colour_rounded": 5.29
+      }
+     ],
+     "roots_before_merge": 1,
+     "near_misses": [],
+     "tangency_candidates": [],
+     "physical_domain_limit": 12.0,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "status": "FOUND",
+     "model_uncertainty": null,
+     "measurement_uncertainty": null
+    }
+   }
+  },
+  "B_12_endpoint": {
+   "6.0": {
+    "empirical-endpoint": {
+     "roots": [
+      {
+       "colour": 6.287052981727553,
+       "kind": "SIGN_CHANGE",
+       "residual": 0.0,
+       "numerical_bracket": [
+        6.287052981727553,
+        6.287052981727553
+       ],
+       "grid_resolution": 0.001,
+       "recovered_via": "grid",
+       "calibration": "CLAMPED",
+       "physical_domain": "PHYSICAL",
+       "reliability": "UNCONSTRAINED",
+       "colour_rounded": 6.29
+      }
+     ],
+     "roots_before_merge": 1,
+     "near_misses": [],
+     "tangency_candidates": [],
+     "physical_domain_limit": 12.0,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "status": "FOUND",
+     "model_uncertainty": null,
+     "measurement_uncertainty": null
+    },
+    "linear-extrapolation": {
+     "roots": [],
+     "roots_before_merge": 0,
+     "near_misses": [],
+     "tangency_candidates": [],
+     "physical_domain_limit": 9.6419,
+     "scenario_attribute": "PARTIALLY_UNPHYSICAL",
+     "status": "NO_PHYSICAL_ROOT_IN_RANGE",
+     "model_uncertainty": null,
+     "measurement_uncertainty": null
+    },
+    "fixed-0.25": {
+     "roots": [
+      {
+       "colour": 8.539971859326936,
+       "kind": "SIGN_CHANGE",
+       "residual": 0.0,
+       "numerical_bracket": [
+        8.539971859326936,
+        8.539971859326936
+       ],
+       "grid_resolution": 0.001,
+       "recovered_via": "grid",
+       "calibration": "ASSUMED",
+       "physical_domain": "PHYSICAL",
+       "reliability": "ASSUMPTION_DEPENDENT",
+       "colour_rounded": 8.54
+      }
+     ],
+     "roots_before_merge": 1,
+     "near_misses": [],
+     "tangency_candidates": [],
+     "physical_domain_limit": 12.0,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "status": "FOUND",
+     "model_uncertainty": null,
+     "measurement_uncertainty": null
+    },
+    "fixed-0.35": {
+     "roots": [
+      {
+       "colour": 6.183464164467046,
+       "kind": "SIGN_CHANGE",
+       "residual": 0.0,
+       "numerical_bracket": [
+        6.183464164467046,
+        6.183464164467046
+       ],
+       "grid_resolution": 0.001,
+       "recovered_via": "grid",
+       "calibration": "ASSUMED",
+       "physical_domain": "PHYSICAL",
+       "reliability": "ASSUMPTION_DEPENDENT",
+       "colour_rounded": 6.18
+      }
+     ],
+     "roots_before_merge": 1,
+     "near_misses": [],
+     "tangency_candidates": [],
+     "physical_domain_limit": 12.0,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "status": "FOUND",
+     "model_uncertainty": null,
+     "measurement_uncertainty": null
+    },
+    "fixed-0.45": {
+     "roots": [
+      {
+       "colour": 4.96778201977588,
+       "kind": "SIGN_CHANGE",
+       "residual": -4.440892098500626e-16,
+       "numerical_bracket": [
+        4.96778201977588,
+        4.967782019775881
+       ],
+       "grid_resolution": 0.001,
+       "recovered_via": "grid",
+       "calibration": "ASSUMED",
+       "physical_domain": "PHYSICAL",
+       "reliability": "ASSUMPTION_DEPENDENT",
+       "colour_rounded": 4.97
+      }
+     ],
+     "roots_before_merge": 1,
+     "near_misses": [],
+     "tangency_candidates": [],
+     "physical_domain_limit": 12.0,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "status": "FOUND",
+     "model_uncertainty": null,
+     "measurement_uncertainty": null
+    },
+    "fixed-0.60": {
+     "roots": [
+      {
+       "colour": 4.006183482855085,
+       "kind": "SIGN_CHANGE",
+       "residual": 0.0,
+       "numerical_bracket": [
+        4.006183482855085,
+        4.006183482855085
+       ],
+       "grid_resolution": 0.001,
+       "recovered_via": "grid",
+       "calibration": "ASSUMED",
+       "physical_domain": "PHYSICAL",
+       "reliability": "ASSUMPTION_DEPENDENT",
+       "colour_rounded": 4.01
+      }
+     ],
+     "roots_before_merge": 1,
+     "near_misses": [],
+     "tangency_candidates": [],
+     "physical_domain_limit": 12.0,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "status": "FOUND",
+     "model_uncertainty": null,
+     "measurement_uncertainty": null
+    }
+   },
+   "7.0": {
+    "empirical-endpoint": {
+     "roots": [
+      {
+       "colour": 9.343464790851238,
+       "kind": "SIGN_CHANGE",
+       "residual": 0.0,
+       "numerical_bracket": [
+        9.343464790851238,
+        9.343464790851238
+       ],
+       "grid_resolution": 0.001,
+       "recovered_via": "grid",
+       "calibration": "CLAMPED",
+       "physical_domain": "PHYSICAL",
+       "reliability": "UNCONSTRAINED",
+       "colour_rounded": 9.34
+      }
+     ],
+     "roots_before_merge": 1,
+     "near_misses": [],
+     "tangency_candidates": [],
+     "physical_domain_limit": 12.0,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "status": "FOUND",
+     "model_uncertainty": null,
+     "measurement_uncertainty": null
+    },
+    "linear-extrapolation": {
+     "roots": [],
+     "roots_before_merge": 0,
+     "near_misses": [],
+     "tangency_candidates": [],
+     "physical_domain_limit": 9.6419,
+     "scenario_attribute": "PARTIALLY_UNPHYSICAL",
+     "status": "NO_PHYSICAL_ROOT_IN_RANGE",
+     "model_uncertainty": null,
+     "measurement_uncertainty": null
+    },
+    "fixed-0.25": {
+     "roots": [],
+     "roots_before_merge": 0,
+     "near_misses": [],
+     "tangency_candidates": [],
+     "physical_domain_limit": 12.0,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "status": "NO_PHYSICAL_ROOT_IN_RANGE",
+     "model_uncertainty": null,
+     "measurement_uncertainty": null
+    },
+    "fixed-0.35": {
+     "roots": [
+      {
+       "colour": 9.177502560162221,
+       "kind": "SIGN_CHANGE",
+       "residual": 0.0,
+       "numerical_bracket": [
+        9.177502560162221,
+        9.177502560162221
+       ],
+       "grid_resolution": 0.001,
+       "recovered_via": "grid",
+       "calibration": "ASSUMED",
+       "physical_domain": "PHYSICAL",
+       "reliability": "ASSUMPTION_DEPENDENT",
+       "colour_rounded": 9.18
+      }
+     ],
+     "roots_before_merge": 1,
+     "near_misses": [],
+     "tangency_candidates": [],
+     "physical_domain_limit": 12.0,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "status": "FOUND",
+     "model_uncertainty": null,
+     "measurement_uncertainty": null
+    },
+    "fixed-0.45": {
+     "roots": [
+      {
+       "colour": 7.164371138203748,
+       "kind": "SIGN_CHANGE",
+       "residual": -4.440892098500626e-16,
+       "numerical_bracket": [
+        7.164371138203748,
+        7.164371138203749
+       ],
+       "grid_resolution": 0.001,
+       "recovered_via": "grid",
+       "calibration": "ASSUMED",
+       "physical_domain": "PHYSICAL",
+       "reliability": "ASSUMPTION_DEPENDENT",
+       "colour_rounded": 7.16
+      }
+     ],
+     "roots_before_merge": 1,
+     "near_misses": [],
+     "tangency_candidates": [],
+     "physical_domain_limit": 12.0,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "status": "FOUND",
+     "model_uncertainty": null,
+     "measurement_uncertainty": null
+    },
+    "fixed-0.60": {
+     "roots": [
+      {
+       "colour": 5.464601579124243,
+       "kind": "SIGN_CHANGE",
+       "residual": 0.0,
+       "numerical_bracket": [
+        5.464601579124243,
+        5.464601579124243
+       ],
+       "grid_resolution": 0.001,
+       "recovered_via": "grid",
+       "calibration": "ASSUMED",
+       "physical_domain": "PHYSICAL",
+       "reliability": "ASSUMPTION_DEPENDENT",
+       "colour_rounded": 5.46
+      }
+     ],
+     "roots_before_merge": 1,
+     "near_misses": [],
+     "tangency_candidates": [],
+     "physical_domain_limit": 12.0,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "status": "FOUND",
+     "model_uncertainty": null,
+     "measurement_uncertainty": null
+    }
+   }
+  }
+ },
+ "diff_vs_audit25": [],
+ "battery": {
+  "on_grid": {
+   "detected": [
+    [
+     6.0,
+     "ON_GRID"
+    ]
+   ],
+   "roots_before_merge": 1,
+   "near_misses": [],
+   "tangency_candidates": []
+  },
+  "sign_change": {
+   "detected": [
+    [
+     6.0004,
+     "SIGN_CHANGE"
+    ]
+   ],
+   "roots_before_merge": 1,
+   "near_misses": [],
+   "tangency_candidates": []
+  },
+  "tangency_candidate": {
+   "detected": [],
+   "roots_before_merge": 0,
+   "near_misses": [],
+   "tangency_candidates": [
+    {
+     "colour": 7.0003,
+     "extremum_residual": 7.888609052210118e-31,
+     "noise_estimate": 1.9984014443277999e-19
+    }
+   ]
+  },
+  "small_amplitude_no_root": {
+   "detected": [],
+   "roots_before_merge": 0,
+   "near_misses": [
+    {
+     "colour": 7.0003,
+     "extremum_residual": 5e-13
+    }
+   ],
+   "tangency_candidates": []
+  },
+  "small_amplitude_no_root_x1e6": {
+   "detected": [],
+   "roots_before_merge": 0,
+   "near_misses": [
+    {
+     "colour": 7.0003,
+     "extremum_residual": 5e-07
+    }
+   ],
+   "tangency_candidates": []
+  },
+  "small_amplitude_no_root_x1em6": {
+   "detected": [],
+   "roots_before_merge": 0,
+   "near_misses": [
+    {
+     "colour": 7.0003,
+     "extremum_residual": 5.000000000000001e-19
+    }
+   ],
+   "tangency_candidates": []
+  },
+  "small_amplitude_linear": {
+   "detected": [
+    [
+     6.0004,
+     "SIGN_CHANGE"
+    ]
+   ],
+   "roots_before_merge": 1,
+   "near_misses": [],
+   "tangency_candidates": []
+  },
+  "tiny_amp_1e-160": {
+   "detected": [
+    [
+     6.0004,
+     "SIGN_CHANGE"
+    ]
+   ],
+   "roots_before_merge": 1,
+   "near_misses": [],
+   "tangency_candidates": []
+  },
+  "tiny_amp_1e-200": {
+   "detected": [
+    [
+     6.0004,
+     "SIGN_CHANGE"
+    ]
+   ],
+   "roots_before_merge": 1,
+   "near_misses": [],
+   "tangency_candidates": []
+  },
+  "tiny_amp_1e-300": {
+   "detected": [
+    [
+     6.0004,
+     "SIGN_CHANGE"
+    ]
+   ],
+   "roots_before_merge": 1,
+   "near_misses": [],
+   "tangency_candidates": []
+  },
+  "tangency_impostor": {
+   "detected": [],
+   "roots_before_merge": 0,
+   "near_misses": [
+    {
+     "colour": 7.0003,
+     "extremum_residual": 5e-10
+    }
+   ],
+   "tangency_candidates": []
+  },
+  "near_miss": {
+   "detected": [],
+   "roots_before_merge": 0,
+   "near_misses": [
+    {
+     "colour": 7.0003,
+     "extremum_residual": 0.001
+    }
+   ],
+   "tangency_candidates": []
+  },
+  "near_miss_small": {
+   "detected": [],
+   "roots_before_merge": 0,
+   "near_misses": [
+    {
+     "colour": 7.0003,
+     "extremum_residual": 1.0000000000000001e-07
+    }
+   ],
+   "tangency_candidates": []
+  },
+  "two_close_0.005": {
+   "detected": [
+    [
+     5.0002,
+     "SIGN_CHANGE"
+    ],
+    [
+     5.0052,
+     "SIGN_CHANGE"
+    ]
+   ],
+   "roots_before_merge": 4,
+   "near_misses": [],
+   "tangency_candidates": []
+  },
+  "two_close_0.001": {
+   "detected": [
+    [
+     5.0002,
+     "SIGN_CHANGE"
+    ],
+    [
+     5.0012,
+     "SIGN_CHANGE"
+    ]
+   ],
+   "roots_before_merge": 4,
+   "near_misses": [],
+   "tangency_candidates": []
+  },
+  "two_close_0.0006": {
+   "detected": [
+    [
+     5.0002,
+     "SIGN_CHANGE"
+    ],
+    [
+     5.0008,
+     "SIGN_CHANGE"
+    ]
+   ],
+   "roots_before_merge": 4,
+   "near_misses": [],
+   "tangency_candidates": []
+  },
+  "two_close_0.0004_grid": {
+   "detected": [
+    [
+     5.0,
+     "ON_GRID"
+    ],
+    [
+     5.0004,
+     "SIGN_CHANGE"
+    ]
+   ],
+   "roots_before_merge": 4,
+   "near_misses": [],
+   "tangency_candidates": []
+  },
+  "two_close_0.0002": {
+   "detected": [
+    [
+     5.0004,
+     "SIGN_CHANGE"
+    ],
+    [
+     5.0006,
+     "SIGN_CHANGE"
+    ]
+   ],
+   "roots_before_merge": 4,
+   "near_misses": [],
+   "tangency_candidates": []
+  },
+  "two_close_shifted": {
+   "detected": [
+    [
+     5.0005,
+     "SIGN_CHANGE"
+    ],
+    [
+     5.0011,
+     "SIGN_CHANGE"
+    ]
+   ],
+   "roots_before_merge": 4,
+   "near_misses": [],
+   "tangency_candidates": []
+  },
+  "scaled_small": {
+   "detected": [
+    [
+     6.0004,
+     "SIGN_CHANGE"
+    ]
+   ],
+   "roots_before_merge": 1,
+   "near_misses": [],
+   "tangency_candidates": []
+  },
+  "scaled_large_tangent": {
+   "detected": [],
+   "roots_before_merge": 0,
+   "near_misses": [],
+   "tangency_candidates": [
+    {
+     "colour": 7.0003,
+     "extremum_residual": 7.888609052210118e-25,
+     "noise_estimate": 1.9984014443277998e-13
+    }
+   ]
+  },
+  "oscillatory_window": {
+   "detected": [
+    [
+     5.0002,
+     "SIGN_CHANGE"
+    ],
+    [
+     5.0003,
+     "SIGN_CHANGE"
+    ],
+    [
+     5.0007,
+     "SIGN_CHANGE"
+    ],
+    [
+     5.0008,
+     "SIGN_CHANGE"
+    ]
+   ],
+   "roots_before_merge": 6,
+   "near_misses": [],
+   "tangency_candidates": []
+  },
+  "nan_span": {
+   "detected": [],
+   "roots_before_merge": 0,
+   "near_misses": [],
+   "tangency_candidates": []
+  },
+  "inf_span": {
+   "detected": [],
+   "roots_before_merge": 0,
+   "near_misses": [],
+   "tangency_candidates": []
+  },
+  "no_root": {
+   "detected": [],
+   "roots_before_merge": 0,
+   "near_misses": [],
+   "tangency_candidates": []
+  },
+  "cell_1root_offprobe": {
+   "detected": [
+    [
+     5.0003,
+     "SIGN_CHANGE"
+    ]
+   ],
+   "roots_before_merge": 1,
+   "near_misses": [],
+   "tangency_candidates": []
+  },
+  "cell_1root_onprobe": {
+   "detected": [
+    [
+     5.0005,
+     "SIGN_CHANGE"
+    ]
+   ],
+   "roots_before_merge": 1,
+   "near_misses": [],
+   "tangency_candidates": []
+  },
+  "cell_2roots": {
+   "detected": [
+    [
+     5.0002,
+     "SIGN_CHANGE"
+    ],
+    [
+     5.0008,
+     "SIGN_CHANGE"
+    ]
+   ],
+   "roots_before_merge": 4,
+   "near_misses": [],
+   "tangency_candidates": []
+  },
+  "cell_3roots": {
+   "detected": [
+    [
+     5.0001,
+     "SIGN_CHANGE"
+    ],
+    [
+     5.0005,
+     "SIGN_CHANGE"
+    ],
+    [
+     5.0009,
+     "SIGN_CHANGE"
+    ]
+   ],
+   "roots_before_merge": 5,
+   "near_misses": [],
+   "tangency_candidates": []
+  },
+  "cell_3roots_shifted": {
+   "detected": [
+    [
+     5.0002,
+     "SIGN_CHANGE"
+    ],
+    [
+     5.0006,
+     "SIGN_CHANGE"
+    ],
+    [
+     5.0009,
+     "SIGN_CHANGE"
+    ]
+   ],
+   "roots_before_merge": 5,
+   "near_misses": [],
+   "tangency_candidates": []
+  }
+ },
+ "detector_changes": [
+  "細分化の条件を作り直した: 探査点は常に標本として取り込み、探査列の符号変化が 2 回以上、または符号が混在して探査点が端点の範囲を出る場合に細分化する。両端の符号だけで判断しない",
+  "実行記録（スクリプト名・入出力ファイルとそのハッシュ・実行時刻）を JSON とログに残す"
+ ],
+ "known_limit": "有限サンプリングでは完全な保証はできない。探査格子と同位相で振動する構造は四分点でも隠れうる。保証には関数の滑らかさ（導関数・曲率の上限）の前提が要り、玩具モデルの残差にはその前提を置いていない"
+}
