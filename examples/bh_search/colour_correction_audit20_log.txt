@@ -1,0 +1,8 @@
+self-test on-grid root: [{'colour': 6.0, 'kind': 'ON_GRID'}]
+self-test tangent root: [{'colour': 7.0, 'kind': 'TANGENT'}]
+self-test two roots: [{'colour': 3.0, 'kind': 'ON_GRID'}, {'colour': 8.0, 'kind': 'ON_GRID'}]
+A_K0V M_G2=6.0: empirical-endpoint=FOUND[5.98][PHYSICAL_THROUGHOUT], linear-extrapolation=FOUND[9.64][PARTIALLY_UNPHYSICAL], fixed-0.25=FOUND[8.08][PHYSICAL_THROUGHOUT], fixed-0.35=FOUND[5.88][PHYSICAL_THROUGHOUT], fixed-0.45=FOUND[4.76][PHYSICAL_THROUGHOUT], fixed-0.60=FOUND[3.87][PHYSICAL_THROUGHOUT]
+A_K0V M_G2=7.0: empirical-endpoint=FOUND[9.01][PHYSICAL_THROUGHOUT], linear-extrapolation=FOUND[9.64][PARTIALLY_UNPHYSICAL], fixed-0.25=NO_ROOT_IN_RANGE[][PHYSICAL_THROUGHOUT], fixed-0.35=FOUND[8.85][PHYSICAL_THROUGHOUT], fixed-0.45=FOUND[6.92][PHYSICAL_THROUGHOUT], fixed-0.60=FOUND[5.29][PHYSICAL_THROUGHOUT]
+B_12_endpoint M_G2=6.0: empirical-endpoint=FOUND[6.29][PHYSICAL_THROUGHOUT], linear-extrapolation=FOUND[9.64][PARTIALLY_UNPHYSICAL], fixed-0.25=FOUND[8.54][PHYSICAL_THROUGHOUT], fixed-0.35=FOUND[6.18][PHYSICAL_THROUGHOUT], fixed-0.45=FOUND[4.97][PHYSICAL_THROUGHOUT], fixed-0.60=FOUND[4.01][PHYSICAL_THROUGHOUT]
+B_12_endpoint M_G2=7.0: empirical-endpoint=FOUND[9.34][PHYSICAL_THROUGHOUT], linear-extrapolation=FOUND[9.64][PARTIALLY_UNPHYSICAL], fixed-0.25=NO_ROOT_IN_RANGE[][PHYSICAL_THROUGHOUT], fixed-0.35=FOUND[9.18][PHYSICAL_THROUGHOUT], fixed-0.45=FOUND[7.16][PHYSICAL_THROUGHOUT], fixed-0.60=FOUND[5.46][PHYSICAL_THROUGHOUT]
+saved: colour_correction_audit20.json (strict JSON verified)

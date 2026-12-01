@@ -1,0 +1,404 @@
+{
+ "classified_results": {
+  "A_K0V": {
+   "6.0": {
+    "empirical-endpoint": {
+     "roots": [
+      {
+       "colour": 5.98,
+       "kind": "SIGN_CHANGE",
+       "domain": "CALIBRATION_EXTRAPOLATION",
+       "reliability": "UNCONSTRAINED"
+      }
+     ],
+     "n_extrema": 0,
+     "closest_extremum_abs_f": null,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "physical_colour_limit": 12.0,
+     "status": "FOUND"
+    },
+    "linear-extrapolation": {
+     "roots": [
+      {
+       "colour": 9.64,
+       "kind": "SIGN_CHANGE",
+       "domain": "CALIBRATION_EXTRAPOLATION",
+       "reliability": "ASSUMPTION_DEPENDENT",
+       "boundary_of_physical_domain": true,
+       "note": "根が物理領域の境界（γ→0）に張り付いている。外挿シナリオの端の形で決まる値で、物理的な解としては扱わない"
+      }
+     ],
+     "n_extrema": 2,
+     "closest_extremum_abs_f": 0.40734,
+     "scenario_attribute": "PARTIALLY_UNPHYSICAL",
+     "physical_colour_limit": 9.650000000000007,
+     "status": "FOUND"
+    },
+    "fixed-0.25": {
+     "roots": [
+      {
+       "colour": 8.08,
+       "kind": "SIGN_CHANGE",
+       "domain": "CALIBRATION_EXTRAPOLATION",
+       "reliability": "ASSUMPTION_DEPENDENT"
+      }
+     ],
+     "n_extrema": 0,
+     "closest_extremum_abs_f": null,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "physical_colour_limit": 12.0,
+     "status": "FOUND"
+    },
+    "fixed-0.35": {
+     "roots": [
+      {
+       "colour": 5.88,
+       "kind": "SIGN_CHANGE",
+       "domain": "CALIBRATION_EXTRAPOLATION",
+       "reliability": "ASSUMPTION_DEPENDENT"
+      }
+     ],
+     "n_extrema": 0,
+     "closest_extremum_abs_f": null,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "physical_colour_limit": 12.0,
+     "status": "FOUND"
+    },
+    "fixed-0.45": {
+     "roots": [
+      {
+       "colour": 4.76,
+       "kind": "SIGN_CHANGE",
+       "domain": "CALIBRATION_EXTRAPOLATION",
+       "reliability": "ASSUMPTION_DEPENDENT"
+      }
+     ],
+     "n_extrema": 0,
+     "closest_extremum_abs_f": null,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "physical_colour_limit": 12.0,
+     "status": "FOUND"
+    },
+    "fixed-0.60": {
+     "roots": [
+      {
+       "colour": 3.87,
+       "kind": "SIGN_CHANGE",
+       "domain": "PHYSICAL_DOMAIN",
+       "reliability": "ASSUMPTION_DEPENDENT"
+      }
+     ],
+     "n_extrema": 0,
+     "closest_extremum_abs_f": null,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "physical_colour_limit": 12.0,
+     "status": "FOUND"
+    }
+   },
+   "7.0": {
+    "empirical-endpoint": {
+     "roots": [
+      {
+       "colour": 9.01,
+       "kind": "SIGN_CHANGE",
+       "domain": "CALIBRATION_EXTRAPOLATION",
+       "reliability": "UNCONSTRAINED"
+      }
+     ],
+     "n_extrema": 0,
+     "closest_extremum_abs_f": null,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "physical_colour_limit": 12.0,
+     "status": "FOUND"
+    },
+    "linear-extrapolation": {
+     "roots": [
+      {
+       "colour": 9.64,
+       "kind": "SIGN_CHANGE",
+       "domain": "CALIBRATION_EXTRAPOLATION",
+       "reliability": "ASSUMPTION_DEPENDENT",
+       "boundary_of_physical_domain": true,
+       "note": "根が物理領域の境界（γ→0）に張り付いている。外挿シナリオの端の形で決まる値で、物理的な解としては扱わない"
+      }
+     ],
+     "n_extrema": 2,
+     "closest_extremum_abs_f": 0.93195,
+     "scenario_attribute": "PARTIALLY_UNPHYSICAL",
+     "physical_colour_limit": 9.650000000000007,
+     "status": "FOUND"
+    },
+    "fixed-0.25": {
+     "roots": [],
+     "n_extrema": 0,
+     "closest_extremum_abs_f": null,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "physical_colour_limit": 12.0,
+     "status": "NO_ROOT_IN_RANGE"
+    },
+    "fixed-0.35": {
+     "roots": [
+      {
+       "colour": 8.85,
+       "kind": "SIGN_CHANGE",
+       "domain": "CALIBRATION_EXTRAPOLATION",
+       "reliability": "ASSUMPTION_DEPENDENT"
+      }
+     ],
+     "n_extrema": 0,
+     "closest_extremum_abs_f": null,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "physical_colour_limit": 12.0,
+     "status": "FOUND"
+    },
+    "fixed-0.45": {
+     "roots": [
+      {
+       "colour": 6.92,
+       "kind": "SIGN_CHANGE",
+       "domain": "CALIBRATION_EXTRAPOLATION",
+       "reliability": "ASSUMPTION_DEPENDENT"
+      }
+     ],
+     "n_extrema": 0,
+     "closest_extremum_abs_f": null,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "physical_colour_limit": 12.0,
+     "status": "FOUND"
+    },
+    "fixed-0.60": {
+     "roots": [
+      {
+       "colour": 5.29,
+       "kind": "SIGN_CHANGE",
+       "domain": "CALIBRATION_EXTRAPOLATION",
+       "reliability": "ASSUMPTION_DEPENDENT"
+      }
+     ],
+     "n_extrema": 0,
+     "closest_extremum_abs_f": null,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "physical_colour_limit": 12.0,
+     "status": "FOUND"
+    }
+   }
+  },
+  "B_12_endpoint": {
+   "6.0": {
+    "empirical-endpoint": {
+     "roots": [
+      {
+       "colour": 6.29,
+       "kind": "SIGN_CHANGE",
+       "domain": "CALIBRATION_EXTRAPOLATION",
+       "reliability": "UNCONSTRAINED"
+      }
+     ],
+     "n_extrema": 0,
+     "closest_extremum_abs_f": null,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "physical_colour_limit": 12.0,
+     "status": "FOUND"
+    },
+    "linear-extrapolation": {
+     "roots": [
+      {
+       "colour": 9.64,
+       "kind": "SIGN_CHANGE",
+       "domain": "CALIBRATION_EXTRAPOLATION",
+       "reliability": "ASSUMPTION_DEPENDENT",
+       "boundary_of_physical_domain": true,
+       "note": "根が物理領域の境界（γ→0）に張り付いている。外挿シナリオの端の形で決まる値で、物理的な解としては扱わない"
+      }
+     ],
+     "n_extrema": 2,
+     "closest_extremum_abs_f": 0.54513,
+     "scenario_attribute": "PARTIALLY_UNPHYSICAL",
+     "physical_colour_limit": 9.650000000000007,
+     "status": "FOUND"
+    },
+    "fixed-0.25": {
+     "roots": [
+      {
+       "colour": 8.54,
+       "kind": "SIGN_CHANGE",
+       "domain": "CALIBRATION_EXTRAPOLATION",
+       "reliability": "ASSUMPTION_DEPENDENT"
+      }
+     ],
+     "n_extrema": 0,
+     "closest_extremum_abs_f": null,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "physical_colour_limit": 12.0,
+     "status": "FOUND"
+    },
+    "fixed-0.35": {
+     "roots": [
+      {
+       "colour": 6.18,
+       "kind": "SIGN_CHANGE",
+       "domain": "CALIBRATION_EXTRAPOLATION",
+       "reliability": "ASSUMPTION_DEPENDENT"
+      }
+     ],
+     "n_extrema": 0,
+     "closest_extremum_abs_f": null,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "physical_colour_limit": 12.0,
+     "status": "FOUND"
+    },
+    "fixed-0.45": {
+     "roots": [
+      {
+       "colour": 4.97,
+       "kind": "SIGN_CHANGE",
+       "domain": "CALIBRATION_EXTRAPOLATION",
+       "reliability": "ASSUMPTION_DEPENDENT"
+      }
+     ],
+     "n_extrema": 0,
+     "closest_extremum_abs_f": null,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "physical_colour_limit": 12.0,
+     "status": "FOUND"
+    },
+    "fixed-0.60": {
+     "roots": [
+      {
+       "colour": 4.01,
+       "kind": "SIGN_CHANGE",
+       "domain": "PHYSICAL_DOMAIN",
+       "reliability": "ASSUMPTION_DEPENDENT"
+      }
+     ],
+     "n_extrema": 0,
+     "closest_extremum_abs_f": null,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "physical_colour_limit": 12.0,
+     "status": "FOUND"
+    }
+   },
+   "7.0": {
+    "empirical-endpoint": {
+     "roots": [
+      {
+       "colour": 9.34,
+       "kind": "SIGN_CHANGE",
+       "domain": "CALIBRATION_EXTRAPOLATION",
+       "reliability": "UNCONSTRAINED"
+      }
+     ],
+     "n_extrema": 0,
+     "closest_extremum_abs_f": null,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "physical_colour_limit": 12.0,
+     "status": "FOUND"
+    },
+    "linear-extrapolation": {
+     "roots": [
+      {
+       "colour": 9.64,
+       "kind": "SIGN_CHANGE",
+       "domain": "CALIBRATION_EXTRAPOLATION",
+       "reliability": "ASSUMPTION_DEPENDENT",
+       "boundary_of_physical_domain": true,
+       "note": "根が物理領域の境界（γ→0）に張り付いている。外挿シナリオの端の形で決まる値で、物理的な解としては扱わない"
+      }
+     ],
+     "n_extrema": 2,
+     "closest_extremum_abs_f": 1.16706,
+     "scenario_attribute": "PARTIALLY_UNPHYSICAL",
+     "physical_colour_limit": 9.650000000000007,
+     "status": "FOUND"
+    },
+    "fixed-0.25": {
+     "roots": [],
+     "n_extrema": 0,
+     "closest_extremum_abs_f": null,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "physical_colour_limit": 12.0,
+     "status": "NO_ROOT_IN_RANGE"
+    },
+    "fixed-0.35": {
+     "roots": [
+      {
+       "colour": 9.18,
+       "kind": "SIGN_CHANGE",
+       "domain": "CALIBRATION_EXTRAPOLATION",
+       "reliability": "ASSUMPTION_DEPENDENT"
+      }
+     ],
+     "n_extrema": 0,
+     "closest_extremum_abs_f": null,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "physical_colour_limit": 12.0,
+     "status": "FOUND"
+    },
+    "fixed-0.45": {
+     "roots": [
+      {
+       "colour": 7.16,
+       "kind": "SIGN_CHANGE",
+       "domain": "CALIBRATION_EXTRAPOLATION",
+       "reliability": "ASSUMPTION_DEPENDENT"
+      }
+     ],
+     "n_extrema": 0,
+     "closest_extremum_abs_f": null,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "physical_colour_limit": 12.0,
+     "status": "FOUND"
+    },
+    "fixed-0.60": {
+     "roots": [
+      {
+       "colour": 5.46,
+       "kind": "SIGN_CHANGE",
+       "domain": "CALIBRATION_EXTRAPOLATION",
+       "reliability": "ASSUMPTION_DEPENDENT"
+      }
+     ],
+     "n_extrema": 0,
+     "closest_extremum_abs_f": null,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "physical_colour_limit": 12.0,
+     "status": "FOUND"
+    }
+   }
+  }
+ },
+ "detector_self_test": {
+  "on_grid": [
+   {
+    "colour": 6.0,
+    "kind": "ON_GRID"
+   }
+  ],
+  "tangent": [
+   {
+    "colour": 7.0,
+    "kind": "TANGENT"
+   }
+  ],
+  "two_roots": [
+   {
+    "colour": 3.0,
+    "kind": "ON_GRID"
+   },
+   {
+    "colour": 8.0,
+    "kind": "ON_GRID"
+   }
+  ]
+ },
+ "gamma_constraint_status": "γ の (0,1) は、対象スペクトルと帯域応答の下で BP>G>RP の順序が成り立つ場合の条件付き制約。無条件の物理法則ではない",
+ "root_record_fields": [
+  "探索範囲",
+  "格子幅 0.001",
+  "根の種類（符号変化/格子点/接点）",
+  "根ごとの物理領域と校正範囲",
+  "局所極値の数と最近接値",
+  "シナリオ属性（PARTIALLY_UNPHYSICAL 等）"
+ ],
+ "conversion_note": "換算係数 0.55 は引き続き仮定値。次段階では帯域別に A_BP・A_G・A_RP を個別に計算し、色超過 E = A_BP − A_RP を直接求める（v41 の実装案）"
+}
