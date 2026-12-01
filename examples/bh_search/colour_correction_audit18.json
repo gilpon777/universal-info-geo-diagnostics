@@ -1,0 +1,306 @@
+{
+ "required_colour_classified": {
+  "A_K0V": {
+   "note": "主星の色は校正範囲内",
+   "6.0": {
+    "endpoint-clamp": {
+     "status": "FOUND",
+     "value": 5.98,
+     "depends_on_gamma_extrapolation": true
+    },
+    "linear-extrapolation": {
+     "status": "NO_ROOT_IN_RANGE",
+     "value": null
+    },
+    "fixed-0.25": {
+     "status": "FOUND",
+     "value": 8.08,
+     "depends_on_gamma_extrapolation": true
+    },
+    "fixed-0.35": {
+     "status": "FOUND",
+     "value": 5.88,
+     "depends_on_gamma_extrapolation": true
+    },
+    "fixed-0.45": {
+     "status": "FOUND",
+     "value": 4.76,
+     "depends_on_gamma_extrapolation": true
+    },
+    "fixed-0.60": {
+     "status": "FOUND",
+     "value": 3.87,
+     "depends_on_gamma_extrapolation": false
+    }
+   },
+   "7.0": {
+    "endpoint-clamp": {
+     "status": "FOUND",
+     "value": 9.01,
+     "depends_on_gamma_extrapolation": true
+    },
+    "linear-extrapolation": {
+     "status": "NO_ROOT_IN_RANGE",
+     "value": null
+    },
+    "fixed-0.25": {
+     "status": "NO_ROOT_IN_RANGE",
+     "value": null
+    },
+    "fixed-0.35": {
+     "status": "FOUND",
+     "value": 8.85,
+     "depends_on_gamma_extrapolation": true
+    },
+    "fixed-0.45": {
+     "status": "FOUND",
+     "value": 6.92,
+     "depends_on_gamma_extrapolation": true
+    },
+    "fixed-0.60": {
+     "status": "FOUND",
+     "value": 5.29,
+     "depends_on_gamma_extrapolation": true
+    }
+   },
+   "8.0": {
+    "endpoint-clamp": {
+     "status": "NO_ROOT_IN_RANGE",
+     "value": null
+    },
+    "linear-extrapolation": {
+     "status": "NO_ROOT_IN_RANGE",
+     "value": null
+    },
+    "fixed-0.25": {
+     "status": "NO_ROOT_IN_RANGE",
+     "value": null
+    },
+    "fixed-0.35": {
+     "status": "FOUND",
+     "value": 11.8,
+     "depends_on_gamma_extrapolation": true
+    },
+    "fixed-0.45": {
+     "status": "FOUND",
+     "value": 9.18,
+     "depends_on_gamma_extrapolation": true
+    },
+    "fixed-0.60": {
+     "status": "FOUND",
+     "value": 6.91,
+     "depends_on_gamma_extrapolation": true
+    }
+   }
+  },
+  "B_12_endpoint": {
+   "note": "主星の色 0.60 は校正範囲外。γ1 は端点固定（外挿）",
+   "6.0": {
+    "endpoint-clamp": {
+     "status": "FOUND",
+     "value": 6.29,
+     "depends_on_gamma_extrapolation": true
+    },
+    "linear-extrapolation": {
+     "status": "NO_ROOT_IN_RANGE",
+     "value": null
+    },
+    "fixed-0.25": {
+     "status": "FOUND",
+     "value": 8.54,
+     "depends_on_gamma_extrapolation": true
+    },
+    "fixed-0.35": {
+     "status": "FOUND",
+     "value": 6.18,
+     "depends_on_gamma_extrapolation": true
+    },
+    "fixed-0.45": {
+     "status": "FOUND",
+     "value": 4.97,
+     "depends_on_gamma_extrapolation": true
+    },
+    "fixed-0.60": {
+     "status": "FOUND",
+     "value": 4.01,
+     "depends_on_gamma_extrapolation": false
+    }
+   },
+   "7.0": {
+    "endpoint-clamp": {
+     "status": "FOUND",
+     "value": 9.34,
+     "depends_on_gamma_extrapolation": true
+    },
+    "linear-extrapolation": {
+     "status": "NO_ROOT_IN_RANGE",
+     "value": null
+    },
+    "fixed-0.25": {
+     "status": "NO_ROOT_IN_RANGE",
+     "value": null
+    },
+    "fixed-0.35": {
+     "status": "FOUND",
+     "value": 9.18,
+     "depends_on_gamma_extrapolation": true
+    },
+    "fixed-0.45": {
+     "status": "FOUND",
+     "value": 7.16,
+     "depends_on_gamma_extrapolation": true
+    },
+    "fixed-0.60": {
+     "status": "FOUND",
+     "value": 5.46,
+     "depends_on_gamma_extrapolation": true
+    }
+   },
+   "8.0": {
+    "endpoint-clamp": {
+     "status": "NO_ROOT_IN_RANGE",
+     "value": null
+    },
+    "linear-extrapolation": {
+     "status": "NO_ROOT_IN_RANGE",
+     "value": null
+    },
+    "fixed-0.25": {
+     "status": "NO_ROOT_IN_RANGE",
+     "value": null
+    },
+    "fixed-0.35": {
+     "status": "NO_ROOT_IN_RANGE",
+     "value": null
+    },
+    "fixed-0.45": {
+     "status": "FOUND",
+     "value": 9.45,
+     "depends_on_gamma_extrapolation": true
+    },
+    "fixed-0.60": {
+     "status": "FOUND",
+     "value": 7.11,
+     "depends_on_gamma_extrapolation": true
+    }
+   }
+  },
+  "B_12_linear": {
+   "note": "主星の色 0.60 は校正範囲外。γ1 は直線外挿",
+   "6.0": {
+    "endpoint-clamp": {
+     "status": "FOUND",
+     "value": 6.3,
+     "depends_on_gamma_extrapolation": true
+    },
+    "linear-extrapolation": {
+     "status": "NO_ROOT_IN_RANGE",
+     "value": null
+    },
+    "fixed-0.25": {
+     "status": "FOUND",
+     "value": 8.56,
+     "depends_on_gamma_extrapolation": true
+    },
+    "fixed-0.35": {
+     "status": "FOUND",
+     "value": 6.2,
+     "depends_on_gamma_extrapolation": true
+    },
+    "fixed-0.45": {
+     "status": "FOUND",
+     "value": 4.98,
+     "depends_on_gamma_extrapolation": true
+    },
+    "fixed-0.60": {
+     "status": "FOUND",
+     "value": 4.01,
+     "depends_on_gamma_extrapolation": false
+    }
+   },
+   "7.0": {
+    "endpoint-clamp": {
+     "status": "FOUND",
+     "value": 9.36,
+     "depends_on_gamma_extrapolation": true
+    },
+    "linear-extrapolation": {
+     "status": "NO_ROOT_IN_RANGE",
+     "value": null
+    },
+    "fixed-0.25": {
+     "status": "NO_ROOT_IN_RANGE",
+     "value": null
+    },
+    "fixed-0.35": {
+     "status": "FOUND",
+     "value": 9.2,
+     "depends_on_gamma_extrapolation": true
+    },
+    "fixed-0.45": {
+     "status": "FOUND",
+     "value": 7.18,
+     "depends_on_gamma_extrapolation": true
+    },
+    "fixed-0.60": {
+     "status": "FOUND",
+     "value": 5.47,
+     "depends_on_gamma_extrapolation": true
+    }
+   },
+   "8.0": {
+    "endpoint-clamp": {
+     "status": "NO_ROOT_IN_RANGE",
+     "value": null
+    },
+    "linear-extrapolation": {
+     "status": "NO_ROOT_IN_RANGE",
+     "value": null
+    },
+    "fixed-0.25": {
+     "status": "NO_ROOT_IN_RANGE",
+     "value": null
+    },
+    "fixed-0.35": {
+     "status": "NO_ROOT_IN_RANGE",
+     "value": null
+    },
+    "fixed-0.45": {
+     "status": "FOUND",
+     "value": 9.46,
+     "depends_on_gamma_extrapolation": true
+    },
+    "fixed-0.60": {
+     "status": "FOUND",
+     "value": 7.12,
+     "depends_on_gamma_extrapolation": true
+    }
+   }
+  }
+ },
+ "gamma_calibration_range": [
+  0.784,
+  4.16
+ ],
+ "gamma1_values": {
+  "A": 0.5696846388606308,
+  "B_endpoint": 0.5599489795918368,
+  "B_linear": 0.5704855991373086
+ },
+ "scenario_provenance": {
+  "endpoint-clamp": "範囲外は端点の γ で代用する外挿シナリオ。実測の裏づけなし",
+  "linear-extrapolation": "端の2点の傾きで直線外挿するシナリオ。実測の裏づけなし",
+  "fixed-0.25": "感度仮定。特定のスペクトル型への対応は未検証",
+  "fixed-0.35": "感度仮定。同上",
+  "fixed-0.45": "感度仮定。同上",
+  "fixed-0.60": "感度仮定。同上"
+ },
+ "status_meanings": {
+  "FOUND": "探索範囲 [0.5, 12.0] 内で解を確認",
+  "NO_ROOT_IN_RANGE": "探索範囲内に解がない（物理的に解が存在しない、ではない）",
+  "MULTIPLE_ROOTS": "複数の解が存在",
+  "depends_on_gamma_extrapolation": "解の色が 4.16 を超え、γ の外挿仮定に依存"
+ },
+ "conclusion": "現在の玩具モデルの仮定では、実測主系列上の伴星だけで目標値を説明することは難しい。「伴星では説明できない」という物理的結論には進まない（帯域別減光と同時フィットの経路が未検証のため）",
+ "next_stage": "観測量ベースの探索を主経路とし、帯域別減光と単独星/連星の同時比較、系列の散らばりの分布としての導入は DR4 実データ側で行う"
+}

@@ -1,0 +1,12 @@
+gamma1 case A (colour 0.983, in range) = 0.56968
+gamma1 case B (colour 0.60, BELOW range): endpoint = 0.55995, linear = 0.57049
+A_K0V M_G2=6.0: endpoint-clamp=FOUND5.98, linear-extrapolation=NO_ROOT_IN_RANGE, fixed-0.25=FOUND8.08, fixed-0.35=FOUND5.88, fixed-0.45=FOUND4.76, fixed-0.60=FOUND3.87
+A_K0V M_G2=7.0: endpoint-clamp=FOUND9.01, linear-extrapolation=NO_ROOT_IN_RANGE, fixed-0.25=NO_ROOT_IN_RANGE, fixed-0.35=FOUND8.85, fixed-0.45=FOUND6.92, fixed-0.60=FOUND5.29
+A_K0V M_G2=8.0: endpoint-clamp=NO_ROOT_IN_RANGE, linear-extrapolation=NO_ROOT_IN_RANGE, fixed-0.25=NO_ROOT_IN_RANGE, fixed-0.35=FOUND11.8, fixed-0.45=FOUND9.18, fixed-0.60=FOUND6.91
+B_12_endpoint M_G2=6.0: endpoint-clamp=FOUND6.29, linear-extrapolation=NO_ROOT_IN_RANGE, fixed-0.25=FOUND8.54, fixed-0.35=FOUND6.18, fixed-0.45=FOUND4.97, fixed-0.60=FOUND4.01
+B_12_endpoint M_G2=7.0: endpoint-clamp=FOUND9.34, linear-extrapolation=NO_ROOT_IN_RANGE, fixed-0.25=NO_ROOT_IN_RANGE, fixed-0.35=FOUND9.18, fixed-0.45=FOUND7.16, fixed-0.60=FOUND5.46
+B_12_endpoint M_G2=8.0: endpoint-clamp=NO_ROOT_IN_RANGE, linear-extrapolation=NO_ROOT_IN_RANGE, fixed-0.25=NO_ROOT_IN_RANGE, fixed-0.35=NO_ROOT_IN_RANGE, fixed-0.45=FOUND9.45, fixed-0.60=FOUND7.11
+B_12_linear M_G2=6.0: endpoint-clamp=FOUND6.3, linear-extrapolation=NO_ROOT_IN_RANGE, fixed-0.25=FOUND8.56, fixed-0.35=FOUND6.2, fixed-0.45=FOUND4.98, fixed-0.60=FOUND4.01
+B_12_linear M_G2=7.0: endpoint-clamp=FOUND9.36, linear-extrapolation=NO_ROOT_IN_RANGE, fixed-0.25=NO_ROOT_IN_RANGE, fixed-0.35=FOUND9.2, fixed-0.45=FOUND7.18, fixed-0.60=FOUND5.47
+B_12_linear M_G2=8.0: endpoint-clamp=NO_ROOT_IN_RANGE, linear-extrapolation=NO_ROOT_IN_RANGE, fixed-0.25=NO_ROOT_IN_RANGE, fixed-0.35=NO_ROOT_IN_RANGE, fixed-0.45=FOUND9.46, fixed-0.60=FOUND7.12
+saved: colour_correction_audit18.json (strict JSON verified)
