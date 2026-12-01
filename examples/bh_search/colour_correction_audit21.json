@@ -1,0 +1,539 @@
+{
+ "classified_results": {
+  "A_K0V": {
+   "6.0": {
+    "empirical-endpoint": {
+     "roots": [
+      {
+       "colour": 5.98,
+       "kind": "SIGN_CHANGE",
+       "residual": -4.440892098500626e-16,
+       "uncertainty": 4.440892098500626e-16,
+       "physical_domain": "PHYSICAL",
+       "calibration": "CLAMPED",
+       "reliability": "UNCONSTRAINED"
+      }
+     ],
+     "roots_before_merge": 1,
+     "near_misses": [],
+     "physical_domain_limit": 12.0,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "status": "FOUND"
+    },
+    "linear-extrapolation": {
+     "roots": [],
+     "roots_before_merge": 0,
+     "near_misses": [],
+     "physical_domain_limit": 9.64,
+     "scenario_attribute": "PARTIALLY_UNPHYSICAL",
+     "status": "NO_PHYSICAL_ROOT_IN_RANGE"
+    },
+    "fixed-0.25": {
+     "roots": [
+      {
+       "colour": 8.08,
+       "kind": "SIGN_CHANGE",
+       "residual": -4.440892098500626e-16,
+       "uncertainty": 8.881784197001252e-16,
+       "physical_domain": "PHYSICAL",
+       "calibration": "ASSUMED",
+       "reliability": "ASSUMPTION_DEPENDENT"
+      }
+     ],
+     "roots_before_merge": 1,
+     "near_misses": [],
+     "physical_domain_limit": 12.0,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "status": "FOUND"
+    },
+    "fixed-0.35": {
+     "roots": [
+      {
+       "colour": 5.88,
+       "kind": "SIGN_CHANGE",
+       "residual": -4.440892098500626e-16,
+       "uncertainty": 4.440892098500626e-16,
+       "physical_domain": "PHYSICAL",
+       "calibration": "ASSUMED",
+       "reliability": "ASSUMPTION_DEPENDENT"
+      }
+     ],
+     "roots_before_merge": 1,
+     "near_misses": [],
+     "physical_domain_limit": 12.0,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "status": "FOUND"
+    },
+    "fixed-0.45": {
+     "roots": [
+      {
+       "colour": 4.76,
+       "kind": "SIGN_CHANGE",
+       "residual": 0.0,
+       "uncertainty": 4.440892098500626e-16,
+       "physical_domain": "PHYSICAL",
+       "calibration": "ASSUMED",
+       "reliability": "ASSUMPTION_DEPENDENT"
+      }
+     ],
+     "roots_before_merge": 1,
+     "near_misses": [],
+     "physical_domain_limit": 12.0,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "status": "FOUND"
+    },
+    "fixed-0.60": {
+     "roots": [
+      {
+       "colour": 3.87,
+       "kind": "SIGN_CHANGE",
+       "residual": -4.440892098500626e-16,
+       "uncertainty": 2.220446049250313e-16,
+       "physical_domain": "PHYSICAL",
+       "calibration": "ASSUMED",
+       "reliability": "ASSUMPTION_DEPENDENT"
+      }
+     ],
+     "roots_before_merge": 1,
+     "near_misses": [],
+     "physical_domain_limit": 12.0,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "status": "FOUND"
+    }
+   },
+   "7.0": {
+    "empirical-endpoint": {
+     "roots": [
+      {
+       "colour": 9.01,
+       "kind": "SIGN_CHANGE",
+       "residual": -8.881784197001252e-16,
+       "uncertainty": 8.881784197001252e-16,
+       "physical_domain": "PHYSICAL",
+       "calibration": "CLAMPED",
+       "reliability": "UNCONSTRAINED"
+      }
+     ],
+     "roots_before_merge": 1,
+     "near_misses": [],
+     "physical_domain_limit": 12.0,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "status": "FOUND"
+    },
+    "linear-extrapolation": {
+     "roots": [],
+     "roots_before_merge": 0,
+     "near_misses": [],
+     "physical_domain_limit": 9.64,
+     "scenario_attribute": "PARTIALLY_UNPHYSICAL",
+     "status": "NO_PHYSICAL_ROOT_IN_RANGE"
+    },
+    "fixed-0.25": {
+     "roots": [],
+     "roots_before_merge": 0,
+     "near_misses": [],
+     "physical_domain_limit": 12.0,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "status": "NO_PHYSICAL_ROOT_IN_RANGE"
+    },
+    "fixed-0.35": {
+     "roots": [
+      {
+       "colour": 8.85,
+       "kind": "SIGN_CHANGE",
+       "residual": -8.881784197001252e-16,
+       "uncertainty": 8.881784197001252e-16,
+       "physical_domain": "PHYSICAL",
+       "calibration": "ASSUMED",
+       "reliability": "ASSUMPTION_DEPENDENT"
+      }
+     ],
+     "roots_before_merge": 1,
+     "near_misses": [],
+     "physical_domain_limit": 12.0,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "status": "FOUND"
+    },
+    "fixed-0.45": {
+     "roots": [
+      {
+       "colour": 6.92,
+       "kind": "SIGN_CHANGE",
+       "residual": 0.0,
+       "uncertainty": 4.440892098500626e-16,
+       "physical_domain": "PHYSICAL",
+       "calibration": "ASSUMED",
+       "reliability": "ASSUMPTION_DEPENDENT"
+      }
+     ],
+     "roots_before_merge": 1,
+     "near_misses": [],
+     "physical_domain_limit": 12.0,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "status": "FOUND"
+    },
+    "fixed-0.60": {
+     "roots": [
+      {
+       "colour": 5.29,
+       "kind": "SIGN_CHANGE",
+       "residual": -8.881784197001252e-16,
+       "uncertainty": 4.440892098500626e-16,
+       "physical_domain": "PHYSICAL",
+       "calibration": "ASSUMED",
+       "reliability": "ASSUMPTION_DEPENDENT"
+      }
+     ],
+     "roots_before_merge": 1,
+     "near_misses": [],
+     "physical_domain_limit": 12.0,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "status": "FOUND"
+    }
+   }
+  },
+  "B_12_endpoint": {
+   "6.0": {
+    "empirical-endpoint": {
+     "roots": [
+      {
+       "colour": 6.29,
+       "kind": "SIGN_CHANGE",
+       "residual": -4.440892098500626e-16,
+       "uncertainty": 4.440892098500626e-16,
+       "physical_domain": "PHYSICAL",
+       "calibration": "CLAMPED",
+       "reliability": "UNCONSTRAINED"
+      }
+     ],
+     "roots_before_merge": 1,
+     "near_misses": [],
+     "physical_domain_limit": 12.0,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "status": "FOUND"
+    },
+    "linear-extrapolation": {
+     "roots": [],
+     "roots_before_merge": 0,
+     "near_misses": [],
+     "physical_domain_limit": 9.64,
+     "scenario_attribute": "PARTIALLY_UNPHYSICAL",
+     "status": "NO_PHYSICAL_ROOT_IN_RANGE"
+    },
+    "fixed-0.25": {
+     "roots": [
+      {
+       "colour": 8.54,
+       "kind": "SIGN_CHANGE",
+       "residual": 0.0,
+       "uncertainty": 8.881784197001252e-16,
+       "physical_domain": "PHYSICAL",
+       "calibration": "ASSUMED",
+       "reliability": "ASSUMPTION_DEPENDENT"
+      }
+     ],
+     "roots_before_merge": 1,
+     "near_misses": [],
+     "physical_domain_limit": 12.0,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "status": "FOUND"
+    },
+    "fixed-0.35": {
+     "roots": [
+      {
+       "colour": 6.18,
+       "kind": "SIGN_CHANGE",
+       "residual": -4.440892098500626e-16,
+       "uncertainty": 4.440892098500626e-16,
+       "physical_domain": "PHYSICAL",
+       "calibration": "ASSUMED",
+       "reliability": "ASSUMPTION_DEPENDENT"
+      }
+     ],
+     "roots_before_merge": 1,
+     "near_misses": [],
+     "physical_domain_limit": 12.0,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "status": "FOUND"
+    },
+    "fixed-0.45": {
+     "roots": [
+      {
+       "colour": 4.97,
+       "kind": "SIGN_CHANGE",
+       "residual": -4.440892098500626e-16,
+       "uncertainty": 4.440892098500626e-16,
+       "physical_domain": "PHYSICAL",
+       "calibration": "ASSUMED",
+       "reliability": "ASSUMPTION_DEPENDENT"
+      }
+     ],
+     "roots_before_merge": 1,
+     "near_misses": [],
+     "physical_domain_limit": 12.0,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "status": "FOUND"
+    },
+    "fixed-0.60": {
+     "roots": [
+      {
+       "colour": 4.01,
+       "kind": "SIGN_CHANGE",
+       "residual": -4.440892098500626e-16,
+       "uncertainty": 4.440892098500626e-16,
+       "physical_domain": "PHYSICAL",
+       "calibration": "ASSUMED",
+       "reliability": "ASSUMPTION_DEPENDENT"
+      }
+     ],
+     "roots_before_merge": 1,
+     "near_misses": [],
+     "physical_domain_limit": 12.0,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "status": "FOUND"
+    }
+   },
+   "7.0": {
+    "empirical-endpoint": {
+     "roots": [
+      {
+       "colour": 9.34,
+       "kind": "SIGN_CHANGE",
+       "residual": -4.440892098500626e-16,
+       "uncertainty": 8.881784197001252e-16,
+       "physical_domain": "PHYSICAL",
+       "calibration": "CLAMPED",
+       "reliability": "UNCONSTRAINED"
+      }
+     ],
+     "roots_before_merge": 1,
+     "near_misses": [],
+     "physical_domain_limit": 12.0,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "status": "FOUND"
+    },
+    "linear-extrapolation": {
+     "roots": [],
+     "roots_before_merge": 0,
+     "near_misses": [],
+     "physical_domain_limit": 9.64,
+     "scenario_attribute": "PARTIALLY_UNPHYSICAL",
+     "status": "NO_PHYSICAL_ROOT_IN_RANGE"
+    },
+    "fixed-0.25": {
+     "roots": [],
+     "roots_before_merge": 0,
+     "near_misses": [],
+     "physical_domain_limit": 12.0,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "status": "NO_PHYSICAL_ROOT_IN_RANGE"
+    },
+    "fixed-0.35": {
+     "roots": [
+      {
+       "colour": 9.18,
+       "kind": "SIGN_CHANGE",
+       "residual": -1.3322676295501878e-15,
+       "uncertainty": 8.881784197001252e-16,
+       "physical_domain": "PHYSICAL",
+       "calibration": "ASSUMED",
+       "reliability": "ASSUMPTION_DEPENDENT"
+      }
+     ],
+     "roots_before_merge": 1,
+     "near_misses": [],
+     "physical_domain_limit": 12.0,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "status": "FOUND"
+    },
+    "fixed-0.45": {
+     "roots": [
+      {
+       "colour": 7.16,
+       "kind": "SIGN_CHANGE",
+       "residual": -4.440892098500626e-16,
+       "uncertainty": 4.440892098500626e-16,
+       "physical_domain": "PHYSICAL",
+       "calibration": "ASSUMED",
+       "reliability": "ASSUMPTION_DEPENDENT"
+      }
+     ],
+     "roots_before_merge": 1,
+     "near_misses": [],
+     "physical_domain_limit": 12.0,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "status": "FOUND"
+    },
+    "fixed-0.60": {
+     "roots": [
+      {
+       "colour": 5.46,
+       "kind": "SIGN_CHANGE",
+       "residual": -4.440892098500626e-16,
+       "uncertainty": 4.440892098500626e-16,
+       "physical_domain": "PHYSICAL",
+       "calibration": "ASSUMED",
+       "reliability": "ASSUMPTION_DEPENDENT"
+      }
+     ],
+     "roots_before_merge": 1,
+     "near_misses": [],
+     "physical_domain_limit": 12.0,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "status": "FOUND"
+    }
+   }
+  }
+ },
+ "diff_vs_audit20": [
+  {
+   "case": "A_K0V",
+   "M_G2": "6.0",
+   "scenario": "linear-extrapolation",
+   "v20": {
+    "status": "FOUND",
+    "roots": [
+     9.64
+    ]
+   },
+   "v21": {
+    "status": "NO_PHYSICAL_ROOT_IN_RANGE",
+    "roots": []
+   }
+  },
+  {
+   "case": "A_K0V",
+   "M_G2": "7.0",
+   "scenario": "linear-extrapolation",
+   "v20": {
+    "status": "FOUND",
+    "roots": [
+     9.64
+    ]
+   },
+   "v21": {
+    "status": "NO_PHYSICAL_ROOT_IN_RANGE",
+    "roots": []
+   }
+  },
+  {
+   "case": "A_K0V",
+   "M_G2": "7.0",
+   "scenario": "fixed-0.25",
+   "v20": {
+    "status": "NO_ROOT_IN_RANGE",
+    "roots": []
+   },
+   "v21": {
+    "status": "NO_PHYSICAL_ROOT_IN_RANGE",
+    "roots": []
+   }
+  },
+  {
+   "case": "B_12_endpoint",
+   "M_G2": "6.0",
+   "scenario": "linear-extrapolation",
+   "v20": {
+    "status": "FOUND",
+    "roots": [
+     9.64
+    ]
+   },
+   "v21": {
+    "status": "NO_PHYSICAL_ROOT_IN_RANGE",
+    "roots": []
+   }
+  },
+  {
+   "case": "B_12_endpoint",
+   "M_G2": "7.0",
+   "scenario": "linear-extrapolation",
+   "v20": {
+    "status": "FOUND",
+    "roots": [
+     9.64
+    ]
+   },
+   "v21": {
+    "status": "NO_PHYSICAL_ROOT_IN_RANGE",
+    "roots": []
+   }
+  },
+  {
+   "case": "B_12_endpoint",
+   "M_G2": "7.0",
+   "scenario": "fixed-0.25",
+   "v20": {
+    "status": "NO_ROOT_IN_RANGE",
+    "roots": []
+   },
+   "v21": {
+    "status": "NO_PHYSICAL_ROOT_IN_RANGE",
+    "roots": []
+   }
+  }
+ ],
+ "self_tests": {
+  "on_grid": {
+   "roots": [
+    [
+     6.0,
+     "ON_GRID"
+    ]
+   ],
+   "near_misses": []
+  },
+  "sign_change": {
+   "roots": [
+    [
+     6.0004,
+     "SIGN_CHANGE"
+    ]
+   ],
+   "near_misses": []
+  },
+  "exact_tangent": {
+   "roots": [
+    [
+     7.0003,
+     "EXACT_TANGENCY"
+    ]
+   ],
+   "near_misses": []
+  },
+  "near_miss": {
+   "roots": [],
+   "near_misses": [
+    {
+     "colour": 7.0003,
+     "extremum_residual": 0.001
+    }
+   ]
+  },
+  "two_close": {
+   "roots": [
+    [
+     5.0,
+     "ON_GRID"
+    ],
+    [
+     5.005,
+     "ON_GRID"
+    ]
+   ],
+   "near_misses": []
+  },
+  "nan_span": {
+   "roots": [],
+   "near_misses": []
+  },
+  "no_root": {
+   "roots": [],
+   "near_misses": []
+  }
+ },
+ "correction": "監査 v20 の直線外挿シナリオの『根 9.64』は、NaN を 1.0 に置き換えた処理が作った人工物であり、存在しない。物理領域内の残差は全域で負（最大 −0.4073）で、符号変化はない",
+ "status_meanings": {
+  "NO_PHYSICAL_ROOT_IN_RANGE": "物理領域（γ が (0,1) の範囲）を探索し、根がなかった。γ=0 の境界は物理領域の限界として記録し、根に数えない"
+ }
+}

@@ -1,0 +1,20 @@
+self-test on_grid: roots=[(6.0, 'ON_GRID')], near_misses=0
+self-test sign_change: roots=[(6.0004, 'SIGN_CHANGE')], near_misses=0
+self-test exact_tangent: roots=[(7.0003, 'EXACT_TANGENCY')], near_misses=0
+self-test near_miss: roots=[], near_misses=1
+self-test two_close: roots=[(5.0, 'ON_GRID'), (5.005, 'ON_GRID')], near_misses=0
+self-test nan_span: roots=[], near_misses=0
+self-test no_root: roots=[], near_misses=0
+self-tests: 7/7 passed (8th is the real boundary case below)
+A_K0V M_G2=6.0: empirical-endpoint=FOUND[5.98], linear-extrapolation=NO_PHYSICAL_ROOT_IN_RANGE[], fixed-0.25=FOUND[8.08], fixed-0.35=FOUND[5.88], fixed-0.45=FOUND[4.76], fixed-0.60=FOUND[3.87]
+A_K0V M_G2=7.0: empirical-endpoint=FOUND[9.01], linear-extrapolation=NO_PHYSICAL_ROOT_IN_RANGE[], fixed-0.25=NO_PHYSICAL_ROOT_IN_RANGE[], fixed-0.35=FOUND[8.85], fixed-0.45=FOUND[6.92], fixed-0.60=FOUND[5.29]
+B_12_endpoint M_G2=6.0: empirical-endpoint=FOUND[6.29], linear-extrapolation=NO_PHYSICAL_ROOT_IN_RANGE[], fixed-0.25=FOUND[8.54], fixed-0.35=FOUND[6.18], fixed-0.45=FOUND[4.97], fixed-0.60=FOUND[4.01]
+B_12_endpoint M_G2=7.0: empirical-endpoint=FOUND[9.34], linear-extrapolation=NO_PHYSICAL_ROOT_IN_RANGE[], fixed-0.25=NO_PHYSICAL_ROOT_IN_RANGE[], fixed-0.35=FOUND[9.18], fixed-0.45=FOUND[7.16], fixed-0.60=FOUND[5.46]
+diff vs audit20: 6 entries changed
+  A_K0V M_G2=6.0 linear-extrapolation: {'status': 'FOUND', 'roots': [9.64]} -> {'status': 'NO_PHYSICAL_ROOT_IN_RANGE', 'roots': []}
+  A_K0V M_G2=7.0 linear-extrapolation: {'status': 'FOUND', 'roots': [9.64]} -> {'status': 'NO_PHYSICAL_ROOT_IN_RANGE', 'roots': []}
+  A_K0V M_G2=7.0 fixed-0.25: {'status': 'NO_ROOT_IN_RANGE', 'roots': []} -> {'status': 'NO_PHYSICAL_ROOT_IN_RANGE', 'roots': []}
+  B_12_endpoint M_G2=6.0 linear-extrapolation: {'status': 'FOUND', 'roots': [9.64]} -> {'status': 'NO_PHYSICAL_ROOT_IN_RANGE', 'roots': []}
+  B_12_endpoint M_G2=7.0 linear-extrapolation: {'status': 'FOUND', 'roots': [9.64]} -> {'status': 'NO_PHYSICAL_ROOT_IN_RANGE', 'roots': []}
+  B_12_endpoint M_G2=7.0 fixed-0.25: {'status': 'NO_ROOT_IN_RANGE', 'roots': []} -> {'status': 'NO_PHYSICAL_ROOT_IN_RANGE', 'roots': []}
+saved: colour_correction_audit21.json (strict JSON verified)
