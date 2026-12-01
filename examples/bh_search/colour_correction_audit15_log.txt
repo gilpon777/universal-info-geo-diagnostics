@@ -1,0 +1,10 @@
+empirical series: primary M_G = 5.553, colour = 0.983 (K0V row)
+empirical (gamma scan): E(q=1) = 0.13309 (A_G 0.24199); max E = 0.17173 (A_G 0.31223) at q=0.84629 gamma=0.6
+empirical (per-star gamma): max E = 0.16838 (A_G 0.30614) at q=0.86416
+step shape: boundary q_c = 0.631941; left-limit E = 0.40439 (A_G 0.73525)
+M_G=4.8: old locus 0.740 vs PM series 0.8498373493975903
+M_G=5.35: old locus 0.850 vs PM series 0.9515492957746479
+M_G=6.0: old locus 0.970 vs PM series 1.1505405405405404
+M_G=7.0: old locus 1.180 vs PM series 1.5194736842105265
+M_G=8.4: old locus 1.500 vs PM series 1.9514285714285717
+saved: colour_correction_audit15.json (strict JSON verified)

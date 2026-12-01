@@ -1,0 +1,53 @@
+{
+ "source": "Pecaut & Mamajek / Mamajek EEM table, version 2022.04.16 (Gaia DR2 colours), rows K0V-M6V transcribed 2026-12-01",
+ "empirical_model": {
+  "E_at_q1": 0.13309352233324545,
+  "AG_at_q1": 0.2419882224240826,
+  "max_E_gamma_scan": 0.1717251919757945,
+  "max_AG_gamma_scan": 0.3122276217741718,
+  "at_q": 0.8462890909088077,
+  "at_gamma": 0.6,
+  "max_E_per_star_gamma": 0.16837503827805056,
+  "max_AG_per_star_gamma": 0.3061364332328192,
+  "at_q_per_star": 0.8641590909088008
+ },
+ "step_shape_boundary": {
+  "q_c": 0.6319407952742372,
+  "left_limit_E": 0.4043870452413487,
+  "left_limit_AG": 0.7352491731660885,
+  "note": "段型の上限は格子最大値ではなく境界での左極限"
+ },
+ "locus_discrepancy": [
+  {
+   "M_G": 4.8,
+   "old_locus_colour": 0.74,
+   "PM_series_colour": 0.8498373493975903
+  },
+  {
+   "M_G": 5.35,
+   "old_locus_colour": 0.85,
+   "PM_series_colour": 0.9515492957746479
+  },
+  {
+   "M_G": 6.0,
+   "old_locus_colour": 0.97,
+   "PM_series_colour": 1.1505405405405404
+  },
+  {
+   "M_G": 7.0,
+   "old_locus_colour": 1.18,
+   "PM_series_colour": 1.5194736842105265
+  },
+  {
+   "M_G": 8.4,
+   "old_locus_colour": 1.5,
+   "PM_series_colour": 1.9514285714285717
+  }
+ ],
+ "comparison": {
+  "old_model": "最大値 0.263 等（等質量）、軌跡は概略値で赤側が実測より青い",
+  "empirical_model": "最大値 0.31223 等（q=0.846）、等質量では 0.24199 等",
+  "conclusion": "実測系列でも色の経路は 2.6713 等に遠く届かない。ただし最大値の位置と大きさは入力軌跡に依存する"
+ },
+ "frozen_judge_note": "凍結判定器の dcolour 入力は旧軌跡で計算済みであり、本監査では変更しない。軌跡の差は v5 の修正候補として記録する"
+}
