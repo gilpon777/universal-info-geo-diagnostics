@@ -1,0 +1,12 @@
+(a) on-locus max E = 0.16841 (A_G 0.30621) at M_G2 = 6.32
+(b) M_G2=6.0: required colour = 5.98 (locus colour there = 1.15)
+(b) M_G2=7.0: required colour = 9.01 (locus colour there = 1.52)
+(b) M_G2=8.0: required colour = None (locus colour there = 1.78)
+(b) M_G2=9.0: required colour = None (locus colour there = 2.14)
+(b) M_G2=10.0: required colour = None (locus colour there = 2.49)
+(b) M_G2=11.0: required colour = None (locus colour there = 2.84)
+(b) M_G2=12.0: required colour = None (locus colour there = 3.15)
+(b) M_G2=13.0: required colour = None (locus colour there = 3.57)
+(b) M_G2=14.0: required colour = None (locus colour there = 4.03)
+(c) locus+0.30 band max E = 0.28934 (A_G 0.52608) at M_G2 = 5.83
+saved: colour_correction_audit16.json (strict JSON verified)
