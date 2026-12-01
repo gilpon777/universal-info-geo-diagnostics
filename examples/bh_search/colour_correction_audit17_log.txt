@@ -1,0 +1,11 @@
+A_K0V_representative M_G2=6.0: {'empirical-clamped': 5.98, '0.25': 8.08, '0.35': 5.88, '0.45': 4.76, '0.6': 3.87}
+A_K0V_representative M_G2=7.0: {'empirical-clamped': 9.01, '0.25': None, '0.35': 8.85, '0.45': 6.92, '0.6': 5.29}
+A_K0V_representative M_G2=8.0: {'empirical-clamped': None, '0.25': None, '0.35': 11.8, '0.45': 9.18, '0.6': 6.91}
+A_K0V_representative M_G2=9.0: {'empirical-clamped': None, '0.25': None, '0.35': None, '0.45': 11.43, '0.6': 8.58}
+A_K0V_representative M_G2=10.0: {'empirical-clamped': None, '0.25': None, '0.35': None, '0.45': None, '0.6': 10.25}
+B_12_GSP_dereddened M_G2=6.0: {'empirical-clamped': 6.29, '0.25': 8.54, '0.35': 6.18, '0.45': 4.97, '0.6': 4.01}
+B_12_GSP_dereddened M_G2=7.0: {'empirical-clamped': 9.34, '0.25': None, '0.35': 9.18, '0.45': 7.16, '0.6': 5.46}
+B_12_GSP_dereddened M_G2=8.0: {'empirical-clamped': None, '0.25': None, '0.35': None, '0.45': 9.45, '0.6': 7.11}
+B_12_GSP_dereddened M_G2=9.0: {'empirical-clamped': None, '0.25': None, '0.35': None, '0.45': 11.75, '0.6': 8.82}
+B_12_GSP_dereddened M_G2=10.0: {'empirical-clamped': None, '0.25': None, '0.35': None, '0.45': None, '0.6': 10.51}
+saved: colour_correction_audit17.json (strict JSON verified)
