@@ -1,0 +1,28 @@
+{
+ "nss_two_body_orbit_13.json": {
+  "error": "[Errno 2] No such file or directory: 'nss_two_body_orbit_13.json'"
+ },
+ "rvs_two_body_orbit_13.json": {
+  "error": "[Errno 2] No such file or directory: 'rvs_two_body_orbit_13.json'"
+ },
+ "nss_masses_13.json": {
+  "error": "[Errno 2] No such file or directory: 'nss_masses_13.json'"
+ },
+ "bh_two_body_orbit_13.json": {
+  "error": "[Errno 2] No such file or directory: 'bh_two_body_orbit_13.json'"
+ },
+ "nss_multiple_orbits_13.json": {
+  "error": "[Errno 2] No such file or directory: 'nss_multiple_orbits_13.json'"
+ },
+ "vari_compact_companion_13.json": {
+  "error": "[Errno 2] No such file or directory: 'vari_compact_companion_13.json'"
+ }
+}
+Traceback (most recent call last):
+  File "/home/hatch/workspace/bh_search/dr4_data/verify_v58.py", line 26, in <module>
+    _,_,nss = load("nss_two_body_orbit_13.json")
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/bh_search/dr4_data/verify_v58.py", line 4, in load
+    d = json.load(open(name))
+                  ^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'nss_two_body_orbit_13.json'
