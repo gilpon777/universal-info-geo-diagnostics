@@ -1,0 +1,156 @@
+{
+  "name": "dr3_neighbourhood_13",
+  "endpoint": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+  "query": "SELECT source_id, dr3_source_id, angular_distance, probable_match, magnitude_difference, proper_motion_propagation FROM gaiadr4.dr3_neighbourhood WHERE dr3_source_id IN (4373996966286538240,4370422312249022848,4375405814342089344,4370723823251080832,4373686556112920192,4373465352415301632,4374096880110414080,4373878115952155776,4370289481799067008,4373814997114111744,4370722517581033088,4370246910083179136,4375290679157690368) ORDER BY dr3_source_id",
+  "retrieved_at": "2026-12-02T20:15:51+0900",
+  "elapsed_s": 1.5,
+  "http": "ok",
+  "body": {
+    "metadata": [
+      {
+        "name": "source_id",
+        "description": "Source identifier in Gaia DR4",
+        "datatype": "LONG",
+        "ucd": "meta.id.cross;meta.main"
+      },
+      {
+        "name": "dr3_source_id",
+        "description": "Source identifier in Gaia E/DR3",
+        "datatype": "LONG",
+        "ucd": "meta.id.cross"
+      },
+      {
+        "name": "angular_distance",
+        "description": "Angular distance between the two sources",
+        "datatype": "FLOAT",
+        "unit": "mas",
+        "ucd": "pos.angDistance"
+      },
+      {
+        "name": "probable_match",
+        "description": "Are both sources probably associated with the same astronomical object?",
+        "datatype": "SHORT",
+        "ucd": "meta.code.status"
+      },
+      {
+        "name": "magnitude_difference",
+        "description": "G band magnitude difference between the sources",
+        "datatype": "FLOAT",
+        "unit": "mag",
+        "ucd": "phot.mag;arith.diff"
+      },
+      {
+        "name": "proper_motion_propagation",
+        "description": "Have DR4 coordinates been proper motion corrected?",
+        "datatype": "SHORT",
+        "ucd": "meta.code.status"
+      }
+    ],
+    "data": [
+      {
+        "source_id": 4370246910083179136,
+        "dr3_source_id": 4370246910083179136,
+        "angular_distance": 0.47073135,
+        "probable_match": 1,
+        "magnitude_difference": 0.020544052,
+        "proper_motion_propagation": 1
+      },
+      {
+        "source_id": 4370289481799067008,
+        "dr3_source_id": 4370289481799067008,
+        "angular_distance": 5.0981216,
+        "probable_match": 1,
+        "magnitude_difference": 0.014641762,
+        "proper_motion_propagation": 1
+      },
+      {
+        "source_id": 4370422312249022848,
+        "dr3_source_id": 4370422312249022848,
+        "angular_distance": 4.7273145,
+        "probable_match": 1,
+        "magnitude_difference": 0.02200985,
+        "proper_motion_propagation": 1
+      },
+      {
+        "source_id": 4370722517581033088,
+        "dr3_source_id": 4370722517581033088,
+        "angular_distance": 1.40955,
+        "probable_match": 1,
+        "magnitude_difference": 0.01904869,
+        "proper_motion_propagation": 1
+      },
+      {
+        "source_id": 4370723823251080832,
+        "dr3_source_id": 4370723823251080832,
+        "angular_distance": 1.1207417,
+        "probable_match": 1,
+        "magnitude_difference": 0.01677227,
+        "proper_motion_propagation": 1
+      },
+      {
+        "source_id": 4373465352415301632,
+        "dr3_source_id": 4373465352415301632,
+        "angular_distance": 2.7109058,
+        "probable_match": 1,
+        "magnitude_difference": 0.018370628,
+        "proper_motion_propagation": 1
+      },
+      {
+        "source_id": 4373686556112920192,
+        "dr3_source_id": 4373686556112920192,
+        "angular_distance": 0.45193613,
+        "probable_match": 1,
+        "magnitude_difference": 0.015544891,
+        "proper_motion_propagation": 1
+      },
+      {
+        "source_id": 4373814997114111744,
+        "dr3_source_id": 4373814997114111744,
+        "angular_distance": 2.4550416,
+        "probable_match": 1,
+        "magnitude_difference": -0.0045986176,
+        "proper_motion_propagation": 1
+      },
+      {
+        "source_id": 4373878115952155776,
+        "dr3_source_id": 4373878115952155776,
+        "angular_distance": 0.7593092,
+        "probable_match": 1,
+        "magnitude_difference": 0.021416664,
+        "proper_motion_propagation": 1
+      },
+      {
+        "source_id": 4373996966286538240,
+        "dr3_source_id": 4373996966286538240,
+        "angular_distance": 0.9824564,
+        "probable_match": 1,
+        "magnitude_difference": 0.024113655,
+        "proper_motion_propagation": 1
+      },
+      {
+        "source_id": 4374096880110414080,
+        "dr3_source_id": 4374096880110414080,
+        "angular_distance": 1.3438823,
+        "probable_match": 1,
+        "magnitude_difference": 0.016242981,
+        "proper_motion_propagation": 1
+      },
+      {
+        "source_id": 4375290679157690368,
+        "dr3_source_id": 4375290679157690368,
+        "angular_distance": 0.69057435,
+        "probable_match": 1,
+        "magnitude_difference": 0.019330025,
+        "proper_motion_propagation": 1
+      },
+      {
+        "source_id": 4375405814342089344,
+        "dr3_source_id": 4375405814342089344,
+        "angular_distance": 0.9673638,
+        "probable_match": 1,
+        "magnitude_difference": 0.018075943,
+        "proper_motion_propagation": 1
+      }
+    ]
+  }
+}

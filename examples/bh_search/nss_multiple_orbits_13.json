@@ -1,0 +1,112 @@
+{
+  "name": "nss_multiple_orbits_13",
+  "endpoint": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+  "query": "SELECT solution_id, source_id, solution_type, period, period_error, period2, period2_error, eccentricity, eccentricity_error, eccentricity2, eccentricity2_error, semi_major_axis, semi_major_axis2, t_periastron, t_periastron2 FROM gaiadr4.nss_multiple_orbits WHERE source_id IN (4373996966286538240,4370422312249022848,4375405814342089344,4370723823251080832,4373686556112920192,4373465352415301632,4374096880110414080,4373878115952155776,4370289481799067008,4373814997114111744,4370722517581033088,4370246910083179136,4375290679157690368)",
+  "retrieved_at": "2026-12-02T20:25:20+0900",
+  "elapsed_s": 84.6,
+  "http": "ok",
+  "body": {
+    "metadata": [
+      {
+        "name": "solution_id",
+        "description": "Solution Identifier",
+        "datatype": "LONG",
+        "ucd": "meta.version"
+      },
+      {
+        "name": "source_id",
+        "description": "Source Identifier",
+        "datatype": "LONG",
+        "ucd": "meta.id;meta.main"
+      },
+      {
+        "name": "solution_type",
+        "description": "NSS model adopted, see on-line documentation for details",
+        "datatype": "CHAR",
+        "arraysize": "*",
+        "ucd": "meta.note"
+      },
+      {
+        "name": "period",
+        "description": "Orbital period for the first orbit.",
+        "datatype": "DOUBLE",
+        "unit": "d",
+        "ucd": "time.period"
+      },
+      {
+        "name": "period_error",
+        "description": "Standard error of Orbital period for the first orbit.",
+        "datatype": "FLOAT",
+        "unit": "d",
+        "ucd": "stat.error;time.period"
+      },
+      {
+        "name": "period2",
+        "description": "Orbital period for the second orbit.",
+        "datatype": "DOUBLE",
+        "unit": "d",
+        "ucd": "time.period"
+      },
+      {
+        "name": "period2_error",
+        "description": "Standard error of Orbital period for the second orbit.",
+        "datatype": "FLOAT",
+        "unit": "d",
+        "ucd": "stat.error;time.period"
+      },
+      {
+        "name": "eccentricity",
+        "description": "Orbital eccentricity for the first orbit.",
+        "datatype": "DOUBLE",
+        "ucd": "src.orbital.eccentricity"
+      },
+      {
+        "name": "eccentricity_error",
+        "description": "Standard error of Orbital eccentricity for the first orbit.",
+        "datatype": "FLOAT",
+        "ucd": "stat.error;src.orbital.eccentricity"
+      },
+      {
+        "name": "eccentricity2",
+        "description": "Orbital eccentricity for the second orbit.",
+        "datatype": "DOUBLE",
+        "ucd": "src.orbital.eccentricity"
+      },
+      {
+        "name": "eccentricity2_error",
+        "description": "Standard error of Orbital eccentricity for the first orbit.",
+        "datatype": "FLOAT",
+        "ucd": "stat.error;src.orbital.eccentricity"
+      },
+      {
+        "name": "semi_major_axis",
+        "description": "Angular semi-major axis of the photocentre for the first orbit",
+        "datatype": "DOUBLE",
+        "unit": "mas",
+        "ucd": "src.orbital;phys.angSize.smajAxis"
+      },
+      {
+        "name": "semi_major_axis2",
+        "description": "Angular semi-major axis of the photocentre for the second orbit",
+        "datatype": "DOUBLE",
+        "unit": "mas",
+        "ucd": "src.orbital;phys.angSize.smajAxis"
+      },
+      {
+        "name": "t_periastron",
+        "description": "Epoch of periastron passage for the first orbit.",
+        "datatype": "DOUBLE",
+        "unit": "d",
+        "ucd": "time.epoch"
+      },
+      {
+        "name": "t_periastron2",
+        "description": "Epoch of periastron passage for the second orbit.",
+        "datatype": "DOUBLE",
+        "unit": "d",
+        "ucd": "time.epoch"
+      }
+    ],
+    "data": []
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "name": "gaia_source_13",
+  "endpoint": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+  "query": "SELECT source_id, ra, dec, parallax, phot_g_mean_mag, bp_rp, ruwe FROM gaiadr4.gaia_source WHERE source_id IN (4373996966286538240,4370422312249022848,4375405814342089344,4370723823251080832,4373686556112920192,4373465352415301632,4374096880110414080,4373878115952155776,4370289481799067008,4373814997114111744,4370722517581033088,4370246910083179136,4375290679157690368) ORDER BY source_id",
+  "retrieved_at": "2026-12-02T20:18:48+0900",
+  "elapsed_s": 80.2,
+  "http": "ok",
+  "body": {
+    "metadata": [
+      {
+        "name": "source_id",
+        "description": "Unique source identifier (unique within a particular Data Release)",
+        "datatype": "LONG",
+        "ucd": "meta.id;meta.main"
+      },
+      {
+        "name": "ra",
+        "description": "Right ascension",
+        "datatype": "DOUBLE",
+        "unit": "deg",
+        "ucd": "pos.eq.ra;meta.main"
+      },
+      {
+        "name": "dec",
+        "description": "Declination",
+        "datatype": "DOUBLE",
+        "unit": "deg",
+        "ucd": "pos.eq.dec;meta.main"
+      },
+      {
+        "name": "parallax",
+        "description": "Parallax",
+        "datatype": "DOUBLE",
+        "unit": "mas",
+        "ucd": "pos.parallax.trig"
+      },
+      {
+        "name": "phot_g_mean_mag",
+        "description": "G-band mean magnitude",
+        "datatype": "FLOAT",
+        "unit": "mag",
+        "ucd": "phot.mag;em.opt"
+      },
+      {
+        "name": "bp_rp",
+        "description": "BP - RP colour",
+        "datatype": "FLOAT",
+        "unit": "mag",
+        "ucd": "phot.color;em.opt.B;em.opt.R"
+      },
+      {
+        "name": "ruwe",
+        "description": "Renormalised unit weight error",
+        "datatype": "FLOAT",
+        "ucd": "stat.error"
+      }
+    ],
+    "data": [
+      {
+        "source_id": 4370246910083179136,
+        "ra": 264.65193287277185,
+        "dec": -1.658705377403812,
+        "parallax": 4.324231900094644,
+        "phot_g_mean_mag": 15.172441,
+        "bp_rp": 2.109851,
+        "ruwe": null
+      },
+      {
+        "source_id": 4370289481799067008,
+        "ra": 264.4391962714661,
+        "dec": -1.6527658281642659,
+        "parallax": 6.306568959820067,
+        "phot_g_mean_mag": 10.3265085,
+        "bp_rp": 0.9039812,
+        "ruwe": null
+      },
+      {
+        "source_id": 4370422312249022848,
+        "ra": 264.8029410734898,
+        "dec": -0.9824441652794543,
+        "parallax": 7.493385972777908,
+        "phot_g_mean_mag": 11.5261345,
+        "bp_rp": 1.129468,
+        "ruwe": null
+      },
+      {
+        "source_id": 4370722517581033088,
+        "ra": 264.50507143738525,
+        "dec": -0.26364704948347,
+        "parallax": 2.6877711955031587,
+        "phot_g_mean_mag": 13.603458,
+        "bp_rp": 1.2698526,
+        "ruwe": null
+      },
+      {
+        "source_id": 4370723823251080832,
+        "ra": 264.58683394308,
+        "dec": -0.26069333853011345,
+        "parallax": 2.855114820893298,
+        "phot_g_mean_mag": 11.73475,
+        "bp_rp": 0.9492216,
+        "ruwe": null
+      },
+      {
+        "source_id": 4373465352415301632,
+        "ra": 262.1712048245581,
+        "dec": -0.5811027231268827,
+        "parallax": 2.0584289088645567,
+        "phot_g_mean_mag": 13.790369,
+        "bp_rp": 1.1836605,
+        "ruwe": null
+      },
+      {
+        "source_id": 4373686556112920192,
+        "ra": 262.72916206007824,
+        "dec": -0.3031254164336732,
+        "parallax": 1.3459210757932742,
+        "phot_g_mean_mag": 12.1221075,
+        "bp_rp": 1.0251446,
+        "ruwe": 7.8845263
+      },
+      {
+        "source_id": 4373814997114111744,
+        "ra": 263.84073653879324,
+        "dec": 0.24244858556217203,
+        "parallax": 4.091871744328766,
+        "phot_g_mean_mag": 11.319288,
+        "bp_rp": 0.9941006,
+        "ruwe": null
+      },
+      {
+        "source_id": 4373878115952155776,
+        "ra": 262.75039101551505,
+        "dec": -0.11402692786613956,
+        "parallax": 2.873471940127536,
+        "phot_g_mean_mag": 14.32633,
+        "bp_rp": 1.4917231,
+        "ruwe": null
+      },
+      {
+        "source_id": 4373996966286538240,
+        "ra": 263.09008153600035,
+        "dec": 0.3552876568852805,
+        "parallax": 17.767469624691437,
+        "phot_g_mean_mag": 10.90407,
+        "bp_rp": 1.564929,
+        "ruwe": null
+      },
+      {
+        "source_id": 4374096880110414080,
+        "ra": 263.1339444700557,
+        "dec": 0.8741115860406995,
+        "parallax": 3.567251176545225,
+        "phot_g_mean_mag": 12.057834,
+        "bp_rp": 1.1789198,
+        "ruwe": null
+      },
+      {
+        "source_id": 4375290679157690368,
+        "ra": 264.737019216168,
+        "dec": 0.5670109142719671,
+        "parallax": 2.9234722903558517,
+        "phot_g_mean_mag": 8.958348,
+        "bp_rp": 1.3007984,
+        "ruwe": null
+      },
+      {
+        "source_id": 4375405814342089344,
+        "ra": 264.91922922195016,
+        "dec": 0.8017245672259142,
+        "parallax": 3.0653627936321173,
+        "phot_g_mean_mag": 13.206061,
+        "bp_rp": 1.2376022,
+        "ruwe": null
+      }
+    ]
+  }
+}
