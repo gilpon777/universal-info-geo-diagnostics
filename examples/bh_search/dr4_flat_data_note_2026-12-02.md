@@ -26,3 +26,14 @@ ChatGPT が Gaia アーカイブへ直接クエリできないため、取得済
   （20:20 JST）。生 JSON 側にクエリと取得時刻が残っている。
 - 未取得: TGE・ap_xp_supp・nss_acceleration_astro（ESA TAP の 429）。
   明朝に再取得し、取れたらこの CSV 群にも足す。
+
+## v2 での変更（2026-12-02 夜、ChatGPT 査読を受けて）
+
+- 軌道 CSV に solution_id・取得元・取得時刻の列を追加した。ただし
+  今回取得した範囲では solution_id はテーブル内で単一の値だった
+  （処理ラン単位の ID とみられる）。解の識別は
+  source_id × solution_type × subtype で行うこと。
+- BH テーブルの質量関数は mass_function_astro_value と
+  mass_function_spectro_value に分けた。
+- 質量 CSV に m1_state／m2_state を追加した（中心値と区間の
+  有無の組み合わせを状態として保持する）。
