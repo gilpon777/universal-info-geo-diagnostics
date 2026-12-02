@@ -1,0 +1,4783 @@
+{
+ "provenance": {
+  "script": "colour_correction_audit31.py",
+  "executed_at": "2026-12-02T14:25:04.985464+09:00",
+  "working_dir": "/home/hatch/workspace/bh_search",
+  "input_file": "colour_correction_audit30.json",
+  "input_sha256": "ad262417ae589e62454f2e5da17ded28845f91687a964d4382ed7f00239356c7",
+  "output_file": "colour_correction_audit31.json"
+ },
+ "detector_sensitivity": {
+  "setup": "quadratic root pair (x-a)(x-a-d) in one cell [5.000, 5.001]; success requires both roots identified at their true positions (tol 1e-6)",
+  "phases_a": [
+   5.0,
+   5.00005,
+   5.0001,
+   5.00015,
+   5.0002,
+   5.00025,
+   5.0003,
+   5.00035,
+   5.0004,
+   5.00045,
+   5.0005,
+   5.00055,
+   5.0006,
+   5.00065,
+   5.0007,
+   5.00075,
+   5.0008,
+   5.00085,
+   5.0009,
+   5.00095
+  ],
+  "coarse_separations_d": [
+   0.001,
+   0.0003,
+   0.0001,
+   3e-05,
+   1e-05,
+   3e-06,
+   1e-06
+  ],
+  "cases": {
+   "5.0": {
+    "0.001": {
+     "true_roots": [
+      5.0,
+      5.001
+     ],
+     "separation": 0.001,
+     "phase": 5.0,
+     "detected": [
+      {
+       "colour": 5.0,
+       "kind": "ON_GRID",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.0,
+        5.0
+       ]
+      },
+      {
+       "colour": 5.0009999999999994,
+       "kind": "SIGN_CHANGE",
+       "residual": -5.542441505742827e-19,
+       "numerical_bracket": [
+        5.0009999999999994,
+        5.001
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "0.0003": {
+     "true_roots": [
+      5.0,
+      5.0003
+     ],
+     "separation": 0.0003,
+     "phase": 5.0,
+     "detected": [
+      {
+       "colour": 5.0,
+       "kind": "ON_GRID",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.0,
+        5.0
+       ]
+      },
+      {
+       "colour": 5.000299999999999,
+       "kind": "SIGN_CHANGE",
+       "residual": -2.0974433127769443e-19,
+       "numerical_bracket": [
+        5.000299999999999,
+        5.0003
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "0.0001": {
+     "true_roots": [
+      5.0,
+      5.0001
+     ],
+     "separation": 0.0001,
+     "phase": 5.0,
+     "detected": [
+      {
+       "colour": 5.0,
+       "kind": "ON_GRID",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.0,
+        5.0
+       ]
+      }
+     ],
+     "success": false,
+     "failure_reason": "one_root_only"
+    },
+    "3e-05": {
+     "true_roots": [
+      5.0,
+      5.00003
+     ],
+     "separation": 3e-05,
+     "phase": 5.0,
+     "detected": [
+      {
+       "colour": 5.0,
+       "kind": "ON_GRID",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.0,
+        5.0
+       ]
+      }
+     ],
+     "success": false,
+     "failure_reason": "one_root_only"
+    },
+    "1e-05": {
+     "true_roots": [
+      5.0,
+      5.00001
+     ],
+     "separation": 1e-05,
+     "phase": 5.0,
+     "detected": [
+      {
+       "colour": 5.0,
+       "kind": "ON_GRID",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.0,
+        5.0
+       ]
+      }
+     ],
+     "success": false,
+     "failure_reason": "one_root_only"
+    },
+    "3e-06": {
+     "true_roots": [
+      5.0,
+      5.000003
+     ],
+     "separation": 3e-06,
+     "phase": 5.0,
+     "detected": [
+      {
+       "colour": 5.0,
+       "kind": "ON_GRID",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.0,
+        5.0
+       ]
+      }
+     ],
+     "success": false,
+     "failure_reason": "one_root_only"
+    },
+    "1e-06": {
+     "true_roots": [
+      5.0,
+      5.000001
+     ],
+     "separation": 1e-06,
+     "phase": 5.0,
+     "detected": [
+      {
+       "colour": 5.0,
+       "kind": "ON_GRID",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.0,
+        5.0
+       ]
+      }
+     ],
+     "success": false,
+     "failure_reason": "one_root_only"
+    }
+   },
+   "5.00005": {
+    "0.0003": {
+     "true_roots": [
+      5.00005,
+      5.00035
+     ],
+     "separation": 0.0003,
+     "phase": 5.00005,
+     "detected": [
+      {
+       "colour": 5.00005,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.00005,
+        5.00005
+       ]
+      },
+      {
+       "colour": 5.000349999999999,
+       "kind": "SIGN_CHANGE",
+       "residual": -2.0974433127769443e-19,
+       "numerical_bracket": [
+        5.000349999999999,
+        5.00035
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "0.0001": {
+     "true_roots": [
+      5.00005,
+      5.00015
+     ],
+     "separation": 0.0001,
+     "phase": 5.00005,
+     "detected": [],
+     "success": false,
+     "failure_reason": "no_detection"
+    },
+    "3e-05": {
+     "true_roots": [
+      5.00005,
+      5.00008
+     ],
+     "separation": 3e-05,
+     "phase": 5.00005,
+     "detected": [],
+     "success": false,
+     "failure_reason": "no_detection"
+    },
+    "1e-05": {
+     "true_roots": [
+      5.00005,
+      5.0000599999999995
+     ],
+     "separation": 1e-05,
+     "phase": 5.00005,
+     "detected": [],
+     "success": false,
+     "failure_reason": "no_detection"
+    },
+    "3e-06": {
+     "true_roots": [
+      5.00005,
+      5.000053
+     ],
+     "separation": 3e-06,
+     "phase": 5.00005,
+     "detected": [],
+     "success": false,
+     "failure_reason": "no_detection"
+    },
+    "1e-06": {
+     "true_roots": [
+      5.00005,
+      5.000051
+     ],
+     "separation": 1e-06,
+     "phase": 5.00005,
+     "detected": [],
+     "success": false,
+     "failure_reason": "no_detection"
+    }
+   },
+   "5.0001": {
+    "0.0003": {
+     "true_roots": [
+      5.0001,
+      5.0004
+     ],
+     "separation": 0.0003,
+     "phase": 5.0001,
+     "detected": [
+      {
+       "colour": 5.0001,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.0001,
+        5.0001
+       ]
+      },
+      {
+       "colour": 5.000399999999999,
+       "kind": "SIGN_CHANGE",
+       "residual": -2.0974433127769443e-19,
+       "numerical_bracket": [
+        5.000399999999999,
+        5.0004
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "0.0001": {
+     "true_roots": [
+      5.0001,
+      5.0001999999999995
+     ],
+     "separation": 0.0001,
+     "phase": 5.0001,
+     "detected": [
+      {
+       "colour": 5.0001,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.0001,
+        5.0001
+       ]
+      },
+      {
+       "colour": 5.0001999999999995,
+       "kind": "SIGN_CHANGE",
+       "residual": -2.3306280950237208e-20,
+       "numerical_bracket": [
+        5.0001999999999995,
+        5.0002
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "3e-05": {
+     "true_roots": [
+      5.0001,
+      5.0001299999999995
+     ],
+     "separation": 3e-05,
+     "phase": 5.0001,
+     "detected": [],
+     "success": false,
+     "failure_reason": "no_detection"
+    },
+    "1e-05": {
+     "true_roots": [
+      5.0001,
+      5.000109999999999
+     ],
+     "separation": 1e-05,
+     "phase": 5.0001,
+     "detected": [],
+     "success": false,
+     "failure_reason": "no_detection"
+    },
+    "3e-06": {
+     "true_roots": [
+      5.0001,
+      5.000103
+     ],
+     "separation": 3e-06,
+     "phase": 5.0001,
+     "detected": [],
+     "success": false,
+     "failure_reason": "no_detection"
+    },
+    "1e-06": {
+     "true_roots": [
+      5.0001,
+      5.000101
+     ],
+     "separation": 1e-06,
+     "phase": 5.0001,
+     "detected": [],
+     "success": false,
+     "failure_reason": "no_detection"
+    }
+   },
+   "5.00015": {
+    "0.0003": {
+     "true_roots": [
+      5.00015,
+      5.00045
+     ],
+     "separation": 0.0003,
+     "phase": 5.00015,
+     "detected": [
+      {
+       "colour": 5.00015,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.00015,
+        5.00015
+       ]
+      },
+      {
+       "colour": 5.000449999999999,
+       "kind": "SIGN_CHANGE",
+       "residual": -2.0974433127769443e-19,
+       "numerical_bracket": [
+        5.000449999999999,
+        5.00045
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "0.0001": {
+     "true_roots": [
+      5.00015,
+      5.000249999999999
+     ],
+     "separation": 0.0001,
+     "phase": 5.00015,
+     "detected": [
+      {
+       "colour": 5.00015,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.00015,
+        5.00015
+       ]
+      },
+      {
+       "colour": 5.000249999999999,
+       "kind": "SIGN_CHANGE",
+       "residual": -2.3306280950237208e-20,
+       "numerical_bracket": [
+        5.000249999999999,
+        5.00025
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "3e-05": {
+     "true_roots": [
+      5.00015,
+      5.000179999999999
+     ],
+     "separation": 3e-05,
+     "phase": 5.00015,
+     "detected": [
+      {
+       "colour": 5.00015,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.00015,
+        5.00015
+       ]
+      },
+      {
+       "colour": 5.00018,
+       "kind": "SIGN_CHANGE",
+       "residual": 1.9218737116477903e-20,
+       "numerical_bracket": [
+        5.000179999999999,
+        5.00018
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "1e-05": {
+     "true_roots": [
+      5.00015,
+      5.000159999999999
+     ],
+     "separation": 1e-05,
+     "phase": 5.00015,
+     "detected": [
+      {
+       "colour": 5.00015,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.00015,
+        5.00015
+       ]
+      },
+      {
+       "colour": 5.000159999999999,
+       "kind": "SIGN_CHANGE",
+       "residual": -3.785779876291884e-21,
+       "numerical_bracket": [
+        5.000159999999999,
+        5.00016
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "3e-06": {
+     "true_roots": [
+      5.00015,
+      5.000153
+     ],
+     "separation": 3e-06,
+     "phase": 5.00015,
+     "detected": [
+      {
+       "colour": 5.00015,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.00015,
+        5.00015
+       ]
+      },
+      {
+       "colour": 5.000152999999999,
+       "kind": "SIGN_CHANGE",
+       "residual": -1.4065337840797352e-21,
+       "numerical_bracket": [
+        5.000152999999999,
+        5.000153
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "1e-06": {
+     "true_roots": [
+      5.00015,
+      5.000151
+     ],
+     "separation": 1e-06,
+     "phase": 5.00015,
+     "detected": [
+      {
+       "colour": 5.00015,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.00015,
+        5.00015
+       ]
+      },
+      {
+       "colour": 5.000150999999999,
+       "kind": "SIGN_CHANGE",
+       "residual": -7.484004069094069e-22,
+       "numerical_bracket": [
+        5.000150999999999,
+        5.000151
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    }
+   },
+   "5.0002": {
+    "0.0003": {
+     "true_roots": [
+      5.0002,
+      5.000500000000001
+     ],
+     "separation": 0.0003,
+     "phase": 5.0002,
+     "detected": [
+      {
+       "colour": 5.0002,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.0002,
+        5.0002
+       ]
+      },
+      {
+       "colour": 5.000500000000001,
+       "kind": "SIGN_CHANGE",
+       "residual": 5.670919463189004e-20,
+       "numerical_bracket": [
+        5.0005,
+        5.000500000000001
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "0.0001": {
+     "true_roots": [
+      5.0002,
+      5.0003
+     ],
+     "separation": 0.0001,
+     "phase": 5.0002,
+     "detected": [
+      {
+       "colour": 5.0002,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.0002,
+        5.0002
+       ]
+      },
+      {
+       "colour": 5.000300000000001,
+       "kind": "SIGN_CHANGE",
+       "residual": 6.551156102015018e-20,
+       "numerical_bracket": [
+        5.0003,
+        5.000300000000001
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "3e-05": {
+     "true_roots": [
+      5.0002,
+      5.00023
+     ],
+     "separation": 3e-05,
+     "phase": 5.0002,
+     "detected": [
+      {
+       "colour": 5.0002,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.0002,
+        5.0002
+       ]
+      },
+      {
+       "colour": 5.00023,
+       "kind": "SIGN_CHANGE",
+       "residual": -7.426615474874972e-21,
+       "numerical_bracket": [
+        5.00023,
+        5.000230000000001
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "1e-05": {
+     "true_roots": [
+      5.0002,
+      5.00021
+     ],
+     "separation": 1e-05,
+     "phase": 5.0002,
+     "detected": [
+      {
+       "colour": 5.0002,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.0002,
+        5.0002
+       ]
+      },
+      {
+       "colour": 5.000210000000001,
+       "kind": "SIGN_CHANGE",
+       "residual": 5.09600432082574e-21,
+       "numerical_bracket": [
+        5.00021,
+        5.000210000000001
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "3e-06": {
+     "true_roots": [
+      5.0002,
+      5.000203000000001
+     ],
+     "separation": 3e-06,
+     "phase": 5.0002,
+     "detected": [
+      {
+       "colour": 5.0002,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.0002,
+        5.0002
+       ]
+      },
+      {
+       "colour": 5.000203000000001,
+       "kind": "SIGN_CHANGE",
+       "residual": 1.2580014749766662e-21,
+       "numerical_bracket": [
+        5.000203,
+        5.000203000000001
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "1e-06": {
+     "true_roots": [
+      5.0002,
+      5.000201000000001
+     ],
+     "separation": 1e-06,
+     "phase": 5.0002,
+     "detected": [
+      {
+       "colour": 5.0002,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.0002,
+        5.0002
+       ]
+      },
+      {
+       "colour": 5.000201000000001,
+       "kind": "SIGN_CHANGE",
+       "residual": 1.3977801225015297e-22,
+       "numerical_bracket": [
+        5.000201,
+        5.000201000000001
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    }
+   },
+   "5.00025": {
+    "0.0003": {
+     "true_roots": [
+      5.00025,
+      5.0005500000000005
+     ],
+     "separation": 0.0003,
+     "phase": 5.00025,
+     "detected": [
+      {
+       "colour": 5.00025,
+       "kind": "ON_GRID",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.00025,
+        5.00025
+       ]
+      },
+      {
+       "colour": 5.0005500000000005,
+       "kind": "SIGN_CHANGE",
+       "residual": 5.670919463189004e-20,
+       "numerical_bracket": [
+        5.00055,
+        5.0005500000000005
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "0.0001": {
+     "true_roots": [
+      5.00025,
+      5.00035
+     ],
+     "separation": 0.0001,
+     "phase": 5.00025,
+     "detected": [
+      {
+       "colour": 5.00025,
+       "kind": "ON_GRID",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.00025,
+        5.00025
+       ]
+      },
+      {
+       "colour": 5.000350000000001,
+       "kind": "SIGN_CHANGE",
+       "residual": 6.551156102015018e-20,
+       "numerical_bracket": [
+        5.00035,
+        5.000350000000001
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "3e-05": {
+     "true_roots": [
+      5.00025,
+      5.00028
+     ],
+     "separation": 3e-05,
+     "phase": 5.00025,
+     "detected": [
+      {
+       "colour": 5.00025,
+       "kind": "ON_GRID",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.00025,
+        5.00025
+       ]
+      },
+      {
+       "colour": 5.00028,
+       "kind": "SIGN_CHANGE",
+       "residual": -7.426615474874972e-21,
+       "numerical_bracket": [
+        5.00028,
+        5.000280000000001
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "1e-05": {
+     "true_roots": [
+      5.00025,
+      5.00026
+     ],
+     "separation": 1e-05,
+     "phase": 5.00025,
+     "detected": [
+      {
+       "colour": 5.00025,
+       "kind": "ON_GRID",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.00025,
+        5.00025
+       ]
+      },
+      {
+       "colour": 5.000260000000001,
+       "kind": "SIGN_CHANGE",
+       "residual": 5.09600432082574e-21,
+       "numerical_bracket": [
+        5.00026,
+        5.000260000000001
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "3e-06": {
+     "true_roots": [
+      5.00025,
+      5.000253000000001
+     ],
+     "separation": 3e-06,
+     "phase": 5.00025,
+     "detected": [
+      {
+       "colour": 5.00025,
+       "kind": "ON_GRID",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.00025,
+        5.00025
+       ]
+      },
+      {
+       "colour": 5.000253000000001,
+       "kind": "SIGN_CHANGE",
+       "residual": 1.2580014749766662e-21,
+       "numerical_bracket": [
+        5.000253,
+        5.000253000000001
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "1e-06": {
+     "true_roots": [
+      5.00025,
+      5.0002510000000004
+     ],
+     "separation": 1e-06,
+     "phase": 5.00025,
+     "detected": [
+      {
+       "colour": 5.00025,
+       "kind": "ON_GRID",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.00025,
+        5.00025
+       ]
+      },
+      {
+       "colour": 5.0002510000000004,
+       "kind": "SIGN_CHANGE",
+       "residual": 1.3977801225015297e-22,
+       "numerical_bracket": [
+        5.000251,
+        5.0002510000000004
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    }
+   },
+   "5.0003": {
+    "0.0003": {
+     "true_roots": [
+      5.0003,
+      5.0006
+     ],
+     "separation": 0.0003,
+     "phase": 5.0003,
+     "detected": [
+      {
+       "colour": 5.0003,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.0003,
+        5.0003
+       ]
+      },
+      {
+       "colour": 5.0006,
+       "kind": "SIGN_CHANGE",
+       "residual": 5.670919463189004e-20,
+       "numerical_bracket": [
+        5.0005999999999995,
+        5.0006
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "0.0001": {
+     "true_roots": [
+      5.0003,
+      5.0004
+     ],
+     "separation": 0.0001,
+     "phase": 5.0003,
+     "detected": [
+      {
+       "colour": 5.0003,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.0003,
+        5.0003
+       ]
+      },
+      {
+       "colour": 5.000400000000001,
+       "kind": "SIGN_CHANGE",
+       "residual": 6.551156102015018e-20,
+       "numerical_bracket": [
+        5.0004,
+        5.000400000000001
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "3e-05": {
+     "true_roots": [
+      5.0003,
+      5.00033
+     ],
+     "separation": 3e-05,
+     "phase": 5.0003,
+     "detected": [
+      {
+       "colour": 5.0003,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.0003,
+        5.0003
+       ]
+      },
+      {
+       "colour": 5.00033,
+       "kind": "SIGN_CHANGE",
+       "residual": -7.426615474874972e-21,
+       "numerical_bracket": [
+        5.00033,
+        5.000330000000001
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "1e-05": {
+     "true_roots": [
+      5.0003,
+      5.00031
+     ],
+     "separation": 1e-05,
+     "phase": 5.0003,
+     "detected": [
+      {
+       "colour": 5.0003,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.0003,
+        5.0003
+       ]
+      },
+      {
+       "colour": 5.000310000000001,
+       "kind": "SIGN_CHANGE",
+       "residual": 5.09600432082574e-21,
+       "numerical_bracket": [
+        5.00031,
+        5.000310000000001
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "3e-06": {
+     "true_roots": [
+      5.0003,
+      5.000303000000001
+     ],
+     "separation": 3e-06,
+     "phase": 5.0003,
+     "detected": [
+      {
+       "colour": 5.0003,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.0003,
+        5.0003
+       ]
+      },
+      {
+       "colour": 5.000303000000001,
+       "kind": "SIGN_CHANGE",
+       "residual": 1.2580014749766662e-21,
+       "numerical_bracket": [
+        5.000303,
+        5.000303000000001
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "1e-06": {
+     "true_roots": [
+      5.0003,
+      5.000301
+     ],
+     "separation": 1e-06,
+     "phase": 5.0003,
+     "detected": [
+      {
+       "colour": 5.0003,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.0003,
+        5.0003
+       ]
+      },
+      {
+       "colour": 5.000301,
+       "kind": "SIGN_CHANGE",
+       "residual": 1.3977801225015297e-22,
+       "numerical_bracket": [
+        5.000300999999999,
+        5.000301
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    }
+   },
+   "5.00035": {
+    "0.0003": {
+     "true_roots": [
+      5.00035,
+      5.00065
+     ],
+     "separation": 0.0003,
+     "phase": 5.00035,
+     "detected": [
+      {
+       "colour": 5.00035,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.00035,
+        5.00035
+       ]
+      },
+      {
+       "colour": 5.00065,
+       "kind": "SIGN_CHANGE",
+       "residual": 5.670919463189004e-20,
+       "numerical_bracket": [
+        5.000649999999999,
+        5.00065
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "0.0001": {
+     "true_roots": [
+      5.00035,
+      5.00045
+     ],
+     "separation": 0.0001,
+     "phase": 5.00035,
+     "detected": [
+      {
+       "colour": 5.00035,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.00035,
+        5.00035
+       ]
+      },
+      {
+       "colour": 5.000450000000001,
+       "kind": "SIGN_CHANGE",
+       "residual": 6.551156102015018e-20,
+       "numerical_bracket": [
+        5.00045,
+        5.000450000000001
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "3e-05": {
+     "true_roots": [
+      5.00035,
+      5.00038
+     ],
+     "separation": 3e-05,
+     "phase": 5.00035,
+     "detected": [
+      {
+       "colour": 5.00035,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.00035,
+        5.00035
+       ]
+      },
+      {
+       "colour": 5.00038,
+       "kind": "SIGN_CHANGE",
+       "residual": -7.426615474874972e-21,
+       "numerical_bracket": [
+        5.00038,
+        5.000380000000001
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "1e-05": {
+     "true_roots": [
+      5.00035,
+      5.00036
+     ],
+     "separation": 1e-05,
+     "phase": 5.00035,
+     "detected": [
+      {
+       "colour": 5.00035,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.00035,
+        5.00035
+       ]
+      },
+      {
+       "colour": 5.000360000000001,
+       "kind": "SIGN_CHANGE",
+       "residual": 5.09600432082574e-21,
+       "numerical_bracket": [
+        5.00036,
+        5.000360000000001
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "3e-06": {
+     "true_roots": [
+      5.00035,
+      5.0003530000000005
+     ],
+     "separation": 3e-06,
+     "phase": 5.00035,
+     "detected": [
+      {
+       "colour": 5.00035,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.00035,
+        5.00035
+       ]
+      },
+      {
+       "colour": 5.0003530000000005,
+       "kind": "SIGN_CHANGE",
+       "residual": 1.2580014749766662e-21,
+       "numerical_bracket": [
+        5.000353,
+        5.0003530000000005
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "1e-06": {
+     "true_roots": [
+      5.00035,
+      5.000351
+     ],
+     "separation": 1e-06,
+     "phase": 5.00035,
+     "detected": [
+      {
+       "colour": 5.00035,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.00035,
+        5.00035
+       ]
+      },
+      {
+       "colour": 5.000351,
+       "kind": "SIGN_CHANGE",
+       "residual": 1.3977801225015297e-22,
+       "numerical_bracket": [
+        5.000350999999999,
+        5.000351
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    }
+   },
+   "5.0004": {
+    "0.0003": {
+     "true_roots": [
+      5.0004,
+      5.0007
+     ],
+     "separation": 0.0003,
+     "phase": 5.0004,
+     "detected": [
+      {
+       "colour": 5.0004,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.0004,
+        5.0004
+       ]
+      },
+      {
+       "colour": 5.0007,
+       "kind": "SIGN_CHANGE",
+       "residual": 5.670919463189004e-20,
+       "numerical_bracket": [
+        5.000699999999999,
+        5.0007
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "0.0001": {
+     "true_roots": [
+      5.0004,
+      5.0005
+     ],
+     "separation": 0.0001,
+     "phase": 5.0004,
+     "detected": [
+      {
+       "colour": 5.0004,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.0004,
+        5.0004
+       ]
+      },
+      {
+       "colour": 5.000500000000001,
+       "kind": "SIGN_CHANGE",
+       "residual": 6.551156102015018e-20,
+       "numerical_bracket": [
+        5.0005,
+        5.000500000000001
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "3e-05": {
+     "true_roots": [
+      5.0004,
+      5.00043
+     ],
+     "separation": 3e-05,
+     "phase": 5.0004,
+     "detected": [
+      {
+       "colour": 5.0004,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.0004,
+        5.0004
+       ]
+      },
+      {
+       "colour": 5.00043,
+       "kind": "SIGN_CHANGE",
+       "residual": -7.426615474874972e-21,
+       "numerical_bracket": [
+        5.00043,
+        5.000430000000001
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "1e-05": {
+     "true_roots": [
+      5.0004,
+      5.00041
+     ],
+     "separation": 1e-05,
+     "phase": 5.0004,
+     "detected": [
+      {
+       "colour": 5.0004,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.0004,
+        5.0004
+       ]
+      },
+      {
+       "colour": 5.0004100000000005,
+       "kind": "SIGN_CHANGE",
+       "residual": 5.09600432082574e-21,
+       "numerical_bracket": [
+        5.00041,
+        5.0004100000000005
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "3e-06": {
+     "true_roots": [
+      5.0004,
+      5.000403
+     ],
+     "separation": 3e-06,
+     "phase": 5.0004,
+     "detected": [
+      {
+       "colour": 5.0004,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.0004,
+        5.0004
+       ]
+      },
+      {
+       "colour": 5.000403,
+       "kind": "SIGN_CHANGE",
+       "residual": 1.2580014749766662e-21,
+       "numerical_bracket": [
+        5.0004029999999995,
+        5.000403
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "1e-06": {
+     "true_roots": [
+      5.0004,
+      5.000401
+     ],
+     "separation": 1e-06,
+     "phase": 5.0004,
+     "detected": [
+      {
+       "colour": 5.0004,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.0004,
+        5.0004
+       ]
+      },
+      {
+       "colour": 5.000401,
+       "kind": "SIGN_CHANGE",
+       "residual": 1.3977801225015297e-22,
+       "numerical_bracket": [
+        5.000400999999999,
+        5.000401
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    }
+   },
+   "5.00045": {
+    "0.0003": {
+     "true_roots": [
+      5.00045,
+      5.00075
+     ],
+     "separation": 0.0003,
+     "phase": 5.00045,
+     "detected": [
+      {
+       "colour": 5.00045,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.00045,
+        5.00045
+       ]
+      },
+      {
+       "colour": 5.00075,
+       "kind": "SIGN_CHANGE",
+       "residual": 5.670919463189004e-20,
+       "numerical_bracket": [
+        5.000749999999999,
+        5.00075
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "0.0001": {
+     "true_roots": [
+      5.00045,
+      5.00055
+     ],
+     "separation": 0.0001,
+     "phase": 5.00045,
+     "detected": [
+      {
+       "colour": 5.00045,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.00045,
+        5.00045
+       ]
+      },
+      {
+       "colour": 5.0005500000000005,
+       "kind": "SIGN_CHANGE",
+       "residual": 6.551156102015018e-20,
+       "numerical_bracket": [
+        5.00055,
+        5.0005500000000005
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "3e-05": {
+     "true_roots": [
+      5.00045,
+      5.00048
+     ],
+     "separation": 3e-05,
+     "phase": 5.00045,
+     "detected": [
+      {
+       "colour": 5.00045,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.00045,
+        5.00045
+       ]
+      },
+      {
+       "colour": 5.00048,
+       "kind": "SIGN_CHANGE",
+       "residual": -7.426615474874972e-21,
+       "numerical_bracket": [
+        5.00048,
+        5.0004800000000005
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "1e-05": {
+     "true_roots": [
+      5.00045,
+      5.0004599999999995
+     ],
+     "separation": 1e-05,
+     "phase": 5.00045,
+     "detected": [
+      {
+       "colour": 5.00045,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.00045,
+        5.00045
+       ]
+      },
+      {
+       "colour": 5.00046,
+       "kind": "SIGN_CHANGE",
+       "residual": 5.09600432082574e-21,
+       "numerical_bracket": [
+        5.0004599999999995,
+        5.00046
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "3e-06": {
+     "true_roots": [
+      5.00045,
+      5.000453
+     ],
+     "separation": 3e-06,
+     "phase": 5.00045,
+     "detected": [
+      {
+       "colour": 5.00045,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.00045,
+        5.00045
+       ]
+      },
+      {
+       "colour": 5.000453,
+       "kind": "SIGN_CHANGE",
+       "residual": 1.2580014749766662e-21,
+       "numerical_bracket": [
+        5.000452999999999,
+        5.000453
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "1e-06": {
+     "true_roots": [
+      5.00045,
+      5.000451
+     ],
+     "separation": 1e-06,
+     "phase": 5.00045,
+     "detected": [
+      {
+       "colour": 5.00045,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.00045,
+        5.00045
+       ]
+      },
+      {
+       "colour": 5.000451,
+       "kind": "SIGN_CHANGE",
+       "residual": 1.3977801225015297e-22,
+       "numerical_bracket": [
+        5.000450999999999,
+        5.000451
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    }
+   },
+   "5.0005": {
+    "0.0003": {
+     "true_roots": [
+      5.0005,
+      5.0008
+     ],
+     "separation": 0.0003,
+     "phase": 5.0005,
+     "detected": [
+      {
+       "colour": 5.0005,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.0005,
+        5.0005
+       ]
+      },
+      {
+       "colour": 5.0008,
+       "kind": "SIGN_CHANGE",
+       "residual": 5.670919463189004e-20,
+       "numerical_bracket": [
+        5.000799999999999,
+        5.0008
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "0.0001": {
+     "true_roots": [
+      5.0005,
+      5.0005999999999995
+     ],
+     "separation": 0.0001,
+     "phase": 5.0005,
+     "detected": [
+      {
+       "colour": 5.0005,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.0005,
+        5.0005
+       ]
+      },
+      {
+       "colour": 5.0006,
+       "kind": "SIGN_CHANGE",
+       "residual": 6.551156102015018e-20,
+       "numerical_bracket": [
+        5.0005999999999995,
+        5.0006
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "3e-05": {
+     "true_roots": [
+      5.0005,
+      5.0005299999999995
+     ],
+     "separation": 3e-05,
+     "phase": 5.0005,
+     "detected": [
+      {
+       "colour": 5.0005,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.0005,
+        5.0005
+       ]
+      },
+      {
+       "colour": 5.0005299999999995,
+       "kind": "SIGN_CHANGE",
+       "residual": -7.426615474874972e-21,
+       "numerical_bracket": [
+        5.0005299999999995,
+        5.00053
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "1e-05": {
+     "true_roots": [
+      5.0005,
+      5.000509999999999
+     ],
+     "separation": 1e-05,
+     "phase": 5.0005,
+     "detected": [
+      {
+       "colour": 5.0005,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.0005,
+        5.0005
+       ]
+      },
+      {
+       "colour": 5.00051,
+       "kind": "SIGN_CHANGE",
+       "residual": 5.09600432082574e-21,
+       "numerical_bracket": [
+        5.000509999999999,
+        5.00051
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "3e-06": {
+     "true_roots": [
+      5.0005,
+      5.000503
+     ],
+     "separation": 3e-06,
+     "phase": 5.0005,
+     "detected": [
+      {
+       "colour": 5.0005,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.0005,
+        5.0005
+       ]
+      },
+      {
+       "colour": 5.000503,
+       "kind": "SIGN_CHANGE",
+       "residual": 1.2580014749766662e-21,
+       "numerical_bracket": [
+        5.000502999999999,
+        5.000503
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "1e-06": {
+     "true_roots": [
+      5.0005,
+      5.000501
+     ],
+     "separation": 1e-06,
+     "phase": 5.0005,
+     "detected": [
+      {
+       "colour": 5.0005,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.0005,
+        5.0005
+       ]
+      },
+      {
+       "colour": 5.000501,
+       "kind": "SIGN_CHANGE",
+       "residual": 1.3977801225015297e-22,
+       "numerical_bracket": [
+        5.000500999999999,
+        5.000501
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    }
+   },
+   "5.00055": {
+    "0.0003": {
+     "true_roots": [
+      5.00055,
+      5.00085
+     ],
+     "separation": 0.0003,
+     "phase": 5.00055,
+     "detected": [
+      {
+       "colour": 5.00055,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.00055,
+        5.00055
+       ]
+      },
+      {
+       "colour": 5.00085,
+       "kind": "SIGN_CHANGE",
+       "residual": 5.670919463189004e-20,
+       "numerical_bracket": [
+        5.000849999999999,
+        5.00085
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "0.0001": {
+     "true_roots": [
+      5.00055,
+      5.000649999999999
+     ],
+     "separation": 0.0001,
+     "phase": 5.00055,
+     "detected": [
+      {
+       "colour": 5.00055,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.00055,
+        5.00055
+       ]
+      },
+      {
+       "colour": 5.00065,
+       "kind": "SIGN_CHANGE",
+       "residual": 6.551156102015018e-20,
+       "numerical_bracket": [
+        5.000649999999999,
+        5.00065
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "3e-05": {
+     "true_roots": [
+      5.00055,
+      5.000579999999999
+     ],
+     "separation": 3e-05,
+     "phase": 5.00055,
+     "detected": [
+      {
+       "colour": 5.00055,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.00055,
+        5.00055
+       ]
+      },
+      {
+       "colour": 5.000579999999999,
+       "kind": "SIGN_CHANGE",
+       "residual": -7.426615474874972e-21,
+       "numerical_bracket": [
+        5.000579999999999,
+        5.00058
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "1e-05": {
+     "true_roots": [
+      5.00055,
+      5.000559999999999
+     ],
+     "separation": 1e-05,
+     "phase": 5.00055,
+     "detected": [
+      {
+       "colour": 5.00055,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.00055,
+        5.00055
+       ]
+      },
+      {
+       "colour": 5.00056,
+       "kind": "SIGN_CHANGE",
+       "residual": 5.09600432082574e-21,
+       "numerical_bracket": [
+        5.000559999999999,
+        5.00056
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "3e-06": {
+     "true_roots": [
+      5.00055,
+      5.000553
+     ],
+     "separation": 3e-06,
+     "phase": 5.00055,
+     "detected": [
+      {
+       "colour": 5.00055,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.00055,
+        5.00055
+       ]
+      },
+      {
+       "colour": 5.000553,
+       "kind": "SIGN_CHANGE",
+       "residual": 1.2580014749766662e-21,
+       "numerical_bracket": [
+        5.000552999999999,
+        5.000553
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "1e-06": {
+     "true_roots": [
+      5.00055,
+      5.000551
+     ],
+     "separation": 1e-06,
+     "phase": 5.00055,
+     "detected": [
+      {
+       "colour": 5.00055,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.00055,
+        5.00055
+       ]
+      },
+      {
+       "colour": 5.000551,
+       "kind": "SIGN_CHANGE",
+       "residual": 1.3977801225015297e-22,
+       "numerical_bracket": [
+        5.000550999999999,
+        5.000551
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    }
+   },
+   "5.0006": {
+    "0.0003": {
+     "true_roots": [
+      5.0006,
+      5.000900000000001
+     ],
+     "separation": 0.0003,
+     "phase": 5.0006,
+     "detected": [
+      {
+       "colour": 5.0006,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.0006,
+        5.0006
+       ]
+      },
+      {
+       "colour": 5.0009,
+       "kind": "SIGN_CHANGE",
+       "residual": -2.0974433127769443e-19,
+       "numerical_bracket": [
+        5.0009,
+        5.000900000000001
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "0.0001": {
+     "true_roots": [
+      5.0006,
+      5.0007
+     ],
+     "separation": 0.0001,
+     "phase": 5.0006,
+     "detected": [
+      {
+       "colour": 5.0006,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.0006,
+        5.0006
+       ]
+      },
+      {
+       "colour": 5.0007,
+       "kind": "SIGN_CHANGE",
+       "residual": -2.3306280950237208e-20,
+       "numerical_bracket": [
+        5.0007,
+        5.000700000000001
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "3e-05": {
+     "true_roots": [
+      5.0006,
+      5.00063
+     ],
+     "separation": 3e-05,
+     "phase": 5.0006,
+     "detected": [
+      {
+       "colour": 5.0006,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.0006,
+        5.0006
+       ]
+      },
+      {
+       "colour": 5.000630000000001,
+       "kind": "SIGN_CHANGE",
+       "residual": 1.9218737116477903e-20,
+       "numerical_bracket": [
+        5.00063,
+        5.000630000000001
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "1e-05": {
+     "true_roots": [
+      5.0006,
+      5.00061
+     ],
+     "separation": 1e-05,
+     "phase": 5.0006,
+     "detected": [
+      {
+       "colour": 5.0006,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.0006,
+        5.0006
+       ]
+      },
+      {
+       "colour": 5.00061,
+       "kind": "SIGN_CHANGE",
+       "residual": -3.785779876291884e-21,
+       "numerical_bracket": [
+        5.00061,
+        5.000610000000001
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "3e-06": {
+     "true_roots": [
+      5.0006,
+      5.000603000000001
+     ],
+     "separation": 3e-06,
+     "phase": 5.0006,
+     "detected": [
+      {
+       "colour": 5.0006,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.0006,
+        5.0006
+       ]
+      },
+      {
+       "colour": 5.000603,
+       "kind": "SIGN_CHANGE",
+       "residual": -1.4065337840797352e-21,
+       "numerical_bracket": [
+        5.000603,
+        5.000603000000001
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "1e-06": {
+     "true_roots": [
+      5.0006,
+      5.0006010000000005
+     ],
+     "separation": 1e-06,
+     "phase": 5.0006,
+     "detected": [
+      {
+       "colour": 5.0006,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.0006,
+        5.0006
+       ]
+      },
+      {
+       "colour": 5.000601,
+       "kind": "SIGN_CHANGE",
+       "residual": -7.484004069094069e-22,
+       "numerical_bracket": [
+        5.000601,
+        5.0006010000000005
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    }
+   },
+   "5.00065": {
+    "0.0003": {
+     "true_roots": [
+      5.00065,
+      5.0009500000000005
+     ],
+     "separation": 0.0003,
+     "phase": 5.00065,
+     "detected": [
+      {
+       "colour": 5.00065,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.00065,
+        5.00065
+       ]
+      },
+      {
+       "colour": 5.00095,
+       "kind": "SIGN_CHANGE",
+       "residual": -2.0974433127769443e-19,
+       "numerical_bracket": [
+        5.00095,
+        5.0009500000000005
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "0.0001": {
+     "true_roots": [
+      5.00065,
+      5.00075
+     ],
+     "separation": 0.0001,
+     "phase": 5.00065,
+     "detected": [
+      {
+       "colour": 5.00065,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.00065,
+        5.00065
+       ]
+      },
+      {
+       "colour": 5.00075,
+       "kind": "SIGN_CHANGE",
+       "residual": -2.3306280950237208e-20,
+       "numerical_bracket": [
+        5.00075,
+        5.000750000000001
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "3e-05": {
+     "true_roots": [
+      5.00065,
+      5.00068
+     ],
+     "separation": 3e-05,
+     "phase": 5.00065,
+     "detected": [
+      {
+       "colour": 5.00065,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.00065,
+        5.00065
+       ]
+      },
+      {
+       "colour": 5.000680000000001,
+       "kind": "SIGN_CHANGE",
+       "residual": 1.9218737116477903e-20,
+       "numerical_bracket": [
+        5.00068,
+        5.000680000000001
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "1e-05": {
+     "true_roots": [
+      5.00065,
+      5.00066
+     ],
+     "separation": 1e-05,
+     "phase": 5.00065,
+     "detected": [
+      {
+       "colour": 5.00065,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.00065,
+        5.00065
+       ]
+      },
+      {
+       "colour": 5.00066,
+       "kind": "SIGN_CHANGE",
+       "residual": -3.785779876291884e-21,
+       "numerical_bracket": [
+        5.00066,
+        5.000660000000001
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "3e-06": {
+     "true_roots": [
+      5.00065,
+      5.000653000000001
+     ],
+     "separation": 3e-06,
+     "phase": 5.00065,
+     "detected": [
+      {
+       "colour": 5.00065,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.00065,
+        5.00065
+       ]
+      },
+      {
+       "colour": 5.000653,
+       "kind": "SIGN_CHANGE",
+       "residual": -1.4065337840797352e-21,
+       "numerical_bracket": [
+        5.000653,
+        5.000653000000001
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "1e-06": {
+     "true_roots": [
+      5.00065,
+      5.000651
+     ],
+     "separation": 1e-06,
+     "phase": 5.00065,
+     "detected": [
+      {
+       "colour": 5.00065,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.00065,
+        5.00065
+       ]
+      },
+      {
+       "colour": 5.0006509999999995,
+       "kind": "SIGN_CHANGE",
+       "residual": -7.484004069094069e-22,
+       "numerical_bracket": [
+        5.0006509999999995,
+        5.000651
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    }
+   },
+   "5.0007": {
+    "0.0003": {
+     "true_roots": [
+      5.0007,
+      5.001
+     ],
+     "separation": 0.0003,
+     "phase": 5.0007,
+     "detected": [
+      {
+       "colour": 5.0007,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.0007,
+        5.0007
+       ]
+      },
+      {
+       "colour": 5.0009999999999994,
+       "kind": "SIGN_CHANGE",
+       "residual": -2.0974433127769443e-19,
+       "numerical_bracket": [
+        5.0009999999999994,
+        5.001
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "0.0001": {
+     "true_roots": [
+      5.0007,
+      5.0008
+     ],
+     "separation": 0.0001,
+     "phase": 5.0007,
+     "detected": [
+      {
+       "colour": 5.0007,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.0007,
+        5.0007
+       ]
+      },
+      {
+       "colour": 5.0008,
+       "kind": "SIGN_CHANGE",
+       "residual": -2.3306280950237208e-20,
+       "numerical_bracket": [
+        5.0008,
+        5.000800000000001
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "3e-05": {
+     "true_roots": [
+      5.0007,
+      5.00073
+     ],
+     "separation": 3e-05,
+     "phase": 5.0007,
+     "detected": [
+      {
+       "colour": 5.0007,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.0007,
+        5.0007
+       ]
+      },
+      {
+       "colour": 5.000730000000001,
+       "kind": "SIGN_CHANGE",
+       "residual": 1.9218737116477903e-20,
+       "numerical_bracket": [
+        5.00073,
+        5.000730000000001
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "1e-05": {
+     "true_roots": [
+      5.0007,
+      5.00071
+     ],
+     "separation": 1e-05,
+     "phase": 5.0007,
+     "detected": [
+      {
+       "colour": 5.0007,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.0007,
+        5.0007
+       ]
+      },
+      {
+       "colour": 5.00071,
+       "kind": "SIGN_CHANGE",
+       "residual": -3.785779876291884e-21,
+       "numerical_bracket": [
+        5.00071,
+        5.000710000000001
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "3e-06": {
+     "true_roots": [
+      5.0007,
+      5.000703000000001
+     ],
+     "separation": 3e-06,
+     "phase": 5.0007,
+     "detected": [
+      {
+       "colour": 5.0007,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.0007,
+        5.0007
+       ]
+      },
+      {
+       "colour": 5.000703,
+       "kind": "SIGN_CHANGE",
+       "residual": -1.4065337840797352e-21,
+       "numerical_bracket": [
+        5.000703,
+        5.000703000000001
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "1e-06": {
+     "true_roots": [
+      5.0007,
+      5.000701
+     ],
+     "separation": 1e-06,
+     "phase": 5.0007,
+     "detected": [
+      {
+       "colour": 5.0007,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.0007,
+        5.0007
+       ]
+      },
+      {
+       "colour": 5.000700999999999,
+       "kind": "SIGN_CHANGE",
+       "residual": -7.484004069094069e-22,
+       "numerical_bracket": [
+        5.000700999999999,
+        5.000701
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    }
+   },
+   "5.00075": {
+    "0.0001": {
+     "true_roots": [
+      5.00075,
+      5.00085
+     ],
+     "separation": 0.0001,
+     "phase": 5.00075,
+     "detected": [
+      {
+       "colour": 5.00075,
+       "kind": "ON_GRID",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.00075,
+        5.00075
+       ]
+      },
+      {
+       "colour": 5.00085,
+       "kind": "SIGN_CHANGE",
+       "residual": -2.3306280950237208e-20,
+       "numerical_bracket": [
+        5.00085,
+        5.000850000000001
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "3e-05": {
+     "true_roots": [
+      5.00075,
+      5.00078
+     ],
+     "separation": 3e-05,
+     "phase": 5.00075,
+     "detected": [
+      {
+       "colour": 5.00075,
+       "kind": "ON_GRID",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.00075,
+        5.00075
+       ]
+      },
+      {
+       "colour": 5.000780000000001,
+       "kind": "SIGN_CHANGE",
+       "residual": 1.9218737116477903e-20,
+       "numerical_bracket": [
+        5.00078,
+        5.000780000000001
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "1e-05": {
+     "true_roots": [
+      5.00075,
+      5.00076
+     ],
+     "separation": 1e-05,
+     "phase": 5.00075,
+     "detected": [
+      {
+       "colour": 5.00075,
+       "kind": "ON_GRID",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.00075,
+        5.00075
+       ]
+      },
+      {
+       "colour": 5.00076,
+       "kind": "SIGN_CHANGE",
+       "residual": -3.785779876291884e-21,
+       "numerical_bracket": [
+        5.00076,
+        5.0007600000000005
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "3e-06": {
+     "true_roots": [
+      5.00075,
+      5.0007530000000004
+     ],
+     "separation": 3e-06,
+     "phase": 5.00075,
+     "detected": [
+      {
+       "colour": 5.00075,
+       "kind": "ON_GRID",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.00075,
+        5.00075
+       ]
+      },
+      {
+       "colour": 5.000753,
+       "kind": "SIGN_CHANGE",
+       "residual": -1.4065337840797352e-21,
+       "numerical_bracket": [
+        5.000753,
+        5.0007530000000004
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "1e-06": {
+     "true_roots": [
+      5.00075,
+      5.000751
+     ],
+     "separation": 1e-06,
+     "phase": 5.00075,
+     "detected": [
+      {
+       "colour": 5.00075,
+       "kind": "ON_GRID",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.00075,
+        5.00075
+       ]
+      },
+      {
+       "colour": 5.000750999999999,
+       "kind": "SIGN_CHANGE",
+       "residual": -7.484004069094069e-22,
+       "numerical_bracket": [
+        5.000750999999999,
+        5.000751
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    }
+   },
+   "5.0008": {
+    "0.0001": {
+     "true_roots": [
+      5.0008,
+      5.0009
+     ],
+     "separation": 0.0001,
+     "phase": 5.0008,
+     "detected": [
+      {
+       "colour": 5.0008,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.0008,
+        5.0008
+       ]
+      },
+      {
+       "colour": 5.0009,
+       "kind": "SIGN_CHANGE",
+       "residual": -2.3306280950237208e-20,
+       "numerical_bracket": [
+        5.0009,
+        5.000900000000001
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "3e-05": {
+     "true_roots": [
+      5.0008,
+      5.00083
+     ],
+     "separation": 3e-05,
+     "phase": 5.0008,
+     "detected": [
+      {
+       "colour": 5.0008,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.0008,
+        5.0008
+       ]
+      },
+      {
+       "colour": 5.0008300000000006,
+       "kind": "SIGN_CHANGE",
+       "residual": 1.9218737116477903e-20,
+       "numerical_bracket": [
+        5.00083,
+        5.0008300000000006
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "1e-05": {
+     "true_roots": [
+      5.0008,
+      5.0008099999999995
+     ],
+     "separation": 1e-05,
+     "phase": 5.0008,
+     "detected": [
+      {
+       "colour": 5.0008,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.0008,
+        5.0008
+       ]
+      },
+      {
+       "colour": 5.0008099999999995,
+       "kind": "SIGN_CHANGE",
+       "residual": -3.785779876291884e-21,
+       "numerical_bracket": [
+        5.0008099999999995,
+        5.00081
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "3e-06": {
+     "true_roots": [
+      5.0008,
+      5.000803
+     ],
+     "separation": 3e-06,
+     "phase": 5.0008,
+     "detected": [
+      {
+       "colour": 5.0008,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.0008,
+        5.0008
+       ]
+      },
+      {
+       "colour": 5.000802999999999,
+       "kind": "SIGN_CHANGE",
+       "residual": -1.4065337840797352e-21,
+       "numerical_bracket": [
+        5.000802999999999,
+        5.000803
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "1e-06": {
+     "true_roots": [
+      5.0008,
+      5.000801
+     ],
+     "separation": 1e-06,
+     "phase": 5.0008,
+     "detected": [
+      {
+       "colour": 5.0008,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.0008,
+        5.0008
+       ]
+      },
+      {
+       "colour": 5.000800999999999,
+       "kind": "SIGN_CHANGE",
+       "residual": -7.484004069094069e-22,
+       "numerical_bracket": [
+        5.000800999999999,
+        5.000801
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    }
+   },
+   "5.00085": {
+    "0.0001": {
+     "true_roots": [
+      5.00085,
+      5.00095
+     ],
+     "separation": 0.0001,
+     "phase": 5.00085,
+     "detected": [],
+     "success": false,
+     "failure_reason": "no_detection"
+    },
+    "3e-05": {
+     "true_roots": [
+      5.00085,
+      5.0008799999999995
+     ],
+     "separation": 3e-05,
+     "phase": 5.00085,
+     "detected": [
+      {
+       "colour": 5.00085,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.00085,
+        5.00085
+       ]
+      },
+      {
+       "colour": 5.00088,
+       "kind": "SIGN_CHANGE",
+       "residual": 1.9218737116477903e-20,
+       "numerical_bracket": [
+        5.0008799999999995,
+        5.00088
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "1e-05": {
+     "true_roots": [
+      5.00085,
+      5.000859999999999
+     ],
+     "separation": 1e-05,
+     "phase": 5.00085,
+     "detected": [
+      {
+       "colour": 5.00085,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.00085,
+        5.00085
+       ]
+      },
+      {
+       "colour": 5.000859999999999,
+       "kind": "SIGN_CHANGE",
+       "residual": -3.785779876291884e-21,
+       "numerical_bracket": [
+        5.000859999999999,
+        5.00086
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "3e-06": {
+     "true_roots": [
+      5.00085,
+      5.000853
+     ],
+     "separation": 3e-06,
+     "phase": 5.00085,
+     "detected": [
+      {
+       "colour": 5.00085,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.00085,
+        5.00085
+       ]
+      },
+      {
+       "colour": 5.000852999999999,
+       "kind": "SIGN_CHANGE",
+       "residual": -1.4065337840797352e-21,
+       "numerical_bracket": [
+        5.000852999999999,
+        5.000853
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    },
+    "1e-06": {
+     "true_roots": [
+      5.00085,
+      5.000851
+     ],
+     "separation": 1e-06,
+     "phase": 5.00085,
+     "detected": [
+      {
+       "colour": 5.00085,
+       "kind": "SIGN_CHANGE",
+       "residual": -0.0,
+       "numerical_bracket": [
+        5.00085,
+        5.00085
+       ]
+      },
+      {
+       "colour": 5.000850999999999,
+       "kind": "SIGN_CHANGE",
+       "residual": -7.484004069094069e-22,
+       "numerical_bracket": [
+        5.000850999999999,
+        5.000851
+       ]
+      }
+     ],
+     "success": true,
+     "failure_reason": null
+    }
+   },
+   "5.0009": {
+    "0.0001": {
+     "true_roots": [
+      5.0009,
+      5.0009999999999994
+     ],
+     "separation": 0.0001,
+     "phase": 5.0009,
+     "detected": [],
+     "success": false,
+     "failure_reason": "no_detection"
+    },
+    "3e-05": {
+     "true_roots": [
+      5.0009,
+      5.000929999999999
+     ],
+     "separation": 3e-05,
+     "phase": 5.0009,
+     "detected": [],
+     "success": false,
+     "failure_reason": "no_detection"
+    },
+    "1e-05": {
+     "true_roots": [
+      5.0009,
+      5.000909999999999
+     ],
+     "separation": 1e-05,
+     "phase": 5.0009,
+     "detected": [],
+     "success": false,
+     "failure_reason": "no_detection"
+    },
+    "3e-06": {
+     "true_roots": [
+      5.0009,
+      5.000903
+     ],
+     "separation": 3e-06,
+     "phase": 5.0009,
+     "detected": [],
+     "success": false,
+     "failure_reason": "no_detection"
+    },
+    "1e-06": {
+     "true_roots": [
+      5.0009,
+      5.000901
+     ],
+     "separation": 1e-06,
+     "phase": 5.0009,
+     "detected": [],
+     "success": false,
+     "failure_reason": "no_detection"
+    }
+   },
+   "5.00095": {
+    "3e-05": {
+     "true_roots": [
+      5.00095,
+      5.000979999999999
+     ],
+     "separation": 3e-05,
+     "phase": 5.00095,
+     "detected": [],
+     "success": false,
+     "failure_reason": "no_detection"
+    },
+    "1e-05": {
+     "true_roots": [
+      5.00095,
+      5.000959999999999
+     ],
+     "separation": 1e-05,
+     "phase": 5.00095,
+     "detected": [],
+     "success": false,
+     "failure_reason": "no_detection"
+    },
+    "3e-06": {
+     "true_roots": [
+      5.00095,
+      5.000953
+     ],
+     "separation": 3e-06,
+     "phase": 5.00095,
+     "detected": [],
+     "success": false,
+     "failure_reason": "no_detection"
+    },
+    "1e-06": {
+     "true_roots": [
+      5.00095,
+      5.000951
+     ],
+     "separation": 1e-06,
+     "phase": 5.00095,
+     "detected": [],
+     "success": false,
+     "failure_reason": "no_detection"
+    }
+   }
+  },
+  "boundaries": {
+   "5.0": {
+    "boundary_bracket": [
+     0.0001,
+     0.0003
+    ],
+    "boundary_refined": 0.000250000011920929,
+    "monotone_on_coarse_grid": true
+   },
+   "5.00005": {
+    "boundary_bracket": [
+     0.0001,
+     0.0003
+    ],
+    "boundary_refined": 0.00015000001192092894,
+    "monotone_on_coarse_grid": true
+   },
+   "5.0001": {
+    "boundary_bracket": [
+     3e-05,
+     0.0001
+    ],
+    "boundary_refined": 5.000000298023223e-05,
+    "monotone_on_coarse_grid": true
+   },
+   "5.00015": {
+    "boundary_bracket": null,
+    "boundary_refined": null,
+    "below_tested_range": true,
+    "smallest_tested_separation": 1e-06,
+    "monotone_on_coarse_grid": true
+   },
+   "5.0002": {
+    "boundary_bracket": null,
+    "boundary_refined": null,
+    "below_tested_range": true,
+    "smallest_tested_separation": 1e-06,
+    "monotone_on_coarse_grid": true
+   },
+   "5.00025": {
+    "boundary_bracket": null,
+    "boundary_refined": null,
+    "below_tested_range": true,
+    "smallest_tested_separation": 1e-06,
+    "monotone_on_coarse_grid": true
+   },
+   "5.0003": {
+    "boundary_bracket": null,
+    "boundary_refined": null,
+    "below_tested_range": true,
+    "smallest_tested_separation": 1e-06,
+    "monotone_on_coarse_grid": true
+   },
+   "5.00035": {
+    "boundary_bracket": null,
+    "boundary_refined": null,
+    "below_tested_range": true,
+    "smallest_tested_separation": 1e-06,
+    "monotone_on_coarse_grid": true
+   },
+   "5.0004": {
+    "boundary_bracket": null,
+    "boundary_refined": null,
+    "below_tested_range": true,
+    "smallest_tested_separation": 1e-06,
+    "monotone_on_coarse_grid": true
+   },
+   "5.00045": {
+    "boundary_bracket": null,
+    "boundary_refined": null,
+    "below_tested_range": true,
+    "smallest_tested_separation": 1e-06,
+    "monotone_on_coarse_grid": true
+   },
+   "5.0005": {
+    "boundary_bracket": null,
+    "boundary_refined": null,
+    "below_tested_range": true,
+    "smallest_tested_separation": 1e-06,
+    "monotone_on_coarse_grid": true
+   },
+   "5.00055": {
+    "boundary_bracket": null,
+    "boundary_refined": null,
+    "below_tested_range": true,
+    "smallest_tested_separation": 1e-06,
+    "monotone_on_coarse_grid": true
+   },
+   "5.0006": {
+    "boundary_bracket": null,
+    "boundary_refined": null,
+    "below_tested_range": true,
+    "smallest_tested_separation": 1e-06,
+    "monotone_on_coarse_grid": true
+   },
+   "5.00065": {
+    "boundary_bracket": null,
+    "boundary_refined": null,
+    "below_tested_range": true,
+    "smallest_tested_separation": 1e-06,
+    "monotone_on_coarse_grid": true
+   },
+   "5.0007": {
+    "boundary_bracket": null,
+    "boundary_refined": null,
+    "below_tested_range": true,
+    "smallest_tested_separation": 1e-06,
+    "monotone_on_coarse_grid": true
+   },
+   "5.00075": {
+    "boundary_bracket": null,
+    "boundary_refined": null,
+    "below_tested_range": true,
+    "smallest_tested_separation": 1e-06,
+    "monotone_on_coarse_grid": true
+   },
+   "5.0008": {
+    "boundary_bracket": null,
+    "boundary_refined": null,
+    "below_tested_range": true,
+    "smallest_tested_separation": 1e-06,
+    "monotone_on_coarse_grid": true
+   },
+   "5.00085": {
+    "boundary_bracket": null,
+    "boundary_refined": null,
+    "below_tested_range": true,
+    "smallest_tested_separation": 1e-06,
+    "monotone_on_coarse_grid": false
+   },
+   "5.0009": {
+    "boundary_bracket": null,
+    "boundary_refined": null,
+    "no_success_in_tested_range": true,
+    "monotone_on_coarse_grid": true
+   },
+   "5.00095": {
+    "boundary_bracket": null,
+    "boundary_refined": null,
+    "no_success_in_tested_range": true,
+    "monotone_on_coarse_grid": true
+   }
+  },
+  "note": "boundary_refined is a measured boundary inside boundary_bracket; below_tested_range means detection succeeded at the smallest tested separation, so the true boundary is at or below it (unmeasured)",
+  "chatgpt_case": {
+   "true_roots": [
+    5.0001,
+    5.0001999999999995
+   ],
+   "separation": 0.0001,
+   "phase": 5.0001,
+   "detected": [
+    {
+     "colour": 5.0001,
+     "kind": "SIGN_CHANGE",
+     "residual": -0.0,
+     "numerical_bracket": [
+      5.0001,
+      5.0001
+     ]
+    },
+    {
+     "colour": 5.0001999999999995,
+     "kind": "SIGN_CHANGE",
+     "residual": -2.3306280950237208e-20,
+     "numerical_bracket": [
+      5.0001999999999995,
+      5.0002
+     ]
+    }
+   ],
+   "success": true,
+   "failure_reason": null
+  }
+ },
+ "classified_results": {
+  "A_K0V": {
+   "6.0": {
+    "empirical-endpoint": {
+     "roots": [
+      {
+       "colour": 5.9772855157519995,
+       "kind": "SIGN_CHANGE",
+       "residual": 0.0,
+       "numerical_bracket": [
+        5.9772855157519995,
+        5.9772855157519995
+       ],
+       "grid_resolution": 0.001,
+       "recovered_via": "grid",
+       "calibration": "CLAMPED",
+       "physical_domain": "PHYSICAL",
+       "reliability": "UNCONSTRAINED",
+       "colour_rounded": 5.98
+      }
+     ],
+     "roots_before_merge": 1,
+     "near_misses": [],
+     "tangency_candidates": [],
+     "unresolved_brackets": [],
+     "aborted_brackets": [],
+     "physical_domain_limit": 12.0,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "status": "FOUND",
+     "model_uncertainty": null,
+     "measurement_uncertainty": null
+    },
+    "linear-extrapolation": {
+     "roots": [],
+     "roots_before_merge": 0,
+     "near_misses": [],
+     "tangency_candidates": [],
+     "unresolved_brackets": [
+      {
+       "bracket": [
+        9.64175,
+        12.0
+       ],
+       "reason": "non_finite_region"
+      }
+     ],
+     "aborted_brackets": [],
+     "physical_domain_limit": 9.6419,
+     "scenario_attribute": "PARTIALLY_UNPHYSICAL",
+     "status": "NO_PHYSICAL_ROOT_IN_RANGE",
+     "model_uncertainty": null,
+     "measurement_uncertainty": null
+    },
+    "fixed-0.25": {
+     "roots": [
+      {
+       "colour": 8.083989030601153,
+       "kind": "SIGN_CHANGE",
+       "residual": 0.0,
+       "numerical_bracket": [
+        8.083989030601153,
+        8.083989030601153
+       ],
+       "grid_resolution": 0.001,
+       "recovered_via": "grid",
+       "calibration": "ASSUMED",
+       "physical_domain": "PHYSICAL",
+       "reliability": "ASSUMPTION_DEPENDENT",
+       "colour_rounded": 8.08
+      }
+     ],
+     "roots_before_merge": 1,
+     "near_misses": [],
+     "tangency_candidates": [],
+     "unresolved_brackets": [],
+     "aborted_brackets": [],
+     "physical_domain_limit": 12.0,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "status": "FOUND",
+     "model_uncertainty": null,
+     "measurement_uncertainty": null
+    },
+    "fixed-0.35": {
+     "roots": [
+      {
+       "colour": 5.881138908776598,
+       "kind": "SIGN_CHANGE",
+       "residual": 0.0,
+       "numerical_bracket": [
+        5.881138908776598,
+        5.881138908776598
+       ],
+       "grid_resolution": 0.001,
+       "recovered_via": "grid",
+       "calibration": "ASSUMED",
+       "physical_domain": "PHYSICAL",
+       "reliability": "ASSUMPTION_DEPENDENT",
+       "colour_rounded": 5.88
+      }
+     ],
+     "roots_before_merge": 1,
+     "near_misses": [],
+     "tangency_candidates": [],
+     "unresolved_brackets": [],
+     "aborted_brackets": [],
+     "physical_domain_limit": 12.0,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "status": "FOUND",
+     "model_uncertainty": null,
+     "measurement_uncertainty": null
+    },
+    "fixed-0.45": {
+     "roots": [
+      {
+       "colour": 4.75767649430583,
+       "kind": "SIGN_CHANGE",
+       "residual": 0.0,
+       "numerical_bracket": [
+        4.75767649430583,
+        4.75767649430583
+       ],
+       "grid_resolution": 0.001,
+       "recovered_via": "grid",
+       "calibration": "ASSUMED",
+       "physical_domain": "PHYSICAL",
+       "reliability": "ASSUMPTION_DEPENDENT",
+       "colour_rounded": 4.76
+      }
+     ],
+     "roots_before_merge": 1,
+     "near_misses": [],
+     "tangency_candidates": [],
+     "unresolved_brackets": [],
+     "aborted_brackets": [],
+     "physical_domain_limit": 12.0,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "status": "FOUND",
+     "model_uncertainty": null,
+     "measurement_uncertainty": null
+    },
+    "fixed-0.60": {
+     "roots": [
+      {
+       "colour": 3.87198049524941,
+       "kind": "SIGN_CHANGE",
+       "residual": 0.0,
+       "numerical_bracket": [
+        3.87198049524941,
+        3.87198049524941
+       ],
+       "grid_resolution": 0.001,
+       "recovered_via": "grid",
+       "calibration": "ASSUMED",
+       "physical_domain": "PHYSICAL",
+       "reliability": "ASSUMPTION_DEPENDENT",
+       "colour_rounded": 3.87
+      }
+     ],
+     "roots_before_merge": 1,
+     "near_misses": [],
+     "tangency_candidates": [],
+     "unresolved_brackets": [],
+     "aborted_brackets": [],
+     "physical_domain_limit": 12.0,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "status": "FOUND",
+     "model_uncertainty": null,
+     "measurement_uncertainty": null
+    }
+   },
+   "7.0": {
+    "empirical-endpoint": {
+     "roots": [
+      {
+       "colour": 9.011670663258455,
+       "kind": "SIGN_CHANGE",
+       "residual": 0.0,
+       "numerical_bracket": [
+        9.011670663258455,
+        9.011670663258455
+       ],
+       "grid_resolution": 0.001,
+       "recovered_via": "grid",
+       "calibration": "CLAMPED",
+       "physical_domain": "PHYSICAL",
+       "reliability": "UNCONSTRAINED",
+       "colour_rounded": 9.01
+      }
+     ],
+     "roots_before_merge": 1,
+     "near_misses": [],
+     "tangency_candidates": [],
+     "unresolved_brackets": [],
+     "aborted_brackets": [],
+     "physical_domain_limit": 12.0,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "status": "FOUND",
+     "model_uncertainty": null,
+     "measurement_uncertainty": null
+    },
+    "linear-extrapolation": {
+     "roots": [],
+     "roots_before_merge": 0,
+     "near_misses": [],
+     "tangency_candidates": [],
+     "unresolved_brackets": [
+      {
+       "bracket": [
+        9.64175,
+        12.0
+       ],
+       "reason": "non_finite_region"
+      }
+     ],
+     "aborted_brackets": [],
+     "physical_domain_limit": 9.6419,
+     "scenario_attribute": "PARTIALLY_UNPHYSICAL",
+     "status": "NO_PHYSICAL_ROOT_IN_RANGE",
+     "model_uncertainty": null,
+     "measurement_uncertainty": null
+    },
+    "fixed-0.25": {
+     "roots": [],
+     "roots_before_merge": 0,
+     "near_misses": [],
+     "tangency_candidates": [],
+     "unresolved_brackets": [],
+     "aborted_brackets": [],
+     "physical_domain_limit": 12.0,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "status": "NO_PHYSICAL_ROOT_IN_RANGE",
+     "model_uncertainty": null,
+     "measurement_uncertainty": null
+    },
+    "fixed-0.35": {
+     "roots": [
+      {
+       "colour": 8.851876556974695,
+       "kind": "SIGN_CHANGE",
+       "residual": 0.0,
+       "numerical_bracket": [
+        8.851876556974695,
+        8.851876556974695
+       ],
+       "grid_resolution": 0.001,
+       "recovered_via": "grid",
+       "calibration": "ASSUMED",
+       "physical_domain": "PHYSICAL",
+       "reliability": "ASSUMPTION_DEPENDENT",
+       "colour_rounded": 8.85
+      }
+     ],
+     "roots_before_merge": 1,
+     "near_misses": [],
+     "tangency_candidates": [],
+     "unresolved_brackets": [],
+     "aborted_brackets": [],
+     "physical_domain_limit": 12.0,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "status": "FOUND",
+     "model_uncertainty": null,
+     "measurement_uncertainty": null
+    },
+    "fixed-0.45": {
+     "roots": [
+      {
+       "colour": 6.916717747087199,
+       "kind": "SIGN_CHANGE",
+       "residual": 0.0,
+       "numerical_bracket": [
+        6.916717747087199,
+        6.916717747087199
+       ],
+       "grid_resolution": 0.001,
+       "recovered_via": "grid",
+       "calibration": "ASSUMED",
+       "physical_domain": "PHYSICAL",
+       "reliability": "ASSUMPTION_DEPENDENT",
+       "colour_rounded": 6.92
+      }
+     ],
+     "roots_before_merge": 1,
+     "near_misses": [],
+     "tangency_candidates": [],
+     "unresolved_brackets": [],
+     "aborted_brackets": [],
+     "physical_domain_limit": 12.0,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "status": "FOUND",
+     "model_uncertainty": null,
+     "measurement_uncertainty": null
+    },
+    "fixed-0.60": {
+     "roots": [
+      {
+       "colour": 5.290989133443966,
+       "kind": "SIGN_CHANGE",
+       "residual": 0.0,
+       "numerical_bracket": [
+        5.290989133443966,
+        5.290989133443966
+       ],
+       "grid_resolution": 0.001,
+       "recovered_via": "grid",
+       "calibration": "ASSUMED",
+       "physical_domain": "PHYSICAL",
+       "reliability": "ASSUMPTION_DEPENDENT",
+       "colour_rounded": 5.29
+      }
+     ],
+     "roots_before_merge": 1,
+     "near_misses": [],
+     "tangency_candidates": [],
+     "unresolved_brackets": [],
+     "aborted_brackets": [],
+     "physical_domain_limit": 12.0,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "status": "FOUND",
+     "model_uncertainty": null,
+     "measurement_uncertainty": null
+    }
+   }
+  },
+  "B_12_endpoint": {
+   "6.0": {
+    "empirical-endpoint": {
+     "roots": [
+      {
+       "colour": 6.287052981727553,
+       "kind": "SIGN_CHANGE",
+       "residual": 0.0,
+       "numerical_bracket": [
+        6.287052981727553,
+        6.287052981727553
+       ],
+       "grid_resolution": 0.001,
+       "recovered_via": "grid",
+       "calibration": "CLAMPED",
+       "physical_domain": "PHYSICAL",
+       "reliability": "UNCONSTRAINED",
+       "colour_rounded": 6.29
+      }
+     ],
+     "roots_before_merge": 1,
+     "near_misses": [],
+     "tangency_candidates": [],
+     "unresolved_brackets": [],
+     "aborted_brackets": [],
+     "physical_domain_limit": 12.0,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "status": "FOUND",
+     "model_uncertainty": null,
+     "measurement_uncertainty": null
+    },
+    "linear-extrapolation": {
+     "roots": [],
+     "roots_before_merge": 0,
+     "near_misses": [],
+     "tangency_candidates": [],
+     "unresolved_brackets": [
+      {
+       "bracket": [
+        9.64175,
+        12.0
+       ],
+       "reason": "non_finite_region"
+      }
+     ],
+     "aborted_brackets": [],
+     "physical_domain_limit": 9.6419,
+     "scenario_attribute": "PARTIALLY_UNPHYSICAL",
+     "status": "NO_PHYSICAL_ROOT_IN_RANGE",
+     "model_uncertainty": null,
+     "measurement_uncertainty": null
+    },
+    "fixed-0.25": {
+     "roots": [
+      {
+       "colour": 8.539971859326936,
+       "kind": "SIGN_CHANGE",
+       "residual": 0.0,
+       "numerical_bracket": [
+        8.539971859326936,
+        8.539971859326936
+       ],
+       "grid_resolution": 0.001,
+       "recovered_via": "grid",
+       "calibration": "ASSUMED",
+       "physical_domain": "PHYSICAL",
+       "reliability": "ASSUMPTION_DEPENDENT",
+       "colour_rounded": 8.54
+      }
+     ],
+     "roots_before_merge": 1,
+     "near_misses": [],
+     "tangency_candidates": [],
+     "unresolved_brackets": [],
+     "aborted_brackets": [],
+     "physical_domain_limit": 12.0,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "status": "FOUND",
+     "model_uncertainty": null,
+     "measurement_uncertainty": null
+    },
+    "fixed-0.35": {
+     "roots": [
+      {
+       "colour": 6.183464164467046,
+       "kind": "SIGN_CHANGE",
+       "residual": 0.0,
+       "numerical_bracket": [
+        6.183464164467046,
+        6.183464164467046
+       ],
+       "grid_resolution": 0.001,
+       "recovered_via": "grid",
+       "calibration": "ASSUMED",
+       "physical_domain": "PHYSICAL",
+       "reliability": "ASSUMPTION_DEPENDENT",
+       "colour_rounded": 6.18
+      }
+     ],
+     "roots_before_merge": 1,
+     "near_misses": [],
+     "tangency_candidates": [],
+     "unresolved_brackets": [],
+     "aborted_brackets": [],
+     "physical_domain_limit": 12.0,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "status": "FOUND",
+     "model_uncertainty": null,
+     "measurement_uncertainty": null
+    },
+    "fixed-0.45": {
+     "roots": [
+      {
+       "colour": 4.96778201977588,
+       "kind": "SIGN_CHANGE",
+       "residual": -4.440892098500626e-16,
+       "numerical_bracket": [
+        4.96778201977588,
+        4.967782019775881
+       ],
+       "grid_resolution": 0.001,
+       "recovered_via": "grid",
+       "calibration": "ASSUMED",
+       "physical_domain": "PHYSICAL",
+       "reliability": "ASSUMPTION_DEPENDENT",
+       "colour_rounded": 4.97
+      }
+     ],
+     "roots_before_merge": 1,
+     "near_misses": [],
+     "tangency_candidates": [],
+     "unresolved_brackets": [],
+     "aborted_brackets": [],
+     "physical_domain_limit": 12.0,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "status": "FOUND",
+     "model_uncertainty": null,
+     "measurement_uncertainty": null
+    },
+    "fixed-0.60": {
+     "roots": [
+      {
+       "colour": 4.006183482855085,
+       "kind": "SIGN_CHANGE",
+       "residual": 0.0,
+       "numerical_bracket": [
+        4.006183482855085,
+        4.006183482855085
+       ],
+       "grid_resolution": 0.001,
+       "recovered_via": "grid",
+       "calibration": "ASSUMED",
+       "physical_domain": "PHYSICAL",
+       "reliability": "ASSUMPTION_DEPENDENT",
+       "colour_rounded": 4.01
+      }
+     ],
+     "roots_before_merge": 1,
+     "near_misses": [],
+     "tangency_candidates": [],
+     "unresolved_brackets": [],
+     "aborted_brackets": [],
+     "physical_domain_limit": 12.0,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "status": "FOUND",
+     "model_uncertainty": null,
+     "measurement_uncertainty": null
+    }
+   },
+   "7.0": {
+    "empirical-endpoint": {
+     "roots": [
+      {
+       "colour": 9.343464790851238,
+       "kind": "SIGN_CHANGE",
+       "residual": 0.0,
+       "numerical_bracket": [
+        9.343464790851238,
+        9.343464790851238
+       ],
+       "grid_resolution": 0.001,
+       "recovered_via": "grid",
+       "calibration": "CLAMPED",
+       "physical_domain": "PHYSICAL",
+       "reliability": "UNCONSTRAINED",
+       "colour_rounded": 9.34
+      }
+     ],
+     "roots_before_merge": 1,
+     "near_misses": [],
+     "tangency_candidates": [],
+     "unresolved_brackets": [],
+     "aborted_brackets": [],
+     "physical_domain_limit": 12.0,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "status": "FOUND",
+     "model_uncertainty": null,
+     "measurement_uncertainty": null
+    },
+    "linear-extrapolation": {
+     "roots": [],
+     "roots_before_merge": 0,
+     "near_misses": [],
+     "tangency_candidates": [],
+     "unresolved_brackets": [
+      {
+       "bracket": [
+        9.64175,
+        12.0
+       ],
+       "reason": "non_finite_region"
+      }
+     ],
+     "aborted_brackets": [],
+     "physical_domain_limit": 9.6419,
+     "scenario_attribute": "PARTIALLY_UNPHYSICAL",
+     "status": "NO_PHYSICAL_ROOT_IN_RANGE",
+     "model_uncertainty": null,
+     "measurement_uncertainty": null
+    },
+    "fixed-0.25": {
+     "roots": [],
+     "roots_before_merge": 0,
+     "near_misses": [],
+     "tangency_candidates": [],
+     "unresolved_brackets": [],
+     "aborted_brackets": [],
+     "physical_domain_limit": 12.0,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "status": "NO_PHYSICAL_ROOT_IN_RANGE",
+     "model_uncertainty": null,
+     "measurement_uncertainty": null
+    },
+    "fixed-0.35": {
+     "roots": [
+      {
+       "colour": 9.177502560162221,
+       "kind": "SIGN_CHANGE",
+       "residual": 0.0,
+       "numerical_bracket": [
+        9.177502560162221,
+        9.177502560162221
+       ],
+       "grid_resolution": 0.001,
+       "recovered_via": "grid",
+       "calibration": "ASSUMED",
+       "physical_domain": "PHYSICAL",
+       "reliability": "ASSUMPTION_DEPENDENT",
+       "colour_rounded": 9.18
+      }
+     ],
+     "roots_before_merge": 1,
+     "near_misses": [],
+     "tangency_candidates": [],
+     "unresolved_brackets": [],
+     "aborted_brackets": [],
+     "physical_domain_limit": 12.0,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "status": "FOUND",
+     "model_uncertainty": null,
+     "measurement_uncertainty": null
+    },
+    "fixed-0.45": {
+     "roots": [
+      {
+       "colour": 7.164371138203748,
+       "kind": "SIGN_CHANGE",
+       "residual": -4.440892098500626e-16,
+       "numerical_bracket": [
+        7.164371138203748,
+        7.164371138203749
+       ],
+       "grid_resolution": 0.001,
+       "recovered_via": "grid",
+       "calibration": "ASSUMED",
+       "physical_domain": "PHYSICAL",
+       "reliability": "ASSUMPTION_DEPENDENT",
+       "colour_rounded": 7.16
+      }
+     ],
+     "roots_before_merge": 1,
+     "near_misses": [],
+     "tangency_candidates": [],
+     "unresolved_brackets": [],
+     "aborted_brackets": [],
+     "physical_domain_limit": 12.0,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "status": "FOUND",
+     "model_uncertainty": null,
+     "measurement_uncertainty": null
+    },
+    "fixed-0.60": {
+     "roots": [
+      {
+       "colour": 5.464601579124243,
+       "kind": "SIGN_CHANGE",
+       "residual": 0.0,
+       "numerical_bracket": [
+        5.464601579124243,
+        5.464601579124243
+       ],
+       "grid_resolution": 0.001,
+       "recovered_via": "grid",
+       "calibration": "ASSUMED",
+       "physical_domain": "PHYSICAL",
+       "reliability": "ASSUMPTION_DEPENDENT",
+       "colour_rounded": 5.46
+      }
+     ],
+     "roots_before_merge": 1,
+     "near_misses": [],
+     "tangency_candidates": [],
+     "unresolved_brackets": [],
+     "aborted_brackets": [],
+     "physical_domain_limit": 12.0,
+     "scenario_attribute": "PHYSICAL_THROUGHOUT",
+     "status": "FOUND",
+     "model_uncertainty": null,
+     "measurement_uncertainty": null
+    }
+   }
+  }
+ },
+ "diff_vs_audit30": [],
+ "battery": {
+  "on_grid": {
+   "detected": [
+    [
+     6.0,
+     "ON_GRID"
+    ]
+   ],
+   "roots_before_merge": 1,
+   "near_misses": [],
+   "tangency_candidates": [],
+   "unresolved_brackets": [],
+   "aborted_brackets": []
+  },
+  "sign_change": {
+   "detected": [
+    [
+     6.0004,
+     "SIGN_CHANGE"
+    ]
+   ],
+   "roots_before_merge": 1,
+   "near_misses": [],
+   "tangency_candidates": [],
+   "unresolved_brackets": [],
+   "aborted_brackets": []
+  },
+  "tangency_candidate": {
+   "detected": [],
+   "roots_before_merge": 0,
+   "near_misses": [],
+   "tangency_candidates": [
+    {
+     "colour": 7.0003,
+     "extremum_residual": 7.888609052210118e-31,
+     "noise_estimate": 1.9984014443277999e-19
+    }
+   ],
+   "unresolved_brackets": [],
+   "aborted_brackets": []
+  },
+  "small_amplitude_no_root": {
+   "detected": [],
+   "roots_before_merge": 0,
+   "near_misses": [
+    {
+     "colour": 7.0003,
+     "extremum_residual": 5e-13
+    }
+   ],
+   "tangency_candidates": [],
+   "unresolved_brackets": [],
+   "aborted_brackets": []
+  },
+  "small_amplitude_no_root_x1e6": {
+   "detected": [],
+   "roots_before_merge": 0,
+   "near_misses": [
+    {
+     "colour": 7.0003,
+     "extremum_residual": 5e-07
+    }
+   ],
+   "tangency_candidates": [],
+   "unresolved_brackets": [],
+   "aborted_brackets": []
+  },
+  "small_amplitude_no_root_x1em6": {
+   "detected": [],
+   "roots_before_merge": 0,
+   "near_misses": [
+    {
+     "colour": 7.0003,
+     "extremum_residual": 5.000000000000001e-19
+    }
+   ],
+   "tangency_candidates": [],
+   "unresolved_brackets": [],
+   "aborted_brackets": []
+  },
+  "small_amplitude_linear": {
+   "detected": [
+    [
+     6.0004,
+     "SIGN_CHANGE"
+    ]
+   ],
+   "roots_before_merge": 1,
+   "near_misses": [],
+   "tangency_candidates": [],
+   "unresolved_brackets": [],
+   "aborted_brackets": []
+  },
+  "tiny_amp_1e-160": {
+   "detected": [
+    [
+     6.0004,
+     "SIGN_CHANGE"
+    ]
+   ],
+   "roots_before_merge": 1,
+   "near_misses": [],
+   "tangency_candidates": [],
+   "unresolved_brackets": [],
+   "aborted_brackets": []
+  },
+  "tiny_amp_1e-200": {
+   "detected": [
+    [
+     6.0004,
+     "SIGN_CHANGE"
+    ]
+   ],
+   "roots_before_merge": 1,
+   "near_misses": [],
+   "tangency_candidates": [],
+   "unresolved_brackets": [],
+   "aborted_brackets": []
+  },
+  "tiny_amp_1e-300": {
+   "detected": [
+    [
+     6.0004,
+     "SIGN_CHANGE"
+    ]
+   ],
+   "roots_before_merge": 1,
+   "near_misses": [],
+   "tangency_candidates": [],
+   "unresolved_brackets": [],
+   "aborted_brackets": []
+  },
+  "tangency_impostor": {
+   "detected": [],
+   "roots_before_merge": 0,
+   "near_misses": [
+    {
+     "colour": 7.0003,
+     "extremum_residual": 5e-10
+    }
+   ],
+   "tangency_candidates": [],
+   "unresolved_brackets": [],
+   "aborted_brackets": []
+  },
+  "near_miss": {
+   "detected": [],
+   "roots_before_merge": 0,
+   "near_misses": [
+    {
+     "colour": 7.0003,
+     "extremum_residual": 0.001
+    }
+   ],
+   "tangency_candidates": [],
+   "unresolved_brackets": [],
+   "aborted_brackets": []
+  },
+  "near_miss_small": {
+   "detected": [],
+   "roots_before_merge": 0,
+   "near_misses": [
+    {
+     "colour": 7.0003,
+     "extremum_residual": 1.0000000000000001e-07
+    }
+   ],
+   "tangency_candidates": [],
+   "unresolved_brackets": [],
+   "aborted_brackets": []
+  },
+  "two_close_0.005": {
+   "detected": [
+    [
+     5.0002,
+     "SIGN_CHANGE"
+    ],
+    [
+     5.0052,
+     "SIGN_CHANGE"
+    ]
+   ],
+   "roots_before_merge": 4,
+   "near_misses": [],
+   "tangency_candidates": [],
+   "unresolved_brackets": [],
+   "aborted_brackets": []
+  },
+  "two_close_0.001": {
+   "detected": [
+    [
+     5.0002,
+     "SIGN_CHANGE"
+    ],
+    [
+     5.0012,
+     "SIGN_CHANGE"
+    ]
+   ],
+   "roots_before_merge": 4,
+   "near_misses": [],
+   "tangency_candidates": [],
+   "unresolved_brackets": [],
+   "aborted_brackets": []
+  },
+  "two_close_0.0006": {
+   "detected": [
+    [
+     5.0002,
+     "SIGN_CHANGE"
+    ],
+    [
+     5.0008,
+     "SIGN_CHANGE"
+    ]
+   ],
+   "roots_before_merge": 4,
+   "near_misses": [],
+   "tangency_candidates": [],
+   "unresolved_brackets": [],
+   "aborted_brackets": []
+  },
+  "two_close_0.0004_grid": {
+   "detected": [
+    [
+     5.0,
+     "ON_GRID"
+    ],
+    [
+     5.0004,
+     "SIGN_CHANGE"
+    ]
+   ],
+   "roots_before_merge": 4,
+   "near_misses": [],
+   "tangency_candidates": [],
+   "unresolved_brackets": [],
+   "aborted_brackets": []
+  },
+  "two_close_0.0002": {
+   "detected": [
+    [
+     5.0004,
+     "SIGN_CHANGE"
+    ],
+    [
+     5.0006,
+     "SIGN_CHANGE"
+    ]
+   ],
+   "roots_before_merge": 4,
+   "near_misses": [],
+   "tangency_candidates": [],
+   "unresolved_brackets": [],
+   "aborted_brackets": []
+  },
+  "two_close_shifted": {
+   "detected": [
+    [
+     5.0005,
+     "SIGN_CHANGE"
+    ],
+    [
+     5.0011,
+     "SIGN_CHANGE"
+    ]
+   ],
+   "roots_before_merge": 4,
+   "near_misses": [],
+   "tangency_candidates": [],
+   "unresolved_brackets": [],
+   "aborted_brackets": []
+  },
+  "scaled_small": {
+   "detected": [
+    [
+     6.0004,
+     "SIGN_CHANGE"
+    ]
+   ],
+   "roots_before_merge": 1,
+   "near_misses": [],
+   "tangency_candidates": [],
+   "unresolved_brackets": [],
+   "aborted_brackets": []
+  },
+  "scaled_large_tangent": {
+   "detected": [],
+   "roots_before_merge": 0,
+   "near_misses": [],
+   "tangency_candidates": [
+    {
+     "colour": 7.0003,
+     "extremum_residual": 7.888609052210118e-25,
+     "noise_estimate": 1.9984014443277998e-13
+    }
+   ],
+   "unresolved_brackets": [],
+   "aborted_brackets": []
+  },
+  "oscillatory_window": {
+   "detected": [
+    [
+     5.0002,
+     "SIGN_CHANGE"
+    ],
+    [
+     5.0003,
+     "SIGN_CHANGE"
+    ],
+    [
+     5.0007,
+     "SIGN_CHANGE"
+    ],
+    [
+     5.0008,
+     "SIGN_CHANGE"
+    ]
+   ],
+   "roots_before_merge": 6,
+   "near_misses": [],
+   "tangency_candidates": [],
+   "unresolved_brackets": [],
+   "aborted_brackets": []
+  },
+  "nan_span": {
+   "detected": [],
+   "roots_before_merge": 0,
+   "near_misses": [],
+   "tangency_candidates": [],
+   "unresolved_brackets": [
+    {
+     "bracket": [
+      7.999750000000001,
+      12.0
+     ],
+     "reason": "non_finite_region"
+    }
+   ],
+   "aborted_brackets": []
+  },
+  "inf_span": {
+   "detected": [],
+   "roots_before_merge": 0,
+   "near_misses": [],
+   "tangency_candidates": [],
+   "unresolved_brackets": [
+    {
+     "bracket": [
+      7.999750000000001,
+      12.0
+     ],
+     "reason": "non_finite_region"
+    }
+   ],
+   "aborted_brackets": [
+    {
+     "bracket": [
+      7.999750000000001,
+      8.0
+     ],
+     "reason": "bisection_aborted_non_finite"
+    }
+   ]
+  },
+  "no_root": {
+   "detected": [],
+   "roots_before_merge": 0,
+   "near_misses": [],
+   "tangency_candidates": [],
+   "unresolved_brackets": [],
+   "aborted_brackets": []
+  },
+  "cell_1root_offprobe": {
+   "detected": [
+    [
+     5.0003,
+     "SIGN_CHANGE"
+    ]
+   ],
+   "roots_before_merge": 1,
+   "near_misses": [],
+   "tangency_candidates": [],
+   "unresolved_brackets": [],
+   "aborted_brackets": []
+  },
+  "cell_1root_onprobe": {
+   "detected": [
+    [
+     5.0005,
+     "SIGN_CHANGE"
+    ]
+   ],
+   "roots_before_merge": 1,
+   "near_misses": [],
+   "tangency_candidates": [],
+   "unresolved_brackets": [],
+   "aborted_brackets": []
+  },
+  "cell_2roots": {
+   "detected": [
+    [
+     5.0002,
+     "SIGN_CHANGE"
+    ],
+    [
+     5.0008,
+     "SIGN_CHANGE"
+    ]
+   ],
+   "roots_before_merge": 4,
+   "near_misses": [],
+   "tangency_candidates": [],
+   "unresolved_brackets": [],
+   "aborted_brackets": []
+  },
+  "cell_3roots": {
+   "detected": [
+    [
+     5.0001,
+     "SIGN_CHANGE"
+    ],
+    [
+     5.0005,
+     "SIGN_CHANGE"
+    ],
+    [
+     5.0009,
+     "SIGN_CHANGE"
+    ]
+   ],
+   "roots_before_merge": 5,
+   "near_misses": [],
+   "tangency_candidates": [],
+   "unresolved_brackets": [],
+   "aborted_brackets": []
+  },
+  "cell_3roots_shifted": {
+   "detected": [
+    [
+     5.0002,
+     "SIGN_CHANGE"
+    ],
+    [
+     5.0006,
+     "SIGN_CHANGE"
+    ],
+    [
+     5.0009,
+     "SIGN_CHANGE"
+    ]
+   ],
+   "roots_before_merge": 5,
+   "near_misses": [],
+   "tangency_candidates": [],
+   "unresolved_brackets": [],
+   "aborted_brackets": []
+  },
+  "cell_nan_centre": {
+   "detected": [
+    [
+     5.0002,
+     "SIGN_CHANGE"
+    ],
+    [
+     5.0008,
+     "SIGN_CHANGE"
+    ]
+   ],
+   "roots_before_merge": 2,
+   "near_misses": [],
+   "tangency_candidates": [],
+   "unresolved_brackets": [
+    {
+     "bracket": [
+      5.000375,
+      5.000625
+     ],
+     "reason": "non_finite_region"
+    }
+   ],
+   "aborted_brackets": []
+  },
+  "cell_inf_centre": {
+   "detected": [
+    [
+     5.0002,
+     "SIGN_CHANGE"
+    ],
+    [
+     5.0008,
+     "SIGN_CHANGE"
+    ]
+   ],
+   "roots_before_merge": 2,
+   "near_misses": [],
+   "tangency_candidates": [],
+   "unresolved_brackets": [
+    {
+     "bracket": [
+      5.000375,
+      5.000625
+     ],
+     "reason": "non_finite_region"
+    }
+   ],
+   "aborted_brackets": [
+    {
+     "bracket": [
+      5.000562500000001,
+      5.000625
+     ],
+     "reason": "bisection_aborted_non_finite"
+    }
+   ]
+  },
+  "cell_nan_left": {
+   "detected": [
+    [
+     5.0001,
+     "SIGN_CHANGE"
+    ],
+    [
+     5.0008,
+     "SIGN_CHANGE"
+    ]
+   ],
+   "roots_before_merge": 2,
+   "near_misses": [],
+   "tangency_candidates": [],
+   "unresolved_brackets": [
+    {
+     "bracket": [
+      5.0001875,
+      5.0004375
+     ],
+     "reason": "non_finite_region"
+    }
+   ],
+   "aborted_brackets": []
+  },
+  "cell_nan_right": {
+   "detected": [
+    [
+     5.0002,
+     "SIGN_CHANGE"
+    ],
+    [
+     5.0009,
+     "SIGN_CHANGE"
+    ]
+   ],
+   "roots_before_merge": 2,
+   "near_misses": [],
+   "tangency_candidates": [],
+   "unresolved_brackets": [
+    {
+     "bracket": [
+      5.000562500000001,
+      5.0008125
+     ],
+     "reason": "non_finite_region"
+    }
+   ],
+   "aborted_brackets": []
+  },
+  "cell_nan_two_bands": {
+   "detected": [
+    [
+     5.0001,
+     "SIGN_CHANGE"
+    ],
+    [
+     5.0005,
+     "SIGN_CHANGE"
+    ],
+    [
+     5.0009,
+     "SIGN_CHANGE"
+    ]
+   ],
+   "roots_before_merge": 3,
+   "near_misses": [],
+   "tangency_candidates": [],
+   "unresolved_brackets": [
+    {
+     "bracket": [
+      5.000296875,
+      5.000453125
+     ],
+     "reason": "non_finite_region"
+    },
+    {
+     "bracket": [
+      5.00059375,
+      5.000765625
+     ],
+     "reason": "non_finite_region"
+    }
+   ],
+   "aborted_brackets": []
+  },
+  "cell_nan_band_sign_flip": {
+   "detected": [],
+   "roots_before_merge": 0,
+   "near_misses": [],
+   "tangency_candidates": [],
+   "unresolved_brackets": [
+    {
+     "bracket": [
+      5.000375,
+      5.000625
+     ],
+     "reason": "non_finite_region"
+    }
+   ],
+   "aborted_brackets": []
+  },
+  "grid_nan_centre": {
+   "detected": [
+    [
+     5.0002,
+     "SIGN_CHANGE"
+    ],
+    [
+     5.0016,
+     "SIGN_CHANGE"
+    ]
+   ],
+   "roots_before_merge": 2,
+   "near_misses": [],
+   "tangency_candidates": [],
+   "unresolved_brackets": [
+    {
+     "bracket": [
+      5.000375,
+      5.0014375
+     ],
+     "reason": "non_finite_region"
+    }
+   ],
+   "aborted_brackets": []
+  },
+  "grid_inf_centre": {
+   "detected": [
+    [
+     5.0002,
+     "SIGN_CHANGE"
+    ],
+    [
+     5.0016,
+     "SIGN_CHANGE"
+    ]
+   ],
+   "roots_before_merge": 2,
+   "near_misses": [],
+   "tangency_candidates": [],
+   "unresolved_brackets": [
+    {
+     "bracket": [
+      5.000375,
+      5.0014375
+     ],
+     "reason": "non_finite_region"
+    }
+   ],
+   "aborted_brackets": [
+    {
+     "bracket": [
+      5.001375,
+      5.0014375
+     ],
+     "reason": "bisection_aborted_non_finite"
+    }
+   ]
+  },
+  "grid_nan_root_before": {
+   "detected": [
+    [
+     5.0006,
+     "SIGN_CHANGE"
+    ]
+   ],
+   "roots_before_merge": 1,
+   "near_misses": [],
+   "tangency_candidates": [],
+   "unresolved_brackets": [
+    {
+     "bracket": [
+      5.000875000000001,
+      5.002
+     ],
+     "reason": "non_finite_region"
+    }
+   ],
+   "aborted_brackets": []
+  },
+  "grid_nan_root_after": {
+   "detected": [
+    [
+     5.0016,
+     "SIGN_CHANGE"
+    ]
+   ],
+   "roots_before_merge": 1,
+   "near_misses": [],
+   "tangency_candidates": [],
+   "unresolved_brackets": [
+    {
+     "bracket": [
+      5.0,
+      5.001125
+     ],
+     "reason": "non_finite_region"
+    }
+   ],
+   "aborted_brackets": []
+  },
+  "grid_nan_no_false_root": {
+   "detected": [],
+   "roots_before_merge": 0,
+   "near_misses": [],
+   "tangency_candidates": [],
+   "unresolved_brackets": [
+    {
+     "bracket": [
+      5.00075,
+      5.0015
+     ],
+     "reason": "non_finite_region"
+    }
+   ],
+   "aborted_brackets": []
+  },
+  "grid_nan_first": {
+   "detected": [
+    [
+     5.0016,
+     "SIGN_CHANGE"
+    ]
+   ],
+   "roots_before_merge": 1,
+   "near_misses": [],
+   "tangency_candidates": [],
+   "unresolved_brackets": [
+    {
+     "bracket": [
+      5.0,
+      5.00075
+     ],
+     "reason": "non_finite_region"
+    }
+   ],
+   "aborted_brackets": []
+  },
+  "grid_inf_first": {
+   "detected": [
+    [
+     5.0016,
+     "SIGN_CHANGE"
+    ]
+   ],
+   "roots_before_merge": 1,
+   "near_misses": [],
+   "tangency_candidates": [],
+   "unresolved_brackets": [
+    {
+     "bracket": [
+      5.0,
+      5.00075
+     ],
+     "reason": "non_finite_region"
+    }
+   ],
+   "aborted_brackets": [
+    {
+     "bracket": [
+      5.000500000000001,
+      5.00075
+     ],
+     "reason": "bisection_aborted_non_finite"
+    }
+   ]
+  },
+  "grid_nan_last": {
+   "detected": [
+    [
+     5.0004,
+     "SIGN_CHANGE"
+    ]
+   ],
+   "roots_before_merge": 1,
+   "near_misses": [],
+   "tangency_candidates": [],
+   "unresolved_brackets": [
+    {
+     "bracket": [
+      5.001250000000001,
+      5.002
+     ],
+     "reason": "non_finite_region"
+    }
+   ],
+   "aborted_brackets": []
+  },
+  "grid_inf_last": {
+   "detected": [
+    [
+     5.0004,
+     "SIGN_CHANGE"
+    ]
+   ],
+   "roots_before_merge": 1,
+   "near_misses": [],
+   "tangency_candidates": [],
+   "unresolved_brackets": [
+    {
+     "bracket": [
+      5.001250000000001,
+      5.002
+     ],
+     "reason": "non_finite_region"
+    }
+   ],
+   "aborted_brackets": []
+  }
+ },
+ "detector_changes": [
+  "検出器本体は v29 から変更していない",
+  "感度測定を作り直した: 配置 20 点（0.00005 刻み）、成功は根の同一性（真の位置との一致）まで照合し、ケースごとに真値・検出位置・残差・区間・失敗理由を記録する。検出境界は二分探索で詰め、測定範囲と未測定範囲を区別して記録する"
+ ],
+ "known_limit": "有限サンプリングでは完全な保証はできない。探査格子と同位相で振動する構造は四分点でも隠れうる。保証には関数の滑らかさ（導関数・曲率の上限）の前提が要り、玩具モデルの残差にはその前提を置いていない"
+}
