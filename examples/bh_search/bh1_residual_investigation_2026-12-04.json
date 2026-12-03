@@ -1,23 +1,30 @@
 {
  "published_f": 7.6632943,
  "plug_in": {
-  "NSS Orbital (a0,plx,P)": 8.721930335014855,
-  "bh row (a0,plx,P)": 8.273102254339047,
-  "bh a0 + NSS plx,P": 8.296101210311587,
-  "NSS a0 + bh plx,P": 8.697750869662958,
-  "bh a0,plx + NSS P": 8.281166812451497,
-  "NSS a0,plx + bh P": 8.713436542336545
+  "a0=NSS,plx=NSS,P=NSS": 8.721930335014855,
+  "a0=NSS,plx=NSS,P=bh": 8.713436542336545,
+  "a0=NSS,plx=bh,P=NSS": 8.706229372065032,
+  "a0=NSS,plx=bh,P=bh": 8.697750869662958,
+  "a0=bh,plx=NSS,P=NSS": 8.296101210311587,
+  "a0=bh,plx=NSS,P=bh": 8.288022108437112,
+  "a0=bh,plx=bh,P=NSS": 8.281166812451497,
+  "a0=bh,plx=bh,P=bh": 8.273102254339047
  },
  "inverse_single_parameter": {
   "a0_needed_mas": 2.584163381527927,
   "a0_bh_mas": 2.650966648724709,
   "a0_ratio": 0.9748004120576473,
+  "a0_sigma_vs_bh_error": 2.8226239653046425,
   "plx_needed_mas": 2.1129100298357564,
   "plx_bh_mas": 2.059665567724631,
   "plx_ratio": 1.0258510230716464,
+  "plx_sigma_vs_bh_error": 4.4818714160133855,
   "period_needed_d": 192.66099780997567,
   "period_bh_d": 185.4246044954436,
-  "period_ratio": 1.0390260684887151
+  "period_ratio": 1.0390260684887151,
+  "period_sigma_vs_bh_error": 3568.426739009059,
+  "period_sigma_vs_nss_error": 53.24152573952536,
+  "note_v79": "v78 の「周期誤差の約26倍」は誤り。bh 行誤差では約3568σ、NSS 誤差では約53.2σ"
  },
  "ti_definition_check": [
   {

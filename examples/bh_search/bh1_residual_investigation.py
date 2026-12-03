@@ -28,14 +28,11 @@ n, b = nss[0], bh[0]
 
 def f_of(a0, plx, per): return (a0 / plx) ** 3 / (per / 365.25) ** 2
 
-sets = {
-    "NSS Orbital (a0,plx,P)": (n["semi_major_axis"], n["parallax"], n["period"]),
-    "bh row (a0,plx,P)": (b["semi_major_axis"], b["parallax"], b["period"]),
-    "bh a0 + NSS plx,P": (b["semi_major_axis"], n["parallax"], n["period"]),
-    "NSS a0 + bh plx,P": (n["semi_major_axis"], b["parallax"], b["period"]),
-    "bh a0,plx + NSS P": (b["semi_major_axis"], b["parallax"], n["period"]),
-    "NSS a0,plx + bh P": (n["semi_major_axis"], n["parallax"], b["period"]),
-}
+sets = {}
+for _an, _av in (("NSS", n["semi_major_axis"]), ("bh", b["semi_major_axis"])):
+    for _pn, _pv in (("NSS", n["parallax"]), ("bh", b["parallax"])):
+        for _tn, _tv in (("NSS", n["period"]), ("bh", b["period"])):
+            sets[f"a0={_an},plx={_pn},P={_tn}"] = (_av, _pv, _tv)
 out = {"published_f": F_PUB, "plug_in": {}}
 print(f"published f = {F_PUB}")
 for name, (a0, plx, per) in sets.items():
@@ -44,14 +41,19 @@ for name, (a0, plx, per) in sets.items():
     print(f"  {name}: f = {v:.6f}  (ratio to published {v/F_PUB:.5f})")
 
 # 単一パラメータの逆問題（bh 行を基準）
-a0_b, plx_b, per_b = sets["bh row (a0,plx,P)"]
+a0_b, plx_b, per_b = sets["a0=bh,plx=bh,P=bh"]
 a0_need = plx_b * (F_PUB * (per_b / 365.25) ** 2) ** (1 / 3)
 plx_need = a0_b / (F_PUB * (per_b / 365.25) ** 2) ** (1 / 3)
 per_need = 365.25 * math.sqrt((a0_b / plx_b) ** 3 / F_PUB)
 out["inverse_single_parameter"] = {
     "a0_needed_mas": a0_need, "a0_bh_mas": a0_b, "a0_ratio": a0_need / a0_b,
+    "a0_sigma_vs_bh_error": abs(a0_b - a0_need) / float(b["semi_major_axis_error"]),
     "plx_needed_mas": plx_need, "plx_bh_mas": plx_b, "plx_ratio": plx_need / plx_b,
+    "plx_sigma_vs_bh_error": abs(plx_need - plx_b) / float(b["parallax_error"]),
     "period_needed_d": per_need, "period_bh_d": per_b, "period_ratio": per_need / per_b,
+    "period_sigma_vs_bh_error": abs(per_need - per_b) / float(b["period_error"]),
+    "period_sigma_vs_nss_error": abs(per_need - per_b) / float(n["period_error"]),
+    "note_v79": "v78 の「周期誤差の約26倍」は誤り。bh 行誤差では約3568σ、NSS 誤差では約53.2σ",
 }
 print(f"  inverse: a0 needed {a0_need:.5f} mas (bh {a0_b:.5f}, ratio {a0_need/a0_b:.5f})")
 print(f"           plx needed {plx_need:.5f} mas (bh {plx_b:.5f}, ratio {plx_need/plx_b:.5f})")
