@@ -1,0 +1,15 @@
+比較対象: source_id = 4373465352415301632
+  NSS 側: solution_type = Orbital
+  bh 側:  solution_type = AstroSpectroSB1, special_solution_flag = True, subtype = Elliptical
+NSS Orbital 入力:  a0=2.695569, plx=2.058429, P=185.33430 -> f = 8.7219
+bh テーブル入力:   a0=2.650967, plx=2.059666, P=185.42460 -> f = 8.2731
+bh テーブル公表 f: 7.6633
+
+  a0 の差のみ: x0.95118 (-4.88%)
+  視差の差のみ: x0.99820 (-0.18%)
+  周期の差のみ: x0.99903 (-0.10%)
+  入力の差の合計: 0.94854 (-5.15%)
+  未説明残差（入力で説明できない残り）: 0.92629 (-7.37%)
+  全体の差: 0.87862 (-12.14%)
+
+saved bh1_point_difference_2026-12-03.json
