@@ -19,7 +19,11 @@ import dr4_fullcov_common as C0
 HERE = Path(__file__).resolve().parent
 
 def load_rows(name):
-    d = json.loads((HERE / "dr4_data" / name).read_text())
+    # ローカル配置（dr4_data/）と GitHub 平置き配置の両対応（v82）
+    path = HERE / "dr4_data" / name
+    if not path.exists():
+        path = HERE / name
+    d = json.loads(path.read_text())
     body = json.loads(d["body"]) if isinstance(d.get("body"), str) else d["body"]
     return body["data"] if isinstance(body, dict) else body
 
@@ -67,7 +71,17 @@ for sid, num in sorted(C0.NUM.items(), key=lambda kv: kv[1]):
     er = np.linalg.eigvalsh(R)
     if abs(D2 - D2_scaled) > 1e-9 * max(1.0, abs(D2)):
         raise ValueError(f"#{num}: scaled form disagrees: {D2} vs {D2_scaled}")
-    results[num] = {"D2": D2, "D2_scaled": D2_scaled, "rho_P_e_NSS": float(rho),
+    # v82: Ridge は無次元化した相関行列 R に適用する（正準方式）。
+    # eps = 1e-6 は rho -> ±1 の特異化への防御として選んだ最小桁で、
+    # 現在の9件では D2 を 1e-6 以下しか動かさない（v80 で確認）。
+    # Ridge 適用後の値は D2_ridge として別に保存し、正準 D2 は変更しない。
+    EPS_RIDGE = 1e-6
+    Rr = R + EPS_RIDGE * np.eye(2)
+    dg = np.sqrt(np.diag(Rr))
+    Rr = Rr / np.outer(dg, dg)
+    D2_ridge = float(z @ np.linalg.solve(Rr, z))
+    results[num] = {"D2": D2, "D2_scaled": D2_scaled, "D2_ridge": D2_ridge,
+                    "ridge_eps_on_correlation": EPS_RIDGE, "rho_P_e_NSS": float(rho),
                     "cov_min_eig": float(eig.min()), "cov_cond": cond,
                     "scaled_cond": float(er.max() / er.min()),
                     "published": published.get(str(num)),
