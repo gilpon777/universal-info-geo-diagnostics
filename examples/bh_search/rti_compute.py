@@ -58,8 +58,18 @@ for sid, num in sorted(C0.NUM.items(), key=lambda kv: kv[1]):
         raise ValueError(f"#{num}: covariance not positive definite (min eig {eig.min()})")
     cond = float(eig.max() / eig.min())
     D2 = float(d @ np.linalg.solve(C, d))
-    results[num] = {"D2": D2, "rho_P_e_NSS": float(rho),
+    # v81: 無次元化した相関行列による同値計算（ChatGPT v80 査読）。
+    # D^2 = z^T R^{-1} z, z = d/sigma_total。正準の Ridge はこの R に適用する。
+    sig = np.sqrt(np.diag(C))
+    R = C / np.outer(sig, sig)
+    z = d / sig
+    D2_scaled = float(z @ np.linalg.solve(R, z))
+    er = np.linalg.eigvalsh(R)
+    if abs(D2 - D2_scaled) > 1e-9 * max(1.0, abs(D2)):
+        raise ValueError(f"#{num}: scaled form disagrees: {D2} vs {D2_scaled}")
+    results[num] = {"D2": D2, "D2_scaled": D2_scaled, "rho_P_e_NSS": float(rho),
                     "cov_min_eig": float(eig.min()), "cov_cond": cond,
+                    "scaled_cond": float(er.max() / er.min()),
                     "published": published.get(str(num)),
                     "match": abs(D2 - published[str(num)]) < 5e-3 if str(num) in published else None}
     print(f"#{num}: D2={D2:.4f} (published {published.get(str(num))}) rho={rho:+.3f} cond={cond:.1f} match={results[num]['match']}")
