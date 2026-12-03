@@ -1,3 +1,11 @@
+BH1 差分解の再現実行ログ（GitHub と同じフラット構成）
+実行日時: 2026-12-03T19:35:58.463855+09:00
+実行コマンド: python3 bh1_point_difference.py
+作業ディレクトリ: /tmp/repo_sim（スクリプトと入力 JSON が同階層）
+Python: 3.12.3 / NumPy: 1.26.4
+入力 nss_two_body_orbit_13.json SHA-256: 2da5f29db2ae058a58a2244113753ff0614a30935096b81a505a3e25999a00bb
+入力 bh_two_body_orbit_13.json SHA-256: 840fad0cc17ed7f05905723a2815b1d918b41590a06d641bd2cd81be48de67c5
+---- 標準出力 ----
 比較対象: source_id = 4373465352415301632
   NSS 側: solution_type = Orbital
   bh 側:  solution_type = AstroSpectroSB1, special_solution_flag = True, subtype = Elliptical
@@ -13,3 +21,4 @@ bh テーブル公表 f: 7.6633
   全体の差: 0.87862 (-12.14%)
 
 saved bh1_point_difference_2026-12-03.json
+終了コード: 0

@@ -126,6 +126,8 @@ def run_mc(prim, R, seed, n_draws=200000):
     w_sub = np.linalg.eigvalsh(sub)
     min_eig_sub = float(w_sub.min())
     sub_clip_delta = 0.0
+    min_eig_sub_after = min_eig_sub
+    corr_change_norm = 0.0
     if min_eig_sub < 0:
         if min_eig_sub < -1e-9:
             raise ValueError(
@@ -135,7 +137,17 @@ def run_mc(prim, R, seed, n_draws=200000):
         sub_clip_delta = float(-w2.min())
         sub_f = (V2 * np.clip(w2, 0.0, None)) @ V2.T
         dg = np.sqrt(np.outer(np.diag(sub_f), np.diag(sub_f)))
-        sub = sub_f / dg
+        sub_new = sub_f / dg
+        # 補正後の再検査（v68）：対角・対称性・最小固有値を再確認して記録する
+        if not np.allclose(np.diag(sub_new), 1.0, atol=1e-12):
+            raise ValueError("corrected correlation diagonal is not 1")
+        if not np.allclose(sub_new, sub_new.T, atol=1e-12):
+            raise ValueError("corrected correlation is not symmetric")
+        min_eig_sub_after = float(np.linalg.eigvalsh(sub_new).min())
+        if min_eig_sub_after < -1e-9:
+            raise ValueError("corrected correlation still has negative eigenvalue beyond tolerance")
+        corr_change_norm = float(np.linalg.norm(sub_new - sub))
+        sub = sub_new
     cov = np.outer(sd, sd) * sub
     rng = np.random.default_rng(seed)
     X = rng.multivariate_normal(mu, cov, size=n_draws)
@@ -150,6 +162,7 @@ def run_mc(prim, R, seed, n_draws=200000):
     return {"f95_joint": [float(lo), float(hi)], "f_median": float(np.median(f)),
             "n_parallax_floor": n_plx_floor, "n_period_floor": n_per_floor,
             "eig_clipped_3x3": bool(sub_clip_delta > 0), "eig_clip_delta": sub_clip_delta,
-            "min_eig_3x3": min_eig_sub, "n_a0_nonpositive": n_a0_nonpositive,
+            "min_eig_3x3": min_eig_sub, "min_eig_3x3_after": min_eig_sub_after,
+            "corr_change_norm": corr_change_norm, "n_a0_nonpositive": n_a0_nonpositive,
             "corr_a0_plx": float(sub[0, 1]), "corr_a0_P": float(sub[0, 2]),
             "corr_plx_P": float(sub[1, 2])}
