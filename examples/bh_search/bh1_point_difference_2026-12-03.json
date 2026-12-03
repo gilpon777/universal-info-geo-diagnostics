@@ -6,5 +6,5 @@
  "factor_parallax": 0.9981998293558031,
  "factor_period": 0.999026156785017,
  "factor_inputs_total": 0.9485402814014745,
- "factor_method_residual": 0.9262902916473421
+ "factor_unexplained_residual": 0.9262902916473421
 }

@@ -1,8 +1,13 @@
-"""完全共分散 MC の共通モジュール（2026-12-03、v65 で分離）。
+"""完全共分散 MC の共通モジュール（2026-12-03、v65 で分離、v66 で強化）。
 
 パラメータ順序・相関行列の復元・入力検査・MC 本体をここに一本化する。
 v1／v2 は実行記録として凍結し、今後の実行は本モジュールを使う v3 から行う。
 検証は assert ではなく明示的な ValueError で行う（最適化実行でも無効化されない）。
+
+v66 の強化:
+- load_nss で metadata の列数と各行の長さの一致を検査する。
+- run_mc で共分散の最小固有値が許容を超えて負なら、黙ってクリップせず
+  停止する。許容内のクリップは変更量（eig_clip_delta）を記録する。
 """
 import csv, json, math
 import numpy as np
@@ -63,7 +68,15 @@ def load_nss(path):
     if isinstance(body, str):
         body = json.loads(body)
     cols = [c["name"] for c in body["metadata"]]
-    return [dict(zip(cols, r)) if isinstance(r, list) else r for r in body["data"]]
+    out = []
+    for r in body["data"]:
+        if isinstance(r, list):
+            if len(r) != len(cols):
+                raise ValueError(f"row length {len(r)} != metadata columns {len(cols)}")
+            out.append(dict(zip(cols, r)))
+        else:
+            out.append(r)
+    return out
 
 
 def load_corr(path):
@@ -103,6 +116,13 @@ def run_mc(prim, R, seed, n_draws=200000):
         raise ValueError("non-finite input to MC")
     cov = np.outer(sd, sd) * sub
     w, V = np.linalg.eigh(cov)
+    eig_clip_delta = 0.0
+    if w.min() < 0:
+        if w.min() < -1e-9 * max(float(w.max()), 1.0):
+            raise ValueError(
+                f"covariance min eigenvalue {w.min():.3e} is negative beyond tolerance; "
+                "refusing to clip silently")
+        eig_clip_delta = float(-w.min())
     eig_clipped = bool(w.min() < 0)
     cov = (V * np.clip(w, 1e-12, None)) @ V.T
     rng = np.random.default_rng(seed)
@@ -116,7 +136,7 @@ def run_mc(prim, R, seed, n_draws=200000):
     lo, hi = np.percentile(f, [2.5, 97.5])
     return {"f95_joint": [float(lo), float(hi)], "f_median": float(np.median(f)),
             "n_parallax_floor": n_plx_floor, "n_period_floor": n_per_floor,
-            "eig_clipped_3x3": eig_clipped,
+            "eig_clipped_3x3": eig_clipped, "eig_clip_delta": eig_clip_delta,
             "min_eig_3x3": float(np.linalg.eigvalsh(sub).min()),
             "corr_a0_plx": float(sub[0, 1]), "corr_a0_P": float(sub[0, 2]),
             "corr_plx_P": float(sub[1, 2])}

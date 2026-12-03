@@ -2,7 +2,7 @@
 
 公表 f（bh_two_body_orbit の mass_function_astro = 7.6632943）と、
 NSS Orbital 行からの再計算（代表値 8.7219）の差を、入力の差と
-テーブル内部の計算方法の差に分離する。f = (a0/ϖ)^3 / (P/yr)^2。
+未説明残差に分離する。f = (a0/ϖ)^3 / (P/yr)^2。
 """
 import json
 from pathlib import Path
@@ -23,9 +23,23 @@ def f_of(a0, plx, per):
     return (a0 / plx) ** 3 / (per / 365.25) ** 2
 
 
-nss = [r for r in load("nss_two_body_orbit_13.json")
-       if int(r["source_id"]) == 4373465352415301632 and r["solution_type"] == "Orbital"][0]
-bh = load("bh_two_body_orbit_13.json")[0]
+BH1_ID = 4373465352415301632
+nss_rows = [r for r in load("nss_two_body_orbit_13.json")
+            if int(r["source_id"]) == BH1_ID and r["solution_type"] == "Orbital"]
+if len(nss_rows) != 1:
+    raise ValueError(f"BH1 NSS Orbital row count must be 1, got {len(nss_rows)}")
+nss = nss_rows[0]
+bh_rows = [r for r in load("bh_two_body_orbit_13.json")
+           if int(r["source_id"]) == BH1_ID]
+if len(bh_rows) != 1:
+    raise ValueError(f"BH1 bh-table row count must be 1, got {len(bh_rows)}")
+bh = bh_rows[0]
+if int(nss["source_id"]) != int(bh["source_id"]):
+    raise ValueError("source_id mismatch between NSS and bh table rows")
+print(f"比較対象: source_id = {BH1_ID}")
+print(f"  NSS 側: solution_type = {nss['solution_type']}")
+print(f"  bh 側:  solution_type = {bh['solution_type']}, "
+      f"special_solution_flag = {bh['special_solution_flag']}, subtype = {bh.get('subtype')}")
 
 f_nss = f_of(nss["semi_major_axis"], nss["parallax"], nss["period"])
 f_bh_inputs = f_of(bh["semi_major_axis"], bh["parallax"], bh["period"])
@@ -42,7 +56,7 @@ for name, ratio in [
 ]:
     print(f"  {name}: x{ratio:.5f} ({(ratio - 1) * 100:+.2f}%)")
 print(f"  入力の差の合計: {f_bh_inputs / f_nss:.5f} ({(f_bh_inputs / f_nss - 1) * 100:+.2f}%)")
-print(f"  テーブル内部の方法の差（残り）: {f_pub / f_bh_inputs:.5f} ({(f_pub / f_bh_inputs - 1) * 100:+.2f}%)")
+print(f"  未説明残差（入力で説明できない残り）: {f_pub / f_bh_inputs:.5f} ({(f_pub / f_bh_inputs - 1) * 100:+.2f}%)")
 print(f"  全体の差: {f_pub / f_nss:.5f} ({(f_pub / f_nss - 1) * 100:+.2f}%)")
 
 json.dump({"f_nss_inputs": f_nss, "f_bh_table_inputs": f_bh_inputs, "f_published": f_pub,
@@ -50,6 +64,6 @@ json.dump({"f_nss_inputs": f_nss, "f_bh_table_inputs": f_bh_inputs, "f_published
            "factor_parallax": (nss["parallax"] / bh["parallax"]) ** 3,
            "factor_period": (nss["period"] / bh["period"]) ** 2,
            "factor_inputs_total": f_bh_inputs / f_nss,
-           "factor_method_residual": f_pub / f_bh_inputs},
+           "factor_unexplained_residual": f_pub / f_bh_inputs},
           open(HERE / "bh1_point_difference_2026-12-03.json", "w"), indent=1)
 print("\nsaved bh1_point_difference_2026-12-03.json")
