@@ -1,0 +1,63 @@
+#!/usr/bin/env python3
+"""RTI（2次元残差テンソル指標）の再現可能な実装（v72 で公開）。
+
+定義（Gemini v71-Ext 提案、Muse v71 で採用）:
+  D^2 = Δθ^T C^{-1} Δθ,  θ = (period, eccentricity)
+  Δθ = NSS 主解 − RVS 解
+  C  = C_NSS + C_RVS
+暫定版の近似（明記）:
+  - C_NSS は公表相関から復元した完全共分散（主解の相関行列の P-e 部分）。
+  - C_RVS は対角近似（RVS 取得に correlations 列が含まれていなかったため）。
+  - NSS-RVS 間の交差共分散は 0 と置く（独立近似）。
+閾値 5.99 は χ²₂ の 95% 点（理想条件）。較正は負の対照・注入回収で行う。
+"""
+import csv, json
+import numpy as np
+from pathlib import Path
+import dr4_fullcov_common as C0
+
+HERE = Path(__file__).resolve().parent
+
+def load_rows(name):
+    d = json.loads((HERE / "dr4_data" / name).read_text())
+    body = json.loads(d["body"]) if isinstance(d.get("body"), str) else d["body"]
+    return body["data"] if isinstance(body, dict) else body
+
+nss = load_rows("nss_two_body_orbit_13.json")
+rvs = load_rows("rvs_two_body_orbit_13.json")
+corr = {}
+with open(HERE / "dr4_correlations_13_2026-12-03.csv") as f:
+    for row in csv.DictReader(f):
+        vec = [float(x) for x in row["correlations"].strip("{}").split(",")]
+        corr[(int(row["source_id"]), row["solution_type"])] = vec
+
+PREF = ["Orbital", "AstroSpectroSB1", "OrbitalAlternative"]
+published = json.loads((HERE / "rti_results_2026-12-03.json").read_text())["D2_mahalanobis_P_e"]
+
+results = {}
+for sid, num in sorted(C0.NUM.items(), key=lambda kv: kv[1]):
+    cands = [r for r in nss if int(r["source_id"]) == sid
+             and r.get("solution_type") in PREF]
+    prim = min(cands, key=lambda r: PREF.index(r["solution_type"])) if cands else None
+    rv = next((r for r in rvs if int(r["source_id"]) == sid), None)
+    if prim is None or rv is None:
+        continue
+    order = C0.ORDERS[prim["solution_type"]]
+    n = len(order)
+    R = C0.build_R(corr[(sid, prim["solution_type"])], n)
+    ip, ie = order.index("period"), order.index("eccentricity")
+    rho = R[ip, ie]
+    sp, se = float(prim["period_error"]), float(prim["eccentricity_error"])
+    C_nss = np.array([[sp * sp, rho * sp * se], [rho * sp * se, se * se]])
+    C_rvs = np.diag([float(rv["period_error"]) ** 2, float(rv["eccentricity_error"]) ** 2])
+    d = np.array([float(prim["period"]) - float(rv["period"]),
+                  float(prim["eccentricity"]) - float(rv["eccentricity"])])
+    D2 = float(d @ np.linalg.inv(C_nss + C_rvs) @ d)
+    results[num] = {"D2": D2, "rho_P_e_NSS": float(rho),
+                    "published": published.get(str(num)),
+                    "match": abs(D2 - published[str(num)]) < 5e-3 if str(num) in published else None}
+    print(f"#{num}: D2={D2:.4f} (published {published.get(str(num))}) rho={rho:+.3f} match={results[num]['match']}")
+
+(HERE / "rti_compute_results_2026-12-03.json").write_text(
+    json.dumps(results, indent=1, ensure_ascii=False))
+print("saved rti_compute_results_2026-12-03.json")
