@@ -52,11 +52,17 @@ for sid, num in sorted(C0.NUM.items(), key=lambda kv: kv[1]):
     C_rvs = np.diag([float(rv["period_error"]) ** 2, float(rv["eccentricity_error"]) ** 2])
     d = np.array([float(prim["period"]) - float(rv["period"]),
                   float(prim["eccentricity"]) - float(rv["eccentricity"])])
-    D2 = float(d @ np.linalg.inv(C_nss + C_rvs) @ d)
+    C = C_nss + C_rvs
+    eig = np.linalg.eigvalsh(C)
+    if eig.min() <= 0:
+        raise ValueError(f"#{num}: covariance not positive definite (min eig {eig.min()})")
+    cond = float(eig.max() / eig.min())
+    D2 = float(d @ np.linalg.solve(C, d))
     results[num] = {"D2": D2, "rho_P_e_NSS": float(rho),
+                    "cov_min_eig": float(eig.min()), "cov_cond": cond,
                     "published": published.get(str(num)),
                     "match": abs(D2 - published[str(num)]) < 5e-3 if str(num) in published else None}
-    print(f"#{num}: D2={D2:.4f} (published {published.get(str(num))}) rho={rho:+.3f} match={results[num]['match']}")
+    print(f"#{num}: D2={D2:.4f} (published {published.get(str(num))}) rho={rho:+.3f} cond={cond:.1f} match={results[num]['match']}")
 
 (HERE / "rti_compute_results_2026-12-03.json").write_text(
     json.dumps(results, indent=1, ensure_ascii=False))
