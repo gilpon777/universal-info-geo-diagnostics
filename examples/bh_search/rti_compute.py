@@ -80,7 +80,16 @@ for sid, num in sorted(C0.NUM.items(), key=lambda kv: kv[1]):
     dg = np.sqrt(np.diag(Rr))
     Rr = Rr / np.outer(dg, dg)
     D2_ridge = float(z @ np.linalg.solve(Rr, z))
+    # v84: Gaia 公式既知問題（LIA 解は予備的軌道解に基づく場合がある）に
+    # 対する公式の保守的整合性条件を、D2 とは別項目として記録する。
+    # z は NSS 主解の誤差で割る（公式の定義どおり）。
+    lia_zp = abs(float(rv["period"]) - float(prim["period"])) / float(prim["period_error"])
+    lia_ze = abs(float(rv["eccentricity"]) - float(prim["eccentricity"])) / float(prim["eccentricity_error"])
     results[num] = {"D2": D2, "D2_scaled": D2_scaled, "D2_ridge": D2_ridge,
+                    "official_lia_consistency_period_z": lia_zp,
+                    "official_lia_consistency_ecc_z": lia_ze,
+                    "official_lia_consistency_pass": bool(lia_zp < 3 and lia_ze < 3),
+                    "official_known_issue_checked": True,
                     "ridge_eps_on_correlation": EPS_RIDGE, "rho_P_e_NSS": float(rho),
                     "cov_min_eig": float(eig.min()), "cov_cond": cond,
                     "scaled_cond": float(er.max() / er.min()),

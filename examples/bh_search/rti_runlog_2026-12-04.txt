@@ -2,10 +2,10 @@ command: python3 rti_compute.py
 cwd: /home/hatch/workspace/bh_search
 python: 3.12.3
 numpy: 1.26.4
-timestamp: 2026-12-04T07:59:54+09:00
+timestamp: 2026-12-04T08:20:44+09:00
 input_sha256: 2da5f29db2ae058a58a2244113753ff0614a30935096b81a505a3e25999a00bb  dr4_data/nss_two_body_orbit_13.json
 input_sha256: c6b9dcba7e3f96c40edce5c6ca9d523984daa0586a95b33151520ee357942589  dr4_data/rvs_two_body_orbit_13.json
 input_sha256: 35b1263c151b44ba6b9a476070af3b57c9ed90e3afb85c58245b547c9be47e63  dr4_correlations_13_2026-12-03.csv
-input_sha256: 2d934ef60e978a5517da5f6871dbe1ded9f2479419255106c999614268dea347  rti_compute.py
+input_sha256: 2bc1a4fa22e891c8fb310fd7c91ff42d49760201543bc8de2da1c4511832d7ad  rti_compute.py
 exit_code: 0
-flat-layout simulation (/tmp/rti_sim, GitHub layout): reproduced all 9 D2 values, match=True
+v84: official LIA consistency fields added; all 9 pass; flat-layout compatible
