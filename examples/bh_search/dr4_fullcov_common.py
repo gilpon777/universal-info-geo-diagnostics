@@ -106,7 +106,11 @@ def crosscheck_keys(rows, corr):
 
 
 def run_mc(prim, R, seed, n_draws=200000):
-    """f 関連 3 変数（a0・視差・周期）の完全共分散 MC。"""
+    """f 関連 3 変数（a0・視差・周期）の完全共分散 MC。
+
+    固有値の監査は無次元の相関行列（3x3 部分）で行う。許容を超える
+    負固有値は停止し、丸め程度の負値は補正量を記録する。
+    """
     names = ORDERS[prim["solution_type"]]
     ix = [names.index("semi_major_axis"), names.index("parallax"), names.index("period")]
     sub = R[np.ix_(ix, ix)]
@@ -114,29 +118,38 @@ def run_mc(prim, R, seed, n_draws=200000):
     sd = np.array([prim["semi_major_axis_error"], prim["parallax_error"], prim["period_error"]], float)
     if any((not math.isfinite(x)) for x in list(mu) + list(sd)):
         raise ValueError("non-finite input to MC")
-    cov = np.outer(sd, sd) * sub
-    w, V = np.linalg.eigh(cov)
-    eig_clip_delta = 0.0
-    if w.min() < 0:
-        if w.min() < -1e-9 * max(float(w.max()), 1.0):
+    if any(x <= 0 for x in sd):
+        raise ValueError(f"non-positive error value in MC input: {sd}")
+    if any(x <= 0 for x in mu):
+        raise ValueError(f"non-positive mean value in MC input: {mu}")
+    # 無次元監査：3x3 相関行列の固有値
+    w_sub = np.linalg.eigvalsh(sub)
+    min_eig_sub = float(w_sub.min())
+    sub_clip_delta = 0.0
+    if min_eig_sub < 0:
+        if min_eig_sub < -1e-9:
             raise ValueError(
-                f"covariance min eigenvalue {w.min():.3e} is negative beyond tolerance; "
-                "refusing to clip silently")
-        eig_clip_delta = float(-w.min())
-    eig_clipped = bool(w.min() < 0)
-    cov = (V * np.clip(w, 1e-12, None)) @ V.T
+                f"3x3 correlation min eigenvalue {min_eig_sub:.3e} is negative beyond "
+                "tolerance; refusing to proceed")
+        w2, V2 = np.linalg.eigh(sub)
+        sub_clip_delta = float(-w2.min())
+        sub_f = (V2 * np.clip(w2, 0.0, None)) @ V2.T
+        dg = np.sqrt(np.outer(np.diag(sub_f), np.diag(sub_f)))
+        sub = sub_f / dg
+    cov = np.outer(sd, sd) * sub
     rng = np.random.default_rng(seed)
     X = rng.multivariate_normal(mu, cov, size=n_draws)
     n_plx_floor = int((X[:, 1] <= 0.05).sum())
     n_per_floor = int((X[:, 2] <= 1.0).sum())
     a0 = X[:, 0]
+    n_a0_nonpositive = int((a0 <= 0).sum())
     plx = np.clip(X[:, 1], 0.05, None)
     per = np.clip(X[:, 2], 1.0, None) / 365.25
     f = (a0 / plx) ** 3 / per ** 2
     lo, hi = np.percentile(f, [2.5, 97.5])
     return {"f95_joint": [float(lo), float(hi)], "f_median": float(np.median(f)),
             "n_parallax_floor": n_plx_floor, "n_period_floor": n_per_floor,
-            "eig_clipped_3x3": eig_clipped, "eig_clip_delta": eig_clip_delta,
-            "min_eig_3x3": float(np.linalg.eigvalsh(sub).min()),
+            "eig_clipped_3x3": bool(sub_clip_delta > 0), "eig_clip_delta": sub_clip_delta,
+            "min_eig_3x3": min_eig_sub, "n_a0_nonpositive": n_a0_nonpositive,
             "corr_a0_plx": float(sub[0, 1]), "corr_a0_P": float(sub[0, 2]),
             "corr_plx_P": float(sub[1, 2])}

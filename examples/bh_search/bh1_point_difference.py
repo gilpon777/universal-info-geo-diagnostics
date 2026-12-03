@@ -10,13 +10,30 @@ from pathlib import Path
 HERE = Path(__file__).parent
 
 
+def find_input(name):
+    candidates = (HERE / name, HERE / "dr4_data" / name)
+    for path in candidates:
+        if path.exists():
+            return path
+    raise FileNotFoundError(
+        f"{name} not found in: " + ", ".join(str(p) for p in candidates))
+
+
 def load(name):
-    d = json.load(open(HERE / "dr4_data" / name))
+    d = json.load(open(find_input(name), encoding="utf-8"))
     body = d["body"] if isinstance(d, dict) and "body" in d else d
     if isinstance(body, str):
         body = json.loads(body)
     cols = [c["name"] for c in body["metadata"]]
-    return [dict(zip(cols, r)) if isinstance(r, list) else r for r in body["data"]]
+    out = []
+    for r in body["data"]:
+        if isinstance(r, list):
+            if len(r) != len(cols):
+                raise ValueError(f"row length {len(r)} != metadata columns {len(cols)}")
+            out.append(dict(zip(cols, r)))
+        else:
+            out.append(r)
+    return out
 
 
 def f_of(a0, plx, per):
