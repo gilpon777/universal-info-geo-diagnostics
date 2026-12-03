@@ -1,0 +1,122 @@
+"""完全共分散 MC の共通モジュール（2026-12-03、v65 で分離）。
+
+パラメータ順序・相関行列の復元・入力検査・MC 本体をここに一本化する。
+v1／v2 は実行記録として凍結し、今後の実行は本モジュールを使う v3 から行う。
+検証は assert ではなく明示的な ValueError で行う（最適化実行でも無効化されない）。
+"""
+import csv, json, math
+import numpy as np
+
+NUM = {4373996966286538240: 1, 4370422312249022848: 2, 4375405814342089344: 3,
+       4370723823251080832: 4, 4373686556112920192: 5, 4373465352415301632: 6,
+       4374096880110414080: 7, 4373878115952155776: 8, 4370289481799067008: 9,
+       4373814997114111744: 10, 4370722517581033088: 11, 4370246910083179136: 12,
+       4375290679157690368: 13}
+
+# 出典：DR4 予備データモデル草案（CU9, 2026-05-20, issue D rev 0）
+ORDERS = {
+    "Orbital": ["ra", "dec", "parallax", "pmra", "pmdec", "semi_major_axis",
+                "arg_periastron", "pos_ascending_node", "inclination",
+                "eccentricity", "period", "t_periastron"],
+    "AstroSpectroSB1": ["ra", "dec", "parallax", "pmra", "pmdec",
+                        "semi_major_axis", "arg_periastron",
+                        "pos_ascending_node", "inclination",
+                        "semi_amplitude_primary", "center_of_mass_velocity",
+                        "eccentricity", "period", "t_periastron"],
+    "OrbitalAlternative": ["ra", "dec", "parallax", "pmra", "pmdec",
+                           "a_thiele_innes", "b_thiele_innes",
+                           "f_thiele_innes", "g_thiele_innes", "eccentricity",
+                           "period", "t_periastron", "semi_major_axis",
+                           "arg_periastron", "pos_ascending_node",
+                           "inclination", "astrometric_jitter"],
+}
+
+
+def build_R(vec, n):
+    """列方向の上三角ベクトルから相関行列を復元し、妥当性を検査する。"""
+    if len(vec) != n * (n - 1) // 2:
+        raise ValueError(f"correlation length {len(vec)} != {n * (n - 1) // 2} for n={n}")
+    if any((not math.isfinite(v)) or abs(v) > 1.0 for v in vec):
+        raise ValueError("correlation value is NaN/Inf or out of [-1, 1]")
+    R = np.eye(n)
+    k = 0
+    for j in range(1, n):
+        for i in range(j):
+            R[i, j] = R[j, i] = vec[k]
+            k += 1
+    if not np.allclose(R, R.T):
+        raise ValueError("reconstructed R is not symmetric")
+    if not np.allclose(np.diag(R), 1.0):
+        raise ValueError("reconstructed R diagonal is not 1")
+    return R
+
+
+def a0_of(A, B, F, G):
+    S = A * A + B * B + F * F + G * G
+    D = A * G - B * F
+    return math.sqrt((S + math.sqrt(max(S * S - 4 * D * D, 0.0))) / 2.0)
+
+
+def load_nss(path):
+    d = json.load(open(path))
+    body = d["body"] if isinstance(d, dict) and "body" in d else d
+    if isinstance(body, str):
+        body = json.loads(body)
+    cols = [c["name"] for c in body["metadata"]]
+    return [dict(zip(cols, r)) if isinstance(r, list) else r for r in body["data"]]
+
+
+def load_corr(path):
+    out = {}
+    for r in csv.DictReader(open(path)):
+        key = (str(r["source_id"]), r["solution_type"])
+        if key in out:
+            raise ValueError(f"duplicate correlation row: {key}")
+        vec = [float(x) for x in r["correlations"].strip("{}").split(",") if x.strip() != ""]
+        bits = bin(int(r["bit_index"])).count("1")
+        if len(vec) != (bits - 1) * (bits - 2) // 2:
+            raise ValueError(f"{key}: bit_index bits={bits} inconsistent with {len(vec)} values")
+        if any((not math.isfinite(v)) or abs(v) > 1.0 for v in vec):
+            raise ValueError(f"{key}: correlation value NaN/Inf or out of range")
+        out[key] = vec
+    return out
+
+
+def crosscheck_keys(rows, corr):
+    """NSS の全解キーと相関 CSV のキーの集合が完全一致することを確認する。"""
+    expected = {(str(r["source_id"]), r["solution_type"]) for r in rows}
+    actual = set(corr.keys())
+    missing, extra = expected - actual, actual - expected
+    if missing or extra:
+        raise ValueError({"missing": sorted(missing), "extra": sorted(extra)})
+    return {"n_solutions": len(expected), "n_corr_rows": len(actual), "match": True}
+
+
+def run_mc(prim, R, seed, n_draws=200000):
+    """f 関連 3 変数（a0・視差・周期）の完全共分散 MC。"""
+    names = ORDERS[prim["solution_type"]]
+    ix = [names.index("semi_major_axis"), names.index("parallax"), names.index("period")]
+    sub = R[np.ix_(ix, ix)]
+    mu = np.array([prim["semi_major_axis"], prim["parallax"], prim["period"]], float)
+    sd = np.array([prim["semi_major_axis_error"], prim["parallax_error"], prim["period_error"]], float)
+    if any((not math.isfinite(x)) for x in list(mu) + list(sd)):
+        raise ValueError("non-finite input to MC")
+    cov = np.outer(sd, sd) * sub
+    w, V = np.linalg.eigh(cov)
+    eig_clipped = bool(w.min() < 0)
+    cov = (V * np.clip(w, 1e-12, None)) @ V.T
+    rng = np.random.default_rng(seed)
+    X = rng.multivariate_normal(mu, cov, size=n_draws)
+    n_plx_floor = int((X[:, 1] <= 0.05).sum())
+    n_per_floor = int((X[:, 2] <= 1.0).sum())
+    a0 = X[:, 0]
+    plx = np.clip(X[:, 1], 0.05, None)
+    per = np.clip(X[:, 2], 1.0, None) / 365.25
+    f = (a0 / plx) ** 3 / per ** 2
+    lo, hi = np.percentile(f, [2.5, 97.5])
+    return {"f95_joint": [float(lo), float(hi)], "f_median": float(np.median(f)),
+            "n_parallax_floor": n_plx_floor, "n_period_floor": n_per_floor,
+            "eig_clipped_3x3": eig_clipped,
+            "min_eig_3x3": float(np.linalg.eigvalsh(sub).min()),
+            "corr_a0_plx": float(sub[0, 1]), "corr_a0_P": float(sub[0, 2]),
+            "corr_plx_P": float(sub[1, 2])}
