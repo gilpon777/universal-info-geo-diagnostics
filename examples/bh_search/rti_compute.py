@@ -85,11 +85,23 @@ for sid, num in sorted(C0.NUM.items(), key=lambda kv: kv[1]):
     # z は NSS 主解の誤差で割る（公式の定義どおり）。
     lia_zp = abs(float(rv["period"]) - float(prim["period"])) / float(prim["period_error"])
     lia_ze = abs(float(rv["eccentricity"]) - float(prim["eccentricity"])) / float(prim["eccentricity_error"])
+    # v85: 白色化した偏差ベクトルの方向（補助情報。物理的帰属は相関を
+    # 通じて解釈するため、単独では結論に使わない）
+    phi_dev_deg = float(np.degrees(np.arctan2(z[1], z[0])))
     results[num] = {"D2": D2, "D2_scaled": D2_scaled, "D2_ridge": D2_ridge,
-                    "official_lia_consistency_period_z": lia_zp,
-                    "official_lia_consistency_ecc_z": lia_ze,
-                    "official_lia_consistency_pass": bool(lia_zp < 3 and lia_ze < 3),
-                    "official_known_issue_checked": True,
+                    "phi_dev_deg_aux": phi_dev_deg,
+                    "selection": {"solution_type": prim["solution_type"],
+                                  "solution_id": str(prim["solution_id"]),
+                                  "n_candidates": len(cands),
+                                  "rule": "PREF order Orbital > AstroSpectroSB1 > OrbitalAlternative"},
+                    "official_lia_consistency": {
+                        "criteria_applied": True,
+                        "official_reference": "Gaia DR4 known issues (COSMOS); datamodel note on nss_two_body_orbit",
+                        "reference_checked_date": "2026-12-04",
+                        "rvs_table": "rvs_two_body_orbit",
+                        "rvs_solution_class": "LIA (table-level classification; fetched rows carry no solution_type column)",
+                        "period_z": lia_zp, "eccentricity_z": lia_ze,
+                        "period_pass": bool(lia_zp < 3), "eccentricity_pass": bool(lia_ze < 3)},
                     "ridge_eps_on_correlation": EPS_RIDGE, "rho_P_e_NSS": float(rho),
                     "cov_min_eig": float(eig.min()), "cov_cond": cond,
                     "scaled_cond": float(er.max() / er.min()),
