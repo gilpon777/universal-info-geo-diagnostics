@@ -1,0 +1,267 @@
+{
+  "validation_alternative_ti": {
+    "4370289481799067008": {
+      "a0_ti": 4.2068759257558925,
+      "sigma_a0_propagated": 0.18948810031185204,
+      "a0_published": 4.2068759257558925,
+      "sigma_a0_published": 0.1894881,
+      "ratio": 1.0000000016457606,
+      "min_eig_R": -2.996092468601243e-08
+    },
+    "4370422312249022848": {
+      "a0_ti": 10.632371555804568,
+      "sigma_a0_propagated": 0.11971612494047516,
+      "a0_published": 10.632371555804568,
+      "sigma_a0_published": 0.11971612,
+      "ratio": 1.0000000412682533,
+      "min_eig_R": -4.605201759007458e-08
+    },
+    "4373996966286538240": {
+      "a0_ti": 8.741178821415044,
+      "sigma_a0_propagated": 0.015711399753685282,
+      "a0_published": 8.741178821415044,
+      "sigma_a0_published": 0.015711397,
+      "ratio": 1.000000175266737,
+      "min_eig_R": -3.521991665377612e-08
+    }
+  },
+  "results": {
+    "1": {
+      "solution_type": "Orbital",
+      "bit_index": 8191,
+      "min_eig_R": 0.001442812824138415,
+      "min_eig_3x3": 0.8315119263224051,
+      "corr_a0_plx": 0.122006275,
+      "corr_a0_P": -0.07030215,
+      "corr_plx_P": 0.054694977,
+      "f_median": 0.013513721294583836,
+      "f95_joint": [
+        0.013344586603391127,
+        0.013683876741906055
+      ],
+      "f95_independent": [
+        0.0133,
+        0.0137
+      ],
+      "n_draws": 200000,
+      "seed": 20261203,
+      "eig_clipped": false
+    },
+    "2": {
+      "solution_type": "AstroSpectroSB1",
+      "bit_index": 32767,
+      "min_eig_R": 4.615415185187539e-05,
+      "min_eig_3x3": 0.02248867660749515,
+      "corr_a0_plx": -0.16954179,
+      "corr_a0_P": 0.9743171,
+      "corr_plx_P": -0.09122515,
+      "f_median": 0.08518770455146907,
+      "f95_joint": [
+        0.08209175849725175,
+        0.0883419245061041
+      ],
+      "f95_independent": [
+        0.0783,
+        0.0926
+      ],
+      "n_draws": 200000,
+      "seed": 20261203,
+      "eig_clipped": false
+    },
+    "3": {
+      "solution_type": "Orbital",
+      "bit_index": 8191,
+      "min_eig_R": 0.006574161590652485,
+      "min_eig_3x3": 0.8192267929411884,
+      "corr_a0_plx": 0.05516247,
+      "corr_a0_P": -0.17762811,
+      "corr_plx_P": -0.022230152,
+      "f_median": 0.1030618318754479,
+      "f95_joint": [
+        0.10023952116698513,
+        0.10596080963225858
+      ],
+      "f95_independent": [
+        0.1002,
+        0.106
+      ],
+      "n_draws": 200000,
+      "seed": 20261203,
+      "eig_clipped": false
+    },
+    "4": {
+      "solution_type": "Orbital",
+      "bit_index": 8191,
+      "min_eig_R": 0.015528251666290028,
+      "min_eig_3x3": 0.8352479039475552,
+      "corr_a0_plx": -0.039120376,
+      "corr_a0_P": -0.01908452,
+      "corr_plx_P": 0.1634944,
+      "f_median": 0.06834446904365345,
+      "f95_joint": [
+        0.06622429286404354,
+        0.07053882464217971
+      ],
+      "f95_independent": [
+        0.0663,
+        0.0704
+      ],
+      "n_draws": 200000,
+      "seed": 20261203,
+      "eig_clipped": false
+    },
+    "5": {
+      "note": "no primary orbit; acceleration pending"
+    },
+    "6": {
+      "solution_type": "Orbital",
+      "bit_index": 8191,
+      "min_eig_R": 0.0004513739929759394,
+      "min_eig_3x3": 0.8039341704664671,
+      "corr_a0_plx": -0.08301602,
+      "corr_a0_P": 0.1702861,
+      "corr_plx_P": -0.16014211,
+      "f_median": 8.722423074280997,
+      "f95_joint": [
+        7.1452605490071575,
+        10.527407359603277
+      ],
+      "f95_independent": [
+        7.1563,
+        10.5028
+      ],
+      "n_draws": 200000,
+      "seed": 20261203,
+      "eig_clipped": false
+    },
+    "7": {
+      "solution_type": "AstroSpectroSB1",
+      "bit_index": 32767,
+      "min_eig_R": 0.008905325755044697,
+      "min_eig_3x3": 0.5796326311517505,
+      "corr_a0_plx": -0.13273427,
+      "corr_a0_P": 0.39549106,
+      "corr_plx_P": 0.0102946535,
+      "f_median": 0.056595549723268405,
+      "f95_joint": [
+        0.05508041470663062,
+        0.05813578082476271
+      ],
+      "f95_independent": [
+        0.0551,
+        0.0581
+      ],
+      "n_draws": 200000,
+      "seed": 20261203,
+      "eig_clipped": false
+    },
+    "8": {
+      "solution_type": "Orbital",
+      "bit_index": 8191,
+      "min_eig_R": 0.0013907857984769745,
+      "min_eig_3x3": 0.4937041652205576,
+      "corr_a0_plx": -0.36818722,
+      "corr_a0_P": 0.33404255,
+      "corr_plx_P": 0.01822993,
+      "f_median": 0.0391685870927307,
+      "f95_joint": [
+        0.03443257561417785,
+        0.04446001151904041
+      ],
+      "f95_independent": [
+        0.0349,
+        0.0439
+      ],
+      "n_draws": 200000,
+      "seed": 20261203,
+      "eig_clipped": false
+    },
+    "9": {
+      "solution_type": "Orbital",
+      "bit_index": 8191,
+      "min_eig_R": 4.01196506781421e-05,
+      "min_eig_3x3": 0.63503480408155,
+      "corr_a0_plx": -0.34694523,
+      "corr_a0_P": 0.15868282,
+      "corr_plx_P": -0.048850562,
+      "f_median": 0.01940611137716762,
+      "f95_joint": [
+        0.014134693087737406,
+        0.025814039925983124
+      ],
+      "f95_independent": [
+        0.0142,
+        0.0258
+      ],
+      "n_draws": 200000,
+      "seed": 20261203,
+      "eig_clipped": false
+    },
+    "10": {
+      "note": "no primary orbit; acceleration pending"
+    },
+    "11": {
+      "solution_type": "Orbital",
+      "bit_index": 8191,
+      "min_eig_R": 0.0017251628127555936,
+      "min_eig_3x3": 0.24468533508462192,
+      "corr_a0_plx": 0.15679905,
+      "corr_a0_P": 0.7358505,
+      "corr_plx_P": -0.013895347,
+      "f_median": 0.0570149759940331,
+      "f95_joint": [
+        0.05464568880970866,
+        0.05946312356765926
+      ],
+      "f95_independent": [
+        0.0533,
+        0.061
+      ],
+      "n_draws": 200000,
+      "seed": 20261203,
+      "eig_clipped": false
+    },
+    "12": {
+      "solution_type": "Orbital",
+      "bit_index": 8191,
+      "min_eig_R": 8.937440440873532e-05,
+      "min_eig_3x3": 0.4797800711221099,
+      "corr_a0_plx": 0.13970688,
+      "corr_a0_P": 0.35028625,
+      "corr_plx_P": 0.4645562,
+      "f_median": 0.07771160056939766,
+      "f95_joint": [
+        0.07270007310950337,
+        0.08300191831139374
+      ],
+      "f95_independent": [
+        0.0723,
+        0.0834
+      ],
+      "n_draws": 200000,
+      "seed": 20261203,
+      "eig_clipped": false
+    },
+    "13": {
+      "solution_type": "Orbital",
+      "bit_index": 8191,
+      "min_eig_R": 0.0027150126982463892,
+      "min_eig_3x3": 0.5676488365599395,
+      "corr_a0_plx": 0.30224797,
+      "corr_a0_P": 0.059497103,
+      "corr_plx_P": 0.34780195,
+      "f_median": 0.05759096848190417,
+      "f95_joint": [
+        0.055423599983240264,
+        0.0598574131997866
+      ],
+      "f95_independent": [
+        0.0551,
+        0.0602
+      ],
+      "n_draws": 200000,
+      "seed": 20261203,
+      "eig_clipped": false
+    }
+  }
+}
