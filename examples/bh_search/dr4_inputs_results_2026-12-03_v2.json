@@ -1,0 +1,717 @@
+{
+ "inputs": {
+  "1": {
+   "num": 1,
+   "has_orbit": true,
+   "match": "A",
+   "A_G_gsp": 0.2636,
+   "A_G_tge": null,
+   "solution": "astrometric",
+   "f95": [
+    0.013338849968409179,
+    0.013689734432951309
+   ],
+   "M1_range": [
+    0.5635058272017522,
+    0.9574687984020446
+   ],
+   "M_G": 7.152197908221076,
+   "M_G_corr": 6.888597908221076,
+   "dcolour": 0.27842343927357427
+  },
+  "2": {
+   "num": 2,
+   "has_orbit": true,
+   "match": "A",
+   "A_G_gsp": 0.2389,
+   "A_G_tge": null,
+   "solution": "astrometric",
+   "f95": [
+    0.07828147116284778,
+    0.09260980439648916
+   ],
+   "M1_range": [
+    0.6871829166846992,
+    1.15523966124608
+   ],
+   "M_G": 5.899525015072754,
+   "M_G_corr": 5.660625015072754,
+   "dcolour": 0.10382184337118372
+  },
+  "3": {
+   "num": 3,
+   "has_orbit": true,
+   "match": "A",
+   "A_G_gsp": 0.7713,
+   "A_G_tge": null,
+   "solution": "astrometric",
+   "f95": [
+    0.10024685055223606,
+    0.10595973348320231
+   ],
+   "M1_range": [
+    0.7131587960685927,
+    1.2931501873816953
+   ],
+   "M_G": 5.638470408869814,
+   "M_G_corr": 4.867170408869814,
+   "dcolour": 0.0951681182260371
+  },
+  "4": {
+   "num": 4,
+   "has_orbit": true,
+   "match": "A",
+   "A_G_gsp": 0.6234,
+   "A_G_tge": null,
+   "solution": "astrometric",
+   "f95": [
+    0.0663212818209814,
+    0.07042801989323198
+   ],
+   "M1_range": [
+    0.9671311245169891,
+    1.8025588135526138
+   ],
+   "M_G": 4.012867892292258,
+   "M_G_corr": 3.3894678922922576,
+   "dcolour": 0.11761205831031607,
+   "f95_frozen": [
+    0.05233166499420931,
+    0.09913539779506524
+   ]
+  },
+  "6": {
+   "num": 6,
+   "has_orbit": true,
+   "match": "A",
+   "A_G_gsp": 0.8746,
+   "A_G_tge": null,
+   "solution": "astrometric",
+   "f95": [
+    7.156298272342933,
+    10.502829684006096
+   ],
+   "M1_range": [
+    0.7421566937417179,
+    1.4089248400539356
+   ],
+   "M_G": 5.358048362688949,
+   "M_G_corr": 4.483448362688949,
+   "dcolour": 0.04764324559665767,
+   "f95_frozen": [
+    7.58,
+    18.14
+   ]
+  },
+  "7": {
+   "num": 7,
+   "has_orbit": true,
+   "match": "A",
+   "A_G_gsp": 0.8268,
+   "A_G_tge": null,
+   "solution": "astrometric",
+   "f95": [
+    0.05509359280792986,
+    0.0581234953559074
+   ],
+   "M1_range": [
+    0.801952241636451,
+    1.5789635492886656
+   ],
+   "M_G": 4.819502449336939,
+   "M_G_corr": 3.992702449336939,
+   "dcolour": 0.1444603836127204,
+   "f95_frozen": [
+    0.03591066662087977,
+    0.06671779870462954
+   ]
+  },
+  "8": {
+   "num": 8,
+   "has_orbit": true,
+   "match": "A",
+   "A_G_gsp": 0.8574,
+   "A_G_tge": null,
+   "solution": "astrometric",
+   "f95": [
+    0.034930600878602204,
+    0.04386451966773074
+   ],
+   "M1_range": [
+    0.6167818819418667,
+    1.1388814111573256
+   ],
+   "M_G": 6.6183648027074256,
+   "M_G_corr": 5.760964802707425,
+   "dcolour": 0.13645267488478297,
+   "f95_frozen": [
+    0.024709736466311003,
+    0.0766031920234604
+   ]
+  },
+  "9": {
+   "num": 9,
+   "has_orbit": true,
+   "match": "A",
+   "A_G_gsp": 0.4808,
+   "A_G_tge": null,
+   "solution": "astrometric",
+   "f95": [
+    0.014159123323937458,
+    0.025814994090614066
+   ],
+   "M1_range": [
+    0.8994225115241021,
+    1.6341747749527946
+   ],
+   "M_G": 4.3254742446536305,
+   "M_G_corr": 3.8446742446536306,
+   "dcolour": 0.06828657840888286,
+   "f95_frozen": [
+    0.014168281215786137,
+    0.024917291774521833
+   ]
+  },
+  "11": {
+   "num": 11,
+   "has_orbit": true,
+   "match": "A",
+   "A_G_gsp": 0.5501,
+   "A_G_tge": null,
+   "solution": "astrometric",
+   "f95": [
+    0.053337269273476394,
+    0.060954192913545265
+   ],
+   "M1_range": [
+    0.7019013233432809,
+    1.2333461053990487
+   ],
+   "M_G": 5.750419476745595,
+   "M_G_corr": 5.2003194767455945,
+   "dcolour": 0.1732887046508812
+  },
+  "12": {
+   "num": 12,
+   "has_orbit": true,
+   "match": "A",
+   "A_G_gsp": 0.4144,
+   "A_G_tge": null,
+   "solution": "astrometric",
+   "f95": [
+    0.07233983947577442,
+    0.08343775803591041
+   ],
+   "M1_range": [
+    0.4503284179356629,
+    0.8017352234770165
+   ],
+   "M_G": 8.351985881344952,
+   "M_G_corr": 7.937585881344952,
+   "dcolour": 0.4900456556925825,
+   "f95_frozen": [
+    0.078,
+    90.3
+   ]
+  },
+  "13": {
+   "num": 13,
+   "has_orbit": true,
+   "match": "A",
+   "A_G_gsp": 0.4782,
+   "A_G_tge": null,
+   "solution": "astrometric",
+   "f95": [
+    0.055096249376733186,
+    0.06018316767605675
+   ],
+   "M1_range": [
+    1.5856685602258773,
+    2.7705071848155685
+   ],
+   "M_G": 1.2878429090252617,
+   "M_G_corr": 0.8096429090252617,
+   "dcolour": 0.956438868696351,
+   "f95_frozen": [
+    0.04255985715166325,
+    0.07198666889242408
+   ]
+  }
+ },
+ "provenance": {
+  "1": {
+   "source_id": "4373996966286538240",
+   "M_G": 7.1522,
+   "A_G_gsp": 0.2636,
+   "M_G_corr": 6.8886,
+   "dcolour": 0.2784,
+   "M1_range": [
+    0.5635,
+    0.9575
+   ],
+   "solutions": [
+    "OrbitalAlternative",
+    "Orbital",
+    "SB1"
+   ],
+   "primary_solution": "Orbital",
+   "f_plugin": 0.0135,
+   "f95_MC": [
+    0.0133,
+    0.0137
+   ]
+  },
+  "2": {
+   "source_id": "4370422312249022848",
+   "M_G": 5.8995,
+   "A_G_gsp": 0.2389,
+   "M_G_corr": 5.6606,
+   "dcolour": 0.1038,
+   "M1_range": [
+    0.6872,
+    1.1552
+   ],
+   "solutions": [
+    "AstroSpectroSB1",
+    "OrbitalAlternative"
+   ],
+   "primary_solution": "AstroSpectroSB1",
+   "f_plugin": 0.0852,
+   "f95_MC": [
+    0.0783,
+    0.0926
+   ]
+  },
+  "3": {
+   "source_id": "4375405814342089344",
+   "M_G": 5.6385,
+   "A_G_gsp": 0.7713,
+   "M_G_corr": 4.8672,
+   "dcolour": 0.0952,
+   "M1_range": [
+    0.7132,
+    1.2932
+   ],
+   "solutions": [
+    "Orbital"
+   ],
+   "primary_solution": "Orbital",
+   "f_plugin": 0.1031,
+   "f95_MC": [
+    0.1002,
+    0.106
+   ]
+  },
+  "4": {
+   "source_id": "4370723823251080832",
+   "M_G": 4.0129,
+   "A_G_gsp": 0.6234,
+   "M_G_corr": 3.3895,
+   "dcolour": 0.1176,
+   "M1_range": [
+    0.9671,
+    1.8026
+   ],
+   "solutions": [
+    "Orbital",
+    "SB1"
+   ],
+   "primary_solution": "Orbital",
+   "f_plugin": 0.0683,
+   "f95_MC": [
+    0.0663,
+    0.0704
+   ]
+  },
+  "5": {
+   "source_id": "4373686556112920192",
+   "M_G": 2.7672,
+   "A_G_gsp": 0.7285,
+   "M_G_corr": 2.0387,
+   "dcolour": 0.371,
+   "M1_range": [
+    1.2623,
+    2.2994
+   ],
+   "solutions": []
+  },
+  "6": {
+   "source_id": "4373465352415301632",
+   "M_G": 5.358,
+   "A_G_gsp": 0.8746,
+   "M_G_corr": 4.4834,
+   "dcolour": 0.0476,
+   "M1_range": [
+    0.7422,
+    1.4089
+   ],
+   "solutions": [
+    "Orbital"
+   ],
+   "primary_solution": "Orbital",
+   "f_plugin": 8.7219,
+   "f95_MC": [
+    7.1563,
+    10.5028
+   ]
+  },
+  "7": {
+   "source_id": "4374096880110414080",
+   "M_G": 4.8195,
+   "A_G_gsp": 0.8268,
+   "M_G_corr": 3.9927,
+   "dcolour": 0.1445,
+   "M1_range": [
+    0.802,
+    1.579
+   ],
+   "solutions": [
+    "AstroSpectroSB1"
+   ],
+   "primary_solution": "AstroSpectroSB1",
+   "f_plugin": 0.0566,
+   "f95_MC": [
+    0.0551,
+    0.0581
+   ]
+  },
+  "8": {
+   "source_id": "4373878115952155776",
+   "M_G": 6.6184,
+   "A_G_gsp": 0.8574,
+   "M_G_corr": 5.761,
+   "dcolour": 0.1365,
+   "M1_range": [
+    0.6168,
+    1.1389
+   ],
+   "solutions": [
+    "Orbital"
+   ],
+   "primary_solution": "Orbital",
+   "f_plugin": 0.0392,
+   "f95_MC": [
+    0.0349,
+    0.0439
+   ]
+  },
+  "9": {
+   "source_id": "4370289481799067008",
+   "M_G": 4.3255,
+   "A_G_gsp": 0.4808,
+   "M_G_corr": 3.8447,
+   "dcolour": 0.0683,
+   "M1_range": [
+    0.8994,
+    1.6342
+   ],
+   "solutions": [
+    "OrbitalAlternative",
+    "SB1",
+    "Orbital"
+   ],
+   "primary_solution": "Orbital",
+   "f_plugin": 0.0194,
+   "f95_MC": [
+    0.0142,
+    0.0258
+   ]
+  },
+  "10": {
+   "source_id": "4373814997114111744",
+   "M_G": 4.3789,
+   "A_G_gsp": 0.3538,
+   "M_G_corr": 4.0251,
+   "dcolour": 0.1932,
+   "M1_range": [
+    0.8883,
+    1.5671
+   ],
+   "solutions": []
+  },
+  "11": {
+   "source_id": "4370722517581033088",
+   "M_G": 5.7504,
+   "A_G_gsp": 0.5501,
+   "M_G_corr": 5.2003,
+   "dcolour": 0.1733,
+   "M1_range": [
+    0.7019,
+    1.2333
+   ],
+   "solutions": [
+    "Orbital"
+   ],
+   "primary_solution": "Orbital",
+   "f_plugin": 0.057,
+   "f95_MC": [
+    0.0533,
+    0.061
+   ]
+  },
+  "12": {
+   "source_id": "4370246910083179136",
+   "M_G": 8.352,
+   "A_G_gsp": 0.4144,
+   "M_G_corr": 7.9376,
+   "dcolour": 0.49,
+   "M1_range": [
+    0.4503,
+    0.8017
+   ],
+   "solutions": [
+    "Orbital"
+   ],
+   "primary_solution": "Orbital",
+   "f_plugin": 0.0777,
+   "f95_MC": [
+    0.0723,
+    0.0834
+   ]
+  },
+  "13": {
+   "source_id": "4375290679157690368",
+   "M_G": 1.2878,
+   "A_G_gsp": 0.4782,
+   "M_G_corr": 0.8096,
+   "dcolour": 0.9564,
+   "M1_range": [
+    1.5857,
+    2.7705
+   ],
+   "solutions": [
+    "Orbital",
+    "SB1"
+   ],
+   "primary_solution": "Orbital",
+   "f_plugin": 0.0576,
+   "f95_MC": [
+    0.0551,
+    0.0602
+   ]
+  }
+ },
+ "results": {
+  "1": {
+   "mass_axis": "非支持",
+   "phot_axis": "光度天井で確認",
+   "label": "BH非支持",
+   "reasons": [
+    "M2上限 0.27 < 3、光度天井の余裕 6.59 ≥ 1.5、色の旗 弱い注意"
+   ],
+   "margins": {
+    "A_G_max": 0.2636,
+    "margin_cand": -4.83,
+    "flip_margin": 6.59,
+    "M2_lo": 0.198,
+    "M2_hi": 0.275,
+    "colour_flag": "弱い注意"
+   },
+   "judged": true,
+   "extinction_state": "GSP_ONLY_PROVISIONAL"
+  },
+  "2": {
+   "mass_axis": "非支持",
+   "phot_axis": "光度天井で確認",
+   "label": "BH非支持",
+   "reasons": [
+    "M2上限 0.68 < 3、光度天井の余裕 5.36 ≥ 1.5、色の旗 なし"
+   ],
+   "margins": {
+    "A_G_max": 0.2389,
+    "margin_cand": -3.38,
+    "flip_margin": 5.36,
+    "M2_lo": 0.472,
+    "M2_hi": 0.678,
+    "colour_flag": "なし"
+   },
+   "judged": true,
+   "extinction_state": "GSP_ONLY_PROVISIONAL"
+  },
+  "3": {
+   "mass_axis": "非支持",
+   "phot_axis": "光度天井で確認",
+   "label": "BH非支持",
+   "reasons": [
+    "M2上限 0.77 < 3、光度天井の余裕 4.57 ≥ 1.5、色の旗 なし"
+   ],
+   "margins": {
+    "A_G_max": 0.7713,
+    "margin_cand": -3.65,
+    "flip_margin": 4.57,
+    "M2_lo": 0.54,
+    "M2_hi": 0.766,
+    "colour_flag": "なし"
+   },
+   "judged": true,
+   "extinction_state": "GSP_ONLY_PROVISIONAL"
+  },
+  "4": {
+   "mass_axis": "非支持",
+   "phot_axis": "光度天井で確認",
+   "label": "BH非支持",
+   "reasons": [
+    "M2上限 0.78 < 3、光度天井の余裕 3.09 ≥ 1.5、色の旗 なし"
+   ],
+   "margins": {
+    "A_G_max": 0.6234,
+    "margin_cand": -5.2,
+    "flip_margin": 3.09,
+    "M2_lo": 0.53,
+    "M2_hi": 0.777,
+    "colour_flag": "なし"
+   },
+   "judged": true,
+   "extinction_state": "GSP_ONLY_PROVISIONAL"
+  },
+  "5": {
+   "label": "判定保留（入力不足）",
+   "mass_axis": "判定不能",
+   "phot_axis": "判定不能",
+   "reasons": [
+    "加速度解（nss_acceleration_astro）が未確認のため、軌道解の有無が未確定。解なしとは扱わない（追補5の状態分離）"
+   ],
+   "margins": {},
+   "judged": false,
+   "extinction_state": "GSP_ONLY_PROVISIONAL"
+  },
+  "6": {
+   "mass_axis": "支持",
+   "phot_axis": "排除済み",
+   "label": "BH候補",
+   "reasons": [
+    "M2下限 8.47 > 3、測光余裕 7.11 ≥ 1.0、M_G,0 4.483448362688949 ≥ 2.0"
+   ],
+   "margins": {
+    "A_G_max": 0.8746,
+    "margin_cand": 7.11,
+    "flip_margin": 4.18,
+    "M2_lo": 8.466,
+    "M2_hi": 12.919,
+    "colour_flag": "なし"
+   },
+   "judged": true,
+   "extinction_state": "GSP_ONLY_PROVISIONAL"
+  },
+  "7": {
+   "mass_axis": "非支持",
+   "phot_axis": "光度天井で確認",
+   "label": "BH非支持",
+   "reasons": [
+    "M2上限 0.66 < 3、光度天井の余裕 3.69 ≥ 1.5、色の旗 なし"
+   ],
+   "margins": {
+    "A_G_max": 0.8268,
+    "margin_cand": -5.32,
+    "flip_margin": 3.69,
+    "M2_lo": 0.44,
+    "M2_hi": 0.664,
+    "colour_flag": "なし"
+   },
+   "judged": true,
+   "extinction_state": "GSP_ONLY_PROVISIONAL"
+  },
+  "8": {
+   "mass_axis": "非支持",
+   "phot_axis": "光度天井で確認",
+   "label": "BH非支持",
+   "reasons": [
+    "M2上限 0.49 < 3、光度天井の余裕 5.46 ≥ 1.5、色の旗 なし"
+   ],
+   "margins": {
+    "A_G_max": 0.8574,
+    "margin_cand": -4.72,
+    "flip_margin": 5.46,
+    "M2_lo": 0.311,
+    "M2_hi": 0.488,
+    "colour_flag": "なし"
+   },
+   "judged": true,
+   "extinction_state": "GSP_ONLY_PROVISIONAL"
+  },
+  "9": {
+   "mass_axis": "非支持",
+   "phot_axis": "光度天井で確認",
+   "label": "BH非支持",
+   "reasons": [
+    "M2上限 0.49 < 3、光度天井の余裕 3.54 ≥ 1.5、色の旗 なし"
+   ],
+   "margins": {
+    "A_G_max": 0.4808,
+    "margin_cand": -7.02,
+    "flip_margin": 3.54,
+    "M2_lo": 0.268,
+    "M2_hi": 0.488,
+    "colour_flag": "なし"
+   },
+   "judged": true,
+   "extinction_state": "GSP_ONLY_PROVISIONAL"
+  },
+  "10": {
+   "label": "判定保留（入力不足）",
+   "mass_axis": "判定不能",
+   "phot_axis": "判定不能",
+   "reasons": [
+    "加速度解（nss_acceleration_astro）が未確認のため、軌道解の有無が未確定。解なしとは扱わない（追補5の状態分離）"
+   ],
+   "margins": {},
+   "judged": false,
+   "extinction_state": "GSP_ONLY_PROVISIONAL"
+  },
+  "11": {
+   "mass_axis": "非支持",
+   "phot_axis": "光度天井で確認",
+   "label": "BH非支持",
+   "reasons": [
+    "M2上限 0.59 < 3、光度天井の余裕 4.90 ≥ 1.5、色の旗 弱い注意"
+   ],
+   "margins": {
+    "A_G_max": 0.5501,
+    "margin_cand": -4.45,
+    "flip_margin": 4.9,
+    "M2_lo": 0.402,
+    "M2_hi": 0.587,
+    "colour_flag": "弱い注意"
+   },
+   "judged": true,
+   "extinction_state": "GSP_ONLY_PROVISIONAL"
+  },
+  "12": {
+   "mass_axis": "非支持",
+   "phot_axis": "光度天井で確認",
+   "label": "判定保留",
+   "reasons": [
+    "M2上限 0.53 < 3、光度余裕 7.64 は十分だが、色の旗 要注意（主系列前提が弱い。追記6 §3）"
+   ],
+   "margins": {
+    "A_G_max": 0.4144,
+    "margin_cand": -2.04,
+    "flip_margin": 7.64,
+    "M2_lo": 0.363,
+    "M2_hi": 0.529,
+    "colour_flag": "要注意"
+   },
+   "judged": true,
+   "extinction_state": "GSP_ONLY_PROVISIONAL"
+  },
+  "13": {
+   "mass_axis": "非支持",
+   "phot_axis": "光度天井が不足",
+   "label": "判定保留",
+   "reasons": [
+    "M2上限 0.94 < 3 だが光度天井の余裕 0.51 < 1.5（M2>3 の主系列伴星を排除できない）"
+   ],
+   "margins": {
+    "A_G_max": 0.4782,
+    "margin_cand": -6.81,
+    "flip_margin": 0.51,
+    "M2_lo": 0.651,
+    "M2_hi": 0.939,
+    "colour_flag": "不適"
+   },
+   "judged": true,
+   "extinction_state": "GSP_ONLY_PROVISIONAL"
+  }
+ },
+ "extinction_state_note": "全件 GSP_ONLY_PROVISIONAL（TGE 未取得）。phot_axis の「光度天井で確認」は GSP 単独での確認を意味する。状態の定義は dr4_extinction_state_note_2026-12-03.md"
+}
