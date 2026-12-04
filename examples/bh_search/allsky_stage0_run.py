@@ -255,6 +255,21 @@ def submatrix_and_clip_check(nss_rows, corr_rows):
                 "f95": [float(v) for v in np.percentile(
                     (X[keep, 0] / X[keep, 1]) ** 3
                     / (X[keep, 2] / 365.25) ** 2, [2.5, 97.5])]}
+            # unified a0 policy (v100-A): clip floors on parallax /
+            # period, and a0 <= 0 samples excluded (unphysical draws)
+            keep_a0 = X[:, 0] > 0
+            Xc = X[keep_a0]
+            f_clip_u = (Xc[:, 0]
+                        / np.clip(Xc[:, 1], 0.05, None)) ** 3 \
+                / (np.clip(Xc[:, 2], 1.0, None) / 365.25) ** 2
+            entry["mc_clip_unified_a0"] = {
+                "f95": [float(v) for v in
+                        np.percentile(f_clip_u, [2.5, 97.5])],
+                "note": ("same floors as run_mc, with a0 <= 0 "
+                         "samples excluded in both modes; run_mc "
+                         "itself counts them without excluding "
+                         "(n_a0_nonpositive), so the modes differ "
+                         "only when that count is > 0")}
         out_rows.append(entry)
     return out_rows
 
@@ -323,17 +338,18 @@ def main():
     copy_prim, _ = select_primaries(copy_rows)
     comparisons = []
     for src, p in sorted(prim.items()):
-        row = {"source_id": src}
+        row = {"source_id": src,
+               "primary_solution_type": p["solution_type"]}
         rp = copy_prim.get(src)
         for f in FIELDS:
             if f == "source_id":
                 row["source_id_match"] = rp is not None
             elif rp is None:
-                row[f] = None
+                row[f + "_match"] = None
             elif isinstance(p[f], float):
-                row[f] = abs(p[f] - rp[f]) < 1e-9
+                row[f + "_match"] = abs(p[f] - rp[f]) < 1e-9
             else:
-                row[f] = p[f] == rp[f]
+                row[f + "_match"] = p[f] == rp[f]
         row["all_fields_match"] = all(
             v is True for v in row.values() if isinstance(v, bool))
         status, fval = classify_and_compute(p)
@@ -397,14 +413,34 @@ def main():
                 "variable component'"),
             "model_definition_source": (
                 "Gaia DR4 preliminary data model draft (CU9, "
-                "2026-05-20, issue D rev 0): the Thiele-Innes "
-                "elements are defined as those 'of the orbit of "
-                "the photocentre (for the orbital model)'"),
+                "2026-05-20, issue D rev 0), draft text dm.txt "
+                "line 41664 ff.: 'The Thiele-Innes element A of "
+                "the orbit of the photocentre (for the orbital "
+                "model)' (same wording for B, F, G)"),
             "scope_note": (
                 "the 'variable component' alternative belongs to "
                 "the VIM solution class, which is not among the "
                 "stage-1 solution types; the final-DR4 collation "
                 "of the draft remains open"),
+        },
+        "stage0_remaining": {
+            "blocking_primary_mc_scope": [
+                "independent fresh re-fetch comparison "
+                "(archive-gated)",
+                "ESA real-fetch format verification "
+                "(archive-gated)"],
+            "full_data_completeness": [
+                "SB1 correlation parameter order not established "
+                "(4 rows gated out of full-covariance use)",
+                "RVS correlations not fetched",
+                "OrbitalAlternative full-precision (JSON-format) "
+                "correlations not fetched (full-matrix min "
+                "eigenvalue at rounding level; the 3-variable "
+                "submatrices are positive definite, recorded "
+                "separately)"],
+            "note": ("stage 0 covers both scopes; the v100 "
+                     "wording that named only the two blocking "
+                     "items was incomplete (v100-A)"),
         },
         "guard_self_test": guard_self_test(),
         "hashes": {p: sha(p) for p in [

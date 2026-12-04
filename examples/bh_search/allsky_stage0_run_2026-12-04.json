@@ -42,13 +42,14 @@
  "primary_comparisons": [
   {
    "source_id": "4370246910083179136",
+   "primary_solution_type": "Orbital",
    "source_id_match": true,
-   "solution_type": true,
-   "subtype": true,
-   "period": true,
-   "eccentricity": true,
-   "semi_major_axis": true,
-   "parallax": true,
+   "solution_type_match": true,
+   "subtype_match": true,
+   "period_match": true,
+   "eccentricity_match": true,
+   "semi_major_axis_match": true,
+   "parallax_match": true,
    "all_fields_match": true,
    "input_status": "valid",
    "f_phot_proxy": 0.07770791278997373,
@@ -58,13 +59,14 @@
   },
   {
    "source_id": "4370289481799067008",
+   "primary_solution_type": "Orbital",
    "source_id_match": true,
-   "solution_type": true,
-   "subtype": true,
-   "period": true,
-   "eccentricity": true,
-   "semi_major_axis": true,
-   "parallax": true,
+   "solution_type_match": true,
+   "subtype_match": true,
+   "period_match": true,
+   "eccentricity_match": true,
+   "semi_major_axis_match": true,
+   "parallax_match": true,
    "all_fields_match": true,
    "input_status": "valid",
    "f_phot_proxy": 0.01941371900888226,
@@ -74,13 +76,14 @@
   },
   {
    "source_id": "4370422312249022848",
+   "primary_solution_type": "AstroSpectroSB1",
    "source_id_match": true,
-   "solution_type": true,
-   "subtype": true,
-   "period": true,
-   "eccentricity": true,
-   "semi_major_axis": true,
-   "parallax": true,
+   "solution_type_match": true,
+   "subtype_match": true,
+   "period_match": true,
+   "eccentricity_match": true,
+   "semi_major_axis_match": true,
+   "parallax_match": true,
    "all_fields_match": true,
    "input_status": "valid",
    "f_phot_proxy": 0.08519470243768074,
@@ -90,13 +93,14 @@
   },
   {
    "source_id": "4370722517581033088",
+   "primary_solution_type": "Orbital",
    "source_id_match": true,
-   "solution_type": true,
-   "subtype": true,
-   "period": true,
-   "eccentricity": true,
-   "semi_major_axis": true,
-   "parallax": true,
+   "solution_type_match": true,
+   "subtype_match": true,
+   "period_match": true,
+   "eccentricity_match": true,
+   "semi_major_axis_match": true,
+   "parallax_match": true,
    "all_fields_match": true,
    "input_status": "valid",
    "f_phot_proxy": 0.057013929715106625,
@@ -106,13 +110,14 @@
   },
   {
    "source_id": "4370723823251080832",
+   "primary_solution_type": "Orbital",
    "source_id_match": true,
-   "solution_type": true,
-   "subtype": true,
-   "period": true,
-   "eccentricity": true,
-   "semi_major_axis": true,
-   "parallax": true,
+   "solution_type_match": true,
+   "subtype_match": true,
+   "period_match": true,
+   "eccentricity_match": true,
+   "semi_major_axis_match": true,
+   "parallax_match": true,
    "all_fields_match": true,
    "input_status": "valid",
    "f_phot_proxy": 0.06834374209839059,
@@ -122,13 +127,14 @@
   },
   {
    "source_id": "4373465352415301632",
+   "primary_solution_type": "Orbital",
    "source_id_match": true,
-   "solution_type": true,
-   "subtype": true,
-   "period": true,
-   "eccentricity": true,
-   "semi_major_axis": true,
-   "parallax": true,
+   "solution_type_match": true,
+   "subtype_match": true,
+   "period_match": true,
+   "eccentricity_match": true,
+   "semi_major_axis_match": true,
+   "parallax_match": true,
    "all_fields_match": true,
    "input_status": "valid",
    "f_phot_proxy": 8.721930335014855,
@@ -138,13 +144,14 @@
   },
   {
    "source_id": "4373878115952155776",
+   "primary_solution_type": "Orbital",
    "source_id_match": true,
-   "solution_type": true,
-   "subtype": true,
-   "period": true,
-   "eccentricity": true,
-   "semi_major_axis": true,
-   "parallax": true,
+   "solution_type_match": true,
+   "subtype_match": true,
+   "period_match": true,
+   "eccentricity_match": true,
+   "semi_major_axis_match": true,
+   "parallax_match": true,
    "all_fields_match": true,
    "input_status": "valid",
    "f_phot_proxy": 0.03917355523552297,
@@ -154,13 +161,14 @@
   },
   {
    "source_id": "4373996966286538240",
+   "primary_solution_type": "Orbital",
    "source_id_match": true,
-   "solution_type": true,
-   "subtype": true,
-   "period": true,
-   "eccentricity": true,
-   "semi_major_axis": true,
-   "parallax": true,
+   "solution_type_match": true,
+   "subtype_match": true,
+   "period_match": true,
+   "eccentricity_match": true,
+   "semi_major_axis_match": true,
+   "parallax_match": true,
    "all_fields_match": true,
    "input_status": "valid",
    "f_phot_proxy": 0.013513359858087626,
@@ -170,13 +178,14 @@
   },
   {
    "source_id": "4374096880110414080",
+   "primary_solution_type": "AstroSpectroSB1",
    "source_id_match": true,
-   "solution_type": true,
-   "subtype": true,
-   "period": true,
-   "eccentricity": true,
-   "semi_major_axis": true,
-   "parallax": true,
+   "solution_type_match": true,
+   "subtype_match": true,
+   "period_match": true,
+   "eccentricity_match": true,
+   "semi_major_axis_match": true,
+   "parallax_match": true,
    "all_fields_match": true,
    "input_status": "valid",
    "f_phot_proxy": 0.05659627943604487,
@@ -186,13 +195,14 @@
   },
   {
    "source_id": "4375290679157690368",
+   "primary_solution_type": "Orbital",
    "source_id_match": true,
-   "solution_type": true,
-   "subtype": true,
-   "period": true,
-   "eccentricity": true,
-   "semi_major_axis": true,
-   "parallax": true,
+   "solution_type_match": true,
+   "subtype_match": true,
+   "period_match": true,
+   "eccentricity_match": true,
+   "semi_major_axis_match": true,
+   "parallax_match": true,
    "all_fields_match": true,
    "input_status": "valid",
    "f_phot_proxy": 0.05759278236491371,
@@ -202,13 +212,14 @@
   },
   {
    "source_id": "4375405814342089344",
+   "primary_solution_type": "Orbital",
    "source_id_match": true,
-   "solution_type": true,
-   "subtype": true,
-   "period": true,
-   "eccentricity": true,
-   "semi_major_axis": true,
-   "parallax": true,
+   "solution_type_match": true,
+   "subtype_match": true,
+   "period_match": true,
+   "eccentricity_match": true,
+   "semi_major_axis_match": true,
+   "parallax_match": true,
    "all_fields_match": true,
    "input_status": "valid",
    "f_phot_proxy": 0.10306112730576106,
@@ -513,6 +524,13 @@
      0.07265630248845338,
      0.08303598464360451
     ]
+   },
+   "mc_clip_unified_a0": {
+    "f95": [
+     0.07265630248845338,
+     0.08303598464360451
+    ],
+    "note": "same floors as run_mc, with a0 <= 0 samples excluded in both modes; run_mc itself counts them without excluding (n_a0_nonpositive), so the modes differ only when that count is > 0"
    }
   },
   {
@@ -541,6 +559,13 @@
      0.014133882729891254,
      0.025840179345983566
     ]
+   },
+   "mc_clip_unified_a0": {
+    "f95": [
+     0.014133882729891254,
+     0.025840179345983566
+    ],
+    "note": "same floors as run_mc, with a0 <= 0 samples excluded in both modes; run_mc itself counts them without excluding (n_a0_nonpositive), so the modes differ only when that count is > 0"
    }
   },
   {
@@ -563,6 +588,13 @@
      0.08210449545542858,
      0.08835065930265093
     ]
+   },
+   "mc_clip_unified_a0": {
+    "f95": [
+     0.08210449545542858,
+     0.08835065930265093
+    ],
+    "note": "same floors as run_mc, with a0 <= 0 samples excluded in both modes; run_mc itself counts them without excluding (n_a0_nonpositive), so the modes differ only when that count is > 0"
    }
   },
   {
@@ -591,6 +623,13 @@
      0.054646008284695576,
      0.05946914371165653
     ]
+   },
+   "mc_clip_unified_a0": {
+    "f95": [
+     0.054646008284695576,
+     0.05946914371165653
+    ],
+    "note": "same floors as run_mc, with a0 <= 0 samples excluded in both modes; run_mc itself counts them without excluding (n_a0_nonpositive), so the modes differ only when that count is > 0"
    }
   },
   {
@@ -613,6 +652,13 @@
      0.06622697085263503,
      0.07054046352460717
     ]
+   },
+   "mc_clip_unified_a0": {
+    "f95": [
+     0.06622697085263503,
+     0.07054046352460717
+    ],
+    "note": "same floors as run_mc, with a0 <= 0 samples excluded in both modes; run_mc itself counts them without excluding (n_a0_nonpositive), so the modes differ only when that count is > 0"
    }
   },
   {
@@ -635,6 +681,13 @@
      7.146658400986881,
      10.53627927312396
     ]
+   },
+   "mc_clip_unified_a0": {
+    "f95": [
+     7.146658400986881,
+     10.53627927312396
+    ],
+    "note": "same floors as run_mc, with a0 <= 0 samples excluded in both modes; run_mc itself counts them without excluding (n_a0_nonpositive), so the modes differ only when that count is > 0"
    }
   },
   {
@@ -657,6 +710,13 @@
      0.03441877901851787,
      0.044467154995726454
     ]
+   },
+   "mc_clip_unified_a0": {
+    "f95": [
+     0.03441877901851787,
+     0.044467154995726454
+    ],
+    "note": "same floors as run_mc, with a0 <= 0 samples excluded in both modes; run_mc itself counts them without excluding (n_a0_nonpositive), so the modes differ only when that count is > 0"
    }
   },
   {
@@ -685,6 +745,13 @@
      0.013344411454129018,
      0.013684826757199915
     ]
+   },
+   "mc_clip_unified_a0": {
+    "f95": [
+     0.013344411454129018,
+     0.013684826757199915
+    ],
+    "note": "same floors as run_mc, with a0 <= 0 samples excluded in both modes; run_mc itself counts them without excluding (n_a0_nonpositive), so the modes differ only when that count is > 0"
    }
   },
   {
@@ -707,6 +774,13 @@
      0.05507691662691012,
      0.05813800373220275
     ]
+   },
+   "mc_clip_unified_a0": {
+    "f95": [
+     0.05507691662691012,
+     0.05813800373220275
+    ],
+    "note": "same floors as run_mc, with a0 <= 0 samples excluded in both modes; run_mc itself counts them without excluding (n_a0_nonpositive), so the modes differ only when that count is > 0"
    }
   },
   {
@@ -729,6 +803,13 @@
      0.05540378499482682,
      0.059864275000797953
     ]
+   },
+   "mc_clip_unified_a0": {
+    "f95": [
+     0.05540378499482682,
+     0.059864275000797953
+    ],
+    "note": "same floors as run_mc, with a0 <= 0 samples excluded in both modes; run_mc itself counts them without excluding (n_a0_nonpositive), so the modes differ only when that count is > 0"
    }
   },
   {
@@ -751,13 +832,32 @@
      0.10024328885623002,
      0.10596323432497466
     ]
+   },
+   "mc_clip_unified_a0": {
+    "f95": [
+     0.10024328885623002,
+     0.10596323432497466
+    ],
+    "note": "same floors as run_mc, with a0 <= 0 samples excluded in both modes; run_mc itself counts them without excluding (n_a0_nonpositive), so the modes differ only when that count is > 0"
    }
   }
  ],
  "semantics_provenance": {
   "column_description_source": "fetched TAP metadata of the DR4 archive service (ARI mirror), retrieved 2026-12-02: 'Angular semi-major axis of the photocentre or of the variable component'",
-  "model_definition_source": "Gaia DR4 preliminary data model draft (CU9, 2026-05-20, issue D rev 0): the Thiele-Innes elements are defined as those 'of the orbit of the photocentre (for the orbital model)'",
+  "model_definition_source": "Gaia DR4 preliminary data model draft (CU9, 2026-05-20, issue D rev 0), draft text dm.txt line 41664 ff.: 'The Thiele-Innes element A of the orbit of the photocentre (for the orbital model)' (same wording for B, F, G)",
   "scope_note": "the 'variable component' alternative belongs to the VIM solution class, which is not among the stage-1 solution types; the final-DR4 collation of the draft remains open"
+ },
+ "stage0_remaining": {
+  "blocking_primary_mc_scope": [
+   "independent fresh re-fetch comparison (archive-gated)",
+   "ESA real-fetch format verification (archive-gated)"
+  ],
+  "full_data_completeness": [
+   "SB1 correlation parameter order not established (4 rows gated out of full-covariance use)",
+   "RVS correlations not fetched",
+   "OrbitalAlternative full-precision (JSON-format) correlations not fetched (full-matrix min eigenvalue at rounding level; the 3-variable submatrices are positive definite, recorded separately)"
+  ],
+  "note": "stage 0 covers both scopes; the v100 wording that named only the two blocking items was incomplete (v100-A)"
  },
  "guard_self_test": [
   {
@@ -826,6 +926,6 @@
   "rvs_two_body_orbit_13.json": "c6b9dcba7e3f96c40edce5c6ca9d523984daa0586a95b33151520ee357942589",
   "dr4_data/nss_two_body_orbit_13.json": "2da5f29db2ae058a58a2244113753ff0614a30935096b81a505a3e25999a00bb",
   "dr4_correlations_13_2026-12-03.csv": "35b1263c151b44ba6b9a476070af3b57c9ed90e3afb85c58245b547c9be47e63",
-  "allsky_stage0_run.py": "eaa149c70bbe0a6caf90cb137561e42ca8efcb804816cd7d3ce3ee3fb9581e46"
+  "allsky_stage0_run.py": "7837f114c99f6bf950c299af9d35c899c4285e8db7615c98af1b4cf1c9fbd3e7"
  }
 }
