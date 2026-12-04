@@ -118,6 +118,8 @@ for sid, num in sorted(C0.NUM.items(), key=lambda kv: kv[1]):
                         "reference_checked_date": "2026-12-04",
                         "rvs_table": "rvs_two_body_orbit",
                         "rvs_solution_class": "LIA (table-level classification; fetched rows carry no solution_type column)",
+                        "period_ecc_consistency_checked": True,
+                        "official_exclusion_list_match_status": "not_checked",
                         "period_z": lia_zp, "eccentricity_z": lia_ze,
                         "period_pass": bool(lia_zp < 3), "eccentricity_pass": bool(lia_ze < 3)},
                     "ridge_eps_on_correlation": EPS_RIDGE, "rho_P_e_NSS": float(rho),
