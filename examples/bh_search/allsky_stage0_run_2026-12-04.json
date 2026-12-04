@@ -4,8 +4,15 @@
   "nss": {
    "correlations_in_file": false,
    "bit_index_in_file": true,
-   "correlations_state": "fetched_separately",
-   "correlations_separate_rows": 18
+   "correlations_state": "fetched_separately_verified",
+   "correlations_separate_rows": 18,
+   "correlation_mapping": {
+    "n_nss_rows": 18,
+    "n_csv_rows": 18,
+    "rows_fully_checked": 18,
+    "problems": [],
+    "state": "fetched_separately_verified"
+   }
   },
   "rvs": {
    "correlations_in_file": false,
@@ -319,6 +326,6 @@
   "rvs_two_body_orbit_13.json": "c6b9dcba7e3f96c40edce5c6ca9d523984daa0586a95b33151520ee357942589",
   "dr4_data/nss_two_body_orbit_13.json": "2da5f29db2ae058a58a2244113753ff0614a30935096b81a505a3e25999a00bb",
   "dr4_correlations_13_2026-12-03.csv": "35b1263c151b44ba6b9a476070af3b57c9ed90e3afb85c58245b547c9be47e63",
-  "allsky_stage0_run.py": "6c15cb7d6a34bb1e1ced40bcb897b102e1a4e48a958218c654f55290f12861ba"
+  "allsky_stage0_run.py": "0ba0ac71e05ffe9b82d2259bb864debf651ddcb3013e83d14551574627c3305b"
  }
 }

@@ -23,6 +23,7 @@ Changes from v2:
 import csv
 import hashlib
 import json
+import math
 from collections import Counter
 
 PREF = ["Orbital", "AstroSpectroSB1", "OrbitalAlternative"]
@@ -74,6 +75,9 @@ def classify_and_compute(row):
         a0, plx, per = float(a0), float(plx), float(per)
     except (TypeError, ValueError):
         return "calculation_error", None
+    if not (math.isfinite(a0) and math.isfinite(plx)
+            and math.isfinite(per)):
+        return "invalid_nonfinite_input", None
     if plx <= 0:
         return "invalid_parallax", None
     if per <= 0:
@@ -81,9 +85,64 @@ def classify_and_compute(row):
     if a0 <= 0:
         return "invalid_semimajor_axis", None
     try:
-        return "valid", (a0 / plx) ** 3 / (per / 365.25) ** 2
+        f = (a0 / plx) ** 3 / (per / 365.25) ** 2
     except Exception:
         return "calculation_error", None
+    if not math.isfinite(f):
+        return "invalid_nonfinite_input", None
+    return "valid", f
+
+
+def verify_correlation_mapping(nss_rows, corr_rows):
+    """Row-level join check between the NSS rows and the separate
+    correlations CSV (v97-A). Keys are (source_id, solution_type);
+    the CSV has no subtype column, so subtype ambiguity is checked
+    on the NSS side. bit_index must agree; the correlation count
+    must equal (k-1)(k-2)/2 for k = popcount(bit_index)."""
+    def key(r):
+        return (str(r["source_id"]), r["solution_type"])
+    nss_keys = Counter(key(r) for r in nss_rows)
+    csv_keys = Counter(key(r) for r in corr_rows)
+    nss_by_key = {key(r): r for r in nss_rows}
+    problems = []
+    if any(v > 1 for v in nss_keys.values()):
+        problems.append("duplicate NSS keys")
+    if any(v > 1 for v in csv_keys.values()):
+        problems.append("duplicate CSV keys")
+    if set(nss_keys) != set(csv_keys):
+        problems.append("key sets differ")
+    subtypes = {}
+    for r in nss_rows:
+        subtypes.setdefault(key(r), set()).add(r["subtype"])
+    ambiguous = [k for k, v in subtypes.items() if len(v) > 1]
+    if ambiguous:
+        problems.append("subtype ambiguity on NSS side")
+    checked = 0
+    for r in corr_rows:
+        n = nss_by_key.get(key(r))
+        if n is None:
+            problems.append(f"no NSS row for {key(r)}")
+            continue
+        if int(r["bit_index"]) != int(n["bit_index"]):
+            problems.append(f"bit_index mismatch for {key(r)}")
+            continue
+        k = bin(int(r["bit_index"])).count("1")
+        expected = (k - 1) * (k - 2) // 2
+        vals = [v for v in r["correlations"].strip("{}").split(",")
+                if v.strip()]
+        if len(vals) != expected:
+            problems.append(
+                f"correlation count {len(vals)} != {expected} "
+                f"for {key(r)}")
+            continue
+        checked += 1
+    return {
+        "n_nss_rows": len(nss_rows), "n_csv_rows": len(corr_rows),
+        "rows_fully_checked": checked,
+        "problems": problems,
+        "state": "fetched_separately_verified" if not problems
+                 else "correlation_mapping_incomplete",
+    }
 
 
 def select_primaries(rows):
@@ -114,6 +173,7 @@ def main():
     nss_esa, _, _, _ = load_rows("/tmp/nss_esa_twin.json")
     corr_rows = list(csv.DictReader(
         open("dr4_correlations_13_2026-12-03.csv")))
+    mapping = verify_correlation_mapping(nss, corr_rows)
     prim, held = select_primaries(nss)
     copy_prim, _ = select_primaries(copy_rows)
     comparisons = []
@@ -157,8 +217,9 @@ def main():
         "input_completeness": {
             "nss": {"correlations_in_file": "correlations" in nss_cols,
                     "bit_index_in_file": "bit_index" in nss_cols,
-                    "correlations_state": "fetched_separately",
-                    "correlations_separate_rows": len(corr_rows)},
+                    "correlations_state": mapping["state"],
+                    "correlations_separate_rows": len(corr_rows),
+                    "correlation_mapping": mapping},
             "rvs": {"correlations_in_file": "correlations" in rvs_cols,
                     "bit_index_in_file": "bit_index" in rvs_cols,
                     "correlations_state": "not_fetched"},
