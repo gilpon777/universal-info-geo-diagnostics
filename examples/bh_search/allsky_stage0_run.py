@@ -194,6 +194,71 @@ def correlation_integrity(corr_rows):
     return results
 
 
+def submatrix_and_clip_check(nss_rows, corr_rows):
+    """v99-A: (A) record the full-matrix and the 3-variable
+    (semi_major_axis, parallax, period) submatrix minimum
+    eigenvalues separately for every reconstructed row;
+    (B) for the primary solutions, quantify the MC floor
+    (clip) effect: floor-hit counts, the clip-mode interval,
+    and the exclude-mode interval (samples below the floors
+    dropped instead of clipped), same seed and draws."""
+    import sys
+    sys.path.insert(0, ".")
+    import numpy as np
+    from dr4_fullcov_common import ORDERS, build_R, run_mc
+    corr = {(str(r["source_id"]), r["solution_type"]): r
+            for r in corr_rows}
+    prim, _ = select_primaries(nss_rows)
+    out_rows = []
+    for r in nss_rows:
+        key = (str(r["source_id"]), r["solution_type"])
+        cr = corr.get(key)
+        if cr is None or r["solution_type"] not in ORDERS:
+            continue
+        vals = [float(v) for v in
+                cr["correlations"].strip("{}").split(",") if v.strip()]
+        names = ORDERS[r["solution_type"]]
+        R = build_R(vals, len(names))
+        ix = [names.index("semi_major_axis"), names.index("parallax"),
+              names.index("period")]
+        sub = R[np.ix_(ix, ix)]
+        entry = {"source_id": key[0], "solution_type": key[1],
+                 "min_eig_full": float(np.linalg.eigvalsh(R).min()),
+                 "min_eig_3var": float(np.linalg.eigvalsh(sub).min())}
+        if prim.get(key[0]) is r:
+            clip = run_mc(r, R, seed=20261203)
+            entry["mc_clip"] = {
+                "f95": clip["f95_joint"],
+                "n_parallax_floor": clip["n_parallax_floor"],
+                "n_period_floor": clip["n_period_floor"],
+                "n_a0_nonpositive": clip["n_a0_nonpositive"]}
+            # exclude mode: same corrected submatrix as run_mc
+            w, V = np.linalg.eigh(sub)
+            if w.min() < 0:
+                wf = np.clip(w, 0.0, None)
+                sf = (V * wf) @ V.T
+                dg = np.sqrt(np.outer(np.diag(sf), np.diag(sf)))
+                sub_c = sf / dg
+            else:
+                sub_c = sub
+            mu = np.array([r["semi_major_axis"], r["parallax"],
+                           r["period"]], float)
+            sd = np.array([r["semi_major_axis_error"],
+                           r["parallax_error"], r["period_error"]],
+                          float)
+            cov = np.outer(sd, sd) * sub_c
+            rng = np.random.default_rng(20261203)
+            X = rng.multivariate_normal(mu, cov, size=200000)
+            keep = (X[:, 0] > 0) & (X[:, 1] > 0.05) & (X[:, 2] > 1.0)
+            entry["mc_exclude"] = {
+                "n_dropped": int((~keep).sum()),
+                "f95": [float(v) for v in np.percentile(
+                    (X[keep, 0] / X[keep, 1]) ** 3
+                    / (X[keep, 2] / 365.25) ** 2, [2.5, 97.5])]}
+        out_rows.append(entry)
+    return out_rows
+
+
 def guard_self_test():
     """Synthetic bad-input tests for classify_and_compute (v98-A).
     Every abnormal input must NOT come back as valid."""
@@ -322,6 +387,25 @@ def main():
             g["input_status"] for g in guard_table)),
         "guard_table_all_rows": guard_table,
         "correlation_integrity": correlation_integrity(corr_rows),
+        "submatrix_and_clip_check": submatrix_and_clip_check(
+            nss, corr_rows),
+        "semantics_provenance": {
+            "column_description_source": (
+                "fetched TAP metadata of the DR4 archive service "
+                "(ARI mirror), retrieved 2026-12-02: 'Angular "
+                "semi-major axis of the photocentre or of the "
+                "variable component'"),
+            "model_definition_source": (
+                "Gaia DR4 preliminary data model draft (CU9, "
+                "2026-05-20, issue D rev 0): the Thiele-Innes "
+                "elements are defined as those 'of the orbit of "
+                "the photocentre (for the orbital model)'"),
+            "scope_note": (
+                "the 'variable component' alternative belongs to "
+                "the VIM solution class, which is not among the "
+                "stage-1 solution types; the final-DR4 collation "
+                "of the draft remains open"),
+        },
         "guard_self_test": guard_self_test(),
         "hashes": {p: sha(p) for p in [
             "nss_two_body_orbit_13.json", "rvs_two_body_orbit_13.json",
