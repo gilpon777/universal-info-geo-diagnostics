@@ -85,11 +85,29 @@ for sid, num in sorted(C0.NUM.items(), key=lambda kv: kv[1]):
     # z は NSS 主解の誤差で割る（公式の定義どおり）。
     lia_zp = abs(float(rv["period"]) - float(prim["period"])) / float(prim["period_error"])
     lia_ze = abs(float(rv["eccentricity"]) - float(prim["eccentricity"])) / float(prim["eccentricity_error"])
-    # v85: 白色化した偏差ベクトルの方向（補助情報。物理的帰属は相関を
-    # 通じて解釈するため、単独では結論に使わない）
-    phi_dev_deg = float(np.degrees(np.arctan2(z[1], z[0])))
+    # v85/v87: 偏差方向。v85 で入れた phi は z（成分ごとの標準化）の
+    # 角度で、相関を除いた意味での白色化ではなかった（ChatGPT v86-A
+    # の指摘で訂正）。真の白色化は2通り記録する：
+    #   w_chol = L^-1 z（R = L L^T、Cholesky。順序依存）
+    #   w_sym  = R^-1/2 z（対称な逆平方根。固有分解経由）
+    # 寄与率は D2 = z^T R^-1 z の成分別内訳 z_i (R^-1 z)_i / D2
+    # （相関があると負にもなり得る。合計は1）。
+    phi_unwhitened_deg = float(np.degrees(np.arctan2(z[1], z[0])))
+    Lchol = np.linalg.cholesky(R)
+    w_chol = np.linalg.solve(Lchol, z)
+    phi_white_chol_deg = float(np.degrees(np.arctan2(w_chol[1], w_chol[0])))
+    evals, evecs = np.linalg.eigh(R)
+    Rinvhalf = (evecs / np.sqrt(evals)) @ evecs.T
+    w_sym = Rinvhalf @ z
+    phi_white_sym_deg = float(np.degrees(np.arctan2(w_sym[1], w_sym[0])))
+    Rinv_z = np.linalg.solve(R, z)
+    contrib = z * Rinv_z / D2_scaled
     results[num] = {"D2": D2, "D2_scaled": D2_scaled, "D2_ridge": D2_ridge,
-                    "phi_dev_deg_aux": phi_dev_deg,
+                    "phi_unwhitened_deg_aux": phi_unwhitened_deg,
+                    "phi_white_chol_deg_aux": phi_white_chol_deg,
+                    "phi_white_sym_deg_aux": phi_white_sym_deg,
+                    "contrib_share_period": float(contrib[0]),
+                    "contrib_share_ecc": float(contrib[1]),
                     "selection": {"solution_type": prim["solution_type"],
                                   "solution_id": str(prim["solution_id"]),
                                   "n_candidates": len(cands),
