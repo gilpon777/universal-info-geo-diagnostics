@@ -30,10 +30,22 @@ PREF = ["Orbital", "AstroSpectroSB1", "OrbitalAlternative"]
 FIELDS = ["source_id", "solution_type", "subtype", "period",
           "eccentricity", "semi_major_axis", "parallax"]
 SEMANTICS = {
-    "Orbital": ("photocentre", "assumed_by_model"),
-    "OrbitalAlternative": ("photocentre", "supported_by_check"),
-    "AstroSpectroSB1": ("photocentre", "assumed_by_model"),
-    "SB1": ("not_used", "out_of_stage1_scope"),
+    # solution_type: (semantics value, numeric reconstruction status,
+    #                 physical semantics status)
+    # Numeric reproduction (TI->a0) and physical meaning are recorded
+    # separately (v98-A). The astrometric models define their fitted
+    # orbit as the photocentre orbit (DR4 data model: the Thiele-Innes
+    # elements are "of the orbit of the photocentre (for the orbital
+    # model)"); the "variable component" alternative in the column
+    # description belongs to the VIM solution class, which is not in
+    # the stage-1 scope. The semantics status is therefore
+    # defined_by_model, not empirically confirmed per row.
+    "Orbital": ("photocentre", "not_checked", "defined_by_model"),
+    "OrbitalAlternative": ("photocentre", "supported_by_check",
+                           "defined_by_model"),
+    "AstroSpectroSB1": ("photocentre", "not_checked",
+                        "defined_by_model"),
+    "SB1": ("not_used", "not_checked", "out_of_stage1_scope"),
 }
 COLUMN_DESCRIPTION = ("Angular semi-major axis of the photocentre "
                       "or of the variable component (fetched "
@@ -145,6 +157,74 @@ def verify_correlation_mapping(nss_rows, corr_rows):
     }
 
 
+def correlation_integrity(corr_rows):
+    """Per-row correlation checks (v98-A): values finite and within
+    [-1, 1]; where the parameter order is established in this
+    project (dr4_fullcov_common.ORDERS), reconstruct the matrix and
+    record its minimum eigenvalue. SB1 rows: the parameter order is
+    not established here, so the matrix check stays pending and
+    those rows are gated out of full-covariance use."""
+    import sys
+    sys.path.insert(0, ".")
+    import numpy as np
+    from dr4_fullcov_common import ORDERS, build_R
+    results = []
+    for r in corr_rows:
+        vals = [float(v) for v in
+                r["correlations"].strip("{}").split(",") if v.strip()]
+        row = {"source_id": str(r["source_id"]),
+               "solution_type": r["solution_type"],
+               "values_finite": all(math.isfinite(v) for v in vals),
+               "values_in_range": all(abs(v) <= 1.0 for v in vals)}
+        if r["solution_type"] in ORDERS:
+            n = len(ORDERS[r["solution_type"]])
+            try:
+                R = build_R(vals, n)
+                row["matrix_check"] = "reconstructed"
+                row["min_eigenvalue"] = float(
+                    np.linalg.eigvalsh(R).min())
+                row["positive_definite"] = row["min_eigenvalue"] > 0
+            except ValueError as e:
+                row["matrix_check"] = f"failed: {e}"
+                row["positive_definite"] = False
+        else:
+            row["matrix_check"] = "pending_parameter_order"
+            row["positive_definite"] = None
+        results.append(row)
+    return results
+
+
+def guard_self_test():
+    """Synthetic bad-input tests for classify_and_compute (v98-A).
+    Every abnormal input must NOT come back as valid."""
+    base = {"semi_major_axis": 2.0, "parallax": 2.0, "period": 100.0}
+    cases = [
+        ("valid_control", {}, "valid"),
+        ("nan_a0", {"semi_major_axis": float("nan")},
+         "invalid_nonfinite_input"),
+        ("inf_parallax", {"parallax": float("inf")},
+         "invalid_nonfinite_input"),
+        ("neg_inf_period", {"period": float("-inf")},
+         "invalid_nonfinite_input"),
+        ("zero_parallax", {"parallax": 0.0}, "invalid_parallax"),
+        ("neg_parallax", {"parallax": -1.0}, "invalid_parallax"),
+        ("zero_period", {"period": 0.0}, "invalid_period"),
+        ("neg_a0", {"semi_major_axis": -0.5},
+         "invalid_semimajor_axis"),
+        ("missing_a0", {"semi_major_axis": None}, "missing_input"),
+        ("overflow", {"semi_major_axis": 1e308, "parallax": 1e-308},
+         "invalid_nonfinite_input"),
+    ]
+    results = []
+    for name, override, expected in cases:
+        row = dict(base)
+        row.update(override)
+        status, _ = classify_and_compute(row)
+        results.append({"case": name, "expected": expected,
+                        "got": status, "passed": status == expected})
+    return results
+
+
 def select_primaries(rows):
     by_src = {}
     for r in rows:
@@ -194,9 +274,10 @@ def main():
         status, fval = classify_and_compute(p)
         row["input_status"] = status
         row["f_phot_proxy"] = fval
-        sem, sem_status = SEMANTICS[p["solution_type"]]
+        sem, num_status, sem_status = SEMANTICS[p["solution_type"]]
         row["semi_major_axis_semantics"] = sem
-        row["semantics_status"] = sem_status
+        row["a0_numeric_reconstruction_status"] = num_status
+        row["a0_physical_semantics_status"] = sem_status
         comparisons.append(row)
     guard_table = []
     for r in nss:
@@ -240,6 +321,8 @@ def main():
         "guard_status_counts": dict(Counter(
             g["input_status"] for g in guard_table)),
         "guard_table_all_rows": guard_table,
+        "correlation_integrity": correlation_integrity(corr_rows),
+        "guard_self_test": guard_self_test(),
         "hashes": {p: sha(p) for p in [
             "nss_two_body_orbit_13.json", "rvs_two_body_orbit_13.json",
             "dr4_data/nss_two_body_orbit_13.json",

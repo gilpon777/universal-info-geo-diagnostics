@@ -53,7 +53,8 @@
    "input_status": "valid",
    "f_phot_proxy": 0.07770791278997373,
    "semi_major_axis_semantics": "photocentre",
-   "semantics_status": "assumed_by_model"
+   "a0_numeric_reconstruction_status": "not_checked",
+   "a0_physical_semantics_status": "defined_by_model"
   },
   {
    "source_id": "4370289481799067008",
@@ -68,7 +69,8 @@
    "input_status": "valid",
    "f_phot_proxy": 0.01941371900888226,
    "semi_major_axis_semantics": "photocentre",
-   "semantics_status": "assumed_by_model"
+   "a0_numeric_reconstruction_status": "not_checked",
+   "a0_physical_semantics_status": "defined_by_model"
   },
   {
    "source_id": "4370422312249022848",
@@ -83,7 +85,8 @@
    "input_status": "valid",
    "f_phot_proxy": 0.08519470243768074,
    "semi_major_axis_semantics": "photocentre",
-   "semantics_status": "assumed_by_model"
+   "a0_numeric_reconstruction_status": "not_checked",
+   "a0_physical_semantics_status": "defined_by_model"
   },
   {
    "source_id": "4370722517581033088",
@@ -98,7 +101,8 @@
    "input_status": "valid",
    "f_phot_proxy": 0.057013929715106625,
    "semi_major_axis_semantics": "photocentre",
-   "semantics_status": "assumed_by_model"
+   "a0_numeric_reconstruction_status": "not_checked",
+   "a0_physical_semantics_status": "defined_by_model"
   },
   {
    "source_id": "4370723823251080832",
@@ -113,7 +117,8 @@
    "input_status": "valid",
    "f_phot_proxy": 0.06834374209839059,
    "semi_major_axis_semantics": "photocentre",
-   "semantics_status": "assumed_by_model"
+   "a0_numeric_reconstruction_status": "not_checked",
+   "a0_physical_semantics_status": "defined_by_model"
   },
   {
    "source_id": "4373465352415301632",
@@ -128,7 +133,8 @@
    "input_status": "valid",
    "f_phot_proxy": 8.721930335014855,
    "semi_major_axis_semantics": "photocentre",
-   "semantics_status": "assumed_by_model"
+   "a0_numeric_reconstruction_status": "not_checked",
+   "a0_physical_semantics_status": "defined_by_model"
   },
   {
    "source_id": "4373878115952155776",
@@ -143,7 +149,8 @@
    "input_status": "valid",
    "f_phot_proxy": 0.03917355523552297,
    "semi_major_axis_semantics": "photocentre",
-   "semantics_status": "assumed_by_model"
+   "a0_numeric_reconstruction_status": "not_checked",
+   "a0_physical_semantics_status": "defined_by_model"
   },
   {
    "source_id": "4373996966286538240",
@@ -158,7 +165,8 @@
    "input_status": "valid",
    "f_phot_proxy": 0.013513359858087626,
    "semi_major_axis_semantics": "photocentre",
-   "semantics_status": "assumed_by_model"
+   "a0_numeric_reconstruction_status": "not_checked",
+   "a0_physical_semantics_status": "defined_by_model"
   },
   {
    "source_id": "4374096880110414080",
@@ -173,7 +181,8 @@
    "input_status": "valid",
    "f_phot_proxy": 0.05659627943604487,
    "semi_major_axis_semantics": "photocentre",
-   "semantics_status": "assumed_by_model"
+   "a0_numeric_reconstruction_status": "not_checked",
+   "a0_physical_semantics_status": "defined_by_model"
   },
   {
    "source_id": "4375290679157690368",
@@ -188,7 +197,8 @@
    "input_status": "valid",
    "f_phot_proxy": 0.05759278236491371,
    "semi_major_axis_semantics": "photocentre",
-   "semantics_status": "assumed_by_model"
+   "a0_numeric_reconstruction_status": "not_checked",
+   "a0_physical_semantics_status": "defined_by_model"
   },
   {
    "source_id": "4375405814342089344",
@@ -203,7 +213,8 @@
    "input_status": "valid",
    "f_phot_proxy": 0.10306112730576106,
    "semi_major_axis_semantics": "photocentre",
-   "semantics_status": "assumed_by_model"
+   "a0_numeric_reconstruction_status": "not_checked",
+   "a0_physical_semantics_status": "defined_by_model"
   }
  ],
  "all_primaries_all_fields_match": true,
@@ -321,11 +332,233 @@
    "f_phot_proxy": 0.10306112730576106
   }
  ],
+ "correlation_integrity": [
+  {
+   "source_id": "4370246910083179136",
+   "solution_type": "Orbital",
+   "values_finite": true,
+   "values_in_range": true,
+   "matrix_check": "reconstructed",
+   "min_eigenvalue": 8.937440440873532e-05,
+   "positive_definite": true
+  },
+  {
+   "source_id": "4370289481799067008",
+   "solution_type": "OrbitalAlternative",
+   "values_finite": true,
+   "values_in_range": true,
+   "matrix_check": "reconstructed",
+   "min_eigenvalue": -2.996092468601243e-08,
+   "positive_definite": false
+  },
+  {
+   "source_id": "4370289481799067008",
+   "solution_type": "SB1",
+   "values_finite": true,
+   "values_in_range": true,
+   "matrix_check": "pending_parameter_order",
+   "positive_definite": null
+  },
+  {
+   "source_id": "4370289481799067008",
+   "solution_type": "Orbital",
+   "values_finite": true,
+   "values_in_range": true,
+   "matrix_check": "reconstructed",
+   "min_eigenvalue": 4.01196506781421e-05,
+   "positive_definite": true
+  },
+  {
+   "source_id": "4370422312249022848",
+   "solution_type": "AstroSpectroSB1",
+   "values_finite": true,
+   "values_in_range": true,
+   "matrix_check": "reconstructed",
+   "min_eigenvalue": 4.615415185187539e-05,
+   "positive_definite": true
+  },
+  {
+   "source_id": "4370422312249022848",
+   "solution_type": "OrbitalAlternative",
+   "values_finite": true,
+   "values_in_range": true,
+   "matrix_check": "reconstructed",
+   "min_eigenvalue": -4.605201759007458e-08,
+   "positive_definite": false
+  },
+  {
+   "source_id": "4370722517581033088",
+   "solution_type": "Orbital",
+   "values_finite": true,
+   "values_in_range": true,
+   "matrix_check": "reconstructed",
+   "min_eigenvalue": 0.0017251628127555936,
+   "positive_definite": true
+  },
+  {
+   "source_id": "4370723823251080832",
+   "solution_type": "Orbital",
+   "values_finite": true,
+   "values_in_range": true,
+   "matrix_check": "reconstructed",
+   "min_eigenvalue": 0.015528251666290028,
+   "positive_definite": true
+  },
+  {
+   "source_id": "4370723823251080832",
+   "solution_type": "SB1",
+   "values_finite": true,
+   "values_in_range": true,
+   "matrix_check": "pending_parameter_order",
+   "positive_definite": null
+  },
+  {
+   "source_id": "4373465352415301632",
+   "solution_type": "Orbital",
+   "values_finite": true,
+   "values_in_range": true,
+   "matrix_check": "reconstructed",
+   "min_eigenvalue": 0.0004513739929759394,
+   "positive_definite": true
+  },
+  {
+   "source_id": "4373878115952155776",
+   "solution_type": "Orbital",
+   "values_finite": true,
+   "values_in_range": true,
+   "matrix_check": "reconstructed",
+   "min_eigenvalue": 0.0013907857984769745,
+   "positive_definite": true
+  },
+  {
+   "source_id": "4373996966286538240",
+   "solution_type": "OrbitalAlternative",
+   "values_finite": true,
+   "values_in_range": true,
+   "matrix_check": "reconstructed",
+   "min_eigenvalue": -3.521991665377612e-08,
+   "positive_definite": false
+  },
+  {
+   "source_id": "4373996966286538240",
+   "solution_type": "Orbital",
+   "values_finite": true,
+   "values_in_range": true,
+   "matrix_check": "reconstructed",
+   "min_eigenvalue": 0.001442812824138415,
+   "positive_definite": true
+  },
+  {
+   "source_id": "4373996966286538240",
+   "solution_type": "SB1",
+   "values_finite": true,
+   "values_in_range": true,
+   "matrix_check": "pending_parameter_order",
+   "positive_definite": null
+  },
+  {
+   "source_id": "4374096880110414080",
+   "solution_type": "AstroSpectroSB1",
+   "values_finite": true,
+   "values_in_range": true,
+   "matrix_check": "reconstructed",
+   "min_eigenvalue": 0.008905325755044697,
+   "positive_definite": true
+  },
+  {
+   "source_id": "4375290679157690368",
+   "solution_type": "Orbital",
+   "values_finite": true,
+   "values_in_range": true,
+   "matrix_check": "reconstructed",
+   "min_eigenvalue": 0.0027150126982463892,
+   "positive_definite": true
+  },
+  {
+   "source_id": "4375290679157690368",
+   "solution_type": "SB1",
+   "values_finite": true,
+   "values_in_range": true,
+   "matrix_check": "pending_parameter_order",
+   "positive_definite": null
+  },
+  {
+   "source_id": "4375405814342089344",
+   "solution_type": "Orbital",
+   "values_finite": true,
+   "values_in_range": true,
+   "matrix_check": "reconstructed",
+   "min_eigenvalue": 0.006574161590652485,
+   "positive_definite": true
+  }
+ ],
+ "guard_self_test": [
+  {
+   "case": "valid_control",
+   "expected": "valid",
+   "got": "valid",
+   "passed": true
+  },
+  {
+   "case": "nan_a0",
+   "expected": "invalid_nonfinite_input",
+   "got": "invalid_nonfinite_input",
+   "passed": true
+  },
+  {
+   "case": "inf_parallax",
+   "expected": "invalid_nonfinite_input",
+   "got": "invalid_nonfinite_input",
+   "passed": true
+  },
+  {
+   "case": "neg_inf_period",
+   "expected": "invalid_nonfinite_input",
+   "got": "invalid_nonfinite_input",
+   "passed": true
+  },
+  {
+   "case": "zero_parallax",
+   "expected": "invalid_parallax",
+   "got": "invalid_parallax",
+   "passed": true
+  },
+  {
+   "case": "neg_parallax",
+   "expected": "invalid_parallax",
+   "got": "invalid_parallax",
+   "passed": true
+  },
+  {
+   "case": "zero_period",
+   "expected": "invalid_period",
+   "got": "invalid_period",
+   "passed": true
+  },
+  {
+   "case": "neg_a0",
+   "expected": "invalid_semimajor_axis",
+   "got": "invalid_semimajor_axis",
+   "passed": true
+  },
+  {
+   "case": "missing_a0",
+   "expected": "missing_input",
+   "got": "missing_input",
+   "passed": true
+  },
+  {
+   "case": "overflow",
+   "expected": "invalid_nonfinite_input",
+   "got": "invalid_nonfinite_input",
+   "passed": true
+  }
+ ],
  "hashes": {
   "nss_two_body_orbit_13.json": "2da5f29db2ae058a58a2244113753ff0614a30935096b81a505a3e25999a00bb",
   "rvs_two_body_orbit_13.json": "c6b9dcba7e3f96c40edce5c6ca9d523984daa0586a95b33151520ee357942589",
   "dr4_data/nss_two_body_orbit_13.json": "2da5f29db2ae058a58a2244113753ff0614a30935096b81a505a3e25999a00bb",
   "dr4_correlations_13_2026-12-03.csv": "35b1263c151b44ba6b9a476070af3b57c9ed90e3afb85c58245b547c9be47e63",
-  "allsky_stage0_run.py": "0ba0ac71e05ffe9b82d2259bb864debf651ddcb3013e83d14551574627c3305b"
+  "allsky_stage0_run.py": "701b9c44673ef517a1dda65a01b91ada8e28826a422d870f48c281bf7c853dd3"
  }
 }
