@@ -1,0 +1,109 @@
+{
+ "counting": {
+  "nss": {
+   "n_solution_rows": 18,
+   "n_unique_source_id": 11,
+   "by_solution_type": {
+    "Orbital": 9,
+    "OrbitalAlternative": 3,
+    "SB1": 4,
+    "AstroSpectroSB1": 2
+   },
+   "n_columns_fetched": 48,
+   "correlations_fetched": false,
+   "bit_index_fetched": true
+  },
+  "rvs": {
+   "n_solution_rows": 9,
+   "n_unique_source_id": 9,
+   "n_columns_fetched": 21,
+   "correlations_fetched": false,
+   "bit_index_fetched": false
+  }
+ },
+ "primaries": [
+  {
+   "source_id": "4370246910083179136",
+   "solution_type": "Orbital",
+   "period": 438.2166051082849,
+   "eccentricity": 0.031760253019838536,
+   "f_phot_proxy": 0.07770791278997373
+  },
+  {
+   "source_id": "4370289481799067008",
+   "solution_type": "Orbital",
+   "period": 1432.7250918527084,
+   "eccentricity": 0.9414198829497052,
+   "f_phot_proxy": 0.01941371900888226
+  },
+  {
+   "source_id": "4370422312249022848",
+   "solution_type": "AstroSpectroSB1",
+   "period": 2108.4717257756506,
+   "eccentricity": 0.14153815564943678,
+   "f_phot_proxy": 0.08519470243768074
+  },
+  {
+   "source_id": "4370722517581033088",
+   "solution_type": "Orbital",
+   "period": 1576.290918649368,
+   "eccentricity": 0.17721601824944613,
+   "f_phot_proxy": 0.057013929715106625
+  },
+  {
+   "source_id": "4370723823251080832",
+   "solution_type": "Orbital",
+   "period": 1287.7867273806526,
+   "eccentricity": 0.45594384802598986,
+   "f_phot_proxy": 0.06834374209839059
+  },
+  {
+   "source_id": "4373465352415301632",
+   "solution_type": "Orbital",
+   "period": 185.33429525683886,
+   "eccentricity": 0.46579865378271307,
+   "f_phot_proxy": 8.721930335014855
+  },
+  {
+   "source_id": "4373878115952155776",
+   "solution_type": "Orbital",
+   "period": 713.178994902543,
+   "eccentricity": 0.2624784497828277,
+   "f_phot_proxy": 0.03917355523552297
+  },
+  {
+   "source_id": "4373996966286538240",
+   "solution_type": "Orbital",
+   "period": 1084.2190508812387,
+   "eccentricity": 0.1431163773927924,
+   "f_phot_proxy": 0.013513359858087626
+  },
+  {
+   "source_id": "4374096880110414080",
+   "solution_type": "AstroSpectroSB1",
+   "period": 575.683897419653,
+   "eccentricity": 0.2832972948515931,
+   "f_phot_proxy": 0.05659627943604487
+  },
+  {
+   "source_id": "4375290679157690368",
+   "solution_type": "Orbital",
+   "period": 494.80747118597833,
+   "eccentricity": 0.24977560704144364,
+   "f_phot_proxy": 0.05759278236491371
+  },
+  {
+   "source_id": "4375405814342089344",
+   "solution_type": "Orbital",
+   "period": 1211.5584240944302,
+   "eccentricity": 0.2526472167678057,
+   "f_phot_proxy": 0.10306112730576106
+  }
+ ],
+ "bh1_check": {
+  "f_phot_proxy": 8.721930335014855,
+  "established_plugin_f": 8.7219303,
+  "agrees": true
+ },
+ "all_periods_match": true
+}
