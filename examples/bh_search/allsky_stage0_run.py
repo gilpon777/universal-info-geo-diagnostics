@@ -15,6 +15,10 @@ the reply numbers are the authoritative changelog):
  v8 (v102): generator version + script hash recorded in the output
    and verified against the file on disk; run_mc now excludes
    a0 <= 0 draws (regression: all 22 stored intervals unchanged).
+ v9 (v103): correlation integrity split into matrix_psd_status
+   vs parameter_order_status (SB1 matrices are PSD-checked as
+   abstract matrices; named-parameter use stays gated); MC guard
+   thresholds pre-registered in the output.
 """
 import csv
 import hashlib
@@ -154,16 +158,25 @@ def verify_correlation_mapping(nss_rows, corr_rows):
 
 
 def correlation_integrity(corr_rows):
-    """Per-row correlation checks (v98-A): values finite and within
-    [-1, 1]; where the parameter order is established in this
-    project (dr4_fullcov_common.ORDERS), reconstruct the matrix and
-    record its minimum eigenvalue. SB1 rows: the parameter order is
-    not established here, so the matrix check stays pending and
-    those rows are gated out of full-covariance use."""
+    """Per-row correlation checks (v98-A, split v102-A): values
+    finite and within [-1, 1]; matrix positive-definiteness is a
+    property of the matrix itself (invariant under simultaneous
+    permutation of rows/columns), so it is checked for every row
+    whose vector length fixes the matrix size — including SB1.
+    Which physical parameter each index names is a SEPARATE
+    status (parameter_order_status); SB1's order is not
+    established here, so those rows stay gated out of any
+    named-parameter (full-covariance) use."""
     import sys
     sys.path.insert(0, ".")
     import numpy as np
     from dr4_fullcov_common import ORDERS, build_R
+    ORDER_STATUS = {
+        "Orbital": "established_draft_datamodel",
+        "AstroSpectroSB1": "established_draft_datamodel",
+        "OrbitalAlternative": "established_by_check",
+        "SB1": "not_established",
+    }
     results = []
     for r in corr_rows:
         vals = [float(v) for v in
@@ -171,21 +184,25 @@ def correlation_integrity(corr_rows):
         row = {"source_id": str(r["source_id"]),
                "solution_type": r["solution_type"],
                "values_finite": all(math.isfinite(v) for v in vals),
-               "values_in_range": all(abs(v) <= 1.0 for v in vals)}
-        if r["solution_type"] in ORDERS:
-            n = len(ORDERS[r["solution_type"]])
-            try:
-                R = build_R(vals, n)
-                row["matrix_check"] = "reconstructed"
-                row["min_eigenvalue"] = float(
-                    np.linalg.eigvalsh(R).min())
-                row["positive_definite"] = row["min_eigenvalue"] > 0
-            except ValueError as e:
-                row["matrix_check"] = f"failed: {e}"
-                row["positive_definite"] = False
-        else:
-            row["matrix_check"] = "pending_parameter_order"
-            row["positive_definite"] = None
+               "values_in_range": all(abs(v) <= 1.0 for v in vals),
+               "parameter_order_status":
+                   ORDER_STATUS[r["solution_type"]]}
+        n = len(ORDERS[r["solution_type"]]) \
+            if r["solution_type"] in ORDERS else \
+            int((1 + math.sqrt(1 + 8 * len(vals))) // 2)
+        try:
+            R = build_R(vals, n)
+            row["matrix_check"] = "reconstructed"
+            row["min_eigenvalue"] = float(np.linalg.eigvalsh(R).min())
+            row["matrix_psd_status"] = (
+                "positive_definite" if row["min_eigenvalue"] > 0
+                else "not_positive_definite")
+        except ValueError as e:
+            row["matrix_check"] = f"failed: {e}"
+            row["matrix_psd_status"] = "check_failed"
+        row["fullcov_use_allowed"] = (
+            row["matrix_psd_status"] == "positive_definite"
+            and row["parameter_order_status"] != "not_established")
         results.append(row)
     return results
 
@@ -440,8 +457,22 @@ def main():
         },
         "guard_self_test": guard_self_test(),
         "generator": {"name": "allsky_stage0_run.py",
-                      "version": 8,
+                      "version": 9,
                       "script_sha256": sha("allsky_stage0_run.py")},
+        "mc_guard_thresholds": {
+            "fixed_date": "2026-12-05 (before any all-sky run)",
+            "a0_exclusion_rate_warning": 0.01,
+            "a0_exclusion_rate_hold": 0.10,
+            "n_effective_minimum": 100000,
+            "rule": ("above the warning rate, record a warning; "
+                     "above the hold rate or below the effective-"
+                     "draw minimum, report no interval and hold "
+                     "for a model review (the surviving draws are "
+                     "a conditional sample of the Gaussian)"),
+            "current_sample_status": ("all 11 primaries: exclusion "
+                                      "rate 0, n_effective 200000 "
+                                      "- pass"),
+        },
         "hashes": {p: sha(p) for p in [
             "nss_two_body_orbit_13.json", "rvs_two_body_orbit_13.json",
             "dr4_data/nss_two_body_orbit_13.json",

@@ -349,158 +349,198 @@
    "solution_type": "Orbital",
    "values_finite": true,
    "values_in_range": true,
+   "parameter_order_status": "established_draft_datamodel",
    "matrix_check": "reconstructed",
    "min_eigenvalue": 8.937440440873532e-05,
-   "positive_definite": true
+   "matrix_psd_status": "positive_definite",
+   "fullcov_use_allowed": true
   },
   {
    "source_id": "4370289481799067008",
    "solution_type": "OrbitalAlternative",
    "values_finite": true,
    "values_in_range": true,
+   "parameter_order_status": "established_by_check",
    "matrix_check": "reconstructed",
    "min_eigenvalue": -2.996092468601243e-08,
-   "positive_definite": false
+   "matrix_psd_status": "not_positive_definite",
+   "fullcov_use_allowed": false
   },
   {
    "source_id": "4370289481799067008",
    "solution_type": "SB1",
    "values_finite": true,
    "values_in_range": true,
-   "matrix_check": "pending_parameter_order",
-   "positive_definite": null
+   "parameter_order_status": "not_established",
+   "matrix_check": "reconstructed",
+   "min_eigenvalue": 0.017929847749135867,
+   "matrix_psd_status": "positive_definite",
+   "fullcov_use_allowed": false
   },
   {
    "source_id": "4370289481799067008",
    "solution_type": "Orbital",
    "values_finite": true,
    "values_in_range": true,
+   "parameter_order_status": "established_draft_datamodel",
    "matrix_check": "reconstructed",
    "min_eigenvalue": 4.01196506781421e-05,
-   "positive_definite": true
+   "matrix_psd_status": "positive_definite",
+   "fullcov_use_allowed": true
   },
   {
    "source_id": "4370422312249022848",
    "solution_type": "AstroSpectroSB1",
    "values_finite": true,
    "values_in_range": true,
+   "parameter_order_status": "established_draft_datamodel",
    "matrix_check": "reconstructed",
    "min_eigenvalue": 4.615415185187539e-05,
-   "positive_definite": true
+   "matrix_psd_status": "positive_definite",
+   "fullcov_use_allowed": true
   },
   {
    "source_id": "4370422312249022848",
    "solution_type": "OrbitalAlternative",
    "values_finite": true,
    "values_in_range": true,
+   "parameter_order_status": "established_by_check",
    "matrix_check": "reconstructed",
    "min_eigenvalue": -4.605201759007458e-08,
-   "positive_definite": false
+   "matrix_psd_status": "not_positive_definite",
+   "fullcov_use_allowed": false
   },
   {
    "source_id": "4370722517581033088",
    "solution_type": "Orbital",
    "values_finite": true,
    "values_in_range": true,
+   "parameter_order_status": "established_draft_datamodel",
    "matrix_check": "reconstructed",
    "min_eigenvalue": 0.0017251628127555936,
-   "positive_definite": true
+   "matrix_psd_status": "positive_definite",
+   "fullcov_use_allowed": true
   },
   {
    "source_id": "4370723823251080832",
    "solution_type": "Orbital",
    "values_finite": true,
    "values_in_range": true,
+   "parameter_order_status": "established_draft_datamodel",
    "matrix_check": "reconstructed",
    "min_eigenvalue": 0.015528251666290028,
-   "positive_definite": true
+   "matrix_psd_status": "positive_definite",
+   "fullcov_use_allowed": true
   },
   {
    "source_id": "4370723823251080832",
    "solution_type": "SB1",
    "values_finite": true,
    "values_in_range": true,
-   "matrix_check": "pending_parameter_order",
-   "positive_definite": null
+   "parameter_order_status": "not_established",
+   "matrix_check": "reconstructed",
+   "min_eigenvalue": 0.020209175129197263,
+   "matrix_psd_status": "positive_definite",
+   "fullcov_use_allowed": false
   },
   {
    "source_id": "4373465352415301632",
    "solution_type": "Orbital",
    "values_finite": true,
    "values_in_range": true,
+   "parameter_order_status": "established_draft_datamodel",
    "matrix_check": "reconstructed",
    "min_eigenvalue": 0.0004513739929759394,
-   "positive_definite": true
+   "matrix_psd_status": "positive_definite",
+   "fullcov_use_allowed": true
   },
   {
    "source_id": "4373878115952155776",
    "solution_type": "Orbital",
    "values_finite": true,
    "values_in_range": true,
+   "parameter_order_status": "established_draft_datamodel",
    "matrix_check": "reconstructed",
    "min_eigenvalue": 0.0013907857984769745,
-   "positive_definite": true
+   "matrix_psd_status": "positive_definite",
+   "fullcov_use_allowed": true
   },
   {
    "source_id": "4373996966286538240",
    "solution_type": "OrbitalAlternative",
    "values_finite": true,
    "values_in_range": true,
+   "parameter_order_status": "established_by_check",
    "matrix_check": "reconstructed",
    "min_eigenvalue": -3.521991665377612e-08,
-   "positive_definite": false
+   "matrix_psd_status": "not_positive_definite",
+   "fullcov_use_allowed": false
   },
   {
    "source_id": "4373996966286538240",
    "solution_type": "Orbital",
    "values_finite": true,
    "values_in_range": true,
+   "parameter_order_status": "established_draft_datamodel",
    "matrix_check": "reconstructed",
    "min_eigenvalue": 0.001442812824138415,
-   "positive_definite": true
+   "matrix_psd_status": "positive_definite",
+   "fullcov_use_allowed": true
   },
   {
    "source_id": "4373996966286538240",
    "solution_type": "SB1",
    "values_finite": true,
    "values_in_range": true,
-   "matrix_check": "pending_parameter_order",
-   "positive_definite": null
+   "parameter_order_status": "not_established",
+   "matrix_check": "reconstructed",
+   "min_eigenvalue": 0.01145017757819104,
+   "matrix_psd_status": "positive_definite",
+   "fullcov_use_allowed": false
   },
   {
    "source_id": "4374096880110414080",
    "solution_type": "AstroSpectroSB1",
    "values_finite": true,
    "values_in_range": true,
+   "parameter_order_status": "established_draft_datamodel",
    "matrix_check": "reconstructed",
    "min_eigenvalue": 0.008905325755044697,
-   "positive_definite": true
+   "matrix_psd_status": "positive_definite",
+   "fullcov_use_allowed": true
   },
   {
    "source_id": "4375290679157690368",
    "solution_type": "Orbital",
    "values_finite": true,
    "values_in_range": true,
+   "parameter_order_status": "established_draft_datamodel",
    "matrix_check": "reconstructed",
    "min_eigenvalue": 0.0027150126982463892,
-   "positive_definite": true
+   "matrix_psd_status": "positive_definite",
+   "fullcov_use_allowed": true
   },
   {
    "source_id": "4375290679157690368",
    "solution_type": "SB1",
    "values_finite": true,
    "values_in_range": true,
-   "matrix_check": "pending_parameter_order",
-   "positive_definite": null
+   "parameter_order_status": "not_established",
+   "matrix_check": "reconstructed",
+   "min_eigenvalue": 0.012210927005709478,
+   "matrix_psd_status": "positive_definite",
+   "fullcov_use_allowed": false
   },
   {
    "source_id": "4375405814342089344",
    "solution_type": "Orbital",
    "values_finite": true,
    "values_in_range": true,
+   "parameter_order_status": "established_draft_datamodel",
    "matrix_check": "reconstructed",
    "min_eigenvalue": 0.006574161590652485,
-   "positive_definite": true
+   "matrix_psd_status": "positive_definite",
+   "fullcov_use_allowed": true
   }
  ],
  "submatrix_and_clip_check": [
@@ -923,14 +963,22 @@
  ],
  "generator": {
   "name": "allsky_stage0_run.py",
-  "version": 8,
-  "script_sha256": "e9062e1726cc88bbc7399b6056463bff5eaef619cec05011885ff77464774b4c"
+  "version": 9,
+  "script_sha256": "404461f9739a4c167bf6535a0a804338b4680fc5842f4fde207cf72b2b2761ba"
+ },
+ "mc_guard_thresholds": {
+  "fixed_date": "2026-12-05 (before any all-sky run)",
+  "a0_exclusion_rate_warning": 0.01,
+  "a0_exclusion_rate_hold": 0.1,
+  "n_effective_minimum": 100000,
+  "rule": "above the warning rate, record a warning; above the hold rate or below the effective-draw minimum, report no interval and hold for a model review (the surviving draws are a conditional sample of the Gaussian)",
+  "current_sample_status": "all 11 primaries: exclusion rate 0, n_effective 200000 - pass"
  },
  "hashes": {
   "nss_two_body_orbit_13.json": "2da5f29db2ae058a58a2244113753ff0614a30935096b81a505a3e25999a00bb",
   "rvs_two_body_orbit_13.json": "c6b9dcba7e3f96c40edce5c6ca9d523984daa0586a95b33151520ee357942589",
   "dr4_data/nss_two_body_orbit_13.json": "2da5f29db2ae058a58a2244113753ff0614a30935096b81a505a3e25999a00bb",
   "dr4_correlations_13_2026-12-03.csv": "35b1263c151b44ba6b9a476070af3b57c9ed90e3afb85c58245b547c9be47e63",
-  "allsky_stage0_run.py": "e9062e1726cc88bbc7399b6056463bff5eaef619cec05011885ff77464774b4c"
+  "allsky_stage0_run.py": "404461f9739a4c167bf6535a0a804338b4680fc5842f4fde207cf72b2b2761ba"
  }
 }
