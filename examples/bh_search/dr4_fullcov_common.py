@@ -153,14 +153,23 @@ def run_mc(prim, R, seed, n_draws=200000):
     X = rng.multivariate_normal(mu, cov, size=n_draws)
     n_plx_floor = int((X[:, 1] <= 0.05).sum())
     n_per_floor = int((X[:, 2] <= 1.0).sum())
+    a0_all = X[:, 0]
+    n_a0_nonpositive = int((a0_all <= 0).sum())
+    # a0 <= 0 draws are unphysical and are excluded (unified policy,
+    # v101-A, 2026-12-05; previously they were counted but kept).
+    # With n_a0_nonpositive == 0 the results are unchanged.
+    keep = a0_all > 0
+    X = X[keep]
     a0 = X[:, 0]
-    n_a0_nonpositive = int((a0 <= 0).sum())
     plx = np.clip(X[:, 1], 0.05, None)
     per = np.clip(X[:, 2], 1.0, None) / 365.25
     f = (a0 / plx) ** 3 / per ** 2
     lo, hi = np.percentile(f, [2.5, 97.5])
     return {"f95_joint": [float(lo), float(hi)], "f_median": float(np.median(f)),
             "n_parallax_floor": n_plx_floor, "n_period_floor": n_per_floor,
+            "n_a0_excluded": n_a0_nonpositive,
+            "n_effective": int(keep.sum()),
+            "a0_exclusion_rate": float(n_a0_nonpositive / n_draws),
             "eig_clipped_3x3": bool(sub_clip_delta > 0), "eig_clip_delta": sub_clip_delta,
             "min_eig_3x3": min_eig_sub, "min_eig_3x3_after": min_eig_sub_after,
             "corr_change_norm": corr_change_norm, "n_a0_nonpositive": n_a0_nonpositive,

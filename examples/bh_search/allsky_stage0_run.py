@@ -1,24 +1,20 @@
 #!/usr/bin/env python3
-"""All-sky scan stage-0 run v3 (2026-12-04, v96-A audit fixes).
+"""All-sky scan stage-0 run — generator version 8 (2026-12-05).
 
-Changes from v2:
- - RETRACTION: the two NSS files are byte-identical (same SHA-256,
-   same retrieved_at 2026-12-02T20:15:56+0900, ARI) - one retrieval
-   stored in two places, NOT an independent second fetch. The
-   7-field comparison therefore verifies loader consistency with
-   the judging pipeline's source file, not retrieval independence.
-   A genuinely independent re-fetch is archive-gated (pending).
- - Input completeness recorded per table: correlations are absent
-   from the NSS flat file but were fetched separately for all
-   18 rows (dr4_correlations_13_2026-12-03.csv); RVS correlations
-   have not been fetched anywhere.
- - semi_major_axis semantics carry a status: supported_by_check
-   (OrbitalAlternative, via the TI->a0 reproduction) vs
-   assumed_by_model (Orbital, AstroSpectroSB1).
- - f_phot_proxy input guards classify every row: valid /
-   missing_input / invalid_parallax / invalid_period /
-   invalid_semimajor_axis / calculation_error. Nothing is
-   silently replaced with zero.
+Version history (the header lagged behind the replies until v101-A;
+the reply numbers are the authoritative changelog):
+ v3 (v97): retraction of the independence claim, completeness
+   states, semantics status, input guards.
+ v4 (v98): correlation-mapping verification, isfinite guards.
+ v5 (v99): semantics split (numeric vs physical), correlation
+   matrix integrity, guard self-test.
+ v6 (v100): full vs 3-variable submatrix eigenvalues, MC floor
+   comparison.
+ v7 (v101): primary_solution_type recorded separately from match
+   flags, stage0_remaining in two tiers, unified a0 policy entry.
+ v8 (v102): generator version + script hash recorded in the output
+   and verified against the file on disk; run_mc now excludes
+   a0 <= 0 draws (regression: all 22 stored intervals unchanged).
 """
 import csv
 import hashlib
@@ -443,6 +439,9 @@ def main():
                      "items was incomplete (v100-A)"),
         },
         "guard_self_test": guard_self_test(),
+        "generator": {"name": "allsky_stage0_run.py",
+                      "version": 8,
+                      "script_sha256": sha("allsky_stage0_run.py")},
         "hashes": {p: sha(p) for p in [
             "nss_two_body_orbit_13.json", "rvs_two_body_orbit_13.json",
             "dr4_data/nss_two_body_orbit_13.json",
