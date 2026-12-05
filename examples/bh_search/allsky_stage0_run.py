@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""All-sky scan stage-0 run — generator version 8 (2026-12-05).
+"""All-sky scan stage-0 run — generator version 10 (2026-12-06).
 
 Version history (the header lagged behind the replies until v101-A;
 the reply numbers are the authoritative changelog):
@@ -19,6 +19,9 @@ the reply numbers are the authoritative changelog):
    vs parameter_order_status (SB1 matrices are PSD-checked as
    abstract matrices; named-parameter use stays gated); MC guard
    thresholds pre-registered in the output.
+ v10 (v104): guard thresholds wired into run_mc itself (status /
+   hold with no interval); stale note corrected; MC guard tests
+   with synthetic exclusion rates added.
 """
 import csv
 import hashlib
@@ -279,12 +282,71 @@ def submatrix_and_clip_check(nss_rows, corr_rows):
                 "f95": [float(v) for v in
                         np.percentile(f_clip_u, [2.5, 97.5])],
                 "note": ("same floors as run_mc, with a0 <= 0 "
-                         "samples excluded in both modes; run_mc "
-                         "itself counts them without excluding "
-                         "(n_a0_nonpositive), so the modes differ "
-                         "only when that count is > 0")}
+                         "samples excluded in both modes; since "
+                         "v102 run_mc itself also excludes them "
+                         "(and since v103-A enforces the guard "
+                         "thresholds), the modes agree whenever "
+                         "the guard does not hold the run")}
         out_rows.append(entry)
     return out_rows
+
+
+def mc_guard_tests():
+    """Synthetic tests of the pre-registered MC guard in run_mc
+    (v103-A). Exclusion rates are set by the a0 mean/error ratio;
+    hold cases must return NO interval."""
+    import sys
+    sys.path.insert(0, ".")
+    import numpy as np
+    from dr4_fullcov_common import run_mc
+    R = np.eye(12)
+
+    def prim(sd_a0, mu_a0=1.0):
+        return {"solution_type": "Orbital",
+                "semi_major_axis": mu_a0, "semi_major_axis_error": sd_a0,
+                "parallax": 2.0, "parallax_error": 0.01,
+                "period": 100.0, "period_error": 0.1}
+
+    cases = [
+        ("rate_0.5pct_ok", prim(0.388), 200000, "ok"),
+        ("rate_2pct_warning", prim(0.487), 200000, "warning"),
+        ("rate_11pct_hold", prim(0.815), 200000, "hold"),
+        ("small_draws_hold", prim(0.1), 50000, "hold"),
+        ("large_draws_ok", prim(0.1), 400000, "ok"),
+    ]
+    results = []
+    for name, p, n, expected in cases:
+        r = run_mc(p, R, seed=20261206, n_draws=n)
+        passed = (r["mc_status"] == expected
+                  and (expected != "hold" or r["f95_joint"] is None)
+                  and (expected == "hold" or r["f95_joint"] is not None))
+        results.append({"case": name, "expected_status": expected,
+                        "got_status": r["mc_status"],
+                        "exclusion_rate": r["exclusion_rate"],
+                        "n_effective": r["n_effective"],
+                        "interval_reported": r["f95_joint"] is not None,
+                        "passed": bool(passed)})
+    # all-excluded branch: run_mc's input guard requires a positive
+    # mean, so ~50% exclusion is the reachable extreme; with 3 draws
+    # a seed exists where every draw is excluded. Search for it and
+    # verify the dedicated hold reason fires (no exception, no
+    # interval).
+    found = None
+    for seed in range(1000):
+        r = run_mc(prim(1.0, mu_a0=1e-6), R, seed=seed, n_draws=3)
+        if r["hold_reason"] and r["hold_reason"].startswith(
+                "all draws excluded"):
+            found = (seed, r)
+            break
+    results.append({
+        "case": "all_excluded_hold", "expected_status": "hold",
+        "got_status": found[1]["mc_status"] if found else "not_found",
+        "seed_used": found[0] if found else None,
+        "exclusion_rate": found[1]["exclusion_rate"] if found else None,
+        "n_effective": found[1]["n_effective"] if found else None,
+        "interval_reported": bool(found and found[1]["f95_joint"]),
+        "passed": bool(found and found[1]["f95_joint"] is None)})
+    return results
 
 
 def guard_self_test():
@@ -456,8 +518,9 @@ def main():
                      "items was incomplete (v100-A)"),
         },
         "guard_self_test": guard_self_test(),
+        "mc_guard_tests": mc_guard_tests(),
         "generator": {"name": "allsky_stage0_run.py",
-                      "version": 9,
+                      "version": 10,
                       "script_sha256": sha("allsky_stage0_run.py")},
         "mc_guard_thresholds": {
             "fixed_date": "2026-12-05 (before any all-sky run)",
