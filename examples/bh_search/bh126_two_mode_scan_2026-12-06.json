@@ -1,0 +1,3948 @@
+{
+ "rows": [
+  {
+   "source_id": "166309345680003328",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "inconsistent with RV",
+   "n_solutions": 2,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 2.1764,
+   "f95": [
+    0.74317,
+    4.81274
+   ],
+   "M2_lo": 1.748,
+   "M2_hi": 7.41,
+   "label": "判定保留",
+   "reasons": [
+    "M2区間が 3 をまたぐ"
+   ],
+   "margins": {
+    "A_G_max": 0.7283,
+    "margin_cand": 1.32,
+    "flip_margin": 3.14,
+    "M2_lo": 1.748,
+    "M2_hi": 7.41,
+    "colour_flag": "なし"
+   },
+   "official_f_astro": 2.047359,
+   "official_m2": 3.6496327
+  },
+  {
+   "source_id": "269409795101728128",
+   "name": "Gaia-BH5",
+   "official_level": 1,
+   "refute_reason": null,
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 14.84478,
+   "f95": [
+    4.94193,
+    39.93513
+   ],
+   "M2_lo": 6.082,
+   "M2_hi": 42.276,
+   "label": "BH候補",
+   "reasons": [
+    "M2下限 6.08 > 3、測光余裕 7.18 ≥ 1.0、M_G,0 5.270066814149823 ≥ 2.0",
+    "色の旗 要注意（記録のみ。候補側には適用しない）"
+   ],
+   "margins": {
+    "A_G_max": 0.8592,
+    "margin_cand": 7.18,
+    "flip_margin": 4.97,
+    "M2_lo": 6.082,
+    "M2_hi": 42.276,
+    "colour_flag": "要注意"
+   },
+   "official_f_astro": 11.5302305,
+   "official_m2": 12.835689
+  },
+  {
+   "source_id": "440950243448389760",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "no astrometric signal",
+   "n_solutions": 1,
+   "primary_solution": "SB1",
+   "solution_kind": "spectroscopic_SB1",
+   "f_plugin": 15.74054,
+   "f95": [
+    13.53011,
+    18.128
+   ],
+   "M2_lo": 16.556,
+   "M2_hi": null,
+   "label": "判定不能（測光）",
+   "reasons": [
+    "M2下限 16.56 > 3 だが測光余裕 4.23 / M_G,0 -0.08008311003697333 が条件未達",
+    "色の旗 要注意（記録のみ。候補側には適用しない）"
+   ],
+   "margins": {
+    "A_G_max": 0.6882,
+    "margin_cand": 4.23,
+    "flip_margin": -0.38,
+    "M2_lo": 16.556,
+    "M2_hi": null,
+    "colour_flag": "要注意"
+   },
+   "official_f_astro": null,
+   "official_m2": null
+  },
+  {
+   "source_id": "442992311418593664",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "refuted in literature",
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 3.08856,
+   "f95": [
+    2.37868,
+    3.9521
+   ],
+   "M2_lo": 7.065,
+   "M2_hi": 18.385,
+   "label": "判定不能（測光）",
+   "reasons": [
+    "M2下限 7.06 > 3 だが測光余裕 -2.04 / M_G,0 -4.271556919298876 が条件未達",
+    "色の旗 要注意（記録のみ。候補側には適用しない）"
+   ],
+   "margins": {
+    "A_G_max": 2.2518,
+    "margin_cand": -2.04,
+    "flip_margin": -4.57,
+    "M2_lo": 7.065,
+    "M2_hi": 18.385,
+    "colour_flag": "要注意"
+   },
+   "official_f_astro": 2.2081618,
+   "official_m2": null
+  },
+  {
+   "source_id": "482419939396318208",
+   "name": "Gaia-BH6",
+   "official_level": 1,
+   "refute_reason": null,
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 10.31492,
+   "f95": [
+    4.44603,
+    21.62153
+   ],
+   "M2_lo": 5.707,
+   "M2_hi": 24.05,
+   "label": "BH候補",
+   "reasons": [
+    "M2下限 5.71 > 3、測光余裕 6.56 ≥ 1.0、M_G,0 4.782370437592375 ≥ 2.0",
+    "色の旗 要注意（記録のみ。候補側には適用しない）"
+   ],
+   "margins": {
+    "A_G_max": 0.4161,
+    "margin_cand": 6.56,
+    "flip_margin": 4.48,
+    "M2_lo": 5.707,
+    "M2_hi": 24.05,
+    "colour_flag": "要注意"
+   },
+   "official_f_astro": 8.957556,
+   "official_m2": 9.79915
+  },
+  {
+   "source_id": "525651323558136576",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "bad bootstrap",
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 3.19017,
+   "f95": [
+    0.94972,
+    11.06509
+   ],
+   "M2_lo": 1.822,
+   "M2_hi": 14.318,
+   "label": "判定保留",
+   "reasons": [
+    "M2区間が 3 をまたぐ"
+   ],
+   "margins": {
+    "A_G_max": 2.793,
+    "margin_cand": 1.12,
+    "flip_margin": 2.66,
+    "M2_lo": 1.822,
+    "M2_hi": 14.318,
+    "colour_flag": "弱い注意"
+   },
+   "official_f_astro": 2.3525128,
+   "official_m2": 3.979193
+  },
+  {
+   "source_id": "674249224830802432",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "inconsistent with RV",
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 5.74913,
+   "f95": [
+    1.71877,
+    13.68693
+   ],
+   "M2_lo": 3.168,
+   "M2_hi": 16.965,
+   "label": "BH候補",
+   "reasons": [
+    "M2下限 3.17 > 3、測光余裕 3.02 ≥ 1.0、M_G,0 3.0781995090092282 ≥ 2.0"
+   ],
+   "margins": {
+    "A_G_max": 0.2085,
+    "margin_cand": 3.02,
+    "flip_margin": 2.78,
+    "M2_lo": 3.168,
+    "M2_hi": 16.965,
+    "colour_flag": "弱い注意"
+   },
+   "official_f_astro": 5.0273366,
+   "official_m2": 6.753085
+  },
+  {
+   "source_id": "872974922074488320",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "bad bootstrap",
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 3.19877,
+   "f95": [
+    0.9058,
+    7.85489
+   ],
+   "M2_lo": 1.845,
+   "M2_hi": 10.121,
+   "label": "判定保留",
+   "reasons": [
+    "M2区間が 3 をまたぐ"
+   ],
+   "margins": {
+    "A_G_max": 0.3219,
+    "margin_cand": 2.85,
+    "flip_margin": 4.31,
+    "M2_lo": 1.845,
+    "M2_hi": 10.121,
+    "colour_flag": "弱い注意"
+   },
+   "official_f_astro": 2.7005942,
+   "official_m2": 4.231293
+  },
+  {
+   "source_id": "933405592965185152",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "bad bootstrap",
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 4.11382,
+   "f95": [
+    1.51436,
+    8.86489
+   ],
+   "M2_lo": 2.033,
+   "M2_hi": 9.921,
+   "label": "判定保留",
+   "reasons": [
+    "M2区間が 3 をまたぐ"
+   ],
+   "margins": {
+    "A_G_max": 0.3448,
+    "margin_cand": 8.17,
+    "flip_margin": 8.99,
+    "M2_lo": 2.033,
+    "M2_hi": 9.921,
+    "colour_flag": "不適"
+   },
+   "official_f_astro": 4.003459,
+   "official_m2": 4.455563
+  },
+  {
+   "source_id": "1107730481491145216",
+   "name": "Gaia-BH7",
+   "official_level": 1,
+   "refute_reason": null,
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 18.15437,
+   "f95": [
+    13.60997,
+    24.86452
+   ],
+   "M2_lo": 15.589,
+   "M2_hi": 28.484,
+   "label": "BH候補",
+   "reasons": [
+    "M2下限 15.59 > 3、測光余裕 7.00 ≥ 1.0、M_G,0 2.8815306191317784 ≥ 2.0"
+   ],
+   "margins": {
+    "A_G_max": 0.5709,
+    "margin_cand": 7.0,
+    "flip_margin": 2.58,
+    "M2_lo": 15.589,
+    "M2_hi": 28.484,
+    "colour_flag": "なし"
+   },
+   "official_f_astro": 12.321952,
+   "official_m2": 14.3046055
+  },
+  {
+   "source_id": "1375023957225438976",
+   "name": null,
+   "official_level": 2,
+   "refute_reason": null,
+   "n_solutions": 1,
+   "primary_solution": "AstroSpectroSB1",
+   "solution_kind": "astrometric",
+   "f_plugin": 7.37625,
+   "f95": [
+    1.87056,
+    18.92541
+   ],
+   "M2_lo": 3.209,
+   "M2_hi": 21.919,
+   "label": "BH候補",
+   "reasons": [
+    "M2下限 3.21 > 3、測光余裕 3.76 ≥ 1.0、M_G,0 3.7521341708057134 ≥ 2.0"
+   ],
+   "margins": {
+    "A_G_max": 0.1406,
+    "margin_cand": 3.76,
+    "flip_margin": 3.45,
+    "M2_lo": 3.209,
+    "M2_hi": 21.919,
+    "colour_flag": "なし"
+   },
+   "official_f_astro": 6.017297,
+   "official_m2": 3.6510344
+  },
+  {
+   "source_id": "1418099696065444480",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "bad bootstrap",
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 7.5032,
+   "f95": [
+    2.13623,
+    18.33925
+   ],
+   "M2_lo": 3.353,
+   "M2_hi": 20.943,
+   "label": "BH候補",
+   "reasons": [
+    "M2下限 3.35 > 3、測光余裕 4.60 ≥ 1.0、M_G,0 4.397899699690333 ≥ 2.0"
+   ],
+   "margins": {
+    "A_G_max": 0.1814,
+    "margin_cand": 4.6,
+    "flip_margin": 4.1,
+    "M2_lo": 3.353,
+    "M2_hi": 20.943,
+    "colour_flag": "なし"
+   },
+   "official_f_astro": 6.1395426,
+   "official_m2": 7.8164673
+  },
+  {
+   "source_id": "1625869323125093888",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "too large scan angle signal",
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 2.64362,
+   "f95": [
+    1.70883,
+    3.90169
+   ],
+   "M2_lo": 2.766,
+   "M2_hi": 5.763,
+   "label": "判定保留",
+   "reasons": [
+    "M2区間が 3 をまたぐ"
+   ],
+   "margins": {
+    "A_G_max": 0.0995,
+    "margin_cand": 4.78,
+    "flip_margin": 4.86,
+    "M2_lo": 2.766,
+    "M2_hi": 5.763,
+    "colour_flag": "なし"
+   },
+   "official_f_astro": 2.2271314,
+   "official_m2": 3.4436398
+  },
+  {
+   "source_id": "1631057192646724608",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "bad bootstrap",
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 4.38589,
+   "f95": [
+    2.79634,
+    6.51384
+   ],
+   "M2_lo": 3.862,
+   "M2_hi": 8.497,
+   "label": "BH候補",
+   "reasons": [
+    "M2下限 3.86 > 3、測光余裕 6.19 ≥ 1.0、M_G,0 5.350408567839261 ≥ 2.0"
+   ],
+   "margins": {
+    "A_G_max": 0.6566,
+    "margin_cand": 6.19,
+    "flip_margin": 5.05,
+    "M2_lo": 3.862,
+    "M2_hi": 8.497,
+    "colour_flag": "弱い注意"
+   },
+   "official_f_astro": 3.8326876,
+   "official_m2": 5.3017716
+  },
+  {
+   "source_id": "1638362558356168832",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "inconsistent with RV",
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 5.0562,
+   "f95": [
+    2.91948,
+    8.15815
+   ],
+   "M2_lo": 4.754,
+   "M2_hi": 11.541,
+   "label": "BH候補",
+   "reasons": [
+    "M2下限 4.75 > 3、測光余裕 3.75 ≥ 1.0、M_G,0 2.373542144666576 ≥ 2.0",
+    "色の旗 要注意（記録のみ。候補側には適用しない）"
+   ],
+   "margins": {
+    "A_G_max": 0.1601,
+    "margin_cand": 3.75,
+    "flip_margin": 2.07,
+    "M2_lo": 4.754,
+    "M2_hi": 11.541,
+    "colour_flag": "要注意"
+   },
+   "official_f_astro": 3.7290678,
+   "official_m2": 5.685722
+  },
+  {
+   "source_id": "1643533595900161152",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "bad bootstrap",
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 2.78729,
+   "f95": [
+    1.78006,
+    4.12934
+   ],
+   "M2_lo": 2.182,
+   "M2_hi": 4.922,
+   "label": "判定保留",
+   "reasons": [
+    "M2区間が 3 をまたぐ"
+   ],
+   "margins": {
+    "A_G_max": 0.5322,
+    "margin_cand": 9.47,
+    "flip_margin": 9.83,
+    "M2_lo": 2.182,
+    "M2_hi": 4.922,
+    "colour_flag": "不適"
+   },
+   "official_f_astro": 2.716167,
+   "official_m2": null
+  },
+  {
+   "source_id": "1648924329612859264",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "inconsistent with RV",
+   "n_solutions": 2,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 5.89783,
+   "f95": [
+    1.58395,
+    14.68704
+   ],
+   "M2_lo": 2.944,
+   "M2_hi": 17.796,
+   "label": "判定保留",
+   "reasons": [
+    "M2区間が 3 をまたぐ"
+   ],
+   "margins": {
+    "A_G_max": 0.149,
+    "margin_cand": 3.1,
+    "flip_margin": 3.11,
+    "M2_lo": 2.944,
+    "M2_hi": 17.796,
+    "colour_flag": "要注意"
+   },
+   "official_f_astro": 5.101675,
+   "official_m2": null
+  },
+  {
+   "source_id": "1651408469977709824",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "bad bootstrap",
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 5.63977,
+   "f95": [
+    3.33559,
+    8.83004
+   ],
+   "M2_lo": 4.028,
+   "M2_hi": 10.186,
+   "label": "BH候補",
+   "reasons": [
+    "M2下限 4.03 > 3、測光余裕 9.25 ≥ 1.0、M_G,0 8.23283297520475 ≥ 2.0",
+    "色の旗 要注意（記録のみ。候補側には適用しない）"
+   ],
+   "margins": {
+    "A_G_max": 0.604,
+    "margin_cand": 9.25,
+    "flip_margin": 7.93,
+    "M2_lo": 4.028,
+    "M2_hi": 10.186,
+    "colour_flag": "要注意"
+   },
+   "official_f_astro": 5.3088713,
+   "official_m2": 6.2924924
+  },
+  {
+   "source_id": "1696612313573183744",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "too large scan angle signal",
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 2.98249,
+   "f95": [
+    1.19132,
+    6.10266
+   ],
+   "M2_lo": 2.066,
+   "M2_hi": 7.979,
+   "label": "判定保留",
+   "reasons": [
+    "M2区間が 3 をまたぐ"
+   ],
+   "margins": {
+    "A_G_max": 0.514,
+    "margin_cand": 4.71,
+    "flip_margin": 5.43,
+    "M2_lo": 2.066,
+    "M2_hi": 7.979,
+    "colour_flag": "弱い注意"
+   },
+   "official_f_astro": 2.5472236,
+   "official_m2": 3.7704084
+  },
+  {
+   "source_id": "1825519537883374080",
+   "name": null,
+   "official_level": 2,
+   "refute_reason": null,
+   "n_solutions": 1,
+   "primary_solution": "AstroSpectroSB1",
+   "solution_kind": "astrometric",
+   "f_plugin": 4.81263,
+   "f95": [
+    2.54131,
+    9.58824
+   ],
+   "M2_lo": 8.153,
+   "M2_hi": 38.675,
+   "label": "判定不能（測光）",
+   "reasons": [
+    "M2下限 8.15 > 3 だが測光余裕 -4.89 / M_G,0 -7.4291157434226776 が条件未達",
+    "色の旗 不適（記録のみ。候補側には適用しない）"
+   ],
+   "margins": {
+    "A_G_max": 4.9114,
+    "margin_cand": -4.89,
+    "flip_margin": -7.73,
+    "M2_lo": 8.153,
+    "M2_hi": 38.675,
+    "colour_flag": "不適"
+   },
+   "official_f_astro": 2.4597175,
+   "official_m2": 12.5748
+  },
+  {
+   "source_id": "1833624209877245056",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "bad bootstrap",
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 9.07917,
+   "f95": [
+    2.20362,
+    23.79011
+   ],
+   "M2_lo": 3.425,
+   "M2_hi": 26.929,
+   "label": "BH候補",
+   "reasons": [
+    "M2下限 3.43 > 3、測光余裕 3.91 ≥ 1.0、M_G,0 3.6105404146209636 ≥ 2.0"
+   ],
+   "margins": {
+    "A_G_max": 0.9824,
+    "margin_cand": 3.91,
+    "flip_margin": 3.31,
+    "M2_lo": 3.425,
+    "M2_hi": 26.929,
+    "colour_flag": "なし"
+   },
+   "official_f_astro": 7.845233,
+   "official_m2": 9.545064
+  },
+  {
+   "source_id": "1857856724589659776",
+   "name": "Gaia-BH8",
+   "official_level": 1,
+   "refute_reason": null,
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 11.59309,
+   "f95": [
+    9.83181,
+    13.72405
+   ],
+   "M2_lo": 11.864,
+   "M2_hi": 17.083,
+   "label": "BH候補",
+   "reasons": [
+    "M2下限 11.86 > 3、測光余裕 6.37 ≥ 1.0、M_G,0 2.946064699064173 ≥ 2.0"
+   ],
+   "margins": {
+    "A_G_max": 0.1922,
+    "margin_cand": 6.37,
+    "flip_margin": 2.65,
+    "M2_lo": 11.864,
+    "M2_hi": 17.083,
+    "colour_flag": "弱い注意"
+   },
+   "official_f_astro": 8.792012,
+   "official_m2": 11.008167
+  },
+  {
+   "source_id": "1967933059893033472",
+   "name": "Gaia-BH9",
+   "official_level": 1,
+   "refute_reason": null,
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 13.68245,
+   "f95": [
+    7.07438,
+    30.78208
+   ],
+   "M2_lo": 8.625,
+   "M2_hi": 33.992,
+   "label": "BH候補",
+   "reasons": [
+    "M2下限 8.63 > 3、測光余裕 6.26 ≥ 1.0、M_G,0 3.591403363100415 ≥ 2.0",
+    "色の旗 要注意（記録のみ。候補側には適用しない）"
+   ],
+   "margins": {
+    "A_G_max": 0.7378,
+    "margin_cand": 6.26,
+    "flip_margin": 3.29,
+    "M2_lo": 8.625,
+    "M2_hi": 33.992,
+    "colour_flag": "要注意"
+   },
+   "official_f_astro": 8.616592,
+   "official_m2": 10.227751
+  },
+  {
+   "source_id": "2008025716301531392",
+   "name": null,
+   "official_level": 2,
+   "refute_reason": null,
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 3.80929,
+   "f95": [
+    2.50806,
+    5.70765
+   ],
+   "M2_lo": 5.467,
+   "M2_hi": 13.92,
+   "label": "判定不能（測光）",
+   "reasons": [
+    "M2下限 5.47 > 3 だが測光余裕 -0.20 / M_G,0 -1.8909860707737727 が条件未達",
+    "色の旗 要注意（記録のみ。候補側には適用しない）"
+   ],
+   "margins": {
+    "A_G_max": 1.821,
+    "margin_cand": -0.2,
+    "flip_margin": -2.19,
+    "M2_lo": 5.467,
+    "M2_hi": 13.92,
+    "colour_flag": "要注意"
+   },
+   "official_f_astro": 2.42356,
+   "official_m2": 7.6898317
+  },
+  {
+   "source_id": "2008435215663552640",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "eclipsing",
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 5.13818,
+   "f95": [
+    3.57337,
+    7.31882
+   ],
+   "M2_lo": 6.967,
+   "M2_hi": 21.172,
+   "label": "判定不能（測光）",
+   "reasons": [
+    "M2下限 6.97 > 3 だが測光余裕 -1.12 / M_G,0 -3.326026224536654 が条件未達",
+    "色の旗 要注意（記録のみ。候補側には適用しない）"
+   ],
+   "margins": {
+    "A_G_max": 2.9928,
+    "margin_cand": -1.12,
+    "flip_margin": -3.63,
+    "M2_lo": 6.967,
+    "M2_hi": 21.172,
+    "colour_flag": "要注意"
+   },
+   "official_f_astro": 2.436002,
+   "official_m2": 8.003133
+  },
+  {
+   "source_id": "2008602689332951808",
+   "name": null,
+   "official_level": 2,
+   "refute_reason": null,
+   "n_solutions": 1,
+   "primary_solution": "AstroSpectroSB1",
+   "solution_kind": "astrometric",
+   "f_plugin": 3.89944,
+   "f95": [
+    3.11596,
+    4.93133
+   ],
+   "M2_lo": 7.211,
+   "M2_hi": 28.109,
+   "label": "判定不能（測光）",
+   "reasons": [
+    "M2下限 7.21 > 3 だが測光余裕 -3.48 / M_G,0 -5.7566024074417115 が条件未達",
+    "色の旗 不適（記録のみ。候補側には適用しない）"
+   ],
+   "margins": {
+    "A_G_max": 4.4031,
+    "margin_cand": -3.48,
+    "flip_margin": -6.06,
+    "M2_lo": 7.211,
+    "M2_hi": 28.109,
+    "colour_flag": "不適"
+   },
+   "official_f_astro": 2.0962596,
+   "official_m2": 10.098235
+  },
+  {
+   "source_id": "2013448099637948672",
+   "name": null,
+   "official_level": 2,
+   "refute_reason": null,
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 6.35203,
+   "f95": [
+    1.35912,
+    20.63024
+   ],
+   "M2_lo": 9.699,
+   "M2_hi": 57.835,
+   "label": "判定不能（測光）",
+   "reasons": [
+    "M2下限 9.70 > 3 だが測光余裕 -4.89 / M_G,0 -7.819494156528743 が条件未達"
+   ],
+   "margins": {
+    "A_G_max": 2.8938,
+    "margin_cand": -4.89,
+    "flip_margin": -8.12,
+    "M2_lo": 9.699,
+    "M2_hi": 57.835,
+    "colour_flag": "弱い注意"
+   },
+   "official_f_astro": 3.5040505,
+   "official_m2": null
+  },
+  {
+   "source_id": "2018257256114218752",
+   "name": null,
+   "official_level": 2,
+   "refute_reason": null,
+   "n_solutions": 2,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 4.1435,
+   "f95": [
+    2.61065,
+    6.97229
+   ],
+   "M2_lo": 6.159,
+   "M2_hi": 29.691,
+   "label": "判定不能（測光）",
+   "reasons": [
+    "M2下限 6.16 > 3 だが測光余裕 -3.34 / M_G,0 -5.283549603421248 が条件未達",
+    "色の旗 不適（記録のみ。候補側には適用しない）"
+   ],
+   "margins": {
+    "A_G_max": 4.2156,
+    "margin_cand": -3.34,
+    "flip_margin": -5.58,
+    "M2_lo": 6.159,
+    "M2_hi": 29.691,
+    "colour_flag": "不適"
+   },
+   "official_f_astro": 2.0239685,
+   "official_m2": null
+  },
+  {
+   "source_id": "2027584142692981504",
+   "name": null,
+   "official_level": 2,
+   "refute_reason": null,
+   "n_solutions": 1,
+   "primary_solution": "AstroSpectroSB1",
+   "solution_kind": "astrometric",
+   "f_plugin": 4.8636,
+   "f95": [
+    3.44224,
+    7.11948
+   ],
+   "M2_lo": 6.487,
+   "M2_hi": 31.305,
+   "label": "判定不能（測光）",
+   "reasons": [
+    "M2下限 6.49 > 3 だが測光余裕 -3.40 / M_G,0 -5.4489207451610095 が条件未達",
+    "色の旗 不適（記録のみ。候補側には適用しない）"
+   ],
+   "margins": {
+    "A_G_max": 5.714,
+    "margin_cand": -3.4,
+    "flip_margin": -5.75,
+    "M2_lo": 6.487,
+    "M2_hi": 31.305,
+    "colour_flag": "不適"
+   },
+   "official_f_astro": 2.7468998,
+   "official_m2": 11.407836
+  },
+  {
+   "source_id": "2047645660063606144",
+   "name": "Gaia-BH10",
+   "official_level": 1,
+   "refute_reason": null,
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 12.0873,
+   "f95": [
+    7.51058,
+    20.65694
+   ],
+   "M2_lo": 9.063,
+   "M2_hi": 23.76,
+   "label": "BH候補",
+   "reasons": [
+    "M2下限 9.06 > 3、測光余裕 6.39 ≥ 1.0、M_G,0 3.609268726893167 ≥ 2.0",
+    "色の旗 要注意（記録のみ。候補側には適用しない）"
+   ],
+   "margins": {
+    "A_G_max": 0.7473,
+    "margin_cand": 6.39,
+    "flip_margin": 3.31,
+    "M2_lo": 9.063,
+    "M2_hi": 23.76,
+    "colour_flag": "要注意"
+   },
+   "official_f_astro": 8.040792,
+   "official_m2": 8.876704
+  },
+  {
+   "source_id": "2068093312135791744",
+   "name": null,
+   "official_level": 2,
+   "refute_reason": null,
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 3.11433,
+   "f95": [
+    2.42698,
+    3.98712
+   ],
+   "M2_lo": 4.622,
+   "M2_hi": 20.382,
+   "label": "判定不能（測光）",
+   "reasons": [
+    "M2下限 4.62 > 3 だが測光余裕 -3.55 / M_G,0 -4.8636797567002015 が条件未達"
+   ],
+   "margins": {
+    "A_G_max": 5.4754,
+    "margin_cand": -3.55,
+    "flip_margin": -5.16,
+    "M2_lo": 4.622,
+    "M2_hi": 20.382,
+    "colour_flag": "なし"
+   },
+   "official_f_astro": 2.1578016,
+   "official_m2": 7.4058266
+  },
+  {
+   "source_id": "2069473267946643200",
+   "name": null,
+   "official_level": 2,
+   "refute_reason": null,
+   "n_solutions": 1,
+   "primary_solution": "AstroSpectroSB1",
+   "solution_kind": "astrometric",
+   "f_plugin": 3.35344,
+   "f95": [
+    1.27018,
+    8.70893
+   ],
+   "M2_lo": null,
+   "M2_hi": null,
+   "label": "判定保留（入力不足）",
+   "reasons": [
+    "入力不足のため判定を保留する: 減光（A_G_gsp・A_G_tge の双方） が無い"
+   ],
+   "margins": {},
+   "official_f_astro": 2.284904,
+   "official_m2": null
+  },
+  {
+   "source_id": "2078568806098099840",
+   "name": "Gaia-BH11",
+   "official_level": 1,
+   "refute_reason": null,
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 7.62724,
+   "f95": [
+    5.54077,
+    10.36919
+   ],
+   "M2_lo": 6.826,
+   "M2_hi": 12.602,
+   "label": "BH候補",
+   "reasons": [
+    "M2下限 6.83 > 3、測光余裕 7.04 ≥ 1.0、M_G,0 4.88180386995719 ≥ 2.0"
+   ],
+   "margins": {
+    "A_G_max": 0.3988,
+    "margin_cand": 7.04,
+    "flip_margin": 4.58,
+    "M2_lo": 6.826,
+    "M2_hi": 12.602,
+    "colour_flag": "なし"
+   },
+   "official_f_astro": 6.2782326,
+   "official_m2": 7.8688455
+  },
+  {
+   "source_id": "2120544449185891968",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "bad bootstrap",
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 2.24334,
+   "f95": [
+    0.96342,
+    4.38549
+   ],
+   "M2_lo": 1.653,
+   "M2_hi": 5.857,
+   "label": "判定保留",
+   "reasons": [
+    "M2区間が 3 をまたぐ"
+   ],
+   "margins": {
+    "A_G_max": 0.5321,
+    "margin_cand": 4.7,
+    "flip_margin": 6.88,
+    "M2_lo": 1.653,
+    "M2_hi": 5.857,
+    "colour_flag": "要注意"
+   },
+   "official_f_astro": 2.0281959,
+   "official_m2": 2.9921403
+  },
+  {
+   "source_id": "2121313626288995456",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "bad bootstrap",
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 7.6624,
+   "f95": [
+    1.85186,
+    20.04482
+   ],
+   "M2_lo": 2.88,
+   "M2_hi": 22.271,
+   "label": "判定保留",
+   "reasons": [
+    "M2区間が 3 をまたぐ"
+   ],
+   "margins": {
+    "A_G_max": 0.2866,
+    "margin_cand": 5.03,
+    "flip_margin": 5.07,
+    "M2_lo": 2.88,
+    "M2_hi": 22.271,
+    "colour_flag": "なし"
+   },
+   "official_f_astro": 6.601042,
+   "official_m2": 8.087461
+  },
+  {
+   "source_id": "2137005615725935360",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "bad bootstrap",
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 2.70366,
+   "f95": [
+    1.75627,
+    3.98864
+   ],
+   "M2_lo": 2.908,
+   "M2_hi": 6.21,
+   "label": "判定保留",
+   "reasons": [
+    "M2区間が 3 をまたぐ"
+   ],
+   "margins": {
+    "A_G_max": 0.5439,
+    "margin_cand": 3.78,
+    "flip_margin": 3.81,
+    "M2_lo": 2.908,
+    "M2_hi": 6.21,
+    "colour_flag": "なし"
+   },
+   "official_f_astro": 2.2776692,
+   "official_m2": 3.809523
+  },
+  {
+   "source_id": "2143673707068703744",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "bad bootstrap",
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 2.94215,
+   "f95": [
+    2.01512,
+    4.15263
+   ],
+   "M2_lo": 3.395,
+   "M2_hi": 6.611,
+   "label": "BH候補",
+   "reasons": [
+    "M2下限 3.40 > 3、測光余裕 3.84 ≥ 1.0、M_G,0 3.58582296872654 ≥ 2.0"
+   ],
+   "margins": {
+    "A_G_max": 0.2328,
+    "margin_cand": 3.84,
+    "flip_margin": 3.29,
+    "M2_lo": 3.395,
+    "M2_hi": 6.611,
+    "colour_flag": "弱い注意"
+   },
+   "official_f_astro": 2.3727865,
+   "official_m2": 3.7799966
+  },
+  {
+   "source_id": "2149751841707113216",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "bad bootstrap",
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 7.24455,
+   "f95": [
+    3.16645,
+    14.07575
+   ],
+   "M2_lo": 4.288,
+   "M2_hi": 16.278,
+   "label": "BH候補",
+   "reasons": [
+    "M2下限 4.29 > 3、測光余裕 6.39 ≥ 1.0、M_G,0 5.234063696179036 ≥ 2.0"
+   ],
+   "margins": {
+    "A_G_max": 0.5132,
+    "margin_cand": 6.39,
+    "flip_margin": 4.93,
+    "M2_lo": 4.288,
+    "M2_hi": 16.278,
+    "colour_flag": "なし"
+   },
+   "official_f_astro": 6.003551,
+   "official_m2": 7.4678855
+  },
+  {
+   "source_id": "2153852126724671872",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "inconsistent with RV",
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 6.56759,
+   "f95": [
+    3.11751,
+    12.15595
+   ],
+   "M2_lo": 5.357,
+   "M2_hi": 16.604,
+   "label": "判定不能（測光）",
+   "reasons": [
+    "M2下限 5.36 > 3 だが測光余裕 2.38 / M_G,0 0.7364339528584676 が条件未達",
+    "色の旗 不適（記録のみ。候補側には適用しない）"
+   ],
+   "margins": {
+    "A_G_max": 0.2302,
+    "margin_cand": 2.38,
+    "flip_margin": 0.44,
+    "M2_lo": 5.357,
+    "M2_hi": 16.604,
+    "colour_flag": "不適"
+   },
+   "official_f_astro": 3.674404,
+   "official_m2": 5.2318916
+  },
+  {
+   "source_id": "2154197991850898048",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "inconsistent with RV",
+   "n_solutions": 2,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 2.78468,
+   "f95": [
+    1.17829,
+    5.44252
+   ],
+   "M2_lo": 2.826,
+   "M2_hi": 9.04,
+   "label": "判定保留",
+   "reasons": [
+    "M2区間が 3 をまたぐ"
+   ],
+   "margins": {
+    "A_G_max": 0.237,
+    "margin_cand": 0.84,
+    "flip_margin": 0.9,
+    "M2_lo": 2.826,
+    "M2_hi": 9.04,
+    "colour_flag": "要注意"
+   },
+   "official_f_astro": 2.099269,
+   "official_m2": null
+  },
+  {
+   "source_id": "2158711968118754944",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "bad bootstrap",
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 3.96813,
+   "f95": [
+    0.92324,
+    10.63462
+   ],
+   "M2_lo": 1.883,
+   "M2_hi": 13.039,
+   "label": "判定保留",
+   "reasons": [
+    "M2区間が 3 をまたぐ"
+   ],
+   "margins": {
+    "A_G_max": 0.284,
+    "margin_cand": 2.89,
+    "flip_margin": 4.21,
+    "M2_lo": 1.883,
+    "M2_hi": 13.039,
+    "colour_flag": "なし"
+   },
+   "official_f_astro": 3.1199198,
+   "official_m2": null
+  },
+  {
+   "source_id": "2159045395019770368",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "bad bootstrap",
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 13.91838,
+   "f95": [
+    4.46812,
+    32.10356
+   ],
+   "M2_lo": 6.496,
+   "M2_hi": 36.194,
+   "label": "BH候補",
+   "reasons": [
+    "M2下限 6.50 > 3、測光余裕 4.28 ≥ 1.0、M_G,0 2.2211214985808914 ≥ 2.0",
+    "色の旗 不適（記録のみ。候補側には適用しない）"
+   ],
+   "margins": {
+    "A_G_max": 0.1939,
+    "margin_cand": 4.28,
+    "flip_margin": 1.92,
+    "M2_lo": 6.496,
+    "M2_hi": 36.194,
+    "colour_flag": "不適"
+   },
+   "official_f_astro": 9.55331,
+   "official_m2": 11.727655
+  },
+  {
+   "source_id": "2159958195829371776",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "bad bootstrap",
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 4.31265,
+   "f95": [
+    1.42254,
+    9.83716
+   ],
+   "M2_lo": 2.949,
+   "M2_hi": 13.28,
+   "label": "判定保留",
+   "reasons": [
+    "M2区間が 3 をまたぐ"
+   ],
+   "margins": {
+    "A_G_max": 0.1319,
+    "margin_cand": 2.17,
+    "flip_margin": 2.18,
+    "M2_lo": 2.949,
+    "M2_hi": 13.28,
+    "colour_flag": "不適"
+   },
+   "official_f_astro": 2.9756835,
+   "official_m2": null
+  },
+  {
+   "source_id": "2164495910384216064",
+   "name": null,
+   "official_level": 2,
+   "refute_reason": null,
+   "n_solutions": 1,
+   "primary_solution": "AstroSpectroSB1",
+   "solution_kind": "astrometric",
+   "f_plugin": 11.01676,
+   "f95": [
+    7.6919,
+    16.40768
+   ],
+   "M2_lo": 14.188,
+   "M2_hi": 51.052,
+   "label": "判定不能（測光）",
+   "reasons": [
+    "M2下限 14.19 > 3 だが測光余裕 -2.45 / M_G,0 -6.3153796109162395 が条件未達"
+   ],
+   "margins": {
+    "A_G_max": 4.3082,
+    "margin_cand": -2.45,
+    "flip_margin": -6.62,
+    "M2_lo": 14.188,
+    "M2_hi": 51.052,
+    "colour_flag": "なし"
+   },
+   "official_f_astro": 3.3439515,
+   "official_m2": 12.003591
+  },
+  {
+   "source_id": "2170359438392059776",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "luminous companion",
+   "n_solutions": 2,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 0.97481,
+   "f95": [
+    0.5018,
+    1.68895
+   ],
+   "M2_lo": 1.779,
+   "M2_hi": 7.967,
+   "label": "判定保留",
+   "reasons": [
+    "M2区間が 3 をまたぐ"
+   ],
+   "margins": {
+    "A_G_max": 3.6167,
+    "margin_cand": -4.27,
+    "flip_margin": -2.57,
+    "M2_lo": 1.779,
+    "M2_hi": 7.967,
+    "colour_flag": "不適"
+   },
+   "official_f_astro": null,
+   "official_m2": 6.9848924
+  },
+  {
+   "source_id": "2232326539342829056",
+   "name": null,
+   "official_level": 2,
+   "refute_reason": null,
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 4.93158,
+   "f95": [
+    4.21334,
+    5.75728
+   ],
+   "M2_lo": 7.554,
+   "M2_hi": 11.965,
+   "label": "判定不能（測光）",
+   "reasons": [
+    "M2下限 7.55 > 3 だが測光余裕 1.34 / M_G,0 -1.0349570053383872 が条件未達"
+   ],
+   "margins": {
+    "A_G_max": 1.0424,
+    "margin_cand": 1.34,
+    "flip_margin": -1.33,
+    "M2_lo": 7.554,
+    "M2_hi": 11.965,
+    "colour_flag": "弱い注意"
+   },
+   "official_f_astro": 3.6215045,
+   "official_m2": 8.090115
+  },
+  {
+   "source_id": "2247415034332353024",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "bad bootstrap",
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 3.42825,
+   "f95": [
+    2.04745,
+    5.3488
+   ],
+   "M2_lo": 3.393,
+   "M2_hi": 7.887,
+   "label": "BH候補",
+   "reasons": [
+    "M2下限 3.39 > 3、測光余裕 3.96 ≥ 1.0、M_G,0 3.698620168917632 ≥ 2.0"
+   ],
+   "margins": {
+    "A_G_max": 0.2782,
+    "margin_cand": 3.96,
+    "flip_margin": 3.4,
+    "M2_lo": 3.393,
+    "M2_hi": 7.887,
+    "colour_flag": "なし"
+   },
+   "official_f_astro": 2.7413826,
+   "official_m2": 4.3958325
+  },
+  {
+   "source_id": "2258859541625648896",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "bad bootstrap",
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 3.02213,
+   "f95": [
+    0.94321,
+    7.10909
+   ],
+   "M2_lo": 1.922,
+   "M2_hi": 9.449,
+   "label": "判定保留",
+   "reasons": [
+    "M2区間が 3 をまたぐ"
+   ],
+   "margins": {
+    "A_G_max": 0.3377,
+    "margin_cand": 2.89,
+    "flip_margin": 4.08,
+    "M2_lo": 1.922,
+    "M2_hi": 9.449,
+    "colour_flag": "なし"
+   },
+   "official_f_astro": 2.353312,
+   "official_m2": 3.6324177
+  },
+  {
+   "source_id": "2293405887733040640",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "bad bootstrap",
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 3.24584,
+   "f95": [
+    2.40531,
+    4.2996
+   ],
+   "M2_lo": 3.72,
+   "M2_hi": 6.653,
+   "label": "BH候補",
+   "reasons": [
+    "M2下限 3.72 > 3、測光余裕 4.55 ≥ 1.0、M_G,0 3.8751674389545894 ≥ 2.0"
+   ],
+   "margins": {
+    "A_G_max": 0.4193,
+    "margin_cand": 4.55,
+    "flip_margin": 3.58,
+    "M2_lo": 3.72,
+    "M2_hi": 6.653,
+    "colour_flag": "弱い注意"
+   },
+   "official_f_astro": 2.836361,
+   "official_m2": 4.3318033
+  },
+  {
+   "source_id": "2598065441503476992",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "inconsistent with RV",
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 3.94912,
+   "f95": [
+    1.22512,
+    9.12054
+   ],
+   "M2_lo": 2.431,
+   "M2_hi": 11.882,
+   "label": "判定保留",
+   "reasons": [
+    "M2区間が 3 をまたぐ"
+   ],
+   "margins": {
+    "A_G_max": 0.1716,
+    "margin_cand": 3.22,
+    "flip_margin": 3.43,
+    "M2_lo": 2.431,
+    "M2_hi": 11.882,
+    "colour_flag": "弱い注意"
+   },
+   "official_f_astro": 3.4180043,
+   "official_m2": 4.841214
+  },
+  {
+   "source_id": "2641405849113242496",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "bad bootstrap",
+   "n_solutions": 2,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 2.28036,
+   "f95": [
+    1.50005,
+    3.339
+   ],
+   "M2_lo": 2.656,
+   "M2_hi": 5.477,
+   "label": "判定保留",
+   "reasons": [
+    "M2区間が 3 をまたぐ"
+   ],
+   "margins": {
+    "A_G_max": 0.3244,
+    "margin_cand": 3.69,
+    "flip_margin": 3.81,
+    "M2_lo": 2.656,
+    "M2_hi": 5.477,
+    "colour_flag": "弱い注意"
+   },
+   "official_f_astro": 2.1475055,
+   "official_m2": null
+  },
+  {
+   "source_id": "2898663433685425024",
+   "name": "Gaia-BH12",
+   "official_level": 1,
+   "refute_reason": null,
+   "n_solutions": 1,
+   "primary_solution": "AstroSpectroSB1",
+   "solution_kind": "astrometric",
+   "f_plugin": 9.032,
+   "f95": [
+    8.86136,
+    9.2063
+   ],
+   "M2_lo": 10.795,
+   "M2_hi": 12.197,
+   "label": "BH候補",
+   "reasons": [
+    "M2下限 10.80 > 3、測光余裕 6.47 ≥ 1.0、M_G,0 3.2844137737064094 ≥ 2.0"
+   ],
+   "margins": {
+    "A_G_max": 0.0588,
+    "margin_cand": 6.47,
+    "flip_margin": 2.98,
+    "M2_lo": 10.795,
+    "M2_hi": 12.197,
+    "colour_flag": "なし"
+   },
+   "official_f_astro": 8.150253,
+   "official_m2": 9.395685
+  },
+  {
+   "source_id": "2922533968571295488",
+   "name": null,
+   "official_level": 2,
+   "refute_reason": null,
+   "n_solutions": 1,
+   "primary_solution": "SB1",
+   "solution_kind": "spectroscopic_SB1",
+   "f_plugin": 2.65131,
+   "f95": [
+    2.56733,
+    2.73645
+   ],
+   "M2_lo": 5.679,
+   "M2_hi": null,
+   "label": "判定不能（測光）",
+   "reasons": [
+    "M2下限 5.68 > 3 だが測光余裕 0.27 / M_G,0 -1.4949898212152841 が条件未達"
+   ],
+   "margins": {
+    "A_G_max": 1.1515,
+    "margin_cand": 0.27,
+    "flip_margin": -1.79,
+    "M2_lo": 5.679,
+    "M2_hi": null,
+    "colour_flag": "弱い注意"
+   },
+   "official_f_astro": null,
+   "official_m2": null
+  },
+  {
+   "source_id": "3026648717467471872",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "too large scan angle signal",
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 2.67636,
+   "f95": [
+    1.98594,
+    3.55363
+   ],
+   "M2_lo": 6.983,
+   "M2_hi": 13.893,
+   "label": "判定不能（測光）",
+   "reasons": [
+    "M2下限 6.98 > 3 だが測光余裕 -0.90 / M_G,0 -3.1071773993004888 が条件未達",
+    "色の旗 不適（記録のみ。候補側には適用しない）"
+   ],
+   "margins": {
+    "A_G_max": 0.7055,
+    "margin_cand": -0.9,
+    "flip_margin": -3.41,
+    "M2_lo": 6.983,
+    "M2_hi": 13.893,
+    "colour_flag": "不適"
+   },
+   "official_f_astro": 2.0090585,
+   "official_m2": null
+  },
+  {
+   "source_id": "3345108374816959872",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "bad bootstrap",
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 3.70975,
+   "f95": [
+    2.31442,
+    6.35262
+   ],
+   "M2_lo": 6.74,
+   "M2_hi": 25.049,
+   "label": "判定不能（測光）",
+   "reasons": [
+    "M2下限 6.74 > 3 だが測光余裕 -2.60 / M_G,0 -4.738480088949598 が条件未達",
+    "色の旗 要注意（記録のみ。候補側には適用しない）"
+   ],
+   "margins": {
+    "A_G_max": 2.87,
+    "margin_cand": -2.6,
+    "flip_margin": -5.04,
+    "M2_lo": 6.74,
+    "M2_hi": 25.049,
+    "colour_flag": "要注意"
+   },
+   "official_f_astro": 2.0164173,
+   "official_m2": null
+  },
+  {
+   "source_id": "3376619145415757952",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "bad bootstrap",
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 5.64483,
+   "f95": [
+    2.46373,
+    11.21782
+   ],
+   "M2_lo": 7.69,
+   "M2_hi": 25.193,
+   "label": "判定不能（測光）",
+   "reasons": [
+    "M2下限 7.69 > 3 だが測光余裕 -0.51 / M_G,0 -2.9231041748760997 が条件未達",
+    "色の旗 不適（記録のみ。候補側には適用しない）"
+   ],
+   "margins": {
+    "A_G_max": 0.5984,
+    "margin_cand": -0.51,
+    "flip_margin": -3.22,
+    "M2_lo": 7.69,
+    "M2_hi": 25.193,
+    "colour_flag": "不適"
+   },
+   "official_f_astro": 2.8755913,
+   "official_m2": null
+  },
+  {
+   "source_id": "3454703849879783936",
+   "name": "Gaia-BH13",
+   "official_level": 1,
+   "refute_reason": null,
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 5.96184,
+   "f95": [
+    3.31531,
+    12.02789
+   ],
+   "M2_lo": 4.698,
+   "M2_hi": 15.559,
+   "label": "BH候補",
+   "reasons": [
+    "M2下限 4.70 > 3、測光余裕 3.88 ≥ 1.0、M_G,0 2.521438160245924 ≥ 2.0"
+   ],
+   "margins": {
+    "A_G_max": 1.8267,
+    "margin_cand": 3.88,
+    "flip_margin": 2.22,
+    "M2_lo": 4.698,
+    "M2_hi": 15.559,
+    "colour_flag": "なし"
+   },
+   "official_f_astro": 3.9523416,
+   "official_m2": 6.029874
+  },
+  {
+   "source_id": "3799849517726932864",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "inconsistent with RV",
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 7.86592,
+   "f95": [
+    5.18165,
+    11.39576
+   ],
+   "M2_lo": 6.317,
+   "M2_hi": 13.421,
+   "label": "BH候補",
+   "reasons": [
+    "M2下限 6.32 > 3、測光余裕 7.73 ≥ 1.0、M_G,0 5.7296362471935725 ≥ 2.0"
+   ],
+   "margins": {
+    "A_G_max": 0.4782,
+    "margin_cand": 7.73,
+    "flip_margin": 5.43,
+    "M2_lo": 6.317,
+    "M2_hi": 13.421,
+    "colour_flag": "弱い注意"
+   },
+   "official_f_astro": 7.332118,
+   "official_m2": 8.841065
+  },
+  {
+   "source_id": "3800457444577804800",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "bad bootstrap",
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 2.126,
+   "f95": [
+    0.58804,
+    5.23699
+   ],
+   "M2_lo": 0.946,
+   "M2_hi": 6.061,
+   "label": "判定保留",
+   "reasons": [
+    "M2区間が 3 をまたぐ"
+   ],
+   "margins": {
+    "A_G_max": 0.3445,
+    "margin_cand": 4.85,
+    "flip_margin": 9.77,
+    "M2_lo": 0.946,
+    "M2_hi": 6.061,
+    "colour_flag": "不適"
+   },
+   "official_f_astro": 2.0323615,
+   "official_m2": 2.5604277
+  },
+  {
+   "source_id": "4038268512507689600",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "inconsistent with RV",
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 2.81258,
+   "f95": [
+    1.3053,
+    5.17574
+   ],
+   "M2_lo": 3.042,
+   "M2_hi": 8.794,
+   "label": "判定不能（測光）",
+   "reasons": [
+    "M2下限 3.04 > 3 だが測光余裕 0.82 / M_G,0 1.056177308378158 が条件未達"
+   ],
+   "margins": {
+    "A_G_max": 0.1664,
+    "margin_cand": 0.82,
+    "flip_margin": 0.76,
+    "M2_lo": 3.042,
+    "M2_hi": 8.794,
+    "colour_flag": "なし"
+   },
+   "official_f_astro": 2.4323123,
+   "official_m2": 4.6727886
+  },
+  {
+   "source_id": "4050270953275933440",
+   "name": null,
+   "official_level": 2,
+   "refute_reason": null,
+   "n_solutions": 0,
+   "label": "判定保留（入力不足）",
+   "note": "no NSS solution row",
+   "official_f_astro": 2.5031316,
+   "official_m2": 6.6384044
+  },
+  {
+   "source_id": "4060423843624457728",
+   "name": null,
+   "official_level": 2,
+   "refute_reason": null,
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 4.34408,
+   "f95": [
+    1.97492,
+    11.73297
+   ],
+   "M2_lo": 4.792,
+   "M2_hi": 32.189,
+   "label": "判定不能（測光）",
+   "reasons": [
+    "M2下限 4.79 > 3 だが測光余裕 -2.85 / M_G,0 -4.250729904018802 が条件未達",
+    "色の旗 不適（記録のみ。候補側には適用しない）"
+   ],
+   "margins": {
+    "A_G_max": 4.0645,
+    "margin_cand": -2.85,
+    "flip_margin": -4.55,
+    "M2_lo": 4.792,
+    "M2_hi": 32.189,
+    "colour_flag": "不適"
+   },
+   "official_f_astro": 2.1200976,
+   "official_m2": null
+  },
+  {
+   "source_id": "4076167338344762624",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "inconsistent with RV",
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 4.2374,
+   "f95": [
+    2.48052,
+    6.68647
+   ],
+   "M2_lo": 4.014,
+   "M2_hi": 9.866,
+   "label": "BH候補",
+   "reasons": [
+    "M2下限 4.01 > 3、測光余裕 3.59 ≥ 1.0、M_G,0 2.5800887863564785 ≥ 2.0",
+    "色の旗 要注意（記録のみ。候補側には適用しない）"
+   ],
+   "margins": {
+    "A_G_max": 0.8857,
+    "margin_cand": 3.59,
+    "flip_margin": 2.28,
+    "M2_lo": 4.014,
+    "M2_hi": 9.866,
+    "colour_flag": "要注意"
+   },
+   "official_f_astro": 3.768663,
+   "official_m2": null
+  },
+  {
+   "source_id": "4103755493819511168",
+   "name": "Gaia-BH14",
+   "official_level": 1,
+   "refute_reason": null,
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 9.01409,
+   "f95": [
+    7.25507,
+    11.378
+   ],
+   "M2_lo": 9.338,
+   "M2_hi": 15.525,
+   "label": "判定不能（測光）",
+   "reasons": [
+    "M2下限 9.34 > 3 だが測光余裕 4.05 / M_G,0 1.2031243048434281 が条件未達"
+   ],
+   "margins": {
+    "A_G_max": 1.5875,
+    "margin_cand": 4.05,
+    "flip_margin": 0.9,
+    "M2_lo": 9.338,
+    "M2_hi": 15.525,
+    "colour_flag": "なし"
+   },
+   "official_f_astro": 6.6708045,
+   "official_m2": 9.742747
+  },
+  {
+   "source_id": "4104288482014341760",
+   "name": null,
+   "official_level": 2,
+   "refute_reason": null,
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 3.25249,
+   "f95": [
+    2.63289,
+    4.05313
+   ],
+   "M2_lo": 7.738,
+   "M2_hi": 25.695,
+   "label": "判定不能（測光）",
+   "reasons": [
+    "M2下限 7.74 > 3 だが測光余裕 -3.59 / M_G,0 -6.017971655797433 が条件未達",
+    "色の旗 要注意（記録のみ。候補側には適用しない）"
+   ],
+   "margins": {
+    "A_G_max": 3.8309,
+    "margin_cand": -3.59,
+    "flip_margin": -6.32,
+    "M2_lo": 7.738,
+    "M2_hi": 25.695,
+    "colour_flag": "要注意"
+   },
+   "official_f_astro": 2.4141648,
+   "official_m2": null
+  },
+  {
+   "source_id": "4144158418573343744",
+   "name": "Gaia-BH15",
+   "official_level": 1,
+   "refute_reason": null,
+   "n_solutions": 1,
+   "primary_solution": "AstroSpectroSB1",
+   "solution_kind": "astrometric",
+   "f_plugin": 54.71842,
+   "f95": [
+    32.17895,
+    91.43088
+   ],
+   "M2_lo": 36.151,
+   "M2_hi": 116.347,
+   "label": "判定不能（測光）",
+   "reasons": [
+    "M2下限 36.15 > 3 だが測光余裕 2.36 / M_G,0 -3.3362514505725325 が条件未達",
+    "色の旗 不適（記録のみ。候補側には適用しない）"
+   ],
+   "margins": {
+    "A_G_max": 3.7354,
+    "margin_cand": 2.36,
+    "flip_margin": -3.64,
+    "M2_lo": 36.151,
+    "M2_hi": 116.347,
+    "colour_flag": "不適"
+   },
+   "official_f_astro": 36.481674,
+   "official_m2": 37.395386
+  },
+  {
+   "source_id": "4156798541685865984",
+   "name": null,
+   "official_level": 2,
+   "refute_reason": null,
+   "n_solutions": 1,
+   "primary_solution": "AstroSpectroSB1",
+   "solution_kind": "astrometric",
+   "f_plugin": 3.11863,
+   "f95": [
+    2.07154,
+    4.88383
+   ],
+   "M2_lo": 4.063,
+   "M2_hi": 27.983,
+   "label": "判定不能（測光）",
+   "reasons": [
+    "M2下限 4.06 > 3 だが測光余裕 -4.87 / M_G,0 -5.9080233173644485 が条件未達"
+   ],
+   "margins": {
+    "A_G_max": 7.0271,
+    "margin_cand": -4.87,
+    "flip_margin": -6.21,
+    "M2_lo": 4.063,
+    "M2_hi": 27.983,
+    "colour_flag": "なし"
+   },
+   "official_f_astro": 2.072563,
+   "official_m2": 18.206259
+  },
+  {
+   "source_id": "4196042005770177280",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "inconsistent with RV",
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 2.5038,
+   "f95": [
+    1.11755,
+    4.71366
+   ],
+   "M2_lo": 2.208,
+   "M2_hi": 7.22,
+   "label": "判定保留",
+   "reasons": [
+    "M2区間が 3 をまたぐ"
+   ],
+   "margins": {
+    "A_G_max": 0.7173,
+    "margin_cand": 3.03,
+    "flip_margin": 3.33,
+    "M2_lo": 2.208,
+    "M2_hi": 7.22,
+    "colour_flag": "要注意"
+   },
+   "official_f_astro": 2.2425818,
+   "official_m2": 4.1708193
+  },
+  {
+   "source_id": "4203089325630247168",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "bad bootstrap",
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 3.59837,
+   "f95": [
+    0.8857,
+    14.21304
+   ],
+   "M2_lo": 3.22,
+   "M2_hi": 23.848,
+   "label": "判定不能（測光）",
+   "reasons": [
+    "M2下限 3.22 > 3 だが測光余裕 -1.65 / M_G,0 -1.666822917737587 が条件未達",
+    "色の旗 不適（記録のみ。候補側には適用しない）"
+   ],
+   "margins": {
+    "A_G_max": 1.0816,
+    "margin_cand": -1.65,
+    "flip_margin": -1.97,
+    "M2_lo": 3.22,
+    "M2_hi": 23.848,
+    "colour_flag": "不適"
+   },
+   "official_f_astro": 2.028096,
+   "official_m2": null
+  },
+  {
+   "source_id": "4205040580748199936",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "implausibly large eccentricity",
+   "n_solutions": 1,
+   "primary_solution": "AstroSpectroSB1",
+   "solution_kind": "astrometric",
+   "f_plugin": 6.48601,
+   "f95": [
+    2.14463,
+    17.93813
+   ],
+   "M2_lo": 4.084,
+   "M2_hi": 24.254,
+   "label": "判定不能（測光）",
+   "reasons": [
+    "M2下限 4.08 > 3 だが測光余裕 1.29 / M_G,0 0.24439192544553645 が条件未達",
+    "色の旗 不適（記録のみ。候補側には適用しない）"
+   ],
+   "margins": {
+    "A_G_max": 1.1871,
+    "margin_cand": 1.29,
+    "flip_margin": -0.06,
+    "M2_lo": 4.084,
+    "M2_hi": 24.254,
+    "colour_flag": "不適"
+   },
+   "official_f_astro": 4.893428,
+   "official_m2": 6.5210733
+  },
+  {
+   "source_id": "4235627310590648832",
+   "name": "Gaia-BH16",
+   "official_level": 1,
+   "refute_reason": null,
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 6.8794,
+   "f95": [
+    5.1179,
+    9.03831
+   ],
+   "M2_lo": 6.498,
+   "M2_hi": 11.684,
+   "label": "BH候補",
+   "reasons": [
+    "M2下限 6.50 > 3、測光余裕 5.99 ≥ 1.0、M_G,0 3.9336051359510247 ≥ 2.0"
+   ],
+   "margins": {
+    "A_G_max": 0.7682,
+    "margin_cand": 5.99,
+    "flip_margin": 3.63,
+    "M2_lo": 6.498,
+    "M2_hi": 11.684,
+    "colour_flag": "なし"
+   },
+   "official_f_astro": 6.046746,
+   "official_m2": 7.588092
+  },
+  {
+   "source_id": "4254464831022874240",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "inconsistent with RV",
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 10.38829,
+   "f95": [
+    8.1649,
+    13.16567
+   ],
+   "M2_lo": 10.564,
+   "M2_hi": 18.523,
+   "label": "判定不能（測光）",
+   "reasons": [
+    "M2下限 10.56 > 3 だが測光余裕 3.55 / M_G,0 0.4191507992743748 が条件未達",
+    "色の旗 不適（記録のみ。候補側には適用しない）"
+   ],
+   "margins": {
+    "A_G_max": 1.4482,
+    "margin_cand": 3.55,
+    "flip_margin": 0.12,
+    "M2_lo": 10.564,
+    "M2_hi": 18.523,
+    "colour_flag": "不適"
+   },
+   "official_f_astro": 7.7254434,
+   "official_m2": null
+  },
+  {
+   "source_id": "4306674419080509312",
+   "name": "Gaia-BH17",
+   "official_level": 1,
+   "refute_reason": null,
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 6.94153,
+   "f95": [
+    5.77772,
+    8.26028
+   ],
+   "M2_lo": 7.712,
+   "M2_hi": 12.053,
+   "label": "判定不能（測光）",
+   "reasons": [
+    "M2下限 7.71 > 3 だが測光余裕 3.89 / M_G,0 1.4692312952047166 が条件未達"
+   ],
+   "margins": {
+    "A_G_max": 1.5502,
+    "margin_cand": 3.89,
+    "flip_margin": 1.17,
+    "M2_lo": 7.712,
+    "M2_hi": 12.053,
+    "colour_flag": "なし"
+   },
+   "official_f_astro": 6.0673285,
+   "official_m2": 7.8150897
+  },
+  {
+   "source_id": "4318465066420528000",
+   "name": "Gaia-BH3",
+   "official_level": 1,
+   "refute_reason": null,
+   "n_solutions": 1,
+   "primary_solution": "AstroSpectroSB1",
+   "solution_kind": "astrometric",
+   "f_plugin": 33.02719,
+   "f95": [
+    28.53224,
+    38.26004
+   ],
+   "M2_lo": 31.066,
+   "M2_hi": 42.642,
+   "label": "判定不能（測光）",
+   "reasons": [
+    "M2下限 31.07 > 3 だが測光余裕 7.52 / M_G,0 1.822927793014176 が条件未達",
+    "色の旗 不適（記録のみ。候補側には適用しない）"
+   ],
+   "margins": {
+    "A_G_max": 0.527,
+    "margin_cand": 7.52,
+    "flip_margin": 1.52,
+    "M2_lo": 31.066,
+    "M2_hi": 42.642,
+    "colour_flag": "不適"
+   },
+   "official_f_astro": 30.039799,
+   "official_m2": 31.10715
+  },
+  {
+   "source_id": "4373465352415301632",
+   "name": "Gaia-BH1",
+   "official_level": 1,
+   "refute_reason": null,
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 8.72193,
+   "f95": [
+    7.1566,
+    10.51031
+   ],
+   "M2_lo": 8.466,
+   "M2_hi": 12.926,
+   "label": "BH候補",
+   "reasons": [
+    "M2下限 8.47 > 3、測光余裕 7.11 ≥ 1.0、M_G,0 4.483448362688949 ≥ 2.0"
+   ],
+   "margins": {
+    "A_G_max": 0.8746,
+    "margin_cand": 7.11,
+    "flip_margin": 4.18,
+    "M2_lo": 8.466,
+    "M2_hi": 12.926,
+    "colour_flag": "なし"
+   },
+   "official_f_astro": 7.6632943,
+   "official_m2": 8.687158
+  },
+  {
+   "source_id": "4379829841110312704",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "inconsistent with RV",
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 3.81583,
+   "f95": [
+    1.70106,
+    7.40115
+   ],
+   "M2_lo": 5.122,
+   "M2_hi": 19.853,
+   "label": "判定不能（測光）",
+   "reasons": [
+    "M2下限 5.12 > 3 だが測光余裕 -1.40 / M_G,0 -2.940975430169613 が条件未達",
+    "色の旗 不適（記録のみ。候補側には適用しない）"
+   ],
+   "margins": {
+    "A_G_max": 1.5829,
+    "margin_cand": -1.4,
+    "flip_margin": -3.24,
+    "M2_lo": 5.122,
+    "M2_hi": 19.853,
+    "colour_flag": "不適"
+   },
+   "official_f_astro": 3.0349205,
+   "official_m2": null
+  },
+  {
+   "source_id": "4631221011454900864",
+   "name": "Gaia-BH18",
+   "official_level": 1,
+   "refute_reason": null,
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 19.0901,
+   "f95": [
+    17.29366,
+    21.09798
+   ],
+   "M2_lo": 19.032,
+   "M2_hi": 24.027,
+   "label": "BH候補",
+   "reasons": [
+    "M2下限 19.03 > 3、測光余裕 8.64 ≥ 1.0、M_G,0 3.8989601299471945 ≥ 2.0"
+   ],
+   "margins": {
+    "A_G_max": 0.2669,
+    "margin_cand": 8.64,
+    "flip_margin": 3.6,
+    "M2_lo": 19.032,
+    "M2_hi": 24.027,
+    "colour_flag": "なし"
+   },
+   "official_f_astro": 15.37235,
+   "official_m2": 17.23105
+  },
+  {
+   "source_id": "4649839827835173120",
+   "name": "Gaia-BH19",
+   "official_level": 1,
+   "refute_reason": null,
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 7.0782,
+   "f95": [
+    5.56099,
+    9.12602
+   ],
+   "M2_lo": 6.797,
+   "M2_hi": 11.261,
+   "label": "BH候補",
+   "reasons": [
+    "M2下限 6.80 > 3、測光余裕 7.27 ≥ 1.0、M_G,0 5.117383973140804 ≥ 2.0"
+   ],
+   "margins": {
+    "A_G_max": 0.4771,
+    "margin_cand": 7.27,
+    "flip_margin": 4.82,
+    "M2_lo": 6.797,
+    "M2_hi": 11.261,
+    "colour_flag": "なし"
+   },
+   "official_f_astro": 5.5973825,
+   "official_m2": 7.0453653
+  },
+  {
+   "source_id": "4660986814147227008",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "bad bootstrap",
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 2.48285,
+   "f95": [
+    0.61335,
+    6.43711
+   ],
+   "M2_lo": 1.232,
+   "M2_hi": 7.975,
+   "label": "判定保留",
+   "reasons": [
+    "M2区間が 3 をまたぐ"
+   ],
+   "margins": {
+    "A_G_max": 0.4509,
+    "margin_cand": 3.31,
+    "flip_margin": 6.94,
+    "M2_lo": 1.232,
+    "M2_hi": 7.975,
+    "colour_flag": "要注意"
+   },
+   "official_f_astro": 2.2354326,
+   "official_m2": 3.226865
+  },
+  {
+   "source_id": "4767114601334275328",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "inconsistent with RV",
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 4.17988,
+   "f95": [
+    2.51119,
+    6.45961
+   ],
+   "M2_lo": 3.587,
+   "M2_hi": 8.416,
+   "label": "BH候補",
+   "reasons": [
+    "M2下限 3.59 > 3、測光余裕 5.96 ≥ 1.0、M_G,0 5.450423396820485 ≥ 2.0"
+   ],
+   "margins": {
+    "A_G_max": 0.318,
+    "margin_cand": 5.96,
+    "flip_margin": 5.15,
+    "M2_lo": 3.587,
+    "M2_hi": 8.416,
+    "colour_flag": "なし"
+   },
+   "official_f_astro": 3.8143272,
+   "official_m2": 5.1920624
+  },
+  {
+   "source_id": "4794771545020267136",
+   "name": "Gaia-BH20",
+   "official_level": 1,
+   "refute_reason": null,
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 8.27869,
+   "f95": [
+    6.56567,
+    10.54215
+   ],
+   "M2_lo": 7.791,
+   "M2_hi": 12.573,
+   "label": "BH候補",
+   "reasons": [
+    "M2下限 7.79 > 3、測光余裕 8.09 ≥ 1.0、M_G,0 5.64403812792505 ≥ 2.0"
+   ],
+   "margins": {
+    "A_G_max": 0.164,
+    "margin_cand": 8.09,
+    "flip_margin": 5.34,
+    "M2_lo": 7.791,
+    "M2_hi": 12.573,
+    "colour_flag": "なし"
+   },
+   "official_f_astro": 6.5639176,
+   "official_m2": 7.8173923
+  },
+  {
+   "source_id": "4967649197068254080",
+   "name": "Gaia-BH21",
+   "official_level": 1,
+   "refute_reason": null,
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 9.86898,
+   "f95": [
+    8.43076,
+    11.58833
+   ],
+   "M2_lo": null,
+   "M2_hi": null,
+   "label": "判定保留（入力不正）",
+   "reasons": [
+    "入力が不正のため判定を保留する: 減光 A_G_gsp が負である"
+   ],
+   "margins": {},
+   "official_f_astro": 9.535319,
+   "official_m2": 10.23705
+  },
+  {
+   "source_id": "5241913370370766848",
+   "name": null,
+   "official_level": 2,
+   "refute_reason": null,
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 12.4586,
+   "f95": [
+    6.15005,
+    28.145
+   ],
+   "M2_lo": 13.105,
+   "M2_hi": 48.195,
+   "label": "判定不能（測光）",
+   "reasons": [
+    "M2下限 13.10 > 3 だが測光余裕 0.34 / M_G,0 -3.331729185355713 が条件未達",
+    "色の旗 不適（記録のみ。候補側には適用しない）"
+   ],
+   "margins": {
+    "A_G_max": 0.9608,
+    "margin_cand": 0.34,
+    "flip_margin": -3.63,
+    "M2_lo": 13.105,
+    "M2_hi": 48.195,
+    "colour_flag": "不適"
+   },
+   "official_f_astro": 3.474777,
+   "official_m2": 8.324791
+  },
+  {
+   "source_id": "5255045082580350080",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "bad bootstrap",
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 5.54247,
+   "f95": [
+    2.93103,
+    11.8129
+   ],
+   "M2_lo": 17.022,
+   "M2_hi": 42.979,
+   "label": "判定不能（測光）",
+   "reasons": [
+    "M2下限 17.02 > 3 だが測光余裕 -4.74 / M_G,0 -9.134839513640053 が条件未達"
+   ],
+   "margins": {
+    "A_G_max": 3.1957,
+    "margin_cand": -4.74,
+    "flip_margin": -9.43,
+    "M2_lo": 17.022,
+    "M2_hi": 42.979,
+    "colour_flag": "弱い注意"
+   },
+   "official_f_astro": 2.0324516,
+   "official_m2": null
+  },
+  {
+   "source_id": "5264087500537732480",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "bad bootstrap",
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 2.75359,
+   "f95": [
+    0.63959,
+    7.43317
+   ],
+   "M2_lo": 1.653,
+   "M2_hi": 10.32,
+   "label": "判定保留",
+   "reasons": [
+    "M2区間が 3 をまたぐ"
+   ],
+   "margins": {
+    "A_G_max": 0.5611,
+    "margin_cand": 0.8,
+    "flip_margin": 2.99,
+    "M2_lo": 1.653,
+    "M2_hi": 10.32,
+    "colour_flag": "要注意"
+   },
+   "official_f_astro": 2.037481,
+   "official_m2": null
+  },
+  {
+   "source_id": "5265852285425304064",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "bad bootstrap",
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 2.98154,
+   "f95": [
+    1.89895,
+    4.4731
+   ],
+   "M2_lo": 3.021,
+   "M2_hi": 6.542,
+   "label": "BH候補",
+   "reasons": [
+    "M2下限 3.02 > 3、測光余裕 4.34 ≥ 1.0、M_G,0 4.6058467623565935 ≥ 2.0"
+   ],
+   "margins": {
+    "A_G_max": 0.3184,
+    "margin_cand": 4.34,
+    "flip_margin": 4.31,
+    "M2_lo": 3.021,
+    "M2_hi": 6.542,
+    "colour_flag": "なし"
+   },
+   "official_f_astro": 2.372163,
+   "official_m2": 3.634113
+  },
+  {
+   "source_id": "5268529939831969408",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "bad bootstrap",
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 2.81088,
+   "f95": [
+    1.22985,
+    5.41576
+   ],
+   "M2_lo": 2.202,
+   "M2_hi": 7.446,
+   "label": "判定保留",
+   "reasons": [
+    "M2区間が 3 をまたぐ"
+   ],
+   "margins": {
+    "A_G_max": 0.4221,
+    "margin_cand": 4.31,
+    "flip_margin": 4.61,
+    "M2_lo": 2.202,
+    "M2_hi": 7.446,
+    "colour_flag": "弱い注意"
+   },
+   "official_f_astro": 2.3387682,
+   "official_m2": 3.7461374
+  },
+  {
+   "source_id": "5274797053031830784",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "bad bootstrap",
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 2.27325,
+   "f95": [
+    0.91954,
+    4.56868
+   ],
+   "M2_lo": 1.736,
+   "M2_hi": 6.316,
+   "label": "判定保留",
+   "reasons": [
+    "M2区間が 3 をまたぐ"
+   ],
+   "margins": {
+    "A_G_max": 0.3597,
+    "margin_cand": 3.78,
+    "flip_margin": 5.64,
+    "M2_lo": 1.736,
+    "M2_hi": 6.316,
+    "colour_flag": "弱い注意"
+   },
+   "official_f_astro": 2.0908203,
+   "official_m2": 3.2800632
+  },
+  {
+   "source_id": "5276770092289757056",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "bad bootstrap",
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 3.9051,
+   "f95": [
+    0.90077,
+    10.41876
+   ],
+   "M2_lo": 1.836,
+   "M2_hi": 12.81,
+   "label": "判定保留",
+   "reasons": [
+    "M2区間が 3 をまたぐ"
+   ],
+   "margins": {
+    "A_G_max": 0.4329,
+    "margin_cand": 2.74,
+    "flip_margin": 4.23,
+    "M2_lo": 1.836,
+    "M2_hi": 12.81,
+    "colour_flag": "なし"
+   },
+   "official_f_astro": 3.3878138,
+   "official_m2": null
+  },
+  {
+   "source_id": "5284444820889884416",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "bad bootstrap",
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 4.48933,
+   "f95": [
+    2.3828,
+    7.70954
+   ],
+   "M2_lo": 3.454,
+   "M2_hi": 9.685,
+   "label": "BH候補",
+   "reasons": [
+    "M2下限 3.45 > 3、測光余裕 5.91 ≥ 1.0、M_G,0 5.571075919076924 ≥ 2.0"
+   ],
+   "margins": {
+    "A_G_max": 0.1545,
+    "margin_cand": 5.91,
+    "flip_margin": 5.27,
+    "M2_lo": 3.454,
+    "M2_hi": 9.685,
+    "colour_flag": "なし"
+   },
+   "official_f_astro": 3.599184,
+   "official_m2": 4.8344636
+  },
+  {
+   "source_id": "5308892530675338752",
+   "name": null,
+   "official_level": 2,
+   "refute_reason": null,
+   "n_solutions": 1,
+   "primary_solution": "AstroSpectroSB1",
+   "solution_kind": "astrometric",
+   "f_plugin": 6.62436,
+   "f95": [
+    4.84472,
+    9.02568
+   ],
+   "M2_lo": 10.082,
+   "M2_hi": 27.34,
+   "label": "判定不能（測光）",
+   "reasons": [
+    "M2下限 10.08 > 3 だが測光余裕 -1.10 / M_G,0 -4.11697137379672 が条件未達"
+   ],
+   "margins": {
+    "A_G_max": 2.3869,
+    "margin_cand": -1.1,
+    "flip_margin": -4.42,
+    "M2_lo": 10.082,
+    "M2_hi": 27.34,
+    "colour_flag": "なし"
+   },
+   "official_f_astro": 3.0459177,
+   "official_m2": 9.836348
+  },
+  {
+   "source_id": "5318768172295153664",
+   "name": "Gaia-BH22",
+   "official_level": 1,
+   "refute_reason": null,
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 12.64433,
+   "f95": [
+    8.61193,
+    17.80311
+   ],
+   "M2_lo": 10.101,
+   "M2_hi": 20.656,
+   "label": "BH候補",
+   "reasons": [
+    "M2下限 10.10 > 3、測光余裕 6.98 ≥ 1.0、M_G,0 3.953444855397729 ≥ 2.0"
+   ],
+   "margins": {
+    "A_G_max": 0.6745,
+    "margin_cand": 6.98,
+    "flip_margin": 3.65,
+    "M2_lo": 10.101,
+    "M2_hi": 20.656,
+    "colour_flag": "なし"
+   },
+   "official_f_astro": 10.469381,
+   "official_m2": 12.14025
+  },
+  {
+   "source_id": "5329670139338426752",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "no astrometric signal",
+   "n_solutions": 1,
+   "primary_solution": "SB1",
+   "solution_kind": "spectroscopic_SB1",
+   "f_plugin": 61.81287,
+   "f95": [
+    53.49332,
+    70.64906
+   ],
+   "M2_lo": 59.478,
+   "M2_hi": null,
+   "label": "判定不能（測光）",
+   "reasons": [
+    "M2下限 59.48 > 3 だが測光余裕 3.39 / M_G,0 -2.3133835435882633 が条件未達"
+   ],
+   "margins": {
+    "A_G_max": 1.287,
+    "margin_cand": 3.39,
+    "flip_margin": -2.61,
+    "M2_lo": 59.478,
+    "M2_hi": null,
+    "colour_flag": "なし"
+   },
+   "official_f_astro": null,
+   "official_m2": null
+  },
+  {
+   "source_id": "5334418414698679936",
+   "name": null,
+   "official_level": 2,
+   "refute_reason": null,
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 12.59762,
+   "f95": [
+    9.90667,
+    16.28774
+   ],
+   "M2_lo": 31.098,
+   "M2_hi": 50.852,
+   "label": "判定不能（測光）",
+   "reasons": [
+    "M2下限 31.10 > 3 だが測光余裕 -2.95 / M_G,0 -8.652396868906177 が条件未達"
+   ],
+   "margins": {
+    "A_G_max": 1.9954,
+    "margin_cand": -2.95,
+    "flip_margin": -8.95,
+    "M2_lo": 31.098,
+    "M2_hi": 50.852,
+    "colour_flag": "弱い注意"
+   },
+   "official_f_astro": 7.096844,
+   "official_m2": null
+  },
+  {
+   "source_id": "5336782399021286784",
+   "name": null,
+   "official_level": 2,
+   "refute_reason": null,
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 2.77666,
+   "f95": [
+    1.909,
+    3.8883
+   ],
+   "M2_lo": 6.558,
+   "M2_hi": 16.169,
+   "label": "判定不能（測光）",
+   "reasons": [
+    "M2下限 6.56 > 3 だが測光余裕 -1.56 / M_G,0 -3.6327672349813938 が条件未達",
+    "色の旗 要注意（記録のみ。候補側には適用しない）"
+   ],
+   "margins": {
+    "A_G_max": 1.4193,
+    "margin_cand": -1.56,
+    "flip_margin": -3.93,
+    "M2_lo": 6.558,
+    "M2_hi": 16.169,
+    "colour_flag": "要注意"
+   },
+   "official_f_astro": 2.1503012,
+   "official_m2": 6.0606213
+  },
+  {
+   "source_id": "5350445548988371456",
+   "name": null,
+   "official_level": 2,
+   "refute_reason": null,
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 5.87453,
+   "f95": [
+    1.993,
+    13.58039
+   ],
+   "M2_lo": 8.159,
+   "M2_hi": 46.193,
+   "label": "判定不能（測光）",
+   "reasons": [
+    "M2下限 8.16 > 3 だが測光余裕 -3.55 / M_G,0 -6.09252040026658 が条件未達",
+    "色の旗 要注意（記録のみ。候補側には適用しない）"
+   ],
+   "margins": {
+    "A_G_max": 2.9871,
+    "margin_cand": -3.55,
+    "flip_margin": -6.39,
+    "M2_lo": 8.159,
+    "M2_hi": 46.193,
+    "colour_flag": "要注意"
+   },
+   "official_f_astro": 2.9263377,
+   "official_m2": null
+  },
+  {
+   "source_id": "5370984769776187008",
+   "name": "Gaia-BH23",
+   "official_level": 1,
+   "refute_reason": null,
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 7.74241,
+   "f95": [
+    4.37706,
+    13.97109
+   ],
+   "M2_lo": 5.535,
+   "M2_hi": 16.04,
+   "label": "BH候補",
+   "reasons": [
+    "M2下限 5.54 > 3、測光余裕 7.43 ≥ 1.0、M_G,0 5.712289811157886 ≥ 2.0"
+   ],
+   "margins": {
+    "A_G_max": 0.1662,
+    "margin_cand": 7.43,
+    "flip_margin": 5.41,
+    "M2_lo": 5.535,
+    "M2_hi": 16.04,
+    "colour_flag": "なし"
+   },
+   "official_f_astro": 6.0675225,
+   "official_m2": 7.4923944
+  },
+  {
+   "source_id": "5476577876477650944",
+   "name": null,
+   "official_level": 2,
+   "refute_reason": null,
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 2.44353,
+   "f95": [
+    1.20196,
+    4.41694
+   ],
+   "M2_lo": 1.427,
+   "M2_hi": 4.876,
+   "label": "判定保留",
+   "reasons": [
+    "M2区間が 3 をまたぐ"
+   ],
+   "margins": {
+    "A_G_max": 0.5858,
+    "margin_cand": 8.6,
+    "flip_margin": 11.56,
+    "M2_lo": 1.427,
+    "M2_hi": 4.876,
+    "colour_flag": "不適"
+   },
+   "official_f_astro": 2.357103,
+   "official_m2": 2.672682
+  },
+  {
+   "source_id": "5480537187783842688",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "inconsistent with RV",
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 6.95205,
+   "f95": [
+    1.56651,
+    18.86692
+   ],
+   "M2_lo": 4.514,
+   "M2_hi": 27.92,
+   "label": "判定不能（測光）",
+   "reasons": [
+    "M2下限 4.51 > 3 だが測光余裕 -0.07 / M_G,0 -1.330785609819554 が条件未達",
+    "色の旗 不適（記録のみ。候補側には適用しない）"
+   ],
+   "margins": {
+    "A_G_max": 0.4042,
+    "margin_cand": -0.07,
+    "flip_margin": -1.63,
+    "M2_lo": 4.514,
+    "M2_hi": 27.92,
+    "colour_flag": "不適"
+   },
+   "official_f_astro": 3.1210327,
+   "official_m2": null
+  },
+  {
+   "source_id": "5482419311171495808",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "bad bootstrap",
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 3.82051,
+   "f95": [
+    2.74681,
+    5.18807
+   ],
+   "M2_lo": 4.392,
+   "M2_hi": 8.029,
+   "label": "BH候補",
+   "reasons": [
+    "M2下限 4.39 > 3、測光余裕 4.19 ≥ 1.0、M_G,0 2.987761137829103 ≥ 2.0",
+    "色の旗 要注意（記録のみ。候補側には適用しない）"
+   ],
+   "margins": {
+    "A_G_max": 0.1808,
+    "margin_cand": 4.19,
+    "flip_margin": 2.69,
+    "M2_lo": 4.392,
+    "M2_hi": 8.029,
+    "colour_flag": "要注意"
+   },
+   "official_f_astro": 2.7228687,
+   "official_m2": 4.415326
+  },
+  {
+   "source_id": "5495274698044307584",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "bad bootstrap",
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 4.06707,
+   "f95": [
+    2.98483,
+    5.4244
+   ],
+   "M2_lo": 4.776,
+   "M2_hi": 8.526,
+   "label": "BH候補",
+   "reasons": [
+    "M2下限 4.78 > 3、測光余裕 3.83 ≥ 1.0、M_G,0 2.4407280152072617 ≥ 2.0",
+    "色の旗 要注意（記録のみ。候補側には適用しない）"
+   ],
+   "margins": {
+    "A_G_max": 0.3138,
+    "margin_cand": 3.83,
+    "flip_margin": 2.14,
+    "M2_lo": 4.776,
+    "M2_hi": 8.526,
+    "colour_flag": "要注意"
+   },
+   "official_f_astro": 2.787373,
+   "official_m2": null
+  },
+  {
+   "source_id": "5509829448859265536",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "bad bootstrap",
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 9.57841,
+   "f95": [
+    3.68799,
+    20.05529
+   ],
+   "M2_lo": 4.947,
+   "M2_hi": 22.628,
+   "label": "BH候補",
+   "reasons": [
+    "M2下限 4.95 > 3、測光余裕 5.95 ≥ 1.0、M_G,0 4.487854106053369 ≥ 2.0"
+   ],
+   "margins": {
+    "A_G_max": 0.4968,
+    "margin_cand": 5.95,
+    "flip_margin": 4.19,
+    "M2_lo": 4.947,
+    "M2_hi": 22.628,
+    "colour_flag": "なし"
+   },
+   "official_f_astro": 8.434176,
+   "official_m2": 10.236937
+  },
+  {
+   "source_id": "5523827331394385536",
+   "name": null,
+   "official_level": 2,
+   "refute_reason": null,
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 6.41385,
+   "f95": [
+    5.28251,
+    7.81893
+   ],
+   "M2_lo": 18.249,
+   "M2_hi": 34.977,
+   "label": "判定不能（測光）",
+   "reasons": [
+    "M2下限 18.25 > 3 だが測光余裕 -2.96 / M_G,0 -7.573883784573795 が条件未達",
+    "色の旗 要注意（記録のみ。候補側には適用しない）"
+   ],
+   "margins": {
+    "A_G_max": 2.7392,
+    "margin_cand": -2.96,
+    "flip_margin": -7.87,
+    "M2_lo": 18.249,
+    "M2_hi": 34.977,
+    "colour_flag": "要注意"
+   },
+   "official_f_astro": 4.095902,
+   "official_m2": null
+  },
+  {
+   "source_id": "5593826360487373696",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "eclipsing",
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 11.95688,
+   "f95": [
+    8.87991,
+    16.37551
+   ],
+   "M2_lo": 15.065,
+   "M2_hi": 50.998,
+   "label": "判定不能（測光）",
+   "reasons": [
+    "M2下限 15.07 > 3 だが測光余裕 -1.71 / M_G,0 -5.724167431908606 が条件未達"
+   ],
+   "margins": {
+    "A_G_max": 3.9491,
+    "margin_cand": -1.71,
+    "flip_margin": -6.02,
+    "M2_lo": 15.065,
+    "M2_hi": 50.998,
+    "colour_flag": "弱い注意"
+   },
+   "official_f_astro": 4.4591103,
+   "official_m2": 12.371623
+  },
+  {
+   "source_id": "5599968713481553664",
+   "name": "Gaia-BH24",
+   "official_level": 1,
+   "refute_reason": null,
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 10.28297,
+   "f95": [
+    7.63111,
+    14.04666
+   ],
+   "M2_lo": 9.028,
+   "M2_hi": 16.448,
+   "label": "BH候補",
+   "reasons": [
+    "M2下限 9.03 > 3、測光余裕 7.44 ≥ 1.0、M_G,0 4.664938432913742 ≥ 2.0"
+   ],
+   "margins": {
+    "A_G_max": 0.2413,
+    "margin_cand": 7.44,
+    "flip_margin": 4.36,
+    "M2_lo": 9.028,
+    "M2_hi": 16.448,
+    "colour_flag": "なし"
+   },
+   "official_f_astro": 7.6504645,
+   "official_m2": 9.158273
+  },
+  {
+   "source_id": "5606657871648966016",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "eclipsing",
+   "n_solutions": 1,
+   "primary_solution": "SB1",
+   "solution_kind": "spectroscopic_SB1",
+   "f_plugin": 3.88192,
+   "f95": [
+    3.07243,
+    4.79637
+   ],
+   "M2_lo": 7.318,
+   "M2_hi": null,
+   "label": "判定不能（測光）",
+   "reasons": [
+    "M2下限 7.32 > 3 だが測光余裕 0.53 / M_G,0 -1.7764307140524027 が条件未達",
+    "色の旗 不適（記録のみ。候補側には適用しない）"
+   ],
+   "margins": {
+    "A_G_max": 0.2989,
+    "margin_cand": 0.53,
+    "flip_margin": -2.08,
+    "M2_lo": 7.318,
+    "M2_hi": null,
+    "colour_flag": "不適"
+   },
+   "official_f_astro": null,
+   "official_m2": null
+  },
+  {
+   "source_id": "5842914917272391424",
+   "name": "Gaia-BH25",
+   "official_level": 1,
+   "refute_reason": null,
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 7.70156,
+   "f95": [
+    6.37275,
+    9.37473
+   ],
+   "M2_lo": 7.833,
+   "M2_hi": 12.172,
+   "label": "BH候補",
+   "reasons": [
+    "M2下限 7.83 > 3、測光余裕 6.13 ≥ 1.0、M_G,0 3.6783384239982864 ≥ 2.0"
+   ],
+   "margins": {
+    "A_G_max": 0.886,
+    "margin_cand": 6.13,
+    "flip_margin": 3.38,
+    "M2_lo": 7.833,
+    "M2_hi": 12.172,
+    "colour_flag": "弱い注意"
+   },
+   "official_f_astro": 5.8256803,
+   "official_m2": 7.373543
+  },
+  {
+   "source_id": "5858879379518839168",
+   "name": null,
+   "official_level": 2,
+   "refute_reason": null,
+   "n_solutions": 2,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 5.68641,
+   "f95": [
+    3.75098,
+    8.65395
+   ],
+   "M2_lo": 11.424,
+   "M2_hi": 36.759,
+   "label": "判定不能（測光）",
+   "reasons": [
+    "M2下限 11.42 > 3 だが測光余裕 -2.87 / M_G,0 -6.195407250867208 が条件未達"
+   ],
+   "margins": {
+    "A_G_max": 3.0423,
+    "margin_cand": -2.87,
+    "flip_margin": -6.5,
+    "M2_lo": 11.424,
+    "M2_hi": 36.759,
+    "colour_flag": "なし"
+   },
+   "official_f_astro": 2.550866,
+   "official_m2": null
+  },
+  {
+   "source_id": "5864966688135985920",
+   "name": null,
+   "official_level": 2,
+   "refute_reason": null,
+   "n_solutions": 1,
+   "primary_solution": "SB1",
+   "solution_kind": "spectroscopic_SB1",
+   "f_plugin": 2.97408,
+   "f95": [
+    2.6507,
+    3.31944
+   ],
+   "M2_lo": 6.935,
+   "M2_hi": null,
+   "label": "判定不能（測光）",
+   "reasons": [
+    "M2下限 6.94 > 3 だが測光余裕 0.54 / M_G,0 -1.6548644962244152 が条件未達",
+    "色の旗 不適（記録のみ。候補側には適用しない）"
+   ],
+   "margins": {
+    "A_G_max": 0.0141,
+    "margin_cand": 0.54,
+    "flip_margin": -1.95,
+    "M2_lo": 6.935,
+    "M2_hi": null,
+    "colour_flag": "不適"
+   },
+   "official_f_astro": null,
+   "official_m2": null
+  },
+  {
+   "source_id": "5865791558052015872",
+   "name": null,
+   "official_level": 2,
+   "refute_reason": null,
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 5.5345,
+   "f95": [
+    4.13752,
+    7.49875
+   ],
+   "M2_lo": 14.343,
+   "M2_hi": 34.274,
+   "label": "判定不能（測光）",
+   "reasons": [
+    "M2下限 14.34 > 3 だが測光余裕 -2.97 / M_G,0 -6.860398974057167 が条件未達"
+   ],
+   "margins": {
+    "A_G_max": 2.7673,
+    "margin_cand": -2.97,
+    "flip_margin": -7.16,
+    "M2_lo": 14.343,
+    "M2_hi": 34.274,
+    "colour_flag": "なし"
+   },
+   "official_f_astro": 3.3082335,
+   "official_m2": null
+  },
+  {
+   "source_id": "5865969992511202048",
+   "name": null,
+   "official_level": 2,
+   "refute_reason": null,
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 5.01579,
+   "f95": [
+    3.38998,
+    7.65785
+   ],
+   "M2_lo": 8.123,
+   "M2_hi": 34.625,
+   "label": "判定不能（測光）",
+   "reasons": [
+    "M2下限 8.12 > 3 だが測光余裕 -3.59 / M_G,0 -6.121402627832315 が条件未達",
+    "色の旗 要注意（記録のみ。候補側には適用しない）"
+   ],
+   "margins": {
+    "A_G_max": 4.3969,
+    "margin_cand": -3.59,
+    "flip_margin": -6.42,
+    "M2_lo": 8.123,
+    "M2_hi": 34.625,
+    "colour_flag": "要注意"
+   },
+   "official_f_astro": 2.1964686,
+   "official_m2": null
+  },
+  {
+   "source_id": "5870569352746779008",
+   "name": "Gaia-BH2",
+   "official_level": 1,
+   "refute_reason": null,
+   "n_solutions": 2,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 8.43159,
+   "f95": [
+    7.99181,
+    8.90199
+   ],
+   "M2_lo": 10.411,
+   "M2_hi": 12.941,
+   "label": "判定不能（測光）",
+   "reasons": [
+    "M2下限 10.41 > 3 だが測光余裕 4.17 / M_G,0 1.0731964183545308 が条件未達",
+    "色の旗 不適（記録のみ。候補側には適用しない）"
+   ],
+   "margins": {
+    "A_G_max": 0.7051,
+    "margin_cand": 4.17,
+    "flip_margin": 0.77,
+    "M2_lo": 10.411,
+    "M2_hi": 12.941,
+    "colour_flag": "不適"
+   },
+   "official_f_astro": 6.653158,
+   "official_m2": 8.894641
+  },
+  {
+   "source_id": "5876932703214903296",
+   "name": null,
+   "official_level": 2,
+   "refute_reason": null,
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 3.42686,
+   "f95": [
+    2.13246,
+    5.61818
+   ],
+   "M2_lo": 4.866,
+   "M2_hi": 28.954,
+   "label": "判定不能（測光）",
+   "reasons": [
+    "M2下限 4.87 > 3 だが測光余裕 -4.15 / M_G,0 -5.584180618549318 が条件未達"
+   ],
+   "margins": {
+    "A_G_max": 5.7271,
+    "margin_cand": -4.15,
+    "flip_margin": -5.88,
+    "M2_lo": 4.866,
+    "M2_hi": 28.954,
+    "colour_flag": "なし"
+   },
+   "official_f_astro": 2.0114992,
+   "official_m2": null
+  },
+  {
+   "source_id": "5885805285333049856",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "no astrometric signal",
+   "n_solutions": 1,
+   "primary_solution": "SB1",
+   "solution_kind": "spectroscopic_SB1",
+   "f_plugin": 76.96994,
+   "f95": [
+    62.50792,
+    93.21347
+   ],
+   "M2_lo": 67.223,
+   "M2_hi": null,
+   "label": "判定不能（測光）",
+   "reasons": [
+    "M2下限 67.22 > 3 だが測光余裕 4.09 / M_G,0 -1.6051579049216267 が条件未達"
+   ],
+   "margins": {
+    "A_G_max": 1.7405,
+    "margin_cand": 4.09,
+    "flip_margin": -1.91,
+    "M2_lo": 67.223,
+    "M2_hi": null,
+    "colour_flag": "弱い注意"
+   },
+   "official_f_astro": null,
+   "official_m2": null
+  },
+  {
+   "source_id": "5962301023742207104",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "bad bootstrap",
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 4.11403,
+   "f95": [
+    1.32067,
+    9.37325
+   ],
+   "M2_lo": 2.614,
+   "M2_hi": 12.496,
+   "label": "判定保留",
+   "reasons": [
+    "M2区間が 3 をまたぐ"
+   ],
+   "margins": {
+    "A_G_max": 0.5347,
+    "margin_cand": 2.62,
+    "flip_margin": 2.75,
+    "M2_lo": 2.614,
+    "M2_hi": 12.496,
+    "colour_flag": "弱い注意"
+   },
+   "official_f_astro": 3.505762,
+   "official_m2": 5.218361
+  },
+  {
+   "source_id": "5983723702088571392",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "eclipsing",
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 3.21507,
+   "f95": [
+    2.44722,
+    4.18833
+   ],
+   "M2_lo": 8.785,
+   "M2_hi": 19.023,
+   "label": "判定不能（測光）",
+   "reasons": [
+    "M2下限 8.78 > 3 だが測光余裕 -1.60 / M_G,0 -4.308020729759151 が条件未達",
+    "色の旗 不適（記録のみ。候補側には適用しない）"
+   ],
+   "margins": {
+    "A_G_max": 1.3477,
+    "margin_cand": -1.6,
+    "flip_margin": -4.61,
+    "M2_lo": 8.785,
+    "M2_hi": 19.023,
+    "colour_flag": "不適"
+   },
+   "official_f_astro": 2.4937203,
+   "official_m2": 7.6580205
+  },
+  {
+   "source_id": "6068475256643832064",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "bad bootstrap",
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 15.09118,
+   "f95": [
+    4.28134,
+    37.5244
+   ],
+   "M2_lo": 5.202,
+   "M2_hi": 39.641,
+   "label": "BH候補",
+   "reasons": [
+    "M2下限 5.20 > 3、測光余裕 7.56 ≥ 1.0、M_G,0 5.986919255766388 ≥ 2.0"
+   ],
+   "margins": {
+    "A_G_max": 1.5077,
+    "margin_cand": 7.56,
+    "flip_margin": 5.69,
+    "M2_lo": 5.202,
+    "M2_hi": 39.641,
+    "colour_flag": "弱い注意"
+   },
+   "official_f_astro": 13.4355,
+   "official_m2": 14.59986
+  },
+  {
+   "source_id": "6071092098645364224",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "eclipsing",
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 7.4701,
+   "f95": [
+    5.83019,
+    9.63037
+   ],
+   "M2_lo": 16.397,
+   "M2_hi": 27.427,
+   "label": "判定不能（測光）",
+   "reasons": [
+    "M2下限 16.40 > 3 だが測光余裕 0.36 / M_G,0 -3.9175044168509507 が条件未達",
+    "色の旗 不適（記録のみ。候補側には適用しない）"
+   ],
+   "margins": {
+    "A_G_max": 0.1096,
+    "margin_cand": 0.36,
+    "flip_margin": -4.22,
+    "M2_lo": 16.397,
+    "M2_hi": 27.427,
+    "colour_flag": "不適"
+   },
+   "official_f_astro": 5.0514126,
+   "official_m2": 11.584992
+  },
+  {
+   "source_id": "6081751760764752640",
+   "name": "Gaia-BH4",
+   "official_level": 1,
+   "refute_reason": null,
+   "n_solutions": 1,
+   "primary_solution": "SB1",
+   "solution_kind": "spectroscopic_SB1",
+   "f_plugin": 6.25143,
+   "f95": [
+    5.04384,
+    7.62089
+   ],
+   "M2_lo": 6.663,
+   "M2_hi": null,
+   "label": "BH候補",
+   "reasons": [
+    "M2下限 6.66 > 3、測光余裕 5.73 ≥ 1.0、M_G,0 3.6184204161430147 ≥ 2.0"
+   ],
+   "margins": {
+    "A_G_max": 0.2703,
+    "margin_cand": 5.73,
+    "flip_margin": 3.32,
+    "M2_lo": 6.663,
+    "M2_hi": null,
+    "colour_flag": "なし"
+   },
+   "official_f_astro": 5.7500234,
+   "official_m2": 8.290957
+  },
+  {
+   "source_id": "6175630189544877568",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "bad bootstrap",
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 3.18886,
+   "f95": [
+    0.73054,
+    8.60497
+   ],
+   "M2_lo": 1.817,
+   "M2_hi": 11.464,
+   "label": "判定保留",
+   "reasons": [
+    "M2区間が 3 をまたぐ"
+   ],
+   "margins": {
+    "A_G_max": 0.1769,
+    "margin_cand": 1.62,
+    "flip_margin": 3.18,
+    "M2_lo": 1.817,
+    "M2_hi": 11.464,
+    "colour_flag": "なし"
+   },
+   "official_f_astro": 2.5590618,
+   "official_m2": null
+  },
+  {
+   "source_id": "6245684615135841152",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "bad bootstrap",
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 4.74383,
+   "f95": [
+    1.09182,
+    12.73015
+   ],
+   "M2_lo": 2.278,
+   "M2_hi": 15.874,
+   "label": "判定保留",
+   "reasons": [
+    "M2区間が 3 をまたぐ"
+   ],
+   "margins": {
+    "A_G_max": 0.5598,
+    "margin_cand": 2.69,
+    "flip_margin": 2.96,
+    "M2_lo": 2.278,
+    "M2_hi": 15.874,
+    "colour_flag": "要注意"
+   },
+   "official_f_astro": 4.178575,
+   "official_m2": null
+  },
+  {
+   "source_id": "6729921974248772480",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "inconsistent with RV",
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 2.76738,
+   "f95": [
+    0.76307,
+    6.75766
+   ],
+   "M2_lo": 1.892,
+   "M2_hi": 9.639,
+   "label": "判定保留",
+   "reasons": [
+    "M2区間が 3 をまたぐ"
+   ],
+   "margins": {
+    "A_G_max": 0.2822,
+    "margin_cand": 1.61,
+    "flip_margin": 2.91,
+    "M2_lo": 1.892,
+    "M2_hi": 9.639,
+    "colour_flag": "なし"
+   },
+   "official_f_astro": 2.6099079,
+   "official_m2": 4.3329973
+  },
+  {
+   "source_id": "6746254463549708544",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "bad bootstrap",
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 3.3866,
+   "f95": [
+    0.78737,
+    9.02113
+   ],
+   "M2_lo": 1.73,
+   "M2_hi": 11.468,
+   "label": "判定保留",
+   "reasons": [
+    "M2区間が 3 をまたぐ"
+   ],
+   "margins": {
+    "A_G_max": 0.3219,
+    "margin_cand": 2.14,
+    "flip_margin": 4.02,
+    "M2_lo": 1.73,
+    "M2_hi": 11.468,
+    "colour_flag": "なし"
+   },
+   "official_f_astro": 2.9448943,
+   "official_m2": null
+  },
+  {
+   "source_id": "6851959003182381312",
+   "name": null,
+   "official_level": 3,
+   "refute_reason": "bad bootstrap",
+   "n_solutions": 1,
+   "primary_solution": "Orbital",
+   "solution_kind": "astrometric",
+   "f_plugin": 5.0606,
+   "f95": [
+    3.32443,
+    7.50216
+   ],
+   "M2_lo": 4.435,
+   "M2_hi": 9.492,
+   "label": "BH候補",
+   "reasons": [
+    "M2下限 4.44 > 3、測光余裕 6.71 ≥ 1.0、M_G,0 5.484394763547123 ≥ 2.0"
+   ],
+   "margins": {
+    "A_G_max": 0.4118,
+    "margin_cand": 6.71,
+    "flip_margin": 5.18,
+    "M2_lo": 4.435,
+    "M2_hi": 9.492,
+    "colour_flag": "なし"
+   },
+   "official_f_astro": 4.7261457,
+   "official_m2": 6.054342
+  },
+  {
+   "source_id": "6905816175086865792",
+   "name": "Gaia-BH26",
+   "official_level": 1,
+   "refute_reason": null,
+   "n_solutions": 1,
+   "primary_solution": "AstroSpectroSB1",
+   "solution_kind": "astrometric",
+   "f_plugin": 7.52223,
+   "f95": [
+    7.31478,
+    7.73711
+   ],
+   "M2_lo": 8.528,
+   "M2_hi": 9.668,
+   "label": "BH候補",
+   "reasons": [
+    "M2下限 8.53 > 3、測光余裕 8.40 ≥ 1.0、M_G,0 5.760047377953707 ≥ 2.0"
+   ],
+   "margins": {
+    "A_G_max": 0.2122,
+    "margin_cand": 8.4,
+    "flip_margin": 5.46,
+    "M2_lo": 8.528,
+    "M2_hi": 9.668,
+    "colour_flag": "なし"
+   },
+   "official_f_astro": 7.169593,
+   "official_m2": 8.129649
+  },
+  {
+   "source_id": "6907829587034411520",
+   "name": null,
+   "official_level": 2,
+   "refute_reason": null,
+   "n_solutions": 1,
+   "primary_solution": "AstroSpectroSB1",
+   "solution_kind": "astrometric",
+   "f_plugin": 2.75416,
+   "f95": [
+    1.82885,
+    3.968
+   ],
+   "M2_lo": 3.485,
+   "M2_hi": 6.888,
+   "label": "BH候補",
+   "reasons": [
+    "M2下限 3.48 > 3、測光余裕 2.75 ≥ 1.0、M_G,0 2.3683706116663754 ≥ 2.0",
+    "色の旗 要注意（記録のみ。候補側には適用しない）"
+   ],
+   "margins": {
+    "A_G_max": 0.1011,
+    "margin_cand": 2.75,
+    "flip_margin": 2.07,
+    "M2_lo": 3.485,
+    "M2_hi": 6.888,
+    "colour_flag": "要注意"
+   },
+   "official_f_astro": 2.5600111,
+   "official_m2": 4.459374
+  }
+ ],
+ "summary": {
+  "by_level_label": {
+   "1": {
+    "BH候補": 20,
+    "判定不能（測光）": 5,
+    "判定保留（入力不正）": 1
+   },
+   "2": {
+    "BH候補": 2,
+    "判定不能（測光）": 24,
+    "判定保留（入力不足）": 2,
+    "判定保留": 1
+   },
+   "3": {
+    "判定保留": 30,
+    "判定不能（測光）": 20,
+    "BH候補": 21
+   }
+  },
+  "level1_mass_axis_pass_M2lo_gt_3": 25,
+  "level1_f95_contains_official_f": 17,
+  "level1_missed": [
+   {
+    "name": "Gaia-BH14",
+    "label": "判定不能（測光）",
+    "reasons": [
+     "M2下限 9.34 > 3 だが測光余裕 4.05 / M_G,0 1.2031243048434281 が条件未達"
+    ]
+   },
+   {
+    "name": "Gaia-BH15",
+    "label": "判定不能（測光）",
+    "reasons": [
+     "M2下限 36.15 > 3 だが測光余裕 2.36 / M_G,0 -3.3362514505725325 が条件未達",
+     "色の旗 不適（記録のみ。候補側には適用しない）"
+    ]
+   },
+   {
+    "name": "Gaia-BH17",
+    "label": "判定不能（測光）",
+    "reasons": [
+     "M2下限 7.71 > 3 だが測光余裕 3.89 / M_G,0 1.4692312952047166 が条件未達"
+    ]
+   },
+   {
+    "name": "Gaia-BH3",
+    "label": "判定不能（測光）",
+    "reasons": [
+     "M2下限 31.07 > 3 だが測光余裕 7.52 / M_G,0 1.822927793014176 が条件未達",
+     "色の旗 不適（記録のみ。候補側には適用しない）"
+    ]
+   },
+   {
+    "name": "Gaia-BH21",
+    "label": "判定保留（入力不正）",
+    "reasons": [
+     "入力が不正のため判定を保留する: 減光 A_G_gsp が負である"
+    ]
+   },
+   {
+    "name": "Gaia-BH2",
+    "label": "判定不能（測光）",
+    "reasons": [
+     "M2下限 10.41 > 3 だが測光余裕 4.17 / M_G,0 1.0731964183545308 が条件未達",
+     "色の旗 不適（記録のみ。候補側には適用しない）"
+    ]
+   }
+  ],
+  "level3_false_candidates": [
+   {
+    "name": null,
+    "refute_reason": "inconsistent with RV"
+   },
+   {
+    "name": null,
+    "refute_reason": "bad bootstrap"
+   },
+   {
+    "name": null,
+    "refute_reason": "bad bootstrap"
+   },
+   {
+    "name": null,
+    "refute_reason": "inconsistent with RV"
+   },
+   {
+    "name": null,
+    "refute_reason": "bad bootstrap"
+   },
+   {
+    "name": null,
+    "refute_reason": "bad bootstrap"
+   },
+   {
+    "name": null,
+    "refute_reason": "bad bootstrap"
+   },
+   {
+    "name": null,
+    "refute_reason": "bad bootstrap"
+   },
+   {
+    "name": null,
+    "refute_reason": "bad bootstrap"
+   },
+   {
+    "name": null,
+    "refute_reason": "bad bootstrap"
+   },
+   {
+    "name": null,
+    "refute_reason": "bad bootstrap"
+   },
+   {
+    "name": null,
+    "refute_reason": "inconsistent with RV"
+   },
+   {
+    "name": null,
+    "refute_reason": "inconsistent with RV"
+   },
+   {
+    "name": null,
+    "refute_reason": "inconsistent with RV"
+   },
+   {
+    "name": null,
+    "refute_reason": "bad bootstrap"
+   },
+   {
+    "name": null,
+    "refute_reason": "bad bootstrap"
+   },
+   {
+    "name": null,
+    "refute_reason": "bad bootstrap"
+   },
+   {
+    "name": null,
+    "refute_reason": "bad bootstrap"
+   },
+   {
+    "name": null,
+    "refute_reason": "bad bootstrap"
+   },
+   {
+    "name": null,
+    "refute_reason": "bad bootstrap"
+   },
+   {
+    "name": null,
+    "refute_reason": "bad bootstrap"
+   }
+  ]
+ }
+}
