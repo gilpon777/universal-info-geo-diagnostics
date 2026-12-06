@@ -43,6 +43,15 @@ def m1_from_mg(mg):
                                  np.log10(np.array(r4.ANCH_M)[::-1])))
 
 
+import hashlib
+INPUT_FILES = ["bh_two_body_orbit_all.json", "nss_two_body_orbit_126.json",
+               "gaia_source_126.json", "ap_xp_126.json",
+               "bh126_official_fm.json"]
+PROVENANCE = {fn: hashlib.sha256(
+    open("dr4_data/" + fn, "rb").read()).hexdigest()
+    for fn in INPUT_FILES}
+OFFICIAL = {r["source_id"]: r for r in load("bh126_official_fm.json")}
+
 bh = load("bh_two_body_orbit_all.json")
 nss = load("nss_two_body_orbit_126.json")
 gs = {r["source_id"]: r for r in load("gaia_source_126.json")}
@@ -56,27 +65,38 @@ for b in sorted(bh, key=lambda r: r["source_id"]):
     sid = b["source_id"]
     sols = [r for r in nss if r["source_id"] == sid]
     g, a = gs[sid], ap.get(sid, {})
-    MG = g["phot_g_mean_mag"] + 5 * math.log10(g["parallax"]) - 10
-    ag = a.get("ag_gspphot")
-    MG0 = MG - ag if ag is not None else MG
-    ebprp = (a["abp_gspphot"] - a["arp_gspphot"]) \
-        if a.get("abp_gspphot") is not None else 0.0
-    dcol = (g["bp_rp"] - ebprp) - float(np.interp(MG0, LOCUS_G, LOCUS_C))
-    m1r = [0.8 * m1_from_mg(MG), 1.3 * m1_from_mg(MG0)]
     rec = {"source_id": str(sid), "name": b["gaia_black_hole_name"],
            "official_level": b["confidence_level"],
            "refute_reason": b["refute_reason"],
            "n_solutions": len(sols)}
-    prim = next((s for s in sols if s["solution_type"] == "Orbital"), None) \
-        or next((s for s in sols if s["solution_type"] == "AstroSpectroSB1"),
-                None) or (sols[0] if sols else None)
+    MG = g["phot_g_mean_mag"] + 5 * math.log10(g["parallax"]) - 10
+    ag = a.get("ag_gspphot")
+    MG0 = MG - ag if ag is not None else MG
+    if a.get("abp_gspphot") is None or a.get("arp_gspphot") is None:
+        rec.update({"label": "判定保留（入力不足）",
+                    "note": "abp/arp_gspphot missing; E(BP-RP) treated "
+                            "as missing, never as 0.0 (v106-A C)"})
+        out.append(rec)
+        continue
+    ebprp = a["abp_gspphot"] - a["arp_gspphot"]
+    dcol = (g["bp_rp"] - ebprp) - float(np.interp(MG0, LOCUS_G, LOCUS_C))
+    m1r = [0.8 * m1_from_mg(MG), 1.3 * m1_from_mg(MG0)]
+    # explicit priority (v106-A D): no order-dependent fallback;
+    # unhandled solution types hold instead of falling through.
+    prim = None
+    for want in ("Orbital", "AstroSpectroSB1", "SB1"):
+        prim = next((s for s in sols if s["solution_type"] == want), None)
+        if prim is not None:
+            break
     if prim is None:
         rec.update({"label": "判定保留（入力不足）",
-                    "note": "no NSS solution row"})
+                    "note": "no NSS solution row, or only unhandled "
+                            "solution types: "
+                            + str([s["solution_type"] for s in sols])})
         out.append(rec)
         continue
     st = prim["solution_type"]
-    if st in ("Orbital", "AstroSpectroSB1", "EclipsingSpectroSB1"):
+    if st in ("Orbital", "AstroSpectroSB1"):
         a0 = rng.normal(prim["semi_major_axis"],
                         prim["semi_major_axis_error"], 200000)
         plx = rng.normal(prim["parallax"], prim["parallax_error"], 200000)
@@ -106,7 +126,10 @@ for b in sorted(bh, key=lambda r: r["source_id"]):
                        dcolour=dcol, A_G_gsp=ag, A_G_tge=None,
                        match="A", f95_frozen=None)
     res = r4.label(o)
-    rec.update({"primary_solution": st, "solution_kind": solution,
+    off = OFFICIAL.get(sid, {})
+    rec.update({"official_f_astro": off.get("mass_function_astro"),
+                "official_m2": off.get("m2"),
+                "primary_solution": st, "solution_kind": solution,
                 "f_plugin": round(float(fplug), 5),
                 "f95": [round(x, 5) for x in f95],
                 "M2_lo": res["margins"].get("M2_lo"),
@@ -117,6 +140,8 @@ for b in sorted(bh, key=lambda r: r["source_id"]):
 
 json.dump({"sample": "gaiadr4.bh_two_body_orbit all 126 rows",
            "mc": "independent-marginal, 200k, seed 20261206",
+           "generator": "bh126_two_mode_scan.py v107",
+           "input_sha256": PROVENANCE,
            "rows": out},
           open("bh126_two_mode_scan_2026-12-06.json", "w"),
           ensure_ascii=False, indent=1)

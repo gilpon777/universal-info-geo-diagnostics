@@ -1,0 +1,314 @@
+[
+ {
+  "name": "Gaia-BH26",
+  "official_f": 7.169593,
+  "plugin_from_bh_elements": 7.5222,
+  "ratio_official_over_plugin": 0.9531,
+  "our_primary": "AstroSpectroSB1",
+  "our_f95": [
+   7.31453,
+   7.73633
+  ],
+  "official_inside_our_f95": false
+ },
+ {
+  "name": "Gaia-BH8",
+  "official_f": 8.792012,
+  "plugin_from_bh_elements": 11.5931,
+  "ratio_official_over_plugin": 0.7584,
+  "our_primary": "Orbital",
+  "our_f95": [
+   9.83181,
+   13.72405
+  ],
+  "official_inside_our_f95": false
+ },
+ {
+  "name": "Gaia-BH14",
+  "official_f": 6.6708045,
+  "plugin_from_bh_elements": 9.0141,
+  "ratio_official_over_plugin": 0.74,
+  "our_primary": "Orbital",
+  "our_f95": [
+   7.24396,
+   11.36086
+  ],
+  "official_inside_our_f95": false
+ },
+ {
+  "name": "Gaia-BH25",
+  "official_f": 5.8256803,
+  "plugin_from_bh_elements": 7.7016,
+  "ratio_official_over_plugin": 0.7564,
+  "our_primary": "Orbital",
+  "our_f95": [
+   6.3735,
+   9.38967
+  ],
+  "official_inside_our_f95": false
+ },
+ {
+  "name": "Gaia-BH18",
+  "official_f": 15.37235,
+  "plugin_from_bh_elements": 19.0901,
+  "ratio_official_over_plugin": 0.8053,
+  "our_primary": "Orbital",
+  "our_f95": [
+   17.28288,
+   21.10729
+  ],
+  "official_inside_our_f95": false
+ },
+ {
+  "name": "Gaia-BH7",
+  "official_f": 12.321952,
+  "plugin_from_bh_elements": 18.1544,
+  "ratio_official_over_plugin": 0.6787,
+  "our_primary": "Orbital",
+  "our_f95": [
+   13.60997,
+   24.86452
+  ],
+  "official_inside_our_f95": false
+ },
+ {
+  "name": "Gaia-BH2",
+  "official_f": 6.653158,
+  "plugin_from_bh_elements": 8.3692,
+  "ratio_official_over_plugin": 0.795,
+  "our_primary": "Orbital",
+  "our_f95": [
+   7.99061,
+   8.90288
+  ],
+  "official_inside_our_f95": false
+ },
+ {
+  "name": "Gaia-BH12",
+  "official_f": 8.150253,
+  "plugin_from_bh_elements": 9.032,
+  "ratio_official_over_plugin": 0.9024,
+  "our_primary": "AstroSpectroSB1",
+  "our_f95": [
+   8.86096,
+   9.20631
+  ],
+  "official_inside_our_f95": false
+ },
+ {
+  "name": "Gaia-BH15",
+  "official_f": 36.481674,
+  "plugin_from_bh_elements": 58.866,
+  "ratio_official_over_plugin": 0.6197,
+  "our_primary": "AstroSpectroSB1",
+  "our_f95": [
+   32.1264,
+   91.47897
+  ],
+  "official_inside_our_f95": true
+ },
+ {
+  "name": "Gaia-BH20",
+  "official_f": 6.5639176,
+  "plugin_from_bh_elements": 8.2787,
+  "ratio_official_over_plugin": 0.7929,
+  "our_primary": "Orbital",
+  "our_f95": [
+   6.56094,
+   10.54116
+  ],
+  "official_inside_our_f95": true
+ },
+ {
+  "name": "Gaia-BH23",
+  "official_f": 6.0675225,
+  "plugin_from_bh_elements": 7.7424,
+  "ratio_official_over_plugin": 0.7837,
+  "our_primary": "Orbital",
+  "our_f95": [
+   4.38239,
+   13.99294
+  ],
+  "official_inside_our_f95": true
+ },
+ {
+  "name": "Gaia-BH9",
+  "official_f": 8.616592,
+  "plugin_from_bh_elements": 13.6824,
+  "ratio_official_over_plugin": 0.6298,
+  "our_primary": "Orbital",
+  "our_f95": [
+   7.07438,
+   30.78208
+  ],
+  "official_inside_our_f95": true
+ },
+ {
+  "name": "Gaia-BH11",
+  "official_f": 6.2782326,
+  "plugin_from_bh_elements": 7.6272,
+  "ratio_official_over_plugin": 0.8231,
+  "our_primary": "Orbital",
+  "our_f95": [
+   5.5285,
+   10.34543
+  ],
+  "official_inside_our_f95": true
+ },
+ {
+  "name": "Gaia-BH4",
+  "official_f": 5.7500234,
+  "plugin_from_bh_elements": 6.6009,
+  "ratio_official_over_plugin": 0.8711,
+  "our_primary": "SB1",
+  "our_f95": [
+   5.04303,
+   7.63183
+  ],
+  "official_inside_our_f95": true
+ },
+ {
+  "name": "Gaia-BH17",
+  "official_f": 6.0673285,
+  "plugin_from_bh_elements": 6.9538,
+  "ratio_official_over_plugin": 0.8725,
+  "our_primary": "Orbital",
+  "our_f95": [
+   5.77692,
+   8.26246
+  ],
+  "official_inside_our_f95": true
+ },
+ {
+  "name": "Gaia-BH13",
+  "official_f": 3.9523416,
+  "plugin_from_bh_elements": 5.9618,
+  "ratio_official_over_plugin": 0.6629,
+  "our_primary": "Orbital",
+  "our_f95": [
+   3.3069,
+   12.06872
+  ],
+  "official_inside_our_f95": true
+ },
+ {
+  "name": "Gaia-BH19",
+  "official_f": 5.5973825,
+  "plugin_from_bh_elements": 7.0782,
+  "ratio_official_over_plugin": 0.7908,
+  "our_primary": "Orbital",
+  "our_f95": [
+   5.56419,
+   9.1285
+  ],
+  "official_inside_our_f95": true
+ },
+ {
+  "name": "Gaia-BH6",
+  "official_f": 8.957556,
+  "plugin_from_bh_elements": 10.3149,
+  "ratio_official_over_plugin": 0.8684,
+  "our_primary": "Orbital",
+  "our_f95": [
+   4.44603,
+   21.62153
+  ],
+  "official_inside_our_f95": true
+ },
+ {
+  "name": "Gaia-BH21",
+  "official_f": 9.535319,
+  "plugin_from_bh_elements": 9.869,
+  "ratio_official_over_plugin": 0.9662,
+  "our_primary": "Orbital",
+  "our_f95": [
+   8.44068,
+   11.58695
+  ],
+  "official_inside_our_f95": true
+ },
+ {
+  "name": "Gaia-BH5",
+  "official_f": 11.5302305,
+  "plugin_from_bh_elements": 14.8448,
+  "ratio_official_over_plugin": 0.7767,
+  "our_primary": "Orbital",
+  "our_f95": [
+   4.94193,
+   39.93513
+  ],
+  "official_inside_our_f95": true
+ },
+ {
+  "name": "Gaia-BH16",
+  "official_f": 6.046746,
+  "plugin_from_bh_elements": 6.8794,
+  "ratio_official_over_plugin": 0.879,
+  "our_primary": "Orbital",
+  "our_f95": [
+   5.1151,
+   9.03424
+  ],
+  "official_inside_our_f95": true
+ },
+ {
+  "name": "Gaia-BH22",
+  "official_f": 10.469381,
+  "plugin_from_bh_elements": 12.6443,
+  "ratio_official_over_plugin": 0.828,
+  "our_primary": "Orbital",
+  "our_f95": [
+   8.61711,
+   17.79643
+  ],
+  "official_inside_our_f95": true
+ },
+ {
+  "name": "Gaia-BH1",
+  "official_f": 7.6632943,
+  "plugin_from_bh_elements": 8.2731,
+  "ratio_official_over_plugin": 0.9263,
+  "our_primary": "Orbital",
+  "our_f95": [
+   7.16098,
+   10.50691
+  ],
+  "official_inside_our_f95": true
+ },
+ {
+  "name": "Gaia-BH3",
+  "official_f": 30.039799,
+  "plugin_from_bh_elements": 33.1159,
+  "ratio_official_over_plugin": 0.9071,
+  "our_primary": "AstroSpectroSB1",
+  "our_f95": [
+   28.52866,
+   38.22864
+  ],
+  "official_inside_our_f95": true
+ },
+ {
+  "name": "Gaia-BH10",
+  "official_f": 8.040792,
+  "plugin_from_bh_elements": 12.0873,
+  "ratio_official_over_plugin": 0.6652,
+  "our_primary": "Orbital",
+  "our_f95": [
+   7.51058,
+   20.65694
+  ],
+  "official_inside_our_f95": true
+ },
+ {
+  "name": "Gaia-BH24",
+  "official_f": 7.6504645,
+  "plugin_from_bh_elements": 10.283,
+  "ratio_official_over_plugin": 0.744,
+  "our_primary": "Orbital",
+  "our_f95": [
+   7.63889,
+   14.09822
+  ],
+  "official_inside_our_f95": true
+ }
+]
