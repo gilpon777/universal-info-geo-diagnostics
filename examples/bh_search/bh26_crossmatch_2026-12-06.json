@@ -1,0 +1,143 @@
+{
+ "source_table": "gaiadr4.bh_two_body_orbit (ESA TAP sync, full table)",
+ "retrieved_at": "2026-12-06T22:35:46.914569+09:00",
+ "n_table_rows": 126,
+ "confidence_counts": {
+  "3": 71,
+  "2": 29,
+  "1": 26
+ },
+ "matches": [
+  {
+   "num": 1,
+   "source_id": "4373996966286538240",
+   "in_bh_table": false,
+   "gaia_black_hole_name": null,
+   "candidate_id": null,
+   "confidence_level": null,
+   "refute_reason": null,
+   "solution_type": null
+  },
+  {
+   "num": 2,
+   "source_id": "4370422312249022848",
+   "in_bh_table": false,
+   "gaia_black_hole_name": null,
+   "candidate_id": null,
+   "confidence_level": null,
+   "refute_reason": null,
+   "solution_type": null
+  },
+  {
+   "num": 3,
+   "source_id": "4375405814342089344",
+   "in_bh_table": false,
+   "gaia_black_hole_name": null,
+   "candidate_id": null,
+   "confidence_level": null,
+   "refute_reason": null,
+   "solution_type": null
+  },
+  {
+   "num": 4,
+   "source_id": "4370723823251080832",
+   "in_bh_table": false,
+   "gaia_black_hole_name": null,
+   "candidate_id": null,
+   "confidence_level": null,
+   "refute_reason": null,
+   "solution_type": null
+  },
+  {
+   "num": 5,
+   "source_id": "4373686556112920192",
+   "in_bh_table": false,
+   "gaia_black_hole_name": null,
+   "candidate_id": null,
+   "confidence_level": null,
+   "refute_reason": null,
+   "solution_type": null
+  },
+  {
+   "num": 6,
+   "source_id": "4373465352415301632",
+   "in_bh_table": true,
+   "gaia_black_hole_name": "Gaia-BH1",
+   "candidate_id": "Gaia-BHOI-001",
+   "confidence_level": 1,
+   "refute_reason": null,
+   "solution_type": "AstroSpectroSB1"
+  },
+  {
+   "num": 7,
+   "source_id": "4374096880110414080",
+   "in_bh_table": false,
+   "gaia_black_hole_name": null,
+   "candidate_id": null,
+   "confidence_level": null,
+   "refute_reason": null,
+   "solution_type": null
+  },
+  {
+   "num": 8,
+   "source_id": "4373878115952155776",
+   "in_bh_table": false,
+   "gaia_black_hole_name": null,
+   "candidate_id": null,
+   "confidence_level": null,
+   "refute_reason": null,
+   "solution_type": null
+  },
+  {
+   "num": 9,
+   "source_id": "4370289481799067008",
+   "in_bh_table": false,
+   "gaia_black_hole_name": null,
+   "candidate_id": null,
+   "confidence_level": null,
+   "refute_reason": null,
+   "solution_type": null
+  },
+  {
+   "num": 10,
+   "source_id": "4373814997114111744",
+   "in_bh_table": false,
+   "gaia_black_hole_name": null,
+   "candidate_id": null,
+   "confidence_level": null,
+   "refute_reason": null,
+   "solution_type": null
+  },
+  {
+   "num": 11,
+   "source_id": "4370722517581033088",
+   "in_bh_table": false,
+   "gaia_black_hole_name": null,
+   "candidate_id": null,
+   "confidence_level": null,
+   "refute_reason": null,
+   "solution_type": null
+  },
+  {
+   "num": 12,
+   "source_id": "4370246910083179136",
+   "in_bh_table": false,
+   "gaia_black_hole_name": null,
+   "candidate_id": null,
+   "confidence_level": null,
+   "refute_reason": null,
+   "solution_type": null
+  },
+  {
+   "num": 13,
+   "source_id": "4375290679157690368",
+   "in_bh_table": false,
+   "gaia_black_hole_name": null,
+   "candidate_id": null,
+   "confidence_level": null,
+   "refute_reason": null,
+   "solution_type": null
+  }
+ ],
+ "n_of_ours_in_table": 1
+}
