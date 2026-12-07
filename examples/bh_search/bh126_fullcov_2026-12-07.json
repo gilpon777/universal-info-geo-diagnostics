@@ -1,2322 +1,5944 @@
-[
- {
-  "source_id": "1107730481491145216",
-  "name": "Gaia-BH7",
-  "official_level": 1,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   13.60997,
-   24.86452
-  ],
-  "f95_fullcov": [
-   13.726703619054913,
-   24.751032067122395
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 12.321952,
-  "official_inside_independent": false,
-  "official_inside_fullcov": false
- },
- {
-  "source_id": "1375023957225438976",
-  "name": null,
-  "official_level": 2,
-  "primary_solution": "AstroSpectroSB1",
-  "f95_independent": [
-   1.87056,
-   18.92541
-  ],
-  "f95_fullcov": [
-   1.8482146590053286,
-   19.0677725522801
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 14,
-  "n_from_corr_length": 14,
-  "official_f_astro": 6.017297,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "1418099696065444480",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   2.13623,
-   18.33925
-  ],
-  "f95_fullcov": [
-   2.08112214649007,
-   18.581785091254165
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 6.1395426,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "1625869323125093888",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   1.70883,
-   3.90169
-  ],
-  "f95_fullcov": [
-   1.7118000477606805,
-   3.9146064597850168
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 2.2271314,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "1631057192646724608",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   2.79634,
-   6.51384
-  ],
-  "f95_fullcov": [
-   2.78396229107697,
-   6.5379138052539005
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 3.8326876,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "1638362558356168832",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   2.91948,
-   8.15815
-  ],
-  "f95_fullcov": [
-   2.9278945458905334,
-   8.145044539676965
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 3.7290678,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "1643533595900161152",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   1.78006,
-   4.12934
-  ],
-  "f95_fullcov": [
-   1.7539161492868605,
-   4.196347226000911
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 2.716167,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "1648924329612859264",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   1.58395,
-   14.68704
-  ],
-  "f95_fullcov": [
-   1.6070494165379112,
-   14.625322396053146
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 5.101675,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "1651408469977709824",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   3.33559,
-   8.83004
-  ],
-  "f95_fullcov": [
-   3.3590307648118833,
-   8.800363107054046
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 5.3088713,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "166309345680003328",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   0.74317,
-   4.81274
-  ],
-  "f95_fullcov": [
-   0.740928451829417,
-   4.854943711292474
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 2.047359,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "1696612313573183744",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   1.19132,
-   6.10266
-  ],
-  "f95_fullcov": [
-   1.163310986324457,
-   6.209864798558731
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 2.5472236,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "1825519537883374080",
-  "name": null,
-  "official_level": 2,
-  "primary_solution": "AstroSpectroSB1",
-  "f95_independent": [
-   2.54131,
-   9.58824
-  ],
-  "f95_fullcov": [
-   2.843688785858545,
-   8.748348731985097
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 14,
-  "n_from_corr_length": 14,
-  "official_f_astro": 2.4597175,
-  "official_inside_independent": false,
-  "official_inside_fullcov": false
- },
- {
-  "source_id": "1833624209877245056",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   2.20362,
-   23.79011
-  ],
-  "f95_fullcov": [
-   2.1801312146786547,
-   24.18409371824838
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 7.845233,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "1857856724589659776",
-  "name": "Gaia-BH8",
-  "official_level": 1,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   9.83181,
-   13.72405
-  ],
-  "f95_fullcov": [
-   10.24467824386286,
-   13.179047502023845
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 8.792012,
-  "official_inside_independent": false,
-  "official_inside_fullcov": false
- },
- {
-  "source_id": "1967933059893033472",
-  "name": "Gaia-BH9",
-  "official_level": 1,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   7.07438,
-   30.78208
-  ],
-  "f95_fullcov": [
-   7.230617192527772,
-   30.14767376539706
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 8.616592,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "2008025716301531392",
-  "name": null,
-  "official_level": 2,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   2.50806,
-   5.70765
-  ],
-  "f95_fullcov": [
-   3.281331786497885,
-   4.388325858333135
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 2.42356,
-  "official_inside_independent": false,
-  "official_inside_fullcov": false
- },
- {
-  "source_id": "2008435215663552640",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   3.57337,
-   7.31882
-  ],
-  "f95_fullcov": [
-   3.554504071354313,
-   7.361718585237455
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 2.436002,
-  "official_inside_independent": false,
-  "official_inside_fullcov": false
- },
- {
-  "source_id": "2008602689332951808",
-  "name": null,
-  "official_level": 2,
-  "primary_solution": "AstroSpectroSB1",
-  "f95_independent": [
-   3.11596,
-   4.93133
-  ],
-  "f95_fullcov": [
-   3.1370000575067793,
-   4.911047715351489
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 14,
-  "n_from_corr_length": 14,
-  "official_f_astro": 2.0962596,
-  "official_inside_independent": false,
-  "official_inside_fullcov": false
- },
- {
-  "source_id": "2013448099637948672",
-  "name": null,
-  "official_level": 2,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   1.35912,
-   20.63024
-  ],
-  "f95_fullcov": [
-   2.5159091743887063,
-   12.013356187299722
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 3.5040505,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "2018257256114218752",
-  "name": null,
-  "official_level": 2,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   2.61065,
-   6.97229
-  ],
-  "f95_fullcov": [
-   2.630551346732114,
-   6.9156593551568655
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 2.0239685,
-  "official_inside_independent": false,
-  "official_inside_fullcov": false
- },
- {
-  "source_id": "2027584142692981504",
-  "name": null,
-  "official_level": 2,
-  "primary_solution": "AstroSpectroSB1",
-  "f95_independent": [
-   3.44224,
-   7.11948
-  ],
-  "f95_fullcov": [
-   3.414965913323308,
-   7.182293162719559
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 14,
-  "n_from_corr_length": 14,
-  "official_f_astro": 2.7468998,
-  "official_inside_independent": false,
-  "official_inside_fullcov": false
- },
- {
-  "source_id": "2047645660063606144",
-  "name": "Gaia-BH10",
-  "official_level": 1,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   7.51058,
-   20.65694
-  ],
-  "f95_fullcov": [
-   7.890783673164228,
-   19.789013754394897
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 8.040792,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "2068093312135791744",
-  "name": null,
-  "official_level": 2,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   2.42698,
-   3.98712
-  ],
-  "f95_fullcov": [
-   2.469139231801542,
-   3.9054687112236617
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 2.1578016,
-  "official_inside_independent": false,
-  "official_inside_fullcov": false
- },
- {
-  "source_id": "2078568806098099840",
-  "name": "Gaia-BH11",
-  "official_level": 1,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   5.5285,
-   10.34543
-  ],
-  "f95_fullcov": [
-   5.599378478191046,
-   10.223584211180293
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 6.2782326,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "2120544449185891968",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   0.96527,
-   4.39111
-  ],
-  "f95_fullcov": [
-   0.9575189853083039,
-   4.371621082877694
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 2.0281959,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "2121313626288995456",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   1.86869,
-   20.0207
-  ],
-  "f95_fullcov": [
-   1.8380720178436711,
-   20.41624371091604
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 6.601042,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "2137005615725935360",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   1.7548,
-   3.97631
-  ],
-  "f95_fullcov": [
-   1.7831757911618247,
-   3.9209231536112745
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 2.2776692,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "2143673707068703744",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   2.01832,
-   4.15902
-  ],
-  "f95_fullcov": [
-   1.9879627655752494,
-   4.209839374286999
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 2.3727865,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "2149751841707113216",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   3.17168,
-   14.0795
-  ],
-  "f95_fullcov": [
-   3.317358282069818,
-   13.439357768777096
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 6.003551,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "2153852126724671872",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   3.10353,
-   12.15862
-  ],
-  "f95_fullcov": [
-   3.0459303676506075,
-   12.399690353250326
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 3.674404,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "2154197991850898048",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   1.18222,
-   5.43704
-  ],
-  "f95_fullcov": [
-   1.1753780723509808,
-   5.4665405763048
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 2.099269,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "2158711968118754944",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   0.92321,
-   10.65338
-  ],
-  "f95_fullcov": [
-   0.9208623105132759,
-   10.630761433341268
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 3.1199198,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "2159045395019770368",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   4.4453,
-   32.05826
-  ],
-  "f95_fullcov": [
-   4.3736695946653095,
-   32.54243353212206
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 9.55331,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "2159958195829371776",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   1.4224,
-   9.80727
-  ],
-  "f95_fullcov": [
-   1.417733864039094,
-   9.780114800267338
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 2.9756835,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "2164495910384216064",
-  "name": null,
-  "official_level": 2,
-  "primary_solution": "AstroSpectroSB1",
-  "f95_independent": [
-   7.69966,
-   16.37871
-  ],
-  "f95_fullcov": [
-   7.659763178931207,
-   16.495791385604324
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 14,
-  "n_from_corr_length": 14,
-  "official_f_astro": 3.3439515,
-  "official_inside_independent": false,
-  "official_inside_fullcov": false
- },
- {
-  "source_id": "2170359438392059776",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   0.50225,
-   1.689
-  ],
-  "f95_fullcov": [
-   0.5031717648695027,
-   1.6824979282574188
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": null,
-  "official_inside_independent": false,
-  "official_inside_fullcov": false
- },
- {
-  "source_id": "2232326539342829056",
-  "name": null,
-  "official_level": 2,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   4.21235,
-   5.74884
-  ],
-  "f95_fullcov": [
-   4.179640580331257,
-   5.80177384491682
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 3.6215045,
-  "official_inside_independent": false,
-  "official_inside_fullcov": false
- },
- {
-  "source_id": "2247415034332353024",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   2.0512,
-   5.36615
-  ],
-  "f95_fullcov": [
-   2.0859902922746314,
-   5.2498499902434155
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 2.7413826,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "2258859541625648896",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   0.9384,
-   7.09677
-  ],
-  "f95_fullcov": [
-   0.9230847959547547,
-   7.241360782426223
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 2.353312,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "2293405887733040640",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   2.40731,
-   4.30332
-  ],
-  "f95_fullcov": [
-   2.3930518543897823,
-   4.310882743420997
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 2.836361,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "2598065441503476992",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   1.2332,
-   9.14822
-  ],
-  "f95_fullcov": [
-   1.2520372100183759,
-   9.036084927208181
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 3.4180043,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "2641405849113242496",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   1.50019,
-   3.33586
-  ],
-  "f95_fullcov": [
-   1.3352296362246086,
-   3.7611157444775665
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 2.1475055,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "269409795101728128",
-  "name": "Gaia-BH5",
-  "official_level": 1,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   4.94193,
-   39.93513
-  ],
-  "f95_fullcov": [
-   4.836813829787777,
-   40.8963081035916
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 11.5302305,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "2898663433685425024",
-  "name": "Gaia-BH12",
-  "official_level": 1,
-  "primary_solution": "AstroSpectroSB1",
-  "f95_independent": [
-   8.86096,
-   9.20631
-  ],
-  "f95_fullcov": [
-   8.87254747450092,
-   9.19502630121261
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 14,
-  "n_from_corr_length": 14,
-  "official_f_astro": 8.150253,
-  "official_inside_independent": false,
-  "official_inside_fullcov": false
- },
- {
-  "source_id": "3026648717467471872",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   1.98517,
-   3.55031
-  ],
-  "f95_fullcov": [
-   1.9351650189187692,
-   3.64835434589413
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 2.0090585,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "3345108374816959872",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   2.31828,
-   6.33821
-  ],
-  "f95_fullcov": [
-   2.156131927597108,
-   6.8254088436326
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 2.0164173,
-  "official_inside_independent": false,
-  "official_inside_fullcov": false
- },
- {
-  "source_id": "3376619145415757952",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   2.46771,
-   11.28849
-  ],
-  "f95_fullcov": [
-   2.6117493456683554,
-   10.610520958736709
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 2.8755913,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "3454703849879783936",
-  "name": "Gaia-BH13",
-  "official_level": 1,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   3.3069,
-   12.06872
-  ],
-  "f95_fullcov": [
-   3.300087405123777,
-   12.080334568174257
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 3.9523416,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "3799849517726932864",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   5.16477,
-   11.39006
-  ],
-  "f95_fullcov": [
-   5.295245520711325,
-   11.153631432044154
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 7.332118,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "3800457444577804800",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   0.59117,
-   5.24804
-  ],
-  "f95_fullcov": [
-   0.6196081381068651,
-   5.036533383894889
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 2.0323615,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "4038268512507689600",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   1.30332,
-   5.17693
-  ],
-  "f95_fullcov": [
-   1.322230560935445,
-   5.137139617926567
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 2.4323123,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "4060423843624457728",
-  "name": null,
-  "official_level": 2,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   1.97441,
-   11.75972
-  ],
-  "f95_fullcov": [
-   2.014502274231667,
-   11.670807512016227
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 2.1200976,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "4076167338344762624",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   2.48115,
-   6.67255
-  ],
-  "f95_fullcov": [
-   2.46425192844564,
-   6.745485680721528
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 3.768663,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "4103755493819511168",
-  "name": "Gaia-BH14",
-  "official_level": 1,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   7.24396,
-   11.36086
-  ],
-  "f95_fullcov": [
-   7.319280173380189,
-   11.261585029341612
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 6.6708045,
-  "official_inside_independent": false,
-  "official_inside_fullcov": false
- },
- {
-  "source_id": "4104288482014341760",
-  "name": null,
-  "official_level": 2,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   2.63768,
-   4.05166
-  ],
-  "f95_fullcov": [
-   2.6620233697774363,
-   4.004807089174415
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 2.4141648,
-  "official_inside_independent": false,
-  "official_inside_fullcov": false
- },
- {
-  "source_id": "4144158418573343744",
-  "name": "Gaia-BH15",
-  "official_level": 1,
-  "primary_solution": "AstroSpectroSB1",
-  "f95_independent": [
-   32.1264,
-   91.47897
-  ],
-  "f95_fullcov": [
-   36.41572637994592,
-   81.71210369164662
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 14,
-  "n_from_corr_length": 14,
-  "official_f_astro": 36.481674,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "4156798541685865984",
-  "name": null,
-  "official_level": 2,
-  "primary_solution": "AstroSpectroSB1",
-  "f95_independent": [
-   2.07177,
-   4.89107
-  ],
-  "f95_fullcov": [
-   2.032677441770976,
-   4.982401423078078
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 14,
-  "n_from_corr_length": 14,
-  "official_f_astro": 2.072563,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "4196042005770177280",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   1.12445,
-   4.72284
-  ],
-  "f95_fullcov": [
-   1.1339520479457095,
-   4.6895267388909
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 2.2425818,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "4203089325630247168",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   0.88285,
-   14.16817
-  ],
-  "f95_fullcov": [
-   1.2921483999923993,
-   10.517056545381864
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 2.028096,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "4205040580748199936",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "AstroSpectroSB1",
-  "f95_independent": [
-   2.15389,
-   17.97229
-  ],
-  "f95_fullcov": [
-   2.246471132054493,
-   17.201980123157092
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 14,
-  "n_from_corr_length": 14,
-  "official_f_astro": 4.893428,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "4235627310590648832",
-  "name": "Gaia-BH16",
-  "official_level": 1,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   5.1151,
-   9.03424
-  ],
-  "f95_fullcov": [
-   5.085791270164801,
-   9.103116888103752
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 6.046746,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "4254464831022874240",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   8.16184,
-   13.16766
-  ],
-  "f95_fullcov": [
-   8.326650926150853,
-   12.901516175217912
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 7.7254434,
-  "official_inside_independent": false,
-  "official_inside_fullcov": false
- },
- {
-  "source_id": "4318465066420528000",
-  "name": "Gaia-BH3",
-  "official_level": 1,
-  "primary_solution": "AstroSpectroSB1",
-  "f95_independent": [
-   28.52866,
-   38.22864
-  ],
-  "f95_fullcov": [
-   31.676448867523053,
-   34.45559550229778
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 14,
-  "n_from_corr_length": 14,
-  "official_f_astro": 30.039799,
-  "official_inside_independent": true,
-  "official_inside_fullcov": false
- },
- {
-  "source_id": "4373465352415301632",
-  "name": "Gaia-BH1",
-  "official_level": 1,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   7.16098,
-   10.50691
-  ],
-  "f95_fullcov": [
-   7.14046756804043,
-   10.526373378894116
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 7.6632943,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "4379829841110312704",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   1.69463,
-   7.39658
-  ],
-  "f95_fullcov": [
-   1.6533379921695721,
-   7.580511133045715
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 3.0349205,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "442992311418593664",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   2.37868,
-   3.9521
-  ],
-  "f95_fullcov": [
-   2.4075913674556517,
-   3.9101323537805492
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 2.2081618,
-  "official_inside_independent": false,
-  "official_inside_fullcov": false
- },
- {
-  "source_id": "4631221011454900864",
-  "name": "Gaia-BH18",
-  "official_level": 1,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   17.28288,
-   21.10729
-  ],
-  "f95_fullcov": [
-   17.669430307369794,
-   20.652974046183143
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 15.37235,
-  "official_inside_independent": false,
-  "official_inside_fullcov": false
- },
- {
-  "source_id": "4649839827835173120",
-  "name": "Gaia-BH19",
-  "official_level": 1,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   5.56419,
-   9.1285
-  ],
-  "f95_fullcov": [
-   5.554258988358631,
-   9.145136496456848
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 5.5973825,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "4660986814147227008",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   0.62433,
-   6.43997
-  ],
-  "f95_fullcov": [
-   0.6191513554291325,
-   6.471936070180441
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 2.2354326,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "4767114601334275328",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   2.50091,
-   6.49495
-  ],
-  "f95_fullcov": [
-   2.525428318778239,
-   6.455552561887365
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 3.8143272,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "4794771545020267136",
-  "name": "Gaia-BH20",
-  "official_level": 1,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   6.56094,
-   10.54116
-  ],
-  "f95_fullcov": [
-   6.60488423247127,
-   10.46002522097333
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 6.5639176,
-  "official_inside_independent": true,
-  "official_inside_fullcov": false
- },
- {
-  "source_id": "482419939396318208",
-  "name": "Gaia-BH6",
-  "official_level": 1,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   4.44603,
-   21.62153
-  ],
-  "f95_fullcov": [
-   6.897774001944405,
-   14.183050796618174
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 8.957556,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "4967649197068254080",
-  "name": "Gaia-BH21",
-  "official_level": 1,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   8.44068,
-   11.58695
-  ],
-  "f95_fullcov": [
-   8.45614994503521,
-   11.557340993016716
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 9.535319,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "5241913370370766848",
-  "name": null,
-  "official_level": 2,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   6.15648,
-   28.12746
-  ],
-  "f95_fullcov": [
-   5.984338891645128,
-   29.014427758807376
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 3.474777,
-  "official_inside_independent": false,
-  "official_inside_fullcov": false
- },
- {
-  "source_id": "5255045082580350080",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   2.91058,
-   11.78676
-  ],
-  "f95_fullcov": [
-   3.023892522555816,
-   11.534634204705423
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 2.0324516,
-  "official_inside_independent": false,
-  "official_inside_fullcov": false
- },
- {
-  "source_id": "525651323558136576",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   0.94972,
-   11.06509
-  ],
-  "f95_fullcov": [
-   1.2311860347650767,
-   8.984493715775873
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 2.3525128,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "5264087500537732480",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   0.63793,
-   7.42596
-  ],
-  "f95_fullcov": [
-   0.5916211846312548,
-   8.020897778217812
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 2.037481,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "5265852285425304064",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   1.89953,
-   4.48492
-  ],
-  "f95_fullcov": [
-   1.8759262256446598,
-   4.5101889863080205
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 2.372163,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "5268529939831969408",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   1.23323,
-   5.40698
-  ],
-  "f95_fullcov": [
-   1.20253236610396,
-   5.522108700875735
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 2.3387682,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "5274797053031830784",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   0.92193,
-   4.57298
-  ],
-  "f95_fullcov": [
-   0.8792379384082761,
-   4.802411561889141
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 2.0908203,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "5276770092289757056",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   0.89606,
-   10.44148
-  ],
-  "f95_fullcov": [
-   0.9104335078365953,
-   10.380840969418962
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 3.3878138,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "5284444820889884416",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   2.38504,
-   7.6843
-  ],
-  "f95_fullcov": [
-   2.443726772517075,
-   7.520914680485917
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 3.599184,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "5308892530675338752",
-  "name": null,
-  "official_level": 2,
-  "primary_solution": "AstroSpectroSB1",
-  "f95_independent": [
-   4.83662,
-   9.0191
-  ],
-  "f95_fullcov": [
-   4.828913148854212,
-   9.068182538056536
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 14,
-  "n_from_corr_length": 14,
-  "official_f_astro": 3.0459177,
-  "official_inside_independent": false,
-  "official_inside_fullcov": false
- },
- {
-  "source_id": "5318768172295153664",
-  "name": "Gaia-BH22",
-  "official_level": 1,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   8.61711,
-   17.79643
-  ],
-  "f95_fullcov": [
-   8.758132927222874,
-   17.572191080429008
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 10.469381,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "5334418414698679936",
-  "name": null,
-  "official_level": 2,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   9.90963,
-   16.31323
-  ],
-  "f95_fullcov": [
-   9.91344892534883,
-   16.309368383754244
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 7.096844,
-  "official_inside_independent": false,
-  "official_inside_fullcov": false
- },
- {
-  "source_id": "5336782399021286784",
-  "name": null,
-  "official_level": 2,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   1.908,
-   3.8979
-  ],
-  "f95_fullcov": [
-   1.9249735960659016,
-   3.8644135423220374
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 2.1503012,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "5350445548988371456",
-  "name": null,
-  "official_level": 2,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   1.98778,
-   13.50856
-  ],
-  "f95_fullcov": [
-   1.9311927456646336,
-   13.976567323677994
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 2.9263377,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "5370984769776187008",
-  "name": "Gaia-BH23",
-  "official_level": 1,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   4.38239,
-   13.99294
-  ],
-  "f95_fullcov": [
-   4.357152850111438,
-   14.162258942379058
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 6.0675225,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "5476577876477650944",
-  "name": null,
-  "official_level": 2,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   1.20629,
-   4.41304
-  ],
-  "f95_fullcov": [
-   1.1731904692902762,
-   4.529636279235836
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 2.357103,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "5480537187783842688",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   1.54973,
-   19.01607
-  ],
-  "f95_fullcov": [
-   1.5286568232755842,
-   19.108327922648822
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 3.1210327,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "5482419311171495808",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   2.75192,
-   5.1788
-  ],
-  "f95_fullcov": [
-   2.774643216155587,
-   5.134024565756914
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 2.7228687,
-  "official_inside_independent": false,
-  "official_inside_fullcov": false
- },
- {
-  "source_id": "5495274698044307584",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   2.98435,
-   5.4313
-  ],
-  "f95_fullcov": [
-   2.9835377413498363,
-   5.440480356749057
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 2.787373,
-  "official_inside_independent": false,
-  "official_inside_fullcov": false
- },
- {
-  "source_id": "5509829448859265536",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   3.67177,
-   19.94155
-  ],
-  "f95_fullcov": [
-   3.6553662649369496,
-   20.263687225709305
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 8.434176,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "5523827331394385536",
-  "name": null,
-  "official_level": 2,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   5.28574,
-   7.8156
-  ],
-  "f95_fullcov": [
-   5.5306510998483835,
-   7.482981044935926
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 4.095902,
-  "official_inside_independent": false,
-  "official_inside_fullcov": false
- },
- {
-  "source_id": "5593826360487373696",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   8.8844,
-   16.33214
-  ],
-  "f95_fullcov": [
-   8.913525791318184,
-   16.262121950621996
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 4.4591103,
-  "official_inside_independent": false,
-  "official_inside_fullcov": false
- },
- {
-  "source_id": "5599968713481553664",
-  "name": "Gaia-BH24",
-  "official_level": 1,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   7.63889,
-   14.09822
-  ],
-  "f95_fullcov": [
-   7.495962381702365,
-   14.378002188972825
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 7.6504645,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "5842914917272391424",
-  "name": "Gaia-BH25",
-  "official_level": 1,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   6.3735,
-   9.38967
-  ],
-  "f95_fullcov": [
-   6.449242118585477,
-   9.281755891689121
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 5.8256803,
-  "official_inside_independent": false,
-  "official_inside_fullcov": false
- },
- {
-  "source_id": "5858879379518839168",
-  "name": null,
-  "official_level": 2,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   3.73727,
-   8.61956
-  ],
-  "f95_fullcov": [
-   3.692028072128594,
-   8.762217888637837
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 2.550866,
-  "official_inside_independent": false,
-  "official_inside_fullcov": false
- },
- {
-  "source_id": "5865791558052015872",
-  "name": null,
-  "official_level": 2,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   4.13567,
-   7.49809
-  ],
-  "f95_fullcov": [
-   4.297800587522371,
-   7.24381235207821
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 3.3082335,
-  "official_inside_independent": false,
-  "official_inside_fullcov": false
- },
- {
-  "source_id": "5865969992511202048",
-  "name": null,
-  "official_level": 2,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   3.39808,
-   7.63331
-  ],
-  "f95_fullcov": [
-   3.371380109606323,
-   7.706483763001295
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 2.1964686,
-  "official_inside_independent": false,
-  "official_inside_fullcov": false
- },
- {
-  "source_id": "5870569352746779008",
-  "name": "Gaia-BH2",
-  "official_level": 1,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   7.99061,
-   8.90288
-  ],
-  "f95_fullcov": [
-   7.981214673124962,
-   8.917006713860381
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 6.653158,
-  "official_inside_independent": false,
-  "official_inside_fullcov": false
- },
- {
-  "source_id": "5876932703214903296",
-  "name": null,
-  "official_level": 2,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   2.12752,
-   5.62936
-  ],
-  "f95_fullcov": [
-   2.0152926944991725,
-   5.9476136103795705
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 2.0114992,
-  "official_inside_independent": false,
-  "official_inside_fullcov": false
- },
- {
-  "source_id": "5962301023742207104",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   1.3229,
-   9.40351
-  ],
-  "f95_fullcov": [
-   1.3340870149883834,
-   9.350147390844787
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 3.505762,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "5983723702088571392",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   2.45012,
-   4.18796
-  ],
-  "f95_fullcov": [
-   2.5022597479116366,
-   4.100281970157549
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 2.4937203,
-  "official_inside_independent": true,
-  "official_inside_fullcov": false
- },
- {
-  "source_id": "6068475256643832064",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   4.35707,
-   37.40316
-  ],
-  "f95_fullcov": [
-   4.315263002733154,
-   37.667230292075494
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 13.4355,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "6071092098645364224",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   5.82601,
-   9.62872
-  ],
-  "f95_fullcov": [
-   5.8058123603483,
-   9.667394926583459
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 5.0514126,
-  "official_inside_independent": false,
-  "official_inside_fullcov": false
- },
- {
-  "source_id": "6175630189544877568",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   0.7364,
-   8.57802
-  ],
-  "f95_fullcov": [
-   0.7701470607537045,
-   8.187459401547441
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 2.5590618,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "6245684615135841152",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   1.0767,
-   12.76477
-  ],
-  "f95_fullcov": [
-   1.0844073410212574,
-   12.787146960512489
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 4.178575,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "6729921974248772480",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   0.77363,
-   6.77351
-  ],
-  "f95_fullcov": [
-   0.7915114517919775,
-   6.6374501223396525
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 2.6099079,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "674249224830802432",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   1.71877,
-   13.68693
-  ],
-  "f95_fullcov": [
-   1.7434919357917151,
-   13.522634710852328
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 5.0273366,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "6746254463549708544",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   0.78316,
-   8.99219
-  ],
-  "f95_fullcov": [
-   0.8230965217766184,
-   8.653975638120231
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 2.9448943,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "6851959003182381312",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   3.3183,
-   7.49481
-  ],
-  "f95_fullcov": [
-   4.171030306106739,
-   5.979536639176939
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 4.7261457,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "6905816175086865792",
-  "name": "Gaia-BH26",
-  "official_level": 1,
-  "primary_solution": "AstroSpectroSB1",
-  "f95_independent": [
-   7.31453,
-   7.73633
-  ],
-  "f95_fullcov": [
-   7.333558537386375,
-   7.7178967288785225
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 14,
-  "n_from_corr_length": 14,
-  "official_f_astro": 7.169593,
-  "official_inside_independent": false,
-  "official_inside_fullcov": false
- },
- {
-  "source_id": "6907829587034411520",
-  "name": null,
-  "official_level": 2,
-  "primary_solution": "AstroSpectroSB1",
-  "f95_independent": [
-   1.82707,
-   3.97679
-  ],
-  "f95_fullcov": [
-   1.7597328208401768,
-   4.132280664965536
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 14,
-  "n_from_corr_length": 14,
-  "official_f_astro": 2.5600111,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "872974922074488320",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   0.9058,
-   7.85489
-  ],
-  "f95_fullcov": [
-   0.8632207040514313,
-   8.27543291339442
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 2.7005942,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- },
- {
-  "source_id": "933405592965185152",
-  "name": null,
-  "official_level": 3,
-  "primary_solution": "Orbital",
-  "f95_independent": [
-   1.51436,
-   8.86489
-  ],
-  "f95_fullcov": [
-   1.6865996053732675,
-   8.029032504784201
-  ],
-  "mc_status": "ok",
-  "bit_index_params": 12,
-  "n_from_corr_length": 12,
-  "official_f_astro": 4.003459,
-  "official_inside_independent": true,
-  "official_inside_fullcov": true
- }
-]
+{
+ "generator": "analyze_fullcov_126.py v109",
+ "input_sha256": {
+  "nss_two_body_orbit_126.json": "6713d760e0f98f4374ee0c5d225d520027457daee4dfd0f2c062abbdf792d8c9",
+  "bh126_official_fm.json": "d1872a4ce37df329217ae0a73857bf5c973cf0be79e5a15379b3693a230744ec"
+ },
+ "row_consistency": [
+  {
+   "source_id": "166309345680003328",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "5523827331394385536",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "6175630189544877568",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "1825519537883374080",
+   "solution_type": "AstroSpectroSB1",
+   "n_fitted_from_bit_index": 14,
+   "vector_length": 91,
+   "finite_values": 91,
+   "expected_finite": 91,
+   "consistent": true
+  },
+  {
+   "source_id": "1625869323125093888",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "1651408469977709824",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "3454703849879783936",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "4649839827835173120",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "2232326539342829056",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "5265852285425304064",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "440950243448389760",
+   "solution_type": "SB1",
+   "n_fitted_from_bit_index": 6,
+   "vector_length": 15,
+   "finite_values": 15,
+   "expected_finite": 15,
+   "consistent": true
+  },
+  {
+   "source_id": "2154197991850898048",
+   "solution_type": "EclipsingSpectroSB1",
+   "n_fitted_from_bit_index": 8,
+   "vector_length": 190,
+   "finite_values": 28,
+   "expected_finite": 28,
+   "consistent": true
+  },
+  {
+   "source_id": "5885805285333049856",
+   "solution_type": "SB1",
+   "n_fitted_from_bit_index": 6,
+   "vector_length": 15,
+   "finite_values": 15,
+   "expected_finite": 15,
+   "consistent": true
+  },
+  {
+   "source_id": "482419939396318208",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "3376619145415757952",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "4205040580748199936",
+   "solution_type": "AstroSpectroSB1",
+   "n_fitted_from_bit_index": 14,
+   "vector_length": 91,
+   "finite_values": 91,
+   "expected_finite": 91,
+   "consistent": true
+  },
+  {
+   "source_id": "5276770092289757056",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "5870569352746779008",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "1696612313573183744",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "6071092098645364224",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "6245684615135841152",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "4103755493819511168",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "5480537187783842688",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "1107730481491145216",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "1631057192646724608",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "2153852126724671872",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "4156798541685865984",
+   "solution_type": "AstroSpectroSB1",
+   "n_fitted_from_bit_index": 14,
+   "vector_length": 91,
+   "finite_values": 91,
+   "expected_finite": 91,
+   "consistent": true
+  },
+  {
+   "source_id": "4379829841110312704",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "5865791558052015872",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "5962301023742207104",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "3345108374816959872",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "6905816175086865792",
+   "solution_type": "AstroSpectroSB1",
+   "n_fitted_from_bit_index": 14,
+   "vector_length": 91,
+   "finite_values": 91,
+   "expected_finite": 91,
+   "consistent": true
+  },
+  {
+   "source_id": "1967933059893033472",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "2170359438392059776",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "2247415034332353024",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "2598065441503476992",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "4306674419080509312",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 10,
+   "vector_length": 66,
+   "finite_values": 45,
+   "expected_finite": 45,
+   "consistent": true
+  },
+  {
+   "source_id": "674249224830802432",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "1638362558356168832",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "2069473267946643200",
+   "solution_type": "AstroSpectroSB1",
+   "n_fitted_from_bit_index": 14,
+   "vector_length": 91,
+   "finite_values": 91,
+   "expected_finite": 91,
+   "consistent": true
+  },
+  {
+   "source_id": "4631221011454900864",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "5842914917272391424",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "872974922074488320",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "2164495910384216064",
+   "solution_type": "AstroSpectroSB1",
+   "n_fitted_from_bit_index": 14,
+   "vector_length": 91,
+   "finite_values": 91,
+   "expected_finite": 91,
+   "consistent": true
+  },
+  {
+   "source_id": "4076167338344762624",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "5606657871648966016",
+   "solution_type": "SB1",
+   "n_fitted_from_bit_index": 6,
+   "vector_length": 15,
+   "finite_values": 15,
+   "expected_finite": 15,
+   "consistent": true
+  },
+  {
+   "source_id": "2047645660063606144",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "2121313626288995456",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "2641405849113242496",
+   "solution_type": "SB1",
+   "n_fitted_from_bit_index": 6,
+   "vector_length": 15,
+   "finite_values": 15,
+   "expected_finite": 15,
+   "consistent": true
+  },
+  {
+   "source_id": "4235627310590648832",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "4373465352415301632",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "5284444820889884416",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "5318768172295153664",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "525651323558136576",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "1418099696065444480",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "2008025716301531392",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "2143673707068703744",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "5274797053031830784",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "5329670139338426752",
+   "solution_type": "SB1",
+   "n_fitted_from_bit_index": 6,
+   "vector_length": 15,
+   "finite_values": 15,
+   "expected_finite": 15,
+   "consistent": true
+  },
+  {
+   "source_id": "5350445548988371456",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "1648924329612859264",
+   "solution_type": "SB1",
+   "n_fitted_from_bit_index": 6,
+   "vector_length": 15,
+   "finite_values": 15,
+   "expected_finite": 15,
+   "consistent": true
+  },
+  {
+   "source_id": "2027584142692981504",
+   "solution_type": "AstroSpectroSB1",
+   "n_fitted_from_bit_index": 14,
+   "vector_length": 91,
+   "finite_values": 91,
+   "expected_finite": 91,
+   "consistent": true
+  },
+  {
+   "source_id": "2078568806098099840",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "4203089325630247168",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "5858879379518839168",
+   "solution_type": "SB1",
+   "n_fitted_from_bit_index": 6,
+   "vector_length": 15,
+   "finite_values": 15,
+   "expected_finite": 15,
+   "consistent": true
+  },
+  {
+   "source_id": "5876932703214903296",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "6081751760764752640",
+   "solution_type": "SB1",
+   "n_fitted_from_bit_index": 6,
+   "vector_length": 15,
+   "finite_values": 15,
+   "expected_finite": 15,
+   "consistent": true
+  },
+  {
+   "source_id": "2013448099637948672",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "5264087500537732480",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "5495274698044307584",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "166309345680003328",
+   "solution_type": "SB1",
+   "n_fitted_from_bit_index": 6,
+   "vector_length": 15,
+   "finite_values": 15,
+   "expected_finite": 15,
+   "consistent": true
+  },
+  {
+   "source_id": "269409795101728128",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "3026648717467471872",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "4060423843624457728",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "2149751841707113216",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "2293405887733040640",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "5370984769776187008",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "5509829448859265536",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "5476577876477650944",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "2120544449185891968",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "3800457444577804800",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "4660986814147227008",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "5241913370370766848",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "5334418414698679936",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "2137005615725935360",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "2258859541625648896",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "6068475256643832064",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "1857856724589659776",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "2008435215663552640",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "2170359438392059776",
+   "solution_type": "SB1",
+   "n_fitted_from_bit_index": 6,
+   "vector_length": 15,
+   "finite_values": 15,
+   "expected_finite": 15,
+   "consistent": true
+  },
+  {
+   "source_id": "2898663433685425024",
+   "solution_type": "AstroSpectroSB1",
+   "n_fitted_from_bit_index": 14,
+   "vector_length": 91,
+   "finite_values": 91,
+   "expected_finite": 91,
+   "consistent": true
+  },
+  {
+   "source_id": "2922533968571295488",
+   "solution_type": "SB1",
+   "n_fitted_from_bit_index": 6,
+   "vector_length": 15,
+   "finite_values": 15,
+   "expected_finite": 15,
+   "consistent": true
+  },
+  {
+   "source_id": "4196042005770177280",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "5593826360487373696",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "6746254463549708544",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "1833624209877245056",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "2008602689332951808",
+   "solution_type": "AstroSpectroSB1",
+   "n_fitted_from_bit_index": 14,
+   "vector_length": 91,
+   "finite_values": 91,
+   "expected_finite": 91,
+   "consistent": true
+  },
+  {
+   "source_id": "2018257256114218752",
+   "solution_type": "SB1",
+   "n_fitted_from_bit_index": 6,
+   "vector_length": 15,
+   "finite_values": 15,
+   "expected_finite": 15,
+   "consistent": true
+  },
+  {
+   "source_id": "4254464831022874240",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "6729921974248772480",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "1375023957225438976",
+   "solution_type": "AstroSpectroSB1",
+   "n_fitted_from_bit_index": 14,
+   "vector_length": 91,
+   "finite_values": 91,
+   "expected_finite": 91,
+   "consistent": true
+  },
+  {
+   "source_id": "2159958195829371776",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "2641405849113242496",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "5482419311171495808",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "1643533595900161152",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "2159045395019770368",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "4038268512507689600",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "4794771545020267136",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "5255045082580350080",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "5308892530675338752",
+   "solution_type": "AstroSpectroSB1",
+   "n_fitted_from_bit_index": 14,
+   "vector_length": 91,
+   "finite_values": 91,
+   "expected_finite": 91,
+   "consistent": true
+  },
+  {
+   "source_id": "5336782399021286784",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "6851959003182381312",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "1648924329612859264",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "2068093312135791744",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "4144158418573343744",
+   "solution_type": "AstroSpectroSB1",
+   "n_fitted_from_bit_index": 14,
+   "vector_length": 91,
+   "finite_values": 91,
+   "expected_finite": 91,
+   "consistent": true
+  },
+  {
+   "source_id": "4767114601334275328",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "4967649197068254080",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "5858879379518839168",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "5983723702088571392",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "2018257256114218752",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "4318465066420528000",
+   "solution_type": "AstroSpectroSB1",
+   "n_fitted_from_bit_index": 14,
+   "vector_length": 91,
+   "finite_values": 91,
+   "expected_finite": 91,
+   "consistent": true
+  },
+  {
+   "source_id": "5268529939831969408",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "2158711968118754944",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "3799849517726932864",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "5870569352746779008",
+   "solution_type": "SB1",
+   "n_fitted_from_bit_index": 6,
+   "vector_length": 15,
+   "finite_values": 15,
+   "expected_finite": 15,
+   "consistent": true
+  },
+  {
+   "source_id": "5864966688135985920",
+   "solution_type": "SB1",
+   "n_fitted_from_bit_index": 6,
+   "vector_length": 15,
+   "finite_values": 15,
+   "expected_finite": 15,
+   "consistent": true
+  },
+  {
+   "source_id": "6907829587034411520",
+   "solution_type": "AstroSpectroSB1",
+   "n_fitted_from_bit_index": 14,
+   "vector_length": 91,
+   "finite_values": 91,
+   "expected_finite": 91,
+   "consistent": true
+  },
+  {
+   "source_id": "442992311418593664",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "933405592965185152",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "2154197991850898048",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "4104288482014341760",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "5599968713481553664",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  },
+  {
+   "source_id": "5865969992511202048",
+   "solution_type": "Orbital",
+   "n_fitted_from_bit_index": 12,
+   "vector_length": 66,
+   "finite_values": 66,
+   "expected_finite": 66,
+   "consistent": true
+  }
+ ],
+ "accounting": [
+  {
+   "source_id": "1107730481491145216",
+   "name": "Gaia-BH7",
+   "official_level": 1,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    13.60997,
+    24.86452
+   ],
+   "f95_fullcov": [
+    13.726703619054913,
+    24.751032067122395
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 12.321952,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "1375023957225438976",
+   "name": null,
+   "official_level": 2,
+   "status": "computed_fullcov",
+   "primary_solution": "AstroSpectroSB1",
+   "f95_independent": [
+    1.87056,
+    18.92541
+   ],
+   "f95_fullcov": [
+    1.8482146590053286,
+    19.0677725522801
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 6.017297,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "1418099696065444480",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    2.13623,
+    18.33925
+   ],
+   "f95_fullcov": [
+    2.08112214649007,
+    18.581785091254165
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 6.1395426,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "1625869323125093888",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    1.70883,
+    3.90169
+   ],
+   "f95_fullcov": [
+    1.7118000477606805,
+    3.9146064597850168
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.2271314,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "1631057192646724608",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    2.79634,
+    6.51384
+   ],
+   "f95_fullcov": [
+    2.78396229107697,
+    6.5379138052539005
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 3.8326876,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "1638362558356168832",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    2.91948,
+    8.15815
+   ],
+   "f95_fullcov": [
+    2.9278945458905334,
+    8.145044539676965
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 3.7290678,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "1643533595900161152",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    1.78006,
+    4.12934
+   ],
+   "f95_fullcov": [
+    1.7539161492868605,
+    4.196347226000911
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.716167,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "1648924329612859264",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    1.58395,
+    14.68704
+   ],
+   "f95_fullcov": [
+    1.6070494165379112,
+    14.625322396053146
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 5.101675,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "1651408469977709824",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    3.33559,
+    8.83004
+   ],
+   "f95_fullcov": [
+    3.3590307648118833,
+    8.800363107054046
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 5.3088713,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "166309345680003328",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    0.74317,
+    4.81274
+   ],
+   "f95_fullcov": [
+    0.740928451829417,
+    4.854943711292474
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.047359,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "1696612313573183744",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    1.19132,
+    6.10266
+   ],
+   "f95_fullcov": [
+    1.163310986324457,
+    6.209864798558731
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.5472236,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "1825519537883374080",
+   "name": null,
+   "official_level": 2,
+   "status": "computed_fullcov",
+   "primary_solution": "AstroSpectroSB1",
+   "f95_independent": [
+    2.54131,
+    9.58824
+   ],
+   "f95_fullcov": [
+    2.843688785858545,
+    8.748348731985097
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.4597175,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "1833624209877245056",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    2.20362,
+    23.79011
+   ],
+   "f95_fullcov": [
+    2.1801312146786547,
+    24.18409371824838
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 7.845233,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "1857856724589659776",
+   "name": "Gaia-BH8",
+   "official_level": 1,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    9.83181,
+    13.72405
+   ],
+   "f95_fullcov": [
+    10.24467824386286,
+    13.179047502023845
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 8.792012,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "1967933059893033472",
+   "name": "Gaia-BH9",
+   "official_level": 1,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    7.07438,
+    30.78208
+   ],
+   "f95_fullcov": [
+    7.230617192527772,
+    30.14767376539706
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 8.616592,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "2008025716301531392",
+   "name": null,
+   "official_level": 2,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    2.50806,
+    5.70765
+   ],
+   "f95_fullcov": [
+    3.281331786497885,
+    4.388325858333135
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.42356,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "2008435215663552640",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    3.57337,
+    7.31882
+   ],
+   "f95_fullcov": [
+    3.554504071354313,
+    7.361718585237455
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.436002,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "2008602689332951808",
+   "name": null,
+   "official_level": 2,
+   "status": "computed_fullcov",
+   "primary_solution": "AstroSpectroSB1",
+   "f95_independent": [
+    3.11596,
+    4.93133
+   ],
+   "f95_fullcov": [
+    3.1370000575067793,
+    4.911047715351489
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.0962596,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "2013448099637948672",
+   "name": null,
+   "official_level": 2,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    1.35912,
+    20.63024
+   ],
+   "f95_fullcov": [
+    2.5159091743887063,
+    12.013356187299722
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 3.5040505,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "2018257256114218752",
+   "name": null,
+   "official_level": 2,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    2.61065,
+    6.97229
+   ],
+   "f95_fullcov": [
+    2.630551346732114,
+    6.9156593551568655
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.0239685,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "2027584142692981504",
+   "name": null,
+   "official_level": 2,
+   "status": "computed_fullcov",
+   "primary_solution": "AstroSpectroSB1",
+   "f95_independent": [
+    3.44224,
+    7.11948
+   ],
+   "f95_fullcov": [
+    3.414965913323308,
+    7.182293162719559
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.7468998,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "2047645660063606144",
+   "name": "Gaia-BH10",
+   "official_level": 1,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    7.51058,
+    20.65694
+   ],
+   "f95_fullcov": [
+    7.890783673164228,
+    19.789013754394897
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 8.040792,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "2068093312135791744",
+   "name": null,
+   "official_level": 2,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    2.42698,
+    3.98712
+   ],
+   "f95_fullcov": [
+    2.469139231801542,
+    3.9054687112236617
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.1578016,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "2069473267946643200",
+   "name": null,
+   "official_level": 2,
+   "status": "excluded_no_primary"
+  },
+  {
+   "source_id": "2078568806098099840",
+   "name": "Gaia-BH11",
+   "official_level": 1,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    5.5285,
+    10.34543
+   ],
+   "f95_fullcov": [
+    5.599378478191046,
+    10.223584211180293
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 6.2782326,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "2120544449185891968",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    0.96527,
+    4.39111
+   ],
+   "f95_fullcov": [
+    0.9575189853083039,
+    4.371621082877694
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.0281959,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "2121313626288995456",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    1.86869,
+    20.0207
+   ],
+   "f95_fullcov": [
+    1.8380720178436711,
+    20.41624371091604
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 6.601042,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "2137005615725935360",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    1.7548,
+    3.97631
+   ],
+   "f95_fullcov": [
+    1.7831757911618247,
+    3.9209231536112745
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.2776692,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "2143673707068703744",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    2.01832,
+    4.15902
+   ],
+   "f95_fullcov": [
+    1.9879627655752494,
+    4.209839374286999
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.3727865,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "2149751841707113216",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    3.17168,
+    14.0795
+   ],
+   "f95_fullcov": [
+    3.317358282069818,
+    13.439357768777096
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 6.003551,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "2153852126724671872",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    3.10353,
+    12.15862
+   ],
+   "f95_fullcov": [
+    3.0459303676506075,
+    12.399690353250326
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 3.674404,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "2154197991850898048",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    1.18222,
+    5.43704
+   ],
+   "f95_fullcov": [
+    1.1753780723509808,
+    5.4665405763048
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.099269,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "2158711968118754944",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    0.92321,
+    10.65338
+   ],
+   "f95_fullcov": [
+    0.9208623105132759,
+    10.630761433341268
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 3.1199198,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "2159045395019770368",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    4.4453,
+    32.05826
+   ],
+   "f95_fullcov": [
+    4.3736695946653095,
+    32.54243353212206
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 9.55331,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "2159958195829371776",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    1.4224,
+    9.80727
+   ],
+   "f95_fullcov": [
+    1.417733864039094,
+    9.780114800267338
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.9756835,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "2164495910384216064",
+   "name": null,
+   "official_level": 2,
+   "status": "computed_fullcov",
+   "primary_solution": "AstroSpectroSB1",
+   "f95_independent": [
+    7.69966,
+    16.37871
+   ],
+   "f95_fullcov": [
+    7.659763178931207,
+    16.495791385604324
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 3.3439515,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "2170359438392059776",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    0.50225,
+    1.689
+   ],
+   "f95_fullcov": [
+    0.5031717648695027,
+    1.6824979282574188
+   ],
+   "mc_status": "ok",
+   "official_f_astro": null,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "2232326539342829056",
+   "name": null,
+   "official_level": 2,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    4.21235,
+    5.74884
+   ],
+   "f95_fullcov": [
+    4.179640580331257,
+    5.80177384491682
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 3.6215045,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "2247415034332353024",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    2.0512,
+    5.36615
+   ],
+   "f95_fullcov": [
+    2.0859902922746314,
+    5.2498499902434155
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.7413826,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "2258859541625648896",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    0.9384,
+    7.09677
+   ],
+   "f95_fullcov": [
+    0.9230847959547547,
+    7.241360782426223
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.353312,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "2293405887733040640",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    2.40731,
+    4.30332
+   ],
+   "f95_fullcov": [
+    2.3930518543897823,
+    4.310882743420997
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.836361,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "2598065441503476992",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    1.2332,
+    9.14822
+   ],
+   "f95_fullcov": [
+    1.2520372100183759,
+    9.036084927208181
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 3.4180043,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "2641405849113242496",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    1.50019,
+    3.33586
+   ],
+   "f95_fullcov": [
+    1.3352296362246086,
+    3.7611157444775665
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.1475055,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "269409795101728128",
+   "name": "Gaia-BH5",
+   "official_level": 1,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    4.94193,
+    39.93513
+   ],
+   "f95_fullcov": [
+    4.836813829787777,
+    40.8963081035916
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 11.5302305,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "2898663433685425024",
+   "name": "Gaia-BH12",
+   "official_level": 1,
+   "status": "computed_fullcov",
+   "primary_solution": "AstroSpectroSB1",
+   "f95_independent": [
+    8.86096,
+    9.20631
+   ],
+   "f95_fullcov": [
+    8.87254747450092,
+    9.19502630121261
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 8.150253,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "2922533968571295488",
+   "name": null,
+   "official_level": 2,
+   "status": "excluded_sb1_parameter_order_unestablished"
+  },
+  {
+   "source_id": "3026648717467471872",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    1.98517,
+    3.55031
+   ],
+   "f95_fullcov": [
+    1.9351650189187692,
+    3.64835434589413
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.0090585,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "3345108374816959872",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    2.31828,
+    6.33821
+   ],
+   "f95_fullcov": [
+    2.156131927597108,
+    6.8254088436326
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.0164173,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "3376619145415757952",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    2.46771,
+    11.28849
+   ],
+   "f95_fullcov": [
+    2.6117493456683554,
+    10.610520958736709
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.8755913,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "3454703849879783936",
+   "name": "Gaia-BH13",
+   "official_level": 1,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    3.3069,
+    12.06872
+   ],
+   "f95_fullcov": [
+    3.300087405123777,
+    12.080334568174257
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 3.9523416,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "3799849517726932864",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    5.16477,
+    11.39006
+   ],
+   "f95_fullcov": [
+    5.295245520711325,
+    11.153631432044154
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 7.332118,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "3800457444577804800",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    0.59117,
+    5.24804
+   ],
+   "f95_fullcov": [
+    0.6196081381068651,
+    5.036533383894889
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.0323615,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "4038268512507689600",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    1.30332,
+    5.17693
+   ],
+   "f95_fullcov": [
+    1.322230560935445,
+    5.137139617926567
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.4323123,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "4050270953275933440",
+   "name": null,
+   "official_level": 2,
+   "status": "excluded_no_primary"
+  },
+  {
+   "source_id": "4060423843624457728",
+   "name": null,
+   "official_level": 2,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    1.97441,
+    11.75972
+   ],
+   "f95_fullcov": [
+    2.014502274231667,
+    11.670807512016227
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.1200976,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "4076167338344762624",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    2.48115,
+    6.67255
+   ],
+   "f95_fullcov": [
+    2.46425192844564,
+    6.745485680721528
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 3.768663,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "4103755493819511168",
+   "name": "Gaia-BH14",
+   "official_level": 1,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    7.24396,
+    11.36086
+   ],
+   "f95_fullcov": [
+    7.319280173380189,
+    11.261585029341612
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 6.6708045,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "4104288482014341760",
+   "name": null,
+   "official_level": 2,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    2.63768,
+    4.05166
+   ],
+   "f95_fullcov": [
+    2.6620233697774363,
+    4.004807089174415
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.4141648,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "4144158418573343744",
+   "name": "Gaia-BH15",
+   "official_level": 1,
+   "status": "computed_fullcov",
+   "primary_solution": "AstroSpectroSB1",
+   "f95_independent": [
+    32.1264,
+    91.47897
+   ],
+   "f95_fullcov": [
+    36.41572637994592,
+    81.71210369164662
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 36.481674,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "4156798541685865984",
+   "name": null,
+   "official_level": 2,
+   "status": "computed_fullcov",
+   "primary_solution": "AstroSpectroSB1",
+   "f95_independent": [
+    2.07177,
+    4.89107
+   ],
+   "f95_fullcov": [
+    2.032677441770976,
+    4.982401423078078
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.072563,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "4196042005770177280",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    1.12445,
+    4.72284
+   ],
+   "f95_fullcov": [
+    1.1339520479457095,
+    4.6895267388909
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.2425818,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "4203089325630247168",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    0.88285,
+    14.16817
+   ],
+   "f95_fullcov": [
+    1.2921483999923993,
+    10.517056545381864
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.028096,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "4205040580748199936",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "AstroSpectroSB1",
+   "f95_independent": [
+    2.15389,
+    17.97229
+   ],
+   "f95_fullcov": [
+    2.246471132054493,
+    17.201980123157092
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 4.893428,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "4235627310590648832",
+   "name": "Gaia-BH16",
+   "official_level": 1,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    5.1151,
+    9.03424
+   ],
+   "f95_fullcov": [
+    5.085791270164801,
+    9.103116888103752
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 6.046746,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "4254464831022874240",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    8.16184,
+    13.16766
+   ],
+   "f95_fullcov": [
+    8.326650926150853,
+    12.901516175217912
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 7.7254434,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "4306674419080509312",
+   "name": "Gaia-BH17",
+   "official_level": 1,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    5.77692,
+    8.26246
+   ],
+   "f95_fullcov": [
+    5.817737072668625,
+    8.210037739525067
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 6.0673285,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "4318465066420528000",
+   "name": "Gaia-BH3",
+   "official_level": 1,
+   "status": "computed_fullcov",
+   "primary_solution": "AstroSpectroSB1",
+   "f95_independent": [
+    28.52866,
+    38.22864
+   ],
+   "f95_fullcov": [
+    31.676448867523053,
+    34.45559550229778
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 30.039799,
+   "official_inside_independent": true,
+   "official_inside_fullcov": false,
+   "change_class": "worsened"
+  },
+  {
+   "source_id": "4373465352415301632",
+   "name": "Gaia-BH1",
+   "official_level": 1,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    7.16098,
+    10.50691
+   ],
+   "f95_fullcov": [
+    7.14046756804043,
+    10.526373378894116
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 7.6632943,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "4379829841110312704",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    1.69463,
+    7.39658
+   ],
+   "f95_fullcov": [
+    1.6533379921695721,
+    7.580511133045715
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 3.0349205,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "440950243448389760",
+   "name": null,
+   "official_level": 3,
+   "status": "excluded_sb1_parameter_order_unestablished"
+  },
+  {
+   "source_id": "442992311418593664",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    2.37868,
+    3.9521
+   ],
+   "f95_fullcov": [
+    2.4075913674556517,
+    3.9101323537805492
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.2081618,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "4631221011454900864",
+   "name": "Gaia-BH18",
+   "official_level": 1,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    17.28288,
+    21.10729
+   ],
+   "f95_fullcov": [
+    17.669430307369794,
+    20.652974046183143
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 15.37235,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "4649839827835173120",
+   "name": "Gaia-BH19",
+   "official_level": 1,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    5.56419,
+    9.1285
+   ],
+   "f95_fullcov": [
+    5.554258988358631,
+    9.145136496456848
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 5.5973825,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "4660986814147227008",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    0.62433,
+    6.43997
+   ],
+   "f95_fullcov": [
+    0.6191513554291325,
+    6.471936070180441
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.2354326,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "4767114601334275328",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    2.50091,
+    6.49495
+   ],
+   "f95_fullcov": [
+    2.525428318778239,
+    6.455552561887365
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 3.8143272,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "4794771545020267136",
+   "name": "Gaia-BH20",
+   "official_level": 1,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    6.56094,
+    10.54116
+   ],
+   "f95_fullcov": [
+    6.60488423247127,
+    10.46002522097333
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 6.5639176,
+   "official_inside_independent": true,
+   "official_inside_fullcov": false,
+   "change_class": "worsened"
+  },
+  {
+   "source_id": "482419939396318208",
+   "name": "Gaia-BH6",
+   "official_level": 1,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    4.44603,
+    21.62153
+   ],
+   "f95_fullcov": [
+    6.897774001944405,
+    14.183050796618174
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 8.957556,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "4967649197068254080",
+   "name": "Gaia-BH21",
+   "official_level": 1,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    8.44068,
+    11.58695
+   ],
+   "f95_fullcov": [
+    8.45614994503521,
+    11.557340993016716
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 9.535319,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "5241913370370766848",
+   "name": null,
+   "official_level": 2,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    6.15648,
+    28.12746
+   ],
+   "f95_fullcov": [
+    5.984338891645128,
+    29.014427758807376
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 3.474777,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "5255045082580350080",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    2.91058,
+    11.78676
+   ],
+   "f95_fullcov": [
+    3.023892522555816,
+    11.534634204705423
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.0324516,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "525651323558136576",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    0.94972,
+    11.06509
+   ],
+   "f95_fullcov": [
+    1.2311860347650767,
+    8.984493715775873
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.3525128,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "5264087500537732480",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    0.63793,
+    7.42596
+   ],
+   "f95_fullcov": [
+    0.5916211846312548,
+    8.020897778217812
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.037481,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "5265852285425304064",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    1.89953,
+    4.48492
+   ],
+   "f95_fullcov": [
+    1.8759262256446598,
+    4.5101889863080205
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.372163,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "5268529939831969408",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    1.23323,
+    5.40698
+   ],
+   "f95_fullcov": [
+    1.20253236610396,
+    5.522108700875735
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.3387682,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "5274797053031830784",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    0.92193,
+    4.57298
+   ],
+   "f95_fullcov": [
+    0.8792379384082761,
+    4.802411561889141
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.0908203,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "5276770092289757056",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    0.89606,
+    10.44148
+   ],
+   "f95_fullcov": [
+    0.9104335078365953,
+    10.380840969418962
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 3.3878138,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "5284444820889884416",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    2.38504,
+    7.6843
+   ],
+   "f95_fullcov": [
+    2.443726772517075,
+    7.520914680485917
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 3.599184,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "5308892530675338752",
+   "name": null,
+   "official_level": 2,
+   "status": "computed_fullcov",
+   "primary_solution": "AstroSpectroSB1",
+   "f95_independent": [
+    4.83662,
+    9.0191
+   ],
+   "f95_fullcov": [
+    4.828913148854212,
+    9.068182538056536
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 3.0459177,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "5318768172295153664",
+   "name": "Gaia-BH22",
+   "official_level": 1,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    8.61711,
+    17.79643
+   ],
+   "f95_fullcov": [
+    8.758132927222874,
+    17.572191080429008
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 10.469381,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "5329670139338426752",
+   "name": null,
+   "official_level": 3,
+   "status": "excluded_sb1_parameter_order_unestablished"
+  },
+  {
+   "source_id": "5334418414698679936",
+   "name": null,
+   "official_level": 2,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    9.90963,
+    16.31323
+   ],
+   "f95_fullcov": [
+    9.91344892534883,
+    16.309368383754244
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 7.096844,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "5336782399021286784",
+   "name": null,
+   "official_level": 2,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    1.908,
+    3.8979
+   ],
+   "f95_fullcov": [
+    1.9249735960659016,
+    3.8644135423220374
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.1503012,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "5350445548988371456",
+   "name": null,
+   "official_level": 2,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    1.98778,
+    13.50856
+   ],
+   "f95_fullcov": [
+    1.9311927456646336,
+    13.976567323677994
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.9263377,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "5370984769776187008",
+   "name": "Gaia-BH23",
+   "official_level": 1,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    4.38239,
+    13.99294
+   ],
+   "f95_fullcov": [
+    4.357152850111438,
+    14.162258942379058
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 6.0675225,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "5476577876477650944",
+   "name": null,
+   "official_level": 2,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    1.20629,
+    4.41304
+   ],
+   "f95_fullcov": [
+    1.1731904692902762,
+    4.529636279235836
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.357103,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "5480537187783842688",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    1.54973,
+    19.01607
+   ],
+   "f95_fullcov": [
+    1.5286568232755842,
+    19.108327922648822
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 3.1210327,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "5482419311171495808",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    2.75192,
+    5.1788
+   ],
+   "f95_fullcov": [
+    2.774643216155587,
+    5.134024565756914
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.7228687,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "5495274698044307584",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    2.98435,
+    5.4313
+   ],
+   "f95_fullcov": [
+    2.9835377413498363,
+    5.440480356749057
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.787373,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "5509829448859265536",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    3.67177,
+    19.94155
+   ],
+   "f95_fullcov": [
+    3.6553662649369496,
+    20.263687225709305
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 8.434176,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "5523827331394385536",
+   "name": null,
+   "official_level": 2,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    5.28574,
+    7.8156
+   ],
+   "f95_fullcov": [
+    5.5306510998483835,
+    7.482981044935926
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 4.095902,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "5593826360487373696",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    8.8844,
+    16.33214
+   ],
+   "f95_fullcov": [
+    8.913525791318184,
+    16.262121950621996
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 4.4591103,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "5599968713481553664",
+   "name": "Gaia-BH24",
+   "official_level": 1,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    7.63889,
+    14.09822
+   ],
+   "f95_fullcov": [
+    7.495962381702365,
+    14.378002188972825
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 7.6504645,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "5606657871648966016",
+   "name": null,
+   "official_level": 3,
+   "status": "excluded_sb1_parameter_order_unestablished"
+  },
+  {
+   "source_id": "5842914917272391424",
+   "name": "Gaia-BH25",
+   "official_level": 1,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    6.3735,
+    9.38967
+   ],
+   "f95_fullcov": [
+    6.449242118585477,
+    9.281755891689121
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 5.8256803,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "5858879379518839168",
+   "name": null,
+   "official_level": 2,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    3.73727,
+    8.61956
+   ],
+   "f95_fullcov": [
+    3.692028072128594,
+    8.762217888637837
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.550866,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "5864966688135985920",
+   "name": null,
+   "official_level": 2,
+   "status": "excluded_sb1_parameter_order_unestablished"
+  },
+  {
+   "source_id": "5865791558052015872",
+   "name": null,
+   "official_level": 2,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    4.13567,
+    7.49809
+   ],
+   "f95_fullcov": [
+    4.297800587522371,
+    7.24381235207821
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 3.3082335,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "5865969992511202048",
+   "name": null,
+   "official_level": 2,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    3.39808,
+    7.63331
+   ],
+   "f95_fullcov": [
+    3.371380109606323,
+    7.706483763001295
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.1964686,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "5870569352746779008",
+   "name": "Gaia-BH2",
+   "official_level": 1,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    7.99061,
+    8.90288
+   ],
+   "f95_fullcov": [
+    7.981214673124962,
+    8.917006713860381
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 6.653158,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "5876932703214903296",
+   "name": null,
+   "official_level": 2,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    2.12752,
+    5.62936
+   ],
+   "f95_fullcov": [
+    2.0152926944991725,
+    5.9476136103795705
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.0114992,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "5885805285333049856",
+   "name": null,
+   "official_level": 3,
+   "status": "excluded_sb1_parameter_order_unestablished"
+  },
+  {
+   "source_id": "5962301023742207104",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    1.3229,
+    9.40351
+   ],
+   "f95_fullcov": [
+    1.3340870149883834,
+    9.350147390844787
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 3.505762,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "5983723702088571392",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    2.45012,
+    4.18796
+   ],
+   "f95_fullcov": [
+    2.5022597479116366,
+    4.100281970157549
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.4937203,
+   "official_inside_independent": true,
+   "official_inside_fullcov": false,
+   "change_class": "worsened"
+  },
+  {
+   "source_id": "6068475256643832064",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    4.35707,
+    37.40316
+   ],
+   "f95_fullcov": [
+    4.315263002733154,
+    37.667230292075494
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 13.4355,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "6071092098645364224",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    5.82601,
+    9.62872
+   ],
+   "f95_fullcov": [
+    5.8058123603483,
+    9.667394926583459
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 5.0514126,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "6081751760764752640",
+   "name": "Gaia-BH4",
+   "official_level": 1,
+   "status": "excluded_sb1_parameter_order_unestablished"
+  },
+  {
+   "source_id": "6175630189544877568",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    0.7364,
+    8.57802
+   ],
+   "f95_fullcov": [
+    0.7701470607537045,
+    8.187459401547441
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.5590618,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "6245684615135841152",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    1.0767,
+    12.76477
+   ],
+   "f95_fullcov": [
+    1.0844073410212574,
+    12.787146960512489
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 4.178575,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "6729921974248772480",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    0.77363,
+    6.77351
+   ],
+   "f95_fullcov": [
+    0.7915114517919775,
+    6.6374501223396525
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.6099079,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "674249224830802432",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    1.71877,
+    13.68693
+   ],
+   "f95_fullcov": [
+    1.7434919357917151,
+    13.522634710852328
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 5.0273366,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "6746254463549708544",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    0.78316,
+    8.99219
+   ],
+   "f95_fullcov": [
+    0.8230965217766184,
+    8.653975638120231
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.9448943,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "6851959003182381312",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    3.3183,
+    7.49481
+   ],
+   "f95_fullcov": [
+    4.171030306106739,
+    5.979536639176939
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 4.7261457,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "6905816175086865792",
+   "name": "Gaia-BH26",
+   "official_level": 1,
+   "status": "computed_fullcov",
+   "primary_solution": "AstroSpectroSB1",
+   "f95_independent": [
+    7.31453,
+    7.73633
+   ],
+   "f95_fullcov": [
+    7.333558537386375,
+    7.7178967288785225
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 7.169593,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "6907829587034411520",
+   "name": null,
+   "official_level": 2,
+   "status": "computed_fullcov",
+   "primary_solution": "AstroSpectroSB1",
+   "f95_independent": [
+    1.82707,
+    3.97679
+   ],
+   "f95_fullcov": [
+    1.7597328208401768,
+    4.132280664965536
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.5600111,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "872974922074488320",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    0.9058,
+    7.85489
+   ],
+   "f95_fullcov": [
+    0.8632207040514313,
+    8.27543291339442
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.7005942,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "933405592965185152",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    1.51436,
+    8.86489
+   ],
+   "f95_fullcov": [
+    1.6865996053732675,
+    8.029032504784201
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 4.003459,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  }
+ ],
+ "results": [
+  {
+   "source_id": "1107730481491145216",
+   "name": "Gaia-BH7",
+   "official_level": 1,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    13.60997,
+    24.86452
+   ],
+   "f95_fullcov": [
+    13.726703619054913,
+    24.751032067122395
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 12.321952,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "1375023957225438976",
+   "name": null,
+   "official_level": 2,
+   "status": "computed_fullcov",
+   "primary_solution": "AstroSpectroSB1",
+   "f95_independent": [
+    1.87056,
+    18.92541
+   ],
+   "f95_fullcov": [
+    1.8482146590053286,
+    19.0677725522801
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 6.017297,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "1418099696065444480",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    2.13623,
+    18.33925
+   ],
+   "f95_fullcov": [
+    2.08112214649007,
+    18.581785091254165
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 6.1395426,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "1625869323125093888",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    1.70883,
+    3.90169
+   ],
+   "f95_fullcov": [
+    1.7118000477606805,
+    3.9146064597850168
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.2271314,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "1631057192646724608",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    2.79634,
+    6.51384
+   ],
+   "f95_fullcov": [
+    2.78396229107697,
+    6.5379138052539005
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 3.8326876,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "1638362558356168832",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    2.91948,
+    8.15815
+   ],
+   "f95_fullcov": [
+    2.9278945458905334,
+    8.145044539676965
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 3.7290678,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "1643533595900161152",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    1.78006,
+    4.12934
+   ],
+   "f95_fullcov": [
+    1.7539161492868605,
+    4.196347226000911
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.716167,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "1648924329612859264",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    1.58395,
+    14.68704
+   ],
+   "f95_fullcov": [
+    1.6070494165379112,
+    14.625322396053146
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 5.101675,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "1651408469977709824",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    3.33559,
+    8.83004
+   ],
+   "f95_fullcov": [
+    3.3590307648118833,
+    8.800363107054046
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 5.3088713,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "166309345680003328",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    0.74317,
+    4.81274
+   ],
+   "f95_fullcov": [
+    0.740928451829417,
+    4.854943711292474
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.047359,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "1696612313573183744",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    1.19132,
+    6.10266
+   ],
+   "f95_fullcov": [
+    1.163310986324457,
+    6.209864798558731
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.5472236,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "1825519537883374080",
+   "name": null,
+   "official_level": 2,
+   "status": "computed_fullcov",
+   "primary_solution": "AstroSpectroSB1",
+   "f95_independent": [
+    2.54131,
+    9.58824
+   ],
+   "f95_fullcov": [
+    2.843688785858545,
+    8.748348731985097
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.4597175,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "1833624209877245056",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    2.20362,
+    23.79011
+   ],
+   "f95_fullcov": [
+    2.1801312146786547,
+    24.18409371824838
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 7.845233,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "1857856724589659776",
+   "name": "Gaia-BH8",
+   "official_level": 1,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    9.83181,
+    13.72405
+   ],
+   "f95_fullcov": [
+    10.24467824386286,
+    13.179047502023845
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 8.792012,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "1967933059893033472",
+   "name": "Gaia-BH9",
+   "official_level": 1,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    7.07438,
+    30.78208
+   ],
+   "f95_fullcov": [
+    7.230617192527772,
+    30.14767376539706
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 8.616592,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "2008025716301531392",
+   "name": null,
+   "official_level": 2,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    2.50806,
+    5.70765
+   ],
+   "f95_fullcov": [
+    3.281331786497885,
+    4.388325858333135
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.42356,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "2008435215663552640",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    3.57337,
+    7.31882
+   ],
+   "f95_fullcov": [
+    3.554504071354313,
+    7.361718585237455
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.436002,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "2008602689332951808",
+   "name": null,
+   "official_level": 2,
+   "status": "computed_fullcov",
+   "primary_solution": "AstroSpectroSB1",
+   "f95_independent": [
+    3.11596,
+    4.93133
+   ],
+   "f95_fullcov": [
+    3.1370000575067793,
+    4.911047715351489
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.0962596,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "2013448099637948672",
+   "name": null,
+   "official_level": 2,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    1.35912,
+    20.63024
+   ],
+   "f95_fullcov": [
+    2.5159091743887063,
+    12.013356187299722
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 3.5040505,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "2018257256114218752",
+   "name": null,
+   "official_level": 2,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    2.61065,
+    6.97229
+   ],
+   "f95_fullcov": [
+    2.630551346732114,
+    6.9156593551568655
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.0239685,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "2027584142692981504",
+   "name": null,
+   "official_level": 2,
+   "status": "computed_fullcov",
+   "primary_solution": "AstroSpectroSB1",
+   "f95_independent": [
+    3.44224,
+    7.11948
+   ],
+   "f95_fullcov": [
+    3.414965913323308,
+    7.182293162719559
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.7468998,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "2047645660063606144",
+   "name": "Gaia-BH10",
+   "official_level": 1,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    7.51058,
+    20.65694
+   ],
+   "f95_fullcov": [
+    7.890783673164228,
+    19.789013754394897
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 8.040792,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "2068093312135791744",
+   "name": null,
+   "official_level": 2,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    2.42698,
+    3.98712
+   ],
+   "f95_fullcov": [
+    2.469139231801542,
+    3.9054687112236617
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.1578016,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "2078568806098099840",
+   "name": "Gaia-BH11",
+   "official_level": 1,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    5.5285,
+    10.34543
+   ],
+   "f95_fullcov": [
+    5.599378478191046,
+    10.223584211180293
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 6.2782326,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "2120544449185891968",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    0.96527,
+    4.39111
+   ],
+   "f95_fullcov": [
+    0.9575189853083039,
+    4.371621082877694
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.0281959,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "2121313626288995456",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    1.86869,
+    20.0207
+   ],
+   "f95_fullcov": [
+    1.8380720178436711,
+    20.41624371091604
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 6.601042,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "2137005615725935360",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    1.7548,
+    3.97631
+   ],
+   "f95_fullcov": [
+    1.7831757911618247,
+    3.9209231536112745
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.2776692,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "2143673707068703744",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    2.01832,
+    4.15902
+   ],
+   "f95_fullcov": [
+    1.9879627655752494,
+    4.209839374286999
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.3727865,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "2149751841707113216",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    3.17168,
+    14.0795
+   ],
+   "f95_fullcov": [
+    3.317358282069818,
+    13.439357768777096
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 6.003551,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "2153852126724671872",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    3.10353,
+    12.15862
+   ],
+   "f95_fullcov": [
+    3.0459303676506075,
+    12.399690353250326
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 3.674404,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "2154197991850898048",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    1.18222,
+    5.43704
+   ],
+   "f95_fullcov": [
+    1.1753780723509808,
+    5.4665405763048
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.099269,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "2158711968118754944",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    0.92321,
+    10.65338
+   ],
+   "f95_fullcov": [
+    0.9208623105132759,
+    10.630761433341268
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 3.1199198,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "2159045395019770368",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    4.4453,
+    32.05826
+   ],
+   "f95_fullcov": [
+    4.3736695946653095,
+    32.54243353212206
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 9.55331,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "2159958195829371776",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    1.4224,
+    9.80727
+   ],
+   "f95_fullcov": [
+    1.417733864039094,
+    9.780114800267338
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.9756835,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "2164495910384216064",
+   "name": null,
+   "official_level": 2,
+   "status": "computed_fullcov",
+   "primary_solution": "AstroSpectroSB1",
+   "f95_independent": [
+    7.69966,
+    16.37871
+   ],
+   "f95_fullcov": [
+    7.659763178931207,
+    16.495791385604324
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 3.3439515,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "2170359438392059776",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    0.50225,
+    1.689
+   ],
+   "f95_fullcov": [
+    0.5031717648695027,
+    1.6824979282574188
+   ],
+   "mc_status": "ok",
+   "official_f_astro": null,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "2232326539342829056",
+   "name": null,
+   "official_level": 2,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    4.21235,
+    5.74884
+   ],
+   "f95_fullcov": [
+    4.179640580331257,
+    5.80177384491682
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 3.6215045,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "2247415034332353024",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    2.0512,
+    5.36615
+   ],
+   "f95_fullcov": [
+    2.0859902922746314,
+    5.2498499902434155
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.7413826,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "2258859541625648896",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    0.9384,
+    7.09677
+   ],
+   "f95_fullcov": [
+    0.9230847959547547,
+    7.241360782426223
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.353312,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "2293405887733040640",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    2.40731,
+    4.30332
+   ],
+   "f95_fullcov": [
+    2.3930518543897823,
+    4.310882743420997
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.836361,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "2598065441503476992",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    1.2332,
+    9.14822
+   ],
+   "f95_fullcov": [
+    1.2520372100183759,
+    9.036084927208181
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 3.4180043,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "2641405849113242496",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    1.50019,
+    3.33586
+   ],
+   "f95_fullcov": [
+    1.3352296362246086,
+    3.7611157444775665
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.1475055,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "269409795101728128",
+   "name": "Gaia-BH5",
+   "official_level": 1,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    4.94193,
+    39.93513
+   ],
+   "f95_fullcov": [
+    4.836813829787777,
+    40.8963081035916
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 11.5302305,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "2898663433685425024",
+   "name": "Gaia-BH12",
+   "official_level": 1,
+   "status": "computed_fullcov",
+   "primary_solution": "AstroSpectroSB1",
+   "f95_independent": [
+    8.86096,
+    9.20631
+   ],
+   "f95_fullcov": [
+    8.87254747450092,
+    9.19502630121261
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 8.150253,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "3026648717467471872",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    1.98517,
+    3.55031
+   ],
+   "f95_fullcov": [
+    1.9351650189187692,
+    3.64835434589413
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.0090585,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "3345108374816959872",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    2.31828,
+    6.33821
+   ],
+   "f95_fullcov": [
+    2.156131927597108,
+    6.8254088436326
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.0164173,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "3376619145415757952",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    2.46771,
+    11.28849
+   ],
+   "f95_fullcov": [
+    2.6117493456683554,
+    10.610520958736709
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.8755913,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "3454703849879783936",
+   "name": "Gaia-BH13",
+   "official_level": 1,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    3.3069,
+    12.06872
+   ],
+   "f95_fullcov": [
+    3.300087405123777,
+    12.080334568174257
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 3.9523416,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "3799849517726932864",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    5.16477,
+    11.39006
+   ],
+   "f95_fullcov": [
+    5.295245520711325,
+    11.153631432044154
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 7.332118,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "3800457444577804800",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    0.59117,
+    5.24804
+   ],
+   "f95_fullcov": [
+    0.6196081381068651,
+    5.036533383894889
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.0323615,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "4038268512507689600",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    1.30332,
+    5.17693
+   ],
+   "f95_fullcov": [
+    1.322230560935445,
+    5.137139617926567
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.4323123,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "4060423843624457728",
+   "name": null,
+   "official_level": 2,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    1.97441,
+    11.75972
+   ],
+   "f95_fullcov": [
+    2.014502274231667,
+    11.670807512016227
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.1200976,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "4076167338344762624",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    2.48115,
+    6.67255
+   ],
+   "f95_fullcov": [
+    2.46425192844564,
+    6.745485680721528
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 3.768663,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "4103755493819511168",
+   "name": "Gaia-BH14",
+   "official_level": 1,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    7.24396,
+    11.36086
+   ],
+   "f95_fullcov": [
+    7.319280173380189,
+    11.261585029341612
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 6.6708045,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "4104288482014341760",
+   "name": null,
+   "official_level": 2,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    2.63768,
+    4.05166
+   ],
+   "f95_fullcov": [
+    2.6620233697774363,
+    4.004807089174415
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.4141648,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "4144158418573343744",
+   "name": "Gaia-BH15",
+   "official_level": 1,
+   "status": "computed_fullcov",
+   "primary_solution": "AstroSpectroSB1",
+   "f95_independent": [
+    32.1264,
+    91.47897
+   ],
+   "f95_fullcov": [
+    36.41572637994592,
+    81.71210369164662
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 36.481674,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "4156798541685865984",
+   "name": null,
+   "official_level": 2,
+   "status": "computed_fullcov",
+   "primary_solution": "AstroSpectroSB1",
+   "f95_independent": [
+    2.07177,
+    4.89107
+   ],
+   "f95_fullcov": [
+    2.032677441770976,
+    4.982401423078078
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.072563,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "4196042005770177280",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    1.12445,
+    4.72284
+   ],
+   "f95_fullcov": [
+    1.1339520479457095,
+    4.6895267388909
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.2425818,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "4203089325630247168",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    0.88285,
+    14.16817
+   ],
+   "f95_fullcov": [
+    1.2921483999923993,
+    10.517056545381864
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.028096,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "4205040580748199936",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "AstroSpectroSB1",
+   "f95_independent": [
+    2.15389,
+    17.97229
+   ],
+   "f95_fullcov": [
+    2.246471132054493,
+    17.201980123157092
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 4.893428,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "4235627310590648832",
+   "name": "Gaia-BH16",
+   "official_level": 1,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    5.1151,
+    9.03424
+   ],
+   "f95_fullcov": [
+    5.085791270164801,
+    9.103116888103752
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 6.046746,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "4254464831022874240",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    8.16184,
+    13.16766
+   ],
+   "f95_fullcov": [
+    8.326650926150853,
+    12.901516175217912
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 7.7254434,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "4306674419080509312",
+   "name": "Gaia-BH17",
+   "official_level": 1,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    5.77692,
+    8.26246
+   ],
+   "f95_fullcov": [
+    5.817737072668625,
+    8.210037739525067
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 6.0673285,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "4318465066420528000",
+   "name": "Gaia-BH3",
+   "official_level": 1,
+   "status": "computed_fullcov",
+   "primary_solution": "AstroSpectroSB1",
+   "f95_independent": [
+    28.52866,
+    38.22864
+   ],
+   "f95_fullcov": [
+    31.676448867523053,
+    34.45559550229778
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 30.039799,
+   "official_inside_independent": true,
+   "official_inside_fullcov": false,
+   "change_class": "worsened"
+  },
+  {
+   "source_id": "4373465352415301632",
+   "name": "Gaia-BH1",
+   "official_level": 1,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    7.16098,
+    10.50691
+   ],
+   "f95_fullcov": [
+    7.14046756804043,
+    10.526373378894116
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 7.6632943,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "4379829841110312704",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    1.69463,
+    7.39658
+   ],
+   "f95_fullcov": [
+    1.6533379921695721,
+    7.580511133045715
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 3.0349205,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "442992311418593664",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    2.37868,
+    3.9521
+   ],
+   "f95_fullcov": [
+    2.4075913674556517,
+    3.9101323537805492
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.2081618,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "4631221011454900864",
+   "name": "Gaia-BH18",
+   "official_level": 1,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    17.28288,
+    21.10729
+   ],
+   "f95_fullcov": [
+    17.669430307369794,
+    20.652974046183143
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 15.37235,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "4649839827835173120",
+   "name": "Gaia-BH19",
+   "official_level": 1,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    5.56419,
+    9.1285
+   ],
+   "f95_fullcov": [
+    5.554258988358631,
+    9.145136496456848
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 5.5973825,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "4660986814147227008",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    0.62433,
+    6.43997
+   ],
+   "f95_fullcov": [
+    0.6191513554291325,
+    6.471936070180441
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.2354326,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "4767114601334275328",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    2.50091,
+    6.49495
+   ],
+   "f95_fullcov": [
+    2.525428318778239,
+    6.455552561887365
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 3.8143272,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "4794771545020267136",
+   "name": "Gaia-BH20",
+   "official_level": 1,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    6.56094,
+    10.54116
+   ],
+   "f95_fullcov": [
+    6.60488423247127,
+    10.46002522097333
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 6.5639176,
+   "official_inside_independent": true,
+   "official_inside_fullcov": false,
+   "change_class": "worsened"
+  },
+  {
+   "source_id": "482419939396318208",
+   "name": "Gaia-BH6",
+   "official_level": 1,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    4.44603,
+    21.62153
+   ],
+   "f95_fullcov": [
+    6.897774001944405,
+    14.183050796618174
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 8.957556,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "4967649197068254080",
+   "name": "Gaia-BH21",
+   "official_level": 1,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    8.44068,
+    11.58695
+   ],
+   "f95_fullcov": [
+    8.45614994503521,
+    11.557340993016716
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 9.535319,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "5241913370370766848",
+   "name": null,
+   "official_level": 2,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    6.15648,
+    28.12746
+   ],
+   "f95_fullcov": [
+    5.984338891645128,
+    29.014427758807376
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 3.474777,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "5255045082580350080",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    2.91058,
+    11.78676
+   ],
+   "f95_fullcov": [
+    3.023892522555816,
+    11.534634204705423
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.0324516,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "525651323558136576",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    0.94972,
+    11.06509
+   ],
+   "f95_fullcov": [
+    1.2311860347650767,
+    8.984493715775873
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.3525128,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "5264087500537732480",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    0.63793,
+    7.42596
+   ],
+   "f95_fullcov": [
+    0.5916211846312548,
+    8.020897778217812
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.037481,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "5265852285425304064",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    1.89953,
+    4.48492
+   ],
+   "f95_fullcov": [
+    1.8759262256446598,
+    4.5101889863080205
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.372163,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "5268529939831969408",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    1.23323,
+    5.40698
+   ],
+   "f95_fullcov": [
+    1.20253236610396,
+    5.522108700875735
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.3387682,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "5274797053031830784",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    0.92193,
+    4.57298
+   ],
+   "f95_fullcov": [
+    0.8792379384082761,
+    4.802411561889141
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.0908203,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "5276770092289757056",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    0.89606,
+    10.44148
+   ],
+   "f95_fullcov": [
+    0.9104335078365953,
+    10.380840969418962
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 3.3878138,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "5284444820889884416",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    2.38504,
+    7.6843
+   ],
+   "f95_fullcov": [
+    2.443726772517075,
+    7.520914680485917
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 3.599184,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "5308892530675338752",
+   "name": null,
+   "official_level": 2,
+   "status": "computed_fullcov",
+   "primary_solution": "AstroSpectroSB1",
+   "f95_independent": [
+    4.83662,
+    9.0191
+   ],
+   "f95_fullcov": [
+    4.828913148854212,
+    9.068182538056536
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 3.0459177,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "5318768172295153664",
+   "name": "Gaia-BH22",
+   "official_level": 1,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    8.61711,
+    17.79643
+   ],
+   "f95_fullcov": [
+    8.758132927222874,
+    17.572191080429008
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 10.469381,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "5334418414698679936",
+   "name": null,
+   "official_level": 2,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    9.90963,
+    16.31323
+   ],
+   "f95_fullcov": [
+    9.91344892534883,
+    16.309368383754244
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 7.096844,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "5336782399021286784",
+   "name": null,
+   "official_level": 2,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    1.908,
+    3.8979
+   ],
+   "f95_fullcov": [
+    1.9249735960659016,
+    3.8644135423220374
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.1503012,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "5350445548988371456",
+   "name": null,
+   "official_level": 2,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    1.98778,
+    13.50856
+   ],
+   "f95_fullcov": [
+    1.9311927456646336,
+    13.976567323677994
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.9263377,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "5370984769776187008",
+   "name": "Gaia-BH23",
+   "official_level": 1,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    4.38239,
+    13.99294
+   ],
+   "f95_fullcov": [
+    4.357152850111438,
+    14.162258942379058
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 6.0675225,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "5476577876477650944",
+   "name": null,
+   "official_level": 2,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    1.20629,
+    4.41304
+   ],
+   "f95_fullcov": [
+    1.1731904692902762,
+    4.529636279235836
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.357103,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "5480537187783842688",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    1.54973,
+    19.01607
+   ],
+   "f95_fullcov": [
+    1.5286568232755842,
+    19.108327922648822
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 3.1210327,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "5482419311171495808",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    2.75192,
+    5.1788
+   ],
+   "f95_fullcov": [
+    2.774643216155587,
+    5.134024565756914
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.7228687,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "5495274698044307584",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    2.98435,
+    5.4313
+   ],
+   "f95_fullcov": [
+    2.9835377413498363,
+    5.440480356749057
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.787373,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "5509829448859265536",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    3.67177,
+    19.94155
+   ],
+   "f95_fullcov": [
+    3.6553662649369496,
+    20.263687225709305
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 8.434176,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "5523827331394385536",
+   "name": null,
+   "official_level": 2,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    5.28574,
+    7.8156
+   ],
+   "f95_fullcov": [
+    5.5306510998483835,
+    7.482981044935926
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 4.095902,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "5593826360487373696",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    8.8844,
+    16.33214
+   ],
+   "f95_fullcov": [
+    8.913525791318184,
+    16.262121950621996
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 4.4591103,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "5599968713481553664",
+   "name": "Gaia-BH24",
+   "official_level": 1,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    7.63889,
+    14.09822
+   ],
+   "f95_fullcov": [
+    7.495962381702365,
+    14.378002188972825
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 7.6504645,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "5842914917272391424",
+   "name": "Gaia-BH25",
+   "official_level": 1,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    6.3735,
+    9.38967
+   ],
+   "f95_fullcov": [
+    6.449242118585477,
+    9.281755891689121
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 5.8256803,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "5858879379518839168",
+   "name": null,
+   "official_level": 2,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    3.73727,
+    8.61956
+   ],
+   "f95_fullcov": [
+    3.692028072128594,
+    8.762217888637837
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.550866,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "5865791558052015872",
+   "name": null,
+   "official_level": 2,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    4.13567,
+    7.49809
+   ],
+   "f95_fullcov": [
+    4.297800587522371,
+    7.24381235207821
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 3.3082335,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "5865969992511202048",
+   "name": null,
+   "official_level": 2,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    3.39808,
+    7.63331
+   ],
+   "f95_fullcov": [
+    3.371380109606323,
+    7.706483763001295
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.1964686,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "5870569352746779008",
+   "name": "Gaia-BH2",
+   "official_level": 1,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    7.99061,
+    8.90288
+   ],
+   "f95_fullcov": [
+    7.981214673124962,
+    8.917006713860381
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 6.653158,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "5876932703214903296",
+   "name": null,
+   "official_level": 2,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    2.12752,
+    5.62936
+   ],
+   "f95_fullcov": [
+    2.0152926944991725,
+    5.9476136103795705
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.0114992,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "5962301023742207104",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    1.3229,
+    9.40351
+   ],
+   "f95_fullcov": [
+    1.3340870149883834,
+    9.350147390844787
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 3.505762,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "5983723702088571392",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    2.45012,
+    4.18796
+   ],
+   "f95_fullcov": [
+    2.5022597479116366,
+    4.100281970157549
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.4937203,
+   "official_inside_independent": true,
+   "official_inside_fullcov": false,
+   "change_class": "worsened"
+  },
+  {
+   "source_id": "6068475256643832064",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    4.35707,
+    37.40316
+   ],
+   "f95_fullcov": [
+    4.315263002733154,
+    37.667230292075494
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 13.4355,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "6071092098645364224",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    5.82601,
+    9.62872
+   ],
+   "f95_fullcov": [
+    5.8058123603483,
+    9.667394926583459
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 5.0514126,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "6175630189544877568",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    0.7364,
+    8.57802
+   ],
+   "f95_fullcov": [
+    0.7701470607537045,
+    8.187459401547441
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.5590618,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "6245684615135841152",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    1.0767,
+    12.76477
+   ],
+   "f95_fullcov": [
+    1.0844073410212574,
+    12.787146960512489
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 4.178575,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "6729921974248772480",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    0.77363,
+    6.77351
+   ],
+   "f95_fullcov": [
+    0.7915114517919775,
+    6.6374501223396525
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.6099079,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "674249224830802432",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    1.71877,
+    13.68693
+   ],
+   "f95_fullcov": [
+    1.7434919357917151,
+    13.522634710852328
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 5.0273366,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "6746254463549708544",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    0.78316,
+    8.99219
+   ],
+   "f95_fullcov": [
+    0.8230965217766184,
+    8.653975638120231
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.9448943,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "6851959003182381312",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    3.3183,
+    7.49481
+   ],
+   "f95_fullcov": [
+    4.171030306106739,
+    5.979536639176939
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 4.7261457,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "6905816175086865792",
+   "name": "Gaia-BH26",
+   "official_level": 1,
+   "status": "computed_fullcov",
+   "primary_solution": "AstroSpectroSB1",
+   "f95_independent": [
+    7.31453,
+    7.73633
+   ],
+   "f95_fullcov": [
+    7.333558537386375,
+    7.7178967288785225
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 7.169593,
+   "official_inside_independent": false,
+   "official_inside_fullcov": false,
+   "change_class": "unchanged_outside"
+  },
+  {
+   "source_id": "6907829587034411520",
+   "name": null,
+   "official_level": 2,
+   "status": "computed_fullcov",
+   "primary_solution": "AstroSpectroSB1",
+   "f95_independent": [
+    1.82707,
+    3.97679
+   ],
+   "f95_fullcov": [
+    1.7597328208401768,
+    4.132280664965536
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.5600111,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "872974922074488320",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    0.9058,
+    7.85489
+   ],
+   "f95_fullcov": [
+    0.8632207040514313,
+    8.27543291339442
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 2.7005942,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  },
+  {
+   "source_id": "933405592965185152",
+   "name": null,
+   "official_level": 3,
+   "status": "computed_fullcov",
+   "primary_solution": "Orbital",
+   "f95_independent": [
+    1.51436,
+    8.86489
+   ],
+   "f95_fullcov": [
+    1.6865996053732675,
+    8.029032504784201
+   ],
+   "mc_status": "ok",
+   "official_f_astro": 4.003459,
+   "official_inside_independent": true,
+   "official_inside_fullcov": true,
+   "change_class": "unchanged_inside"
+  }
+ ]
+}
