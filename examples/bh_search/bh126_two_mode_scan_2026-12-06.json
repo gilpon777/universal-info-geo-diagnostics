@@ -1,7 +1,8 @@
 {
  "sample": "gaiadr4.bh_two_body_orbit all 126 rows",
  "mc": "independent-marginal, 200k, seed 20261206",
- "generator": "bh126_two_mode_scan.py v107",
+ "generator": "bh126_two_mode_scan.py v108",
+ "three_stage_note": "stage1 sensitivity: v106; stage2 physical meaning: f_phot_proxy vs official separated (v107/v108); stage3 independent evidence (RV/bootstrap): outside this input set, recorded as classification limits, not false positives",
  "input_sha256": {
   "bh_two_body_orbit_all.json": "d33b06deb0eb31047869b1fc80d429681bdecc87c02bca3a80584489da58a938",
   "nss_two_body_orbit_126.json": "6713d760e0f98f4374ee0c5d225d520027457daee4dfd0f2c062abbdf792d8c9",

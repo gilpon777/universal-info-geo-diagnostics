@@ -18,11 +18,15 @@ SB1-only primaries use the spectroscopic mass function
 Frozen rules v4 and the 13 labels are untouched.
 """
 import json, math, importlib.util
+from pathlib import Path
 import numpy as np
 
-spec = importlib.util.spec_from_file_location("r4", "dr4_apply_rules_v4.py")
+BASE = Path(__file__).resolve().parent
+spec = importlib.util.spec_from_file_location(
+    "r4", str(BASE / "dr4_apply_rules_v4.py"))
 r4 = importlib.util.module_from_spec(spec); spec.loader.exec_module(r4)
-spec2 = importlib.util.spec_from_file_location("ad", "dr4_input_adapter.py")
+spec2 = importlib.util.spec_from_file_location(
+    "ad", str(BASE / "dr4_input_adapter.py"))
 ad = importlib.util.module_from_spec(spec2); spec2.loader.exec_module(ad)
 
 LOCUS_G = np.array([0.2, 2.0, 3.0, 4.0, 4.8, 5.35, 6.0, 7.0, 8.4])
@@ -31,7 +35,10 @@ G_MSUN = 1.32712440018e11  # km^3/s^2, solar gravitational parameter
 
 
 def load(name):
-    d = json.load(open("dr4_data/" + name))
+    p = BASE / "dr4_data" / name
+    if not p.exists():
+        p = BASE / name
+    d = json.load(open(p))
     cols = [c["name"] for c in d["metadata"]]
     raw = d["data"]
     return raw if (raw and isinstance(raw[0], dict)) else \
@@ -48,7 +55,8 @@ INPUT_FILES = ["bh_two_body_orbit_all.json", "nss_two_body_orbit_126.json",
                "gaia_source_126.json", "ap_xp_126.json",
                "bh126_official_fm.json"]
 PROVENANCE = {fn: hashlib.sha256(
-    open("dr4_data/" + fn, "rb").read()).hexdigest()
+    open(BASE / "dr4_data" / fn if (BASE / "dr4_data" / fn).exists()
+         else BASE / fn, "rb").read()).hexdigest()
     for fn in INPUT_FILES}
 OFFICIAL = {r["source_id"]: r for r in load("bh126_official_fm.json")}
 
@@ -140,10 +148,15 @@ for b in sorted(bh, key=lambda r: r["source_id"]):
 
 json.dump({"sample": "gaiadr4.bh_two_body_orbit all 126 rows",
            "mc": "independent-marginal, 200k, seed 20261206",
-           "generator": "bh126_two_mode_scan.py v107",
+           "generator": "bh126_two_mode_scan.py v108",
+           "three_stage_note": "stage1 sensitivity: v106; stage2 "
+           "physical meaning: f_phot_proxy vs official separated "
+           "(v107/v108); stage3 independent evidence (RV/bootstrap): "
+           "outside this input set, recorded as classification "
+           "limits, not false positives",
            "input_sha256": PROVENANCE,
            "rows": out},
-          open("bh126_two_mode_scan_2026-12-06.json", "w"),
+          open(BASE / "bh126_two_mode_scan_2026-12-06.json", "w"),
           ensure_ascii=False, indent=1)
 
 import collections
