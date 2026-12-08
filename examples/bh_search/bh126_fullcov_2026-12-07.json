@@ -1,6 +1,6 @@
 {
- "generator": "analyze_fullcov_126.py v110",
- "generated_at": "2026-12-08T19:53:52.209415+09:00",
+ "generator": "analyze_fullcov_126.py v111",
+ "generated_at": "2026-12-08T20:28:42.385556+09:00",
  "input_sha256": {
   "nss_two_body_orbit_126.json": "6713d760e0f98f4374ee0c5d225d520027457daee4dfd0f2c062abbdf792d8c9",
   "bh126_two_mode_scan_2026-12-06.json": "24d0b774780c5ce38ba579de26effeeefa2d031ac581472d3839ad70b464750d"
@@ -11,931 +11,931 @@
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "5523827331394385536",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "6175630189544877568",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "1825519537883374080",
    "solution_type": "AstroSpectroSB1",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13] pairwise-verified"
   },
   {
    "source_id": "1625869323125093888",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "1651408469977709824",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "3454703849879783936",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "4649839827835173120",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "2232326539342829056",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "5265852285425304064",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "440950243448389760",
    "solution_type": "SB1",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5] pairwise-verified"
   },
   {
    "source_id": "2154197991850898048",
    "solution_type": "EclipsingSpectroSB1",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[1, 2, 3, 4, 5, 6, 8, 12]"
+   "detail": "fitted=[1, 2, 3, 4, 5, 6, 8, 12] pairwise-verified"
   },
   {
    "source_id": "5885805285333049856",
    "solution_type": "SB1",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5] pairwise-verified"
   },
   {
    "source_id": "482419939396318208",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "3376619145415757952",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "4205040580748199936",
    "solution_type": "AstroSpectroSB1",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13] pairwise-verified"
   },
   {
    "source_id": "5276770092289757056",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "5870569352746779008",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "1696612313573183744",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "6071092098645364224",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "6245684615135841152",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "4103755493819511168",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "5480537187783842688",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "1107730481491145216",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "1631057192646724608",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "2153852126724671872",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "4156798541685865984",
    "solution_type": "AstroSpectroSB1",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13] pairwise-verified"
   },
   {
    "source_id": "4379829841110312704",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "5865791558052015872",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "5962301023742207104",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "3345108374816959872",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "6905816175086865792",
    "solution_type": "AstroSpectroSB1",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13] pairwise-verified"
   },
   {
    "source_id": "1967933059893033472",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "2170359438392059776",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "2247415034332353024",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "2598065441503476992",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "4306674419080509312",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 7, 8, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 7, 8, 10, 11] pairwise-verified"
   },
   {
    "source_id": "674249224830802432",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "1638362558356168832",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "2069473267946643200",
    "solution_type": "AstroSpectroSB1",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13] pairwise-verified"
   },
   {
    "source_id": "4631221011454900864",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "5842914917272391424",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "872974922074488320",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "2164495910384216064",
    "solution_type": "AstroSpectroSB1",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13] pairwise-verified"
   },
   {
    "source_id": "4076167338344762624",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "5606657871648966016",
    "solution_type": "SB1",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5] pairwise-verified"
   },
   {
    "source_id": "2047645660063606144",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "2121313626288995456",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "2641405849113242496",
    "solution_type": "SB1",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5] pairwise-verified"
   },
   {
    "source_id": "4235627310590648832",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "4373465352415301632",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "5284444820889884416",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "5318768172295153664",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "525651323558136576",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "1418099696065444480",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "2008025716301531392",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "2143673707068703744",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "5274797053031830784",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "5329670139338426752",
    "solution_type": "SB1",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5] pairwise-verified"
   },
   {
    "source_id": "5350445548988371456",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "1648924329612859264",
    "solution_type": "SB1",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5] pairwise-verified"
   },
   {
    "source_id": "2027584142692981504",
    "solution_type": "AstroSpectroSB1",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13] pairwise-verified"
   },
   {
    "source_id": "2078568806098099840",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "4203089325630247168",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "5858879379518839168",
    "solution_type": "SB1",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5] pairwise-verified"
   },
   {
    "source_id": "5876932703214903296",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "6081751760764752640",
    "solution_type": "SB1",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5] pairwise-verified"
   },
   {
    "source_id": "2013448099637948672",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "5264087500537732480",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "5495274698044307584",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "166309345680003328",
    "solution_type": "SB1",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5] pairwise-verified"
   },
   {
    "source_id": "269409795101728128",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "3026648717467471872",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "4060423843624457728",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "2149751841707113216",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "2293405887733040640",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "5370984769776187008",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "5509829448859265536",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "5476577876477650944",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "2120544449185891968",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "3800457444577804800",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "4660986814147227008",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "5241913370370766848",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "5334418414698679936",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "2137005615725935360",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "2258859541625648896",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "6068475256643832064",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "1857856724589659776",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "2008435215663552640",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "2170359438392059776",
    "solution_type": "SB1",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5] pairwise-verified"
   },
   {
    "source_id": "2898663433685425024",
    "solution_type": "AstroSpectroSB1",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13] pairwise-verified"
   },
   {
    "source_id": "2922533968571295488",
    "solution_type": "SB1",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5] pairwise-verified"
   },
   {
    "source_id": "4196042005770177280",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "5593826360487373696",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "6746254463549708544",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "1833624209877245056",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "2008602689332951808",
    "solution_type": "AstroSpectroSB1",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13] pairwise-verified"
   },
   {
    "source_id": "2018257256114218752",
    "solution_type": "SB1",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5] pairwise-verified"
   },
   {
    "source_id": "4254464831022874240",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "6729921974248772480",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "1375023957225438976",
    "solution_type": "AstroSpectroSB1",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13] pairwise-verified"
   },
   {
    "source_id": "2159958195829371776",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "2641405849113242496",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "5482419311171495808",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "1643533595900161152",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "2159045395019770368",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "4038268512507689600",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "4794771545020267136",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "5255045082580350080",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "5308892530675338752",
    "solution_type": "AstroSpectroSB1",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13] pairwise-verified"
   },
   {
    "source_id": "5336782399021286784",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "6851959003182381312",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "1648924329612859264",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "2068093312135791744",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "4144158418573343744",
    "solution_type": "AstroSpectroSB1",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13] pairwise-verified"
   },
   {
    "source_id": "4767114601334275328",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "4967649197068254080",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "5858879379518839168",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "5983723702088571392",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "2018257256114218752",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "4318465066420528000",
    "solution_type": "AstroSpectroSB1",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13] pairwise-verified"
   },
   {
    "source_id": "5268529939831969408",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "2158711968118754944",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "3799849517726932864",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "5870569352746779008",
    "solution_type": "SB1",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5] pairwise-verified"
   },
   {
    "source_id": "5864966688135985920",
    "solution_type": "SB1",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5] pairwise-verified"
   },
   {
    "source_id": "6907829587034411520",
    "solution_type": "AstroSpectroSB1",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13] pairwise-verified"
   },
   {
    "source_id": "442992311418593664",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "933405592965185152",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "2154197991850898048",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "4104288482014341760",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "5599968713481553664",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   },
   {
    "source_id": "5865969992511202048",
    "solution_type": "Orbital",
    "count_consistent": true,
    "position_consistent": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]"
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] pairwise-verified"
   }
  ],
  "accounting": [

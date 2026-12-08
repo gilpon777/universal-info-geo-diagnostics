@@ -32,17 +32,11 @@ results.append({"test": "nan_position_moved_detected",
 
 r3 = copy.deepcopy(row)
 vec3 = list(r3["correlations"])
-vec3[fi] = None  # drop one finite value entirely
+vec3[fi] = None  # drop one finite fitted-pair value entirely
 r3["correlations"] = vec3
 ok3, detail3 = A.position_check(r3)
-n_fit = __import__("math").comb(
-    __import__("math").isqrt(0) or 0, 2) if False else None
-finite3 = sum(1 for v in vec3 if v is not None and v == v)
-n_fit3 = bin(int(r3["bit_index"])).count("1") - 1
-count_bad = finite3 != n_fit3 * (n_fit3 - 1) // 2
-results.append({"test": "finite_value_dropped_detected",
-                "passed": (not ok3) or count_bad,
-                "detail": detail3})
+results.append({"test": "fitted_pair_value_dropped_stops_check",
+                "passed": not ok3, "detail": detail3})
 
 missing = subprocess.run(
     [sys.executable, "-c",

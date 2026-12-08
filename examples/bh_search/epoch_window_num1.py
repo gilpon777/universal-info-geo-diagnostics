@@ -111,6 +111,17 @@ def main():
                            "sub-second",
         "window_at_1_over_1084": float(window(t0, nu1084)),
         "window_at_1_over_1036": float(window(t0, nu1036)),
+        "window_at_delta_nu": float(window(
+            t0, abs(1.0 / 1036.4 - 1.0 / 1084.2))),
+        "separability_note": "Separability of the two periods is "
+            "governed by W(delta_nu), not by W(1/P): W(delta_nu) "
+            "= 0.9856 means the 1084 d and 1036 d signals have "
+            "nearly identical sampling responses at these 23 "
+            "epochs and cannot be separated by sampling alone "
+            "(delta_nu is ~1/13.4 of the Rayleigh resolution "
+            "1/span). W(1/P) being low only excludes strong "
+            "aliasing against unrelated frequencies. (Correction "
+            "added v111, ChatGPT v110-A.)",
         "window_cross_1084_seen_at_1036": None,
         "window_cross_1036_seen_at_1084": None,
     }

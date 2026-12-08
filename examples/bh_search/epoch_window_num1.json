@@ -7,6 +7,8 @@
  "time_assumption": "Offset constant over the #1 span to <0.001 d (calibrated 2016-2019; DR2 pairs agree); day-scale separability only, not sub-second",
  "window_at_1_over_1084": 0.045671959777730975,
  "window_at_1_over_1036": 0.05107930423654674,
+ "window_at_delta_nu": 0.9856300577999284,
+ "separability_note": "Separability of the two periods is governed by W(delta_nu), not by W(1/P): W(delta_nu) = 0.9856 means the 1084 d and 1036 d signals have nearly identical sampling responses at these 23 epochs and cannot be separated by sampling alone (delta_nu is ~1/13.4 of the Rayleigh resolution 1/span). W(1/P) being low only excludes strong aliasing against unrelated frequencies. (Correction added v111, ChatGPT v110-A.)",
  "window_cross_1084_seen_at_1036": null,
  "window_cross_1036_seen_at_1084": null,
  "injection": {
@@ -67,5 +69,5 @@
    "peak_power": 40.70043167226917
   }
  },
- "retrieved_at": "2026-12-08T17:08:55.786603+09:00"
+ "retrieved_at": "2026-12-08T20:28:42.777275+09:00"
 }

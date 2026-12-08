@@ -8,12 +8,12 @@
   {
    "test": "nan_position_moved_detected",
    "passed": true,
-   "detail": "fitted sets differ: bits=[0, 1, 2, 3, 4, 5, 7, 8, 10, 11] nan=[0, 1, 2, 3, 4, 5, 6, 7, 8, 10, 11]"
+   "detail": "pairwise mismatches: [(0, 1, False, True), (0, 6, True, False)] (total 2)"
   },
   {
-   "test": "finite_value_dropped_detected",
+   "test": "fitted_pair_value_dropped_stops_check",
    "passed": true,
-   "detail": "fitted=[0, 1, 2, 3, 4, 5, 7, 8, 10, 11]"
+   "detail": "pairwise mismatches: [(0, 1, False, True)] (total 1)"
   },
   {
    "test": "missing_input_fails_cleanly",

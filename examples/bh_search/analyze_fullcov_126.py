@@ -63,17 +63,25 @@ def fitted_from_nan(vec, n):
 
 
 def position_check(row):
-    """(ok, detail) — bit_index fitted set vs NaN-pattern set."""
+    """(ok, detail) — FULL pairwise check: R_ij is finite iff both
+    i and j are in the bit_index fitted set. This subsumes the
+    finite-count check. Any violation fails the row."""
     vec = row["correlations"]
     R = full_matrix(vec)
     if R is None:
         return False, "vector length is not triangular"
-    f_nan = fitted_from_nan(vec, R.shape[0])
-    f_bits = fitted_from_bits(row["bit_index"])
-    if f_nan != f_bits:
-        return False, f"fitted sets differ: bits={sorted(f_bits)} " \
-                      f"nan={sorted(f_nan)}"
-    return True, f"fitted={sorted(f_bits)}"
+    F = fitted_from_bits(row["bit_index"])
+    n = R.shape[0]
+    bad = []
+    for j in range(1, n):
+        for i in range(j):
+            finite = bool(np.isfinite(R[i, j]))
+            expect = (i in F) and (j in F)
+            if finite != expect:
+                bad.append((i, j, finite, expect))
+    if bad:
+        return False, f"pairwise mismatches: {bad[:4]} (total {len(bad)})"
+    return True, f"fitted={sorted(F)} pairwise-verified"
 
 
 def main():
@@ -167,7 +175,7 @@ def main():
         results.append(entry)
         accounting.append(entry)
 
-    out = {"generator": "analyze_fullcov_126.py v110",
+    out = {"generator": "analyze_fullcov_126.py v111",
            "generated_at": datetime.datetime.now(
                datetime.timezone(datetime.timedelta(hours=9))
            ).isoformat(),
