@@ -40,9 +40,19 @@
    "detail": "dimension 16 != parameter count 17 for solution_type OrbitalAlternative"
   },
   {
-   "test": "unknown_solution_type_is_unsupported",
+   "test": "unknown_solution_type_is_unsupported_valid",
    "passed": true,
-   "detail": "solution_type OrbitalTypoUnknown has no established parameter order"
+   "detail": "solution_type OrbitalTypoUnknown has no established parameter order; vector structure is triangular (n=12)"
+  },
+  {
+   "test": "unknown_type_broken_vector_is_unsupported_invalid",
+   "passed": true,
+   "detail": "solution_type OrbitalTypoUnknown unverifiable and vector length is not triangular"
+  },
+  {
+   "test": "unknown_primary_excluded_without_mc",
+   "passed": true,
+   "detail": "excluded_unsupported_solution_type"
   }
  ]
 }

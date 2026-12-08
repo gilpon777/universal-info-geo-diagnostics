@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Full-covariance MC for the 126 scan — v114 (ChatGPT v109-A,
-v110-A, v111-A, v112-A, v113-A).
+"""Full-covariance MC for the 126 scan — v115 (ChatGPT v109-A,
+v110-A, v111-A, v112-A, v113-A, v114-A).
 
 Discipline:
 - Consistency gates, all hard: bit_index bit length == n+1;
@@ -65,20 +65,28 @@ def fitted_from_nan(vec, n):
 
 def position_check(row):
     """(status, detail) with status in {verified, mismatch,
-    unsupported}. unsupported means the solution_type has no
-    established parameter order in C.ORDERS, so the row cannot be
-    verified (not a data error). mismatch means a hard gate
-    failed: triangular length, dimension vs solution_type,
+    unsupported_valid_structure, unsupported_invalid_structure}.
+    The triangular-structure check runs first for every row.
+    unsupported means the solution_type has no established
+    parameter order in C.ORDERS, so the parameter semantics
+    cannot be verified (not a data error); the suffix records
+    whether the vector structure itself was valid. mismatch
+    means a hard gate failed: dimension vs solution_type,
     bit_index bit length == n+1, fitted indices in range, finite
-    count == |F|(|F|-1)/2, and the full pairwise check that R_ij
-    is finite iff both i and j are fitted. Nothing is
+    count == |F|(|F|-1)/2, and the full pairwise check that
+    R_ij is finite iff both i and j are fitted. Nothing is
     auto-corrected."""
     vec = row["correlations"]
+    R = full_matrix(vec)
     st = row.get("solution_type")
     if st not in C.ORDERS:
-        return "unsupported", f"solution_type {st} has no " \
-                              f"established parameter order"
-    R = full_matrix(vec)
+        if R is None:
+            return "unsupported_invalid_structure", \
+                f"solution_type {st} unverifiable and vector " \
+                f"length is not triangular"
+        return "unsupported_valid_structure", \
+            f"solution_type {st} has no established parameter " \
+            f"order; vector structure is triangular (n={R.shape[0]})"
     if R is None:
         return "mismatch", "vector length is not triangular"
     n = R.shape[0]
@@ -111,13 +119,18 @@ def position_check(row):
     return "verified", f"fitted={sorted(F)} all gates passed"
 
 
-def main():
-    hashes = {fn: hashlib.sha256(
-        open(data_path(fn), "rb").read()).hexdigest()
-        for fn in READ_FILES}
-    nss = C.load_nss(str(data_path("nss_two_body_orbit_126.json")))
-    scan = {r["source_id"]: r for r in json.load(
-        open(data_path("bh126_two_mode_scan_2026-12-06.json")))["rows"]}
+def main(nss_rows=None, scan_rows=None, out_path=None):
+    if nss_rows is None:
+        hashes = {fn: hashlib.sha256(
+            open(data_path(fn), "rb").read()).hexdigest()
+            for fn in READ_FILES}
+        nss = C.load_nss(str(data_path("nss_two_body_orbit_126.json")))
+        scan = {r["source_id"]: r for r in json.load(
+            open(data_path("bh126_two_mode_scan_2026-12-06.json")))["rows"]}
+    else:
+        hashes = {"synthetic": "test input"}
+        nss = nss_rows
+        scan = scan_rows
 
     consistency = []
     for r in nss:
@@ -210,15 +223,16 @@ def main():
         results.append(entry)
         accounting.append(entry)
 
-    out = {"generator": "analyze_fullcov_126.py v114",
+    out = {"generator": "analyze_fullcov_126.py v115",
            "generated_at": datetime.datetime.now(
                datetime.timezone(datetime.timedelta(hours=9))
            ).isoformat(),
            "input_sha256": hashes,
            "row_consistency": consistency,
            "accounting": accounting, "results": results}
-    json.dump(out, open(BASE / "bh126_fullcov_2026-12-07.json", "w"),
-              ensure_ascii=False, indent=1)
+    json.dump(out, open(out_path or BASE / "bh126_fullcov_2026-12-07.json",
+                        "w"), ensure_ascii=False, indent=1)
+    return out
     import collections
     print("accounting:", dict(collections.Counter(
         a["status"] for a in accounting)))

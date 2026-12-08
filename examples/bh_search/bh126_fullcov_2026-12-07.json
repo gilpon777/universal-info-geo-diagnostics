@@ -1,6 +1,6 @@
 {
- "generator": "analyze_fullcov_126.py v114",
- "generated_at": "2026-12-09T00:20:13.881334+09:00",
+ "generator": "analyze_fullcov_126.py v115",
+ "generated_at": "2026-12-09T00:39:56.702469+09:00",
  "input_sha256": {
   "nss_two_body_orbit_126.json": "6713d760e0f98f4374ee0c5d225d520027457daee4dfd0f2c062abbdf792d8c9",
   "bh126_two_mode_scan_2026-12-06.json": "24d0b774780c5ce38ba579de26effeeefa2d031ac581472d3839ad70b464750d"
@@ -90,25 +90,25 @@
    "source_id": "440950243448389760",
    "solution_type": "SB1",
    "count_consistent": true,
-   "check_status": "unsupported",
+   "check_status": "unsupported_valid_structure",
    "position_consistent": false,
-   "detail": "solution_type SB1 has no established parameter order"
+   "detail": "solution_type SB1 has no established parameter order; vector structure is triangular (n=6)"
   },
   {
    "source_id": "2154197991850898048",
    "solution_type": "EclipsingSpectroSB1",
    "count_consistent": true,
-   "check_status": "unsupported",
+   "check_status": "unsupported_valid_structure",
    "position_consistent": false,
-   "detail": "solution_type EclipsingSpectroSB1 has no established parameter order"
+   "detail": "solution_type EclipsingSpectroSB1 has no established parameter order; vector structure is triangular (n=20)"
   },
   {
    "source_id": "5885805285333049856",
    "solution_type": "SB1",
    "count_consistent": true,
-   "check_status": "unsupported",
+   "check_status": "unsupported_valid_structure",
    "position_consistent": false,
-   "detail": "solution_type SB1 has no established parameter order"
+   "detail": "solution_type SB1 has no established parameter order; vector structure is triangular (n=6)"
   },
   {
    "source_id": "482419939396318208",
@@ -370,9 +370,9 @@
    "source_id": "5606657871648966016",
    "solution_type": "SB1",
    "count_consistent": true,
-   "check_status": "unsupported",
+   "check_status": "unsupported_valid_structure",
    "position_consistent": false,
-   "detail": "solution_type SB1 has no established parameter order"
+   "detail": "solution_type SB1 has no established parameter order; vector structure is triangular (n=6)"
   },
   {
    "source_id": "2047645660063606144",
@@ -394,9 +394,9 @@
    "source_id": "2641405849113242496",
    "solution_type": "SB1",
    "count_consistent": true,
-   "check_status": "unsupported",
+   "check_status": "unsupported_valid_structure",
    "position_consistent": false,
-   "detail": "solution_type SB1 has no established parameter order"
+   "detail": "solution_type SB1 has no established parameter order; vector structure is triangular (n=6)"
   },
   {
    "source_id": "4235627310590648832",
@@ -474,9 +474,9 @@
    "source_id": "5329670139338426752",
    "solution_type": "SB1",
    "count_consistent": true,
-   "check_status": "unsupported",
+   "check_status": "unsupported_valid_structure",
    "position_consistent": false,
-   "detail": "solution_type SB1 has no established parameter order"
+   "detail": "solution_type SB1 has no established parameter order; vector structure is triangular (n=6)"
   },
   {
    "source_id": "5350445548988371456",
@@ -490,9 +490,9 @@
    "source_id": "1648924329612859264",
    "solution_type": "SB1",
    "count_consistent": true,
-   "check_status": "unsupported",
+   "check_status": "unsupported_valid_structure",
    "position_consistent": false,
-   "detail": "solution_type SB1 has no established parameter order"
+   "detail": "solution_type SB1 has no established parameter order; vector structure is triangular (n=6)"
   },
   {
    "source_id": "2027584142692981504",
@@ -522,9 +522,9 @@
    "source_id": "5858879379518839168",
    "solution_type": "SB1",
    "count_consistent": true,
-   "check_status": "unsupported",
+   "check_status": "unsupported_valid_structure",
    "position_consistent": false,
-   "detail": "solution_type SB1 has no established parameter order"
+   "detail": "solution_type SB1 has no established parameter order; vector structure is triangular (n=6)"
   },
   {
    "source_id": "5876932703214903296",
@@ -538,9 +538,9 @@
    "source_id": "6081751760764752640",
    "solution_type": "SB1",
    "count_consistent": true,
-   "check_status": "unsupported",
+   "check_status": "unsupported_valid_structure",
    "position_consistent": false,
-   "detail": "solution_type SB1 has no established parameter order"
+   "detail": "solution_type SB1 has no established parameter order; vector structure is triangular (n=6)"
   },
   {
    "source_id": "2013448099637948672",
@@ -570,9 +570,9 @@
    "source_id": "166309345680003328",
    "solution_type": "SB1",
    "count_consistent": true,
-   "check_status": "unsupported",
+   "check_status": "unsupported_valid_structure",
    "position_consistent": false,
-   "detail": "solution_type SB1 has no established parameter order"
+   "detail": "solution_type SB1 has no established parameter order; vector structure is triangular (n=6)"
   },
   {
    "source_id": "269409795101728128",
@@ -722,9 +722,9 @@
    "source_id": "2170359438392059776",
    "solution_type": "SB1",
    "count_consistent": true,
-   "check_status": "unsupported",
+   "check_status": "unsupported_valid_structure",
    "position_consistent": false,
-   "detail": "solution_type SB1 has no established parameter order"
+   "detail": "solution_type SB1 has no established parameter order; vector structure is triangular (n=6)"
   },
   {
    "source_id": "2898663433685425024",
@@ -738,9 +738,9 @@
    "source_id": "2922533968571295488",
    "solution_type": "SB1",
    "count_consistent": true,
-   "check_status": "unsupported",
+   "check_status": "unsupported_valid_structure",
    "position_consistent": false,
-   "detail": "solution_type SB1 has no established parameter order"
+   "detail": "solution_type SB1 has no established parameter order; vector structure is triangular (n=6)"
   },
   {
    "source_id": "4196042005770177280",
@@ -786,9 +786,9 @@
    "source_id": "2018257256114218752",
    "solution_type": "SB1",
    "count_consistent": true,
-   "check_status": "unsupported",
+   "check_status": "unsupported_valid_structure",
    "position_consistent": false,
-   "detail": "solution_type SB1 has no established parameter order"
+   "detail": "solution_type SB1 has no established parameter order; vector structure is triangular (n=6)"
   },
   {
    "source_id": "4254464831022874240",
@@ -1002,17 +1002,17 @@
    "source_id": "5870569352746779008",
    "solution_type": "SB1",
    "count_consistent": true,
-   "check_status": "unsupported",
+   "check_status": "unsupported_valid_structure",
    "position_consistent": false,
-   "detail": "solution_type SB1 has no established parameter order"
+   "detail": "solution_type SB1 has no established parameter order; vector structure is triangular (n=6)"
   },
   {
    "source_id": "5864966688135985920",
    "solution_type": "SB1",
    "count_consistent": true,
-   "check_status": "unsupported",
+   "check_status": "unsupported_valid_structure",
    "position_consistent": false,
-   "detail": "solution_type SB1 has no established parameter order"
+   "detail": "solution_type SB1 has no established parameter order; vector structure is triangular (n=6)"
   },
   {
    "source_id": "6907829587034411520",

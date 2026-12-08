@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Synthetic guard tests for analyze_fullcov_126 (v114).
+"""Synthetic guard tests for analyze_fullcov_126 (v115).
 
 1. Baseline real row -> verified.
 2. NaN position moved -> mismatch.
@@ -11,8 +11,9 @@
    (ChatGPT v112-A).
 7. Synthetic OrbitalAlternative 17-dim row -> verified.
 8. Synthetic OrbitalAlternative 16-dim row -> mismatch.
-9. Unknown solution_type -> unsupported (not a data error),
-   and never computed as a primary (ChatGPT v113-A).
+9. Unknown solution_type -> unsupported_valid_structure;
+   broken vector -> unsupported_invalid_structure; unknown type
+   as a primary -> excluded without MC (ChatGPT v113-A, v114-A).
 """
 import copy, json, subprocess, sys
 from pathlib import Path
@@ -88,8 +89,35 @@ unk = {"source_id": "0", "solution_type": "OrbitalTypoUnknown",
        "bit_index": (1 << 13) - 1,
        "correlations": [0.01] * (12 * 11 // 2)}
 st8, detail8 = A.position_check(unk)
-results.append({"test": "unknown_solution_type_is_unsupported",
-                "passed": st8 == "unsupported", "detail": detail8})
+results.append({"test": "unknown_solution_type_is_unsupported_valid",
+                "passed": st8 == "unsupported_valid_structure",
+                "detail": detail8})
+
+unk_bad = {"source_id": "0", "solution_type": "OrbitalTypoUnknown",
+           "bit_index": (1 << 13) - 1,
+           "correlations": [0.01] * 5}  # not a triangular length
+st9, detail9 = A.position_check(unk_bad)
+results.append({"test": "unknown_type_broken_vector_is_unsupported_invalid",
+                "passed": st9 == "unsupported_invalid_structure",
+                "detail": detail9})
+
+import tempfile
+syn_nss = [{"source_id": 999, "solution_type": "OrbitalTypoUnknown",
+            "bit_index": (1 << 13) - 1,
+            "correlations": [0.01] * (12 * 11 // 2)}]
+syn_scan = {"999": {"source_id": "999", "name": "synthetic",
+                    "official_level": None,
+                    "primary_solution": "OrbitalTypoUnknown",
+                    "f95": None, "official_f_astro": None}}
+with tempfile.NamedTemporaryFile(suffix=".json") as tf:
+    out_syn = A.main(nss_rows=syn_nss, scan_rows=syn_scan,
+                     out_path=tf.name)
+acc = out_syn["accounting"][0]
+results.append({"test": "unknown_primary_excluded_without_mc",
+                "passed": acc["status"]
+                == "excluded_unsupported_solution_type"
+                and not out_syn["results"],
+                "detail": acc["status"]})
 
 out = {"all_passed": all(r["passed"] for r in results),
        "results": results}
