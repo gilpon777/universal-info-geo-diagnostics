@@ -21,8 +21,11 @@ offset scatter (~40 s) reflects light-travel/CCD-crossing terms.
 
 Tests (all local, no archive access):
   1. window function W(nu) = |sum exp(-2 pi i nu t)|^2 / N^2 at
-     nu = 1/1084 and 1/1036 per day, and the cross-leakage
-     W(1/1036) seen from a 1084 d signal and vice versa;
+     nu = 1/1084 and 1/1036 per day (aliasing against unrelated
+     frequencies), and — the separability criterion for the two
+     close periods — W(delta_nu) at delta_nu = |1/1036.4 -
+     1/1084.2| (v111, ChatGPT v110-A: W(1/P) alone does not
+     judge separability);
   2. injection: sinusoids at 1084 d and 1036 d sampled at the real
      times, DFT periodogram over 900-1300 d, peak period recovered;
   3. time-split reproducibility: same injection test on each half

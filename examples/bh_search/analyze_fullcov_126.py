@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
-"""Full-covariance MC for the 126 scan — v110 (ChatGPT v109-A).
+"""Full-covariance MC for the 126 scan — v112 (ChatGPT v109-A,
+v110-A, v111-A).
 
 Discipline:
-- Position-level consistency: for every NSS row, the fitted
-  parameter set implied by bit_index must equal the set implied
-  by the NaN pattern of the correlations vector (a parameter is
-  unfitted iff all its pairs are NaN). A mismatch stops that
-  object; nothing is auto-corrected.
+- Consistency gates, all hard: bit_index bit length == n+1;
+  every fitted index in range; finite count == |F|(|F|-1)/2;
+  and the full pairwise check that R_ij is finite iff both
+  i and j are fitted. A failure stops that object; nothing is
+  auto-corrected.
 - Input hashes cover exactly the files this script reads.
 - The full run_mc() audit record is stored per object.
 - Two comparisons are kept separate: (method) independent vs
@@ -63,25 +64,37 @@ def fitted_from_nan(vec, n):
 
 
 def position_check(row):
-    """(ok, detail) — FULL pairwise check: R_ij is finite iff both
-    i and j are in the bit_index fitted set. This subsumes the
-    finite-count check. Any violation fails the row."""
+    """(ok, detail) — dimension gates first, then the FULL pairwise
+    check: bit length must be n+1, every fitted index must lie in
+    0..n-1, the finite count must equal |F|(|F|-1)/2, and R_ij is
+    finite iff both i and j are in the fitted set F. Any violation
+    fails the row; nothing is auto-corrected."""
     vec = row["correlations"]
     R = full_matrix(vec)
     if R is None:
         return False, "vector length is not triangular"
-    F = fitted_from_bits(row["bit_index"])
     n = R.shape[0]
+    bit_len = int(row["bit_index"]).bit_length()
+    if bit_len != n + 1:
+        return False, f"bit_index bit length {bit_len} != n+1 ({n + 1})"
+    F = fitted_from_bits(row["bit_index"])
+    if any(i >= n for i in F):
+        return False, f"fitted index out of range: {sorted(F)} vs n={n}"
+    finite = sum(1 for v in vec
+                 if v is not None and math.isfinite(float(v)))
+    if finite != len(F) * (len(F) - 1) // 2:
+        return False, f"finite count {finite} != |F|(|F|-1)/2 " \
+                      f"({len(F) * (len(F) - 1) // 2})"
     bad = []
     for j in range(1, n):
         for i in range(j):
-            finite = bool(np.isfinite(R[i, j]))
+            finite_ij = bool(np.isfinite(R[i, j]))
             expect = (i in F) and (j in F)
-            if finite != expect:
-                bad.append((i, j, finite, expect))
+            if finite_ij != expect:
+                bad.append((i, j, finite_ij, expect))
     if bad:
         return False, f"pairwise mismatches: {bad[:4]} (total {len(bad)})"
-    return True, f"fitted={sorted(F)} pairwise-verified"
+    return True, f"fitted={sorted(F)} dimension+pairwise-verified"
 
 
 def main():
@@ -175,7 +188,7 @@ def main():
         results.append(entry)
         accounting.append(entry)
 
-    out = {"generator": "analyze_fullcov_126.py v111",
+    out = {"generator": "analyze_fullcov_126.py v112",
            "generated_at": datetime.datetime.now(
                datetime.timezone(datetime.timedelta(hours=9))
            ).isoformat(),

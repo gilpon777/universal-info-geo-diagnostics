@@ -13,11 +13,16 @@
   {
    "test": "fitted_pair_value_dropped_stops_check",
    "passed": true,
-   "detail": "pairwise mismatches: [(0, 1, False, True)] (total 1)"
+   "detail": "finite count 44 != |F|(|F|-1)/2 (45)"
   },
   {
    "test": "missing_input_fails_cleanly",
    "passed": true
+  },
+  {
+   "test": "extra_bit_beyond_dimension_stops_check",
+   "passed": true,
+   "detail": "bit_index bit length 14 != n+1 (13)"
   }
  ]
 }

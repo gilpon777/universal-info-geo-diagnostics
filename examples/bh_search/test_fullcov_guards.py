@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
-"""Synthetic guard tests for analyze_fullcov_126 (v110).
+"""Synthetic guard tests for analyze_fullcov_126 (v112).
 
 1. Shift one finite correlation to a wrong position -> the
    position/count checks must catch it.
 2. Move a NaN onto a fitted pair -> position check must fail.
 3. Missing input file -> clean failure, no partial output.
+4. Append an extra fitted bit beyond the matrix dimension ->
+   the dimension gate must stop it (ChatGPT v111-A).
 """
 import copy, json, subprocess, sys
 from pathlib import Path
@@ -46,6 +48,12 @@ missing = subprocess.run(
 results.append({"test": "missing_input_fails_cleanly",
                 "passed": missing.returncode != 0
                 and "FileNotFoundError" in missing.stderr})
+
+r4 = copy.deepcopy(row)
+r4["bit_index"] = (int(row["bit_index"]) << 1) | 1
+ok4, detail4 = A.position_check(r4)
+results.append({"test": "extra_bit_beyond_dimension_stops_check",
+                "passed": not ok4, "detail": detail4})
 
 out = {"all_passed": all(r["passed"] for r in results),
        "results": results}
