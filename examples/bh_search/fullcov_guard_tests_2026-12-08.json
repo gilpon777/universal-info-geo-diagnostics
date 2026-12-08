@@ -23,6 +23,11 @@
    "test": "extra_bit_beyond_dimension_stops_check",
    "passed": true,
    "detail": "bit_index bit length 14 != n+1 (13)"
+  },
+  {
+   "test": "dimension_vs_solution_type_stops_check",
+   "passed": true,
+   "detail": "dimension 14 != parameter count 12 for solution_type Orbital"
   }
  ]
 }

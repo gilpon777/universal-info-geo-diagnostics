@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Synthetic guard tests for analyze_fullcov_126 (v112).
+"""Synthetic guard tests for analyze_fullcov_126 (v113).
 
 1. Shift one finite correlation to a wrong position -> the
    position/count checks must catch it.
@@ -54,6 +54,15 @@ r4["bit_index"] = (int(row["bit_index"]) << 1) | 1
 ok4, detail4 = A.position_check(r4)
 results.append({"test": "extra_bit_beyond_dimension_stops_check",
                 "passed": not ok4, "detail": detail4})
+
+row14 = next(r for r in nss
+             if r["solution_type"] == "AstroSpectroSB1"
+             and r.get("correlations"))
+r5 = copy.deepcopy(row14)
+r5["solution_type"] = "Orbital"  # 14-dim matrix, 12-param type
+ok5, detail5 = A.position_check(r5)
+results.append({"test": "dimension_vs_solution_type_stops_check",
+                "passed": not ok5, "detail": detail5})
 
 out = {"all_passed": all(r["passed"] for r in results),
        "results": results}

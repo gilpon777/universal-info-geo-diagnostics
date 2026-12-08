@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Full-covariance MC for the 126 scan — v112 (ChatGPT v109-A,
-v110-A, v111-A).
+v110-A, v111-A, v112-A).
 
 Discipline:
 - Consistency gates, all hard: bit_index bit length == n+1;
@@ -74,6 +74,10 @@ def position_check(row):
     if R is None:
         return False, "vector length is not triangular"
     n = R.shape[0]
+    st = row.get("solution_type")
+    if st in C.ORDERS and n != len(C.ORDERS[st]):
+        return False, f"dimension {n} != parameter count " \
+                      f"{len(C.ORDERS[st])} for solution_type {st}"
     bit_len = int(row["bit_index"]).bit_length()
     if bit_len != n + 1:
         return False, f"bit_index bit length {bit_len} != n+1 ({n + 1})"
@@ -188,7 +192,7 @@ def main():
         results.append(entry)
         accounting.append(entry)
 
-    out = {"generator": "analyze_fullcov_126.py v112",
+    out = {"generator": "analyze_fullcov_126.py v113",
            "generated_at": datetime.datetime.now(
                datetime.timezone(datetime.timedelta(hours=9))
            ).isoformat(),
