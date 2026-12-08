@@ -1,0 +1,71 @@
+{
+ "source_id": 4373996966286538240,
+ "n_transits_rv_used": 23,
+ "span_days": 1759.980567755852,
+ "time_origin_jd_tcb": 2456949.942649472,
+ "formula_source": "Gaia FPR documentation sso_observation, Portell et al. 2020: OBMT[ns]=204800*((transit_id>>17)&0x000003FFFFFFFFFF), plus OBMT->TCB offset +1396.8438 d calibrated 2026-12-08 on 60 DR4 SSO pairs (spread 0.0005 d)",
+ "time_assumption": "Offset constant over the #1 span to <0.001 d (calibrated 2016-2019; DR2 pairs agree); day-scale separability only, not sub-second",
+ "window_at_1_over_1084": 0.045671959777730975,
+ "window_at_1_over_1036": 0.05107930423654674,
+ "window_cross_1084_seen_at_1036": null,
+ "window_cross_1036_seen_at_1084": null,
+ "injection": {
+  "P1084_phase0.0": {
+   "peak_period_days": 1066.6,
+   "peak_power": 138.30417218086842,
+   "power_at_other_period": 137.21126196228437,
+   "ratio_other_over_peak": 0.9920977783869398
+  },
+  "P1084_phase0.7": {
+   "peak_period_days": 1103.4,
+   "peak_power": 119.80864101050297,
+   "power_at_other_period": 116.51426307817327,
+   "ratio_other_over_peak": 0.9725030022497217
+  },
+  "P1084_phase1.9": {
+   "peak_period_days": 1086.2,
+   "peak_power": 137.21091589347455,
+   "power_at_other_period": 135.4586187499991,
+   "ratio_other_over_peak": 0.9872291710024305
+  },
+  "P1084_first_half": {
+   "n": 13,
+   "peak_period_days": 1254.5,
+   "peak_power": 38.851277708195965
+  },
+  "P1084_second_half": {
+   "n": 10,
+   "peak_period_days": 1300.0,
+   "peak_power": 38.821264874657906
+  },
+  "P1036_phase0.0": {
+   "peak_period_days": 1045.7,
+   "peak_power": 131.09407891024813,
+   "power_at_other_period": 129.62226101438986,
+   "ratio_other_over_peak": 0.988772811799792
+  },
+  "P1036_phase0.7": {
+   "peak_period_days": 1045.8,
+   "peak_power": 114.95477634174212,
+   "power_at_other_period": 114.05748061070402,
+   "ratio_other_over_peak": 0.9921943588636057
+  },
+  "P1036_phase1.9": {
+   "peak_period_days": 1022.9,
+   "peak_power": 145.4746514490868,
+   "power_at_other_period": 142.1857934143007,
+   "ratio_other_over_peak": 0.97739222605433
+  },
+  "P1036_first_half": {
+   "n": 13,
+   "peak_period_days": 1102.2,
+   "peak_power": 30.71599041817969
+  },
+  "P1036_second_half": {
+   "n": 10,
+   "peak_period_days": 1272.7,
+   "peak_power": 40.70043167226917
+  }
+ },
+ "retrieved_at": "2026-12-08T17:08:55.786603+09:00"
+}

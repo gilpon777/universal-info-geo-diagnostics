@@ -1,0 +1,122 @@
+{
+ "source": "AIP gaiadr4.nss_epoch_flags (async POST, job 1b1b7597-05d9-48a4-bfbd-ec538142198d)",
+ "retrieved_at": "2026-12-08T17:02:55.075515+09:00",
+ "note": "rv_used=true rows only; dict rows, transit_id taken as-is by epoch_window_num1.py",
+ "rows": [
+  {
+   "transit_id": 19663193980462229,
+   "rv_used": true,
+   "solution_type": "SB1"
+  },
+  {
+   "transit_id": 26492517261693153,
+   "rv_used": true,
+   "solution_type": "SB1"
+  },
+  {
+   "transit_id": 37513304585455294,
+   "rv_used": true,
+   "solution_type": "SB1"
+  },
+  {
+   "transit_id": 39309531131725304,
+   "rv_used": true,
+   "solution_type": "SB1"
+  },
+  {
+   "transit_id": 49110008142034641,
+   "rv_used": true,
+   "solution_type": "SB1"
+  },
+  {
+   "transit_id": 50077839496102793,
+   "rv_used": true,
+   "solution_type": "SB1"
+  },
+  {
+   "transit_id": 55525930178725542,
+   "rv_used": true,
+   "solution_type": "SB1"
+  },
+  {
+   "transit_id": 56203588516991226,
+   "rv_used": true,
+   "solution_type": "SB1"
+  },
+  {
+   "transit_id": 58303175961888410,
+   "rv_used": true,
+   "solution_type": "SB1"
+  },
+  {
+   "transit_id": 60462692799801014,
+   "rv_used": true,
+   "solution_type": "SB1"
+  },
+  {
+   "transit_id": 60988295190864890,
+   "rv_used": true,
+   "solution_type": "SB1"
+  },
+  {
+   "transit_id": 65990090395508838,
+   "rv_used": true,
+   "solution_type": "SB1"
+  },
+  {
+   "transit_id": 65994182638231575,
+   "rv_used": true,
+   "solution_type": "SB1"
+  },
+  {
+   "transit_id": 70141668107272956,
+   "rv_used": true,
+   "solution_type": "SB1"
+  },
+  {
+   "transit_id": 70746107201345433,
+   "rv_used": true,
+   "solution_type": "SB1"
+  },
+  {
+   "transit_id": 70750199527829608,
+   "rv_used": true,
+   "solution_type": "SB1"
+  },
+  {
+   "transit_id": 77239340332545864,
+   "rv_used": true,
+   "solution_type": "SB1"
+  },
+  {
+   "transit_id": 85989084563161727,
+   "rv_used": true,
+   "solution_type": "SB1"
+  },
+  {
+   "transit_id": 85998825319461390,
+   "rv_used": true,
+   "solution_type": "SB1"
+  },
+  {
+   "transit_id": 99880494223873680,
+   "rv_used": true,
+   "solution_type": "SB1"
+  },
+  {
+   "transit_id": 106723650343695100,
+   "rv_used": true,
+   "solution_type": "SB1"
+  },
+  {
+   "transit_id": 108109889074558643,
+   "rv_used": true,
+   "solution_type": "SB1"
+  },
+  {
+   "transit_id": 116983079455093789,
+   "rv_used": true,
+   "solution_type": "SB1"
+  }
+ ]
+}
