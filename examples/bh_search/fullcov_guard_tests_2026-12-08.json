@@ -2,7 +2,7 @@
  "all_passed": true,
  "results": [
   {
-   "test": "baseline_row_passes",
+   "test": "baseline_row_verified",
    "passed": true
   },
   {
@@ -28,6 +28,21 @@
    "test": "dimension_vs_solution_type_stops_check",
    "passed": true,
    "detail": "dimension 14 != parameter count 12 for solution_type Orbital"
+  },
+  {
+   "test": "orbitalalternative_17dim_verified",
+   "passed": true,
+   "detail": "fitted=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16] all gates passed"
+  },
+  {
+   "test": "orbitalalternative_16dim_stops_check",
+   "passed": true,
+   "detail": "dimension 16 != parameter count 17 for solution_type OrbitalAlternative"
+  },
+  {
+   "test": "unknown_solution_type_is_unsupported",
+   "passed": true,
+   "detail": "solution_type OrbitalTypoUnknown has no established parameter order"
   }
  ]
 }

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Full-covariance MC for the 126 scan — v112 (ChatGPT v109-A,
-v110-A, v111-A, v112-A).
+"""Full-covariance MC for the 126 scan — v114 (ChatGPT v109-A,
+v110-A, v111-A, v112-A, v113-A).
 
 Discipline:
 - Consistency gates, all hard: bit_index bit length == n+1;
@@ -64,31 +64,40 @@ def fitted_from_nan(vec, n):
 
 
 def position_check(row):
-    """(ok, detail) — dimension gates first, then the FULL pairwise
-    check: bit length must be n+1, every fitted index must lie in
-    0..n-1, the finite count must equal |F|(|F|-1)/2, and R_ij is
-    finite iff both i and j are in the fitted set F. Any violation
-    fails the row; nothing is auto-corrected."""
+    """(status, detail) with status in {verified, mismatch,
+    unsupported}. unsupported means the solution_type has no
+    established parameter order in C.ORDERS, so the row cannot be
+    verified (not a data error). mismatch means a hard gate
+    failed: triangular length, dimension vs solution_type,
+    bit_index bit length == n+1, fitted indices in range, finite
+    count == |F|(|F|-1)/2, and the full pairwise check that R_ij
+    is finite iff both i and j are fitted. Nothing is
+    auto-corrected."""
     vec = row["correlations"]
+    st = row.get("solution_type")
+    if st not in C.ORDERS:
+        return "unsupported", f"solution_type {st} has no " \
+                              f"established parameter order"
     R = full_matrix(vec)
     if R is None:
-        return False, "vector length is not triangular"
+        return "mismatch", "vector length is not triangular"
     n = R.shape[0]
-    st = row.get("solution_type")
-    if st in C.ORDERS and n != len(C.ORDERS[st]):
-        return False, f"dimension {n} != parameter count " \
-                      f"{len(C.ORDERS[st])} for solution_type {st}"
+    if n != len(C.ORDERS[st]):
+        return "mismatch", f"dimension {n} != parameter count " \
+                           f"{len(C.ORDERS[st])} for solution_type {st}"
     bit_len = int(row["bit_index"]).bit_length()
     if bit_len != n + 1:
-        return False, f"bit_index bit length {bit_len} != n+1 ({n + 1})"
+        return "mismatch", f"bit_index bit length {bit_len} " \
+                           f"!= n+1 ({n + 1})"
     F = fitted_from_bits(row["bit_index"])
     if any(i >= n for i in F):
-        return False, f"fitted index out of range: {sorted(F)} vs n={n}"
+        return "mismatch", f"fitted index out of range: " \
+                           f"{sorted(F)} vs n={n}"
     finite = sum(1 for v in vec
                  if v is not None and math.isfinite(float(v)))
     if finite != len(F) * (len(F) - 1) // 2:
-        return False, f"finite count {finite} != |F|(|F|-1)/2 " \
-                      f"({len(F) * (len(F) - 1) // 2})"
+        return "mismatch", f"finite count {finite} != |F|(|F|-1)/2 " \
+                           f"({len(F) * (len(F) - 1) // 2})"
     bad = []
     for j in range(1, n):
         for i in range(j):
@@ -97,8 +106,9 @@ def position_check(row):
             if finite_ij != expect:
                 bad.append((i, j, finite_ij, expect))
     if bad:
-        return False, f"pairwise mismatches: {bad[:4]} (total {len(bad)})"
-    return True, f"fitted={sorted(F)} dimension+pairwise-verified"
+        return "mismatch", f"pairwise mismatches: {bad[:4]} " \
+                           f"(total {len(bad)})"
+    return "verified", f"fitted={sorted(F)} all gates passed"
 
 
 def main():
@@ -113,7 +123,7 @@ def main():
     for r in nss:
         if r.get("correlations") is None:
             continue
-        ok, detail = position_check(r)
+        status, detail = position_check(r)
         vec = r["correlations"]
         n_fit = bin(int(r["bit_index"])).count("1") - 1
         finite = sum(1 for v in vec
@@ -122,7 +132,9 @@ def main():
             "source_id": str(r["source_id"]),
             "solution_type": r["solution_type"],
             "count_consistent": finite == n_fit * (n_fit - 1) // 2,
-            "position_consistent": ok, "detail": detail})
+            "check_status": status,
+            "position_consistent": status == "verified",
+            "detail": detail})
 
     results, accounting = [], []
     for sid, rec in sorted(scan.items()):
@@ -137,6 +149,10 @@ def main():
             entry["status"] = "excluded_sb1_parameter_order_unestablished"
             accounting.append(entry)
             continue
+        if prim_type not in C.ORDERS:
+            entry["status"] = "excluded_unsupported_solution_type"
+            accounting.append(entry)
+            continue
         sols = [r for r in nss if str(r["source_id"]) == sid]
         prim = next((s for s in sols if s["solution_type"] == prim_type),
                     None)
@@ -144,9 +160,11 @@ def main():
             entry["status"] = "excluded_no_correlations"
             accounting.append(entry)
             continue
-        ok, detail = position_check(prim)
-        if not ok:
-            entry["status"] = "excluded_position_mismatch"
+        status, detail = position_check(prim)
+        if status != "verified":
+            entry["status"] = ("excluded_position_mismatch"
+                               if status == "mismatch"
+                               else "excluded_unsupported_solution_type")
             entry["detail"] = detail
             accounting.append(entry)
             continue
@@ -192,7 +210,7 @@ def main():
         results.append(entry)
         accounting.append(entry)
 
-    out = {"generator": "analyze_fullcov_126.py v113",
+    out = {"generator": "analyze_fullcov_126.py v114",
            "generated_at": datetime.datetime.now(
                datetime.timezone(datetime.timedelta(hours=9))
            ).isoformat(),
