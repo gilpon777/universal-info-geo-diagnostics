@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-10",
+  "correction": "void centres converted equatorial (RA,Dec) -> galactic (l,b); old isw_stack.py stacked equatorial values as galactic",
+  "design_unchanged": "selection, smoothing, bins, compensated aperture, 200 random controls, seed 20261112",
+  "n_voids": 441,
+  "theta_median_deg": 4.676083411820783,
+  "coordinate_offset_median_deg": 71.27621143416937,
+  "bin_centers_r_over_Rv": [
+    0.15,
+    0.4,
+    0.6,
+    0.7749999999999999,
+    0.925,
+    1.125,
+    1.375,
+    1.75
+  ],
+  "profile_uK": [
+    3.5357509531094866,
+    3.1107089583915637,
+    2.6887751007517027,
+    3.435677314531176,
+    3.1356966547821874,
+    3.3779198758755156,
+    3.1532555481675115,
+    2.8321334928639605
+  ],
+  "random_profile_mean_uK": [
+    3.8296142116078333,
+    3.8431032856062113,
+    3.796372990492874,
+    3.7449411568101056,
+    3.738796899411515,
+    3.742422523662829,
+    3.6187675761536324,
+    3.483135807411978
+  ],
+  "random_profile_std_uK": [
+    2.2816336238761274,
+    1.9063533827188874,
+    1.6489114325543945,
+    1.4152443007616309,
+    1.3166256997619674,
+    1.1895028522033335,
+    1.0853806105971027,
+    1.007703416598626
+  ],
+  "compensated_aperture_uK": 0.23156715166477781,
+  "compensated_random_std_uK": 1.1071486929788605,
+  "compensated_random_mean_uK": 0.24827439686780306,
+  "compensated_p_two_sided": 0.8557213930348259,
+  "significance_sigma": 0.20915632483088634,
+  "central_bin_uK": 3.5357509531094866,
+  "central_bin_sigma": 1.5496576295640385,
+  "per_void_comp_std_uK": 24.469544778966927,
+  "wrong_coordinate_control_compensated_uK": -0.14754910278017203,
+  "wrong_coordinate_control_profile_uK": [
+    -0.9384632014240707,
+    -0.6390059067680793,
+    -0.7521182839297436,
+    -0.6673070156585922,
+    -1.1732486823421364,
+    -1.0095249027599982,
+    -1.004402247083366,
+    -0.21548087212739087
+  ],
+  "old_record_compensated_uK": -0.14754910278017203,
+  "old_record_random_std_uK": 1.299265087488509
+}
