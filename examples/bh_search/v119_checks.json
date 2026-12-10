@@ -1,0 +1,23 @@
+{
+  "A_offset": {
+    "median_formula_deg": 71.27621143416937,
+    "median_skycoord_deg": 71.27621143416937,
+    "max_abs_diff_deg": 3.552713678800501e-14
+  },
+  "BC_isw_footprint_randoms": {
+    "n_stacks": 200,
+    "mean_uK": -0.29787561767582815,
+    "std_uK": 1.1159683457777196,
+    "real_uK": 0.23156715166477781,
+    "delta_uK": 0.529442769340606,
+    "empirical_p_vs_random_mean": 0.6169154228855721,
+    "percentile": 68.5,
+    "old_design_random_mean_uK": 0.24827439686780306,
+    "old_design_random_std_uK": 1.1071486929788605
+  },
+  "D_gamma_geometry": {
+    "max_abs_dphi_rad": 3.2862601528904634e-14,
+    "A_gamma_old_formula": -0.0005703207026272063,
+    "A_gamma_new_formula": -0.0005703207026272063
+  }
+}
