@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Synthetic guard tests for analyze_fullcov_126 (v115).
+"""Synthetic guard tests for analyze_fullcov_126 (v116).
 
 1. Baseline real row -> verified.
 2. NaN position moved -> mismatch.
@@ -118,6 +118,41 @@ results.append({"test": "unknown_primary_excluded_without_mc",
                 == "excluded_unsupported_solution_type"
                 and not out_syn["results"],
                 "detail": acc["status"]})
+
+def unk_row(**kw):
+    base = {"source_id": "0", "solution_type": "OrbitalTypoUnknown",
+            "bit_index": (1 << 13) - 1,
+            "correlations": [0.01] * (12 * 11 // 2)}
+    base.update(kw)
+    return base
+
+
+# unknown type, triangular but bit_index length wrong
+st, dt = A.position_check(unk_row(bit_index=(1 << 12) - 1))
+results.append({"test": "unknown_type_bit_mismatch_invalid",
+                "passed": st == "unsupported_invalid_structure",
+                "detail": dt})
+# unknown type, finite count inconsistent with fitted count
+vec = [0.01] * (12 * 11 // 2)
+vec[0] = None
+st, dt = A.position_check(unk_row(correlations=vec))
+results.append({"test": "unknown_type_count_mismatch_invalid",
+                "passed": st == "unsupported_invalid_structure",
+                "detail": dt})
+# unknown type, fitted pair missing (count kept by moving a value)
+vec = [None] + [0.01] * (12 * 11 // 2 - 1)
+st, dt = A.position_check(unk_row(
+    bit_index=((1 << 13) - 1) & ~(1 << 5), correlations=vec))
+results.append({"test": "unknown_type_pairwise_mismatch_invalid",
+                "passed": st == "unsupported_invalid_structure",
+                "detail": dt})
+# unknown type, correlation outside [-1, 1]
+vec = [0.01] * (12 * 11 // 2)
+vec[3] = 1.5
+st, dt = A.position_check(unk_row(correlations=vec))
+results.append({"test": "unknown_type_corr_out_of_range_invalid",
+                "passed": st == "unsupported_invalid_structure",
+                "detail": dt})
 
 out = {"all_passed": all(r["passed"] for r in results),
        "results": results}

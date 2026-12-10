@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Full-covariance MC for the 126 scan — v115 (ChatGPT v109-A,
-v110-A, v111-A, v112-A, v113-A, v114-A).
+"""Full-covariance MC for the 126 scan — v116 (ChatGPT v109-A,
+v110-A, v111-A, v112-A, v113-A, v114-A, v115-A).
 
 Discipline:
 - Consistency gates, all hard: bit_index bit length == n+1;
@@ -66,46 +66,42 @@ def fitted_from_nan(vec, n):
 def position_check(row):
     """(status, detail) with status in {verified, mismatch,
     unsupported_valid_structure, unsupported_invalid_structure}.
-    The triangular-structure check runs first for every row.
-    unsupported means the solution_type has no established
-    parameter order in C.ORDERS, so the parameter semantics
-    cannot be verified (not a data error); the suffix records
-    whether the vector structure itself was valid. mismatch
-    means a hard gate failed: dimension vs solution_type,
-    bit_index bit length == n+1, fitted indices in range, finite
-    count == |F|(|F|-1)/2, and the full pairwise check that
-    R_ij is finite iff both i and j are fitted. Nothing is
+
+    Common structure gates run for EVERY row, known type or not:
+    triangular vector length; bit_index bit length == n+1;
+    fitted indices in range; finite count == |F|(|F|-1)/2; the
+    full pairwise check (R_ij finite iff both i and j fitted);
+    and every finite correlation within [-1, 1]. A failure is
+    mismatch for a known type and unsupported_invalid_structure
+    for an unknown one. If all structure gates pass, an unknown
+    type (no established parameter order in C.ORDERS) is
+    unsupported_valid_structure — structure sound, semantics
+    unverified, not a data error — and a known type must also
+    match its parameter count to be verified. Nothing is
     auto-corrected."""
     vec = row["correlations"]
-    R = full_matrix(vec)
     st = row.get("solution_type")
-    if st not in C.ORDERS:
-        if R is None:
-            return "unsupported_invalid_structure", \
-                f"solution_type {st} unverifiable and vector " \
-                f"length is not triangular"
-        return "unsupported_valid_structure", \
-            f"solution_type {st} has no established parameter " \
-            f"order; vector structure is triangular (n={R.shape[0]})"
+    known = st in C.ORDERS
+
+    def fail(detail):
+        return ("mismatch" if known
+                else "unsupported_invalid_structure"), detail
+
+    R = full_matrix(vec)
     if R is None:
-        return "mismatch", "vector length is not triangular"
+        return fail("vector length is not triangular")
     n = R.shape[0]
-    if n != len(C.ORDERS[st]):
-        return "mismatch", f"dimension {n} != parameter count " \
-                           f"{len(C.ORDERS[st])} for solution_type {st}"
     bit_len = int(row["bit_index"]).bit_length()
     if bit_len != n + 1:
-        return "mismatch", f"bit_index bit length {bit_len} " \
-                           f"!= n+1 ({n + 1})"
+        return fail(f"bit_index bit length {bit_len} != n+1 ({n + 1})")
     F = fitted_from_bits(row["bit_index"])
     if any(i >= n for i in F):
-        return "mismatch", f"fitted index out of range: " \
-                           f"{sorted(F)} vs n={n}"
+        return fail(f"fitted index out of range: {sorted(F)} vs n={n}")
     finite = sum(1 for v in vec
                  if v is not None and math.isfinite(float(v)))
     if finite != len(F) * (len(F) - 1) // 2:
-        return "mismatch", f"finite count {finite} != |F|(|F|-1)/2 " \
-                           f"({len(F) * (len(F) - 1) // 2})"
+        return fail(f"finite count {finite} != |F|(|F|-1)/2 "
+                    f"({len(F) * (len(F) - 1) // 2})")
     bad = []
     for j in range(1, n):
         for i in range(j):
@@ -113,9 +109,17 @@ def position_check(row):
             expect = (i in F) and (j in F)
             if finite_ij != expect:
                 bad.append((i, j, finite_ij, expect))
+            elif finite_ij and abs(R[i, j]) > 1.0:
+                bad.append((i, j, float(R[i, j]), "outside [-1,1]"))
     if bad:
-        return "mismatch", f"pairwise mismatches: {bad[:4]} " \
-                           f"(total {len(bad)})"
+        return fail(f"pairwise mismatches: {bad[:4]} (total {len(bad)})")
+    if not known:
+        return "unsupported_valid_structure", \
+            f"solution_type {st} has no established parameter " \
+            f"order; all structure gates passed (n={n})"
+    if n != len(C.ORDERS[st]):
+        return "mismatch", f"dimension {n} != parameter count " \
+                           f"{len(C.ORDERS[st])} for solution_type {st}"
     return "verified", f"fitted={sorted(F)} all gates passed"
 
 
@@ -146,6 +150,9 @@ def main(nss_rows=None, scan_rows=None, out_path=None):
             "solution_type": r["solution_type"],
             "count_consistent": finite == n_fit * (n_fit - 1) // 2,
             "check_status": status,
+            "structure_consistent": status in (
+                "verified", "unsupported_valid_structure"),
+            "parameter_semantics_verified": status == "verified",
             "position_consistent": status == "verified",
             "detail": detail})
 
@@ -223,7 +230,7 @@ def main(nss_rows=None, scan_rows=None, out_path=None):
         results.append(entry)
         accounting.append(entry)
 
-    out = {"generator": "analyze_fullcov_126.py v115",
+    out = {"generator": "analyze_fullcov_126.py v116",
            "generated_at": datetime.datetime.now(
                datetime.timezone(datetime.timedelta(hours=9))
            ).isoformat(),
@@ -232,21 +239,21 @@ def main(nss_rows=None, scan_rows=None, out_path=None):
            "accounting": accounting, "results": results}
     json.dump(out, open(out_path or BASE / "bh126_fullcov_2026-12-07.json",
                         "w"), ensure_ascii=False, indent=1)
-    return out
     import collections
     print("accounting:", dict(collections.Counter(
         a["status"] for a in accounting)))
-    print("position consistent:",
-          sum(c["position_consistent"] for c in consistency),
-          "/", len(consistency))
+    print("check_status:", dict(collections.Counter(
+        c["check_status"] for c in consistency)))
     oc = [r["official_comparison_different_quantity"] for r in results]
     print("official containment (different quantity): indep",
           sum(o["inside_independent"] for o in oc), "-> fullcov",
           sum(o["inside_fullcov"] for o in oc), f"(of {len(oc)})")
     wr = [r["method_comparison_same_quantity"]["width_ratio"]
           for r in results if r["method_comparison_same_quantity"]]
-    print(f"width ratio fullcov/indep: median {np.median(wr):.3f}, "
-          f"range [{min(wr):.3f}, {max(wr):.3f}]")
+    if wr:
+        print(f"width ratio fullcov/indep: median {np.median(wr):.3f}, "
+              f"range [{min(wr):.3f}, {max(wr):.3f}]")
+    return out
 
 
 if __name__ == "__main__":

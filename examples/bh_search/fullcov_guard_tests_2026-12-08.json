@@ -42,17 +42,37 @@
   {
    "test": "unknown_solution_type_is_unsupported_valid",
    "passed": true,
-   "detail": "solution_type OrbitalTypoUnknown has no established parameter order; vector structure is triangular (n=12)"
+   "detail": "solution_type OrbitalTypoUnknown has no established parameter order; all structure gates passed (n=12)"
   },
   {
    "test": "unknown_type_broken_vector_is_unsupported_invalid",
    "passed": true,
-   "detail": "solution_type OrbitalTypoUnknown unverifiable and vector length is not triangular"
+   "detail": "vector length is not triangular"
   },
   {
    "test": "unknown_primary_excluded_without_mc",
    "passed": true,
    "detail": "excluded_unsupported_solution_type"
+  },
+  {
+   "test": "unknown_type_bit_mismatch_invalid",
+   "passed": true,
+   "detail": "bit_index bit length 12 != n+1 (13)"
+  },
+  {
+   "test": "unknown_type_count_mismatch_invalid",
+   "passed": true,
+   "detail": "finite count 65 != |F|(|F|-1)/2 (66)"
+  },
+  {
+   "test": "unknown_type_pairwise_mismatch_invalid",
+   "passed": true,
+   "detail": "finite count 65 != |F|(|F|-1)/2 (55)"
+  },
+  {
+   "test": "unknown_type_corr_out_of_range_invalid",
+   "passed": true,
+   "detail": "pairwise mismatches: [(0, 3, 1.5, 'outside [-1,1]')] (total 1)"
   }
  ]
 }
