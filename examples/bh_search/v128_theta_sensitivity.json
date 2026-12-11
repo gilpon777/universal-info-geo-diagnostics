@@ -1,0 +1,77 @@
+{
+ "n_voids": 441,
+ "n_streams": 21,
+ "theta_median_deg": {
+  "current": 4.676083411820783,
+  "comoving": 4.28067938381589
+ },
+ "theta_ratio_comoving_over_current": {
+  "median": 0.9192538220923991,
+  "min": 0.9013289747430975,
+  "max": 0.9787485527415811
+ },
+ "current": {
+  "real_fracs": [
+   0.0,
+   1.0,
+   1.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "real_count_gt09": 5,
+  "real_mean_frac": 0.23809523809523808,
+  "random_count_mean": 1.515,
+  "random_count_max": 4,
+  "random_count_ge_real": 0,
+  "random_mean_frac": 0.08954365079365079,
+  "n_random": 200
+ },
+ "comoving": {
+  "real_fracs": [
+   0.0,
+   1.0,
+   1.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "real_count_gt09": 5,
+  "real_mean_frac": 0.23809523809523808,
+  "random_count_mean": 1.5,
+  "random_count_max": 4,
+  "random_count_ge_real": 0,
+  "random_mean_frac": 0.08817460317460317,
+  "n_random": 200
+ }
+}
