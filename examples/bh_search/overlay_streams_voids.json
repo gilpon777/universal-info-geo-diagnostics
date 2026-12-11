@@ -1,0 +1,317 @@
+[
+ {
+  "name": "Patuxent",
+  "kind": "strong",
+  "dist_kpc": 9.6,
+  "track_deg": 12.366382993886253,
+  "frac_track_inside_void": 0.0,
+  "min_ratio": 5.387230933197018,
+  "nearest_void": {
+   "ra": 192.251771118788,
+   "dec": 18.541292157275453,
+   "z": 0.042289503953132926,
+   "theta_deg": 21.28589277153481,
+   "sep_deg": 114.67201997952714
+  }
+ },
+ {
+  "name": "Yaqui",
+  "kind": "strong",
+  "dist_kpc": 14.3,
+  "track_deg": 16.39795116171325,
+  "frac_track_inside_void": 1.0,
+  "min_ratio": 0.01482514929425681,
+  "nearest_void": {
+   "ra": 233.15603900899026,
+   "dec": 6.221661593879732,
+   "z": 0.09321542410059962,
+   "theta_deg": 5.348294425921885,
+   "sep_deg": 0.07928926333393346
+  }
+ },
+ {
+  "name": "Potomac",
+  "kind": "strong",
+  "dist_kpc": 19.7,
+  "track_deg": 33.93272617241324,
+  "frac_track_inside_void": 1.0,
+  "min_ratio": 0.0631450293983369,
+  "nearest_void": {
+   "ra": 229.45070318562674,
+   "dec": 10.482579579967696,
+   "z": 0.08838357375939197,
+   "theta_deg": 5.628761003404043,
+   "sep_deg": 0.3554282790361606
+  }
+ },
+ {
+  "name": "Brazos",
+  "kind": "strong",
+  "dist_kpc": 15.8,
+  "track_deg": 14.993412194261838,
+  "frac_track_inside_void": 1.0,
+  "min_ratio": 0.0050087590506137135,
+  "nearest_void": {
+   "ra": 234.07403903094487,
+   "dec": 11.093375964380993,
+   "z": 0.06273940528313468,
+   "theta_deg": 13.01638792174723,
+   "sep_deg": 0.06519595080935046
+  }
+ },
+ {
+  "name": "Mfolozi",
+  "kind": "strong",
+  "dist_kpc": 15.8,
+  "track_deg": 22.070089171299404,
+  "frac_track_inside_void": 0.0,
+  "min_ratio": 6.13256893933282,
+  "nearest_void": {
+   "ra": 192.251771118788,
+   "dec": 18.541292157275453,
+   "z": 0.042289503953132926,
+   "theta_deg": 21.28589277153481,
+   "sep_deg": 130.5372048566834
+  }
+ },
+ {
+  "name": "Yahara",
+  "kind": "strong",
+  "dist_kpc": 11.7,
+  "track_deg": 7.071767288086806,
+  "frac_track_inside_void": 0.0,
+  "min_ratio": 6.246243622835466,
+  "nearest_void": {
+   "ra": 192.251771118788,
+   "dec": 18.541292157275453,
+   "z": 0.042289503953132926,
+   "theta_deg": 21.28589277153481,
+   "sep_deg": 132.95687198055884
+  }
+ },
+ {
+  "name": "Retaruke",
+  "kind": "strong",
+  "dist_kpc": 31.5,
+  "track_deg": 18.023893321673672,
+  "frac_track_inside_void": 0.0,
+  "min_ratio": 3.493735726835204,
+  "nearest_void": {
+   "ra": 133.20616760555174,
+   "dec": 15.724888835761256,
+   "z": 0.0441241876463,
+   "theta_deg": 16.222823193215238,
+   "sep_deg": 56.678256980266845
+  }
+ },
+ {
+  "name": "Phoenix ext.",
+  "kind": "ext",
+  "dist_kpc": 12.7,
+  "track_deg": 9.368510940900574,
+  "frac_track_inside_void": 0.0,
+  "min_ratio": 5.17082334188676,
+  "nearest_void": {
+   "ra": 146.2420204173492,
+   "dec": 37.8588325927221,
+   "z": 0.033515244770989515,
+   "theta_deg": 21.04330139379716,
+   "sep_deg": 108.81119403740456
+  }
+ },
+ {
+  "name": "Ravi ext.",
+  "kind": "ext",
+  "dist_kpc": 21.1,
+  "track_deg": 16.010018434973073,
+  "frac_track_inside_void": 0.0,
+  "min_ratio": 6.519426651120324,
+  "nearest_void": {
+   "ra": 192.251771118788,
+   "dec": 18.541292157275453,
+   "z": 0.042289503953132926,
+   "theta_deg": 21.28589277153481,
+   "sep_deg": 138.7718166276335
+  }
+ },
+ {
+  "name": "SGP-S ext.",
+  "kind": "ext",
+  "dist_kpc": 11.3,
+  "track_deg": 14.0,
+  "frac_track_inside_void": 0.0,
+  "min_ratio": 5.958017820318615,
+  "nearest_void": {
+   "ra": 146.2420204173492,
+   "dec": 37.8588325927221,
+   "z": 0.033515244770989515,
+   "theta_deg": 21.04330139379716,
+   "sep_deg": 125.37636470257904
+  }
+ },
+ {
+  "name": "Allegheny",
+  "kind": "additional",
+  "dist_kpc": 13.6,
+  "track_deg": 7.742015472413309,
+  "frac_track_inside_void": 0.0,
+  "min_ratio": 2.3445133528399418,
+  "nearest_void": {
+   "ra": 133.20616760555174,
+   "dec": 15.724888835761256,
+   "z": 0.0441241876463,
+   "theta_deg": 16.222823193215238,
+   "sep_deg": 38.034625597254625
+  }
+ },
+ {
+  "name": "Bandon",
+  "kind": "additional",
+  "dist_kpc": 14.7,
+  "track_deg": 6.036754666118134,
+  "frac_track_inside_void": 0.0,
+  "min_ratio": 5.9021645505806655,
+  "nearest_void": {
+   "ra": 192.251771118788,
+   "dec": 18.541292157275453,
+   "z": 0.042289503953132926,
+   "theta_deg": 21.28589277153481,
+   "sep_deg": 125.632841743614
+  }
+ },
+ {
+  "name": "Magothy",
+  "kind": "additional",
+  "dist_kpc": 16.7,
+  "track_deg": 10.513811169494685,
+  "frac_track_inside_void": 0.0,
+  "min_ratio": 5.190807696695637,
+  "nearest_void": {
+   "ra": 146.2420204173492,
+   "dec": 37.8588325927221,
+   "z": 0.033515244770989515,
+   "theta_deg": 21.04330139379716,
+   "sep_deg": 109.23173083880832
+  }
+ },
+ {
+  "name": "Spiti",
+  "kind": "additional",
+  "dist_kpc": 9.4,
+  "track_deg": 4.56665713624775,
+  "frac_track_inside_void": 0.0,
+  "min_ratio": 4.169658522275305,
+  "nearest_void": {
+   "ra": 133.20616760555174,
+   "dec": 15.724888835761256,
+   "z": 0.0441241876463,
+   "theta_deg": 16.222823193215238,
+   "sep_deg": 67.6436329829554
+  }
+ },
+ {
+  "name": "Soan",
+  "kind": "additional",
+  "dist_kpc": 17.4,
+  "track_deg": 18.034598166061276,
+  "frac_track_inside_void": 1.0,
+  "min_ratio": 0.04243052855325965,
+  "nearest_void": {
+   "ra": 233.5311194451508,
+   "dec": 8.439591448125755,
+   "z": 0.029621728851366106,
+   "theta_deg": 10.539895431165212,
+   "sep_deg": 0.44721333404042646
+  }
+ },
+ {
+  "name": "Skagit",
+  "kind": "additional",
+  "dist_kpc": 13.1,
+  "track_deg": 10.993725065211267,
+  "frac_track_inside_void": 0.0,
+  "min_ratio": 2.296557221623615,
+  "nearest_void": {
+   "ra": 192.251771118788,
+   "dec": 18.541292157275453,
+   "z": 0.042289503953132926,
+   "theta_deg": 21.28589277153481,
+   "sep_deg": 48.88427076317417
+  }
+ },
+ {
+  "name": "Schuylkill",
+  "kind": "additional",
+  "dist_kpc": 21.5,
+  "track_deg": 13.533894248087767,
+  "frac_track_inside_void": 1.0,
+  "min_ratio": 0.03488721134734517,
+  "nearest_void": {
+   "ra": 214.42072680788021,
+   "dec": 15.536744754753046,
+   "z": 0.09675579193395903,
+   "theta_deg": 3.9432815844615283,
+   "sep_deg": 0.13757009803920348
+  }
+ },
+ {
+  "name": "Skykomish",
+  "kind": "additional",
+  "dist_kpc": 10.5,
+  "track_deg": 7.028761249233203,
+  "frac_track_inside_void": 0.0,
+  "min_ratio": 6.236920134741186,
+  "nearest_void": {
+   "ra": 192.251771118788,
+   "dec": 18.541292157275453,
+   "z": 0.042289503953132926,
+   "theta_deg": 21.28589277153481,
+   "sep_deg": 132.75841321272733
+  }
+ },
+ {
+  "name": "Mula Mutha",
+  "kind": "additional",
+  "dist_kpc": 9.1,
+  "track_deg": 16.95454372583471,
+  "frac_track_inside_void": 0.0,
+  "min_ratio": 4.219167411377276,
+  "nearest_void": {
+   "ra": 133.20616760555174,
+   "dec": 15.724888835761256,
+   "z": 0.0441241876463,
+   "theta_deg": 16.222823193215238,
+   "sep_deg": 68.44680693734917
+  }
+ },
+ {
+  "name": "Anacostia",
+  "kind": "additional",
+  "dist_kpc": 14.1,
+  "track_deg": 5.0920400692002925,
+  "frac_track_inside_void": 0.0,
+  "min_ratio": 5.388081326784503,
+  "nearest_void": {
+   "ra": 146.2420204173492,
+   "dec": 37.8588325927221,
+   "z": 0.033515244770989515,
+   "theta_deg": 21.04330139379716,
+   "sep_deg": 113.3830192938168
+  }
+ },
+ {
+  "name": "Monongahela",
+  "kind": "additional",
+  "dist_kpc": 12.8,
+  "track_deg": 13.883321006277672,
+  "frac_track_inside_void": 0.0,
+  "min_ratio": 1.4961655700443712,
+  "nearest_void": {
+   "ra": 192.251771118788,
+   "dec": 18.541292157275453,
+   "z": 0.042289503953132926,
+   "theta_deg": 21.28589277153481,
+   "sep_deg": 31.847219892426743
+  }
+ }
+]
