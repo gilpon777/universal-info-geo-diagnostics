@@ -1,0 +1,306 @@
+{
+ "rows": [
+  {
+   "name": "Patuxent",
+   "length_deg": 12.366382993886244,
+   "on_track": 0,
+   "controls": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "control_mean": 0.0
+  },
+  {
+   "name": "Yaqui",
+   "length_deg": 16.39795116171324,
+   "on_track": 2132,
+   "controls": [
+    1865,
+    2063,
+    2103,
+    2257,
+    1872,
+    2155
+   ],
+   "control_mean": 2052.5
+  },
+  {
+   "name": "Potomac",
+   "length_deg": 33.93272617241324,
+   "on_track": 3810,
+   "controls": [
+    3275,
+    3292,
+    3440,
+    3184,
+    3473,
+    2961
+   ],
+   "control_mean": 3270.8333333333335
+  },
+  {
+   "name": "Brazos",
+   "length_deg": 14.993412194261854,
+   "on_track": 1401,
+   "controls": [
+    1441,
+    1434,
+    1590,
+    1781,
+    1859,
+    2103
+   ],
+   "control_mean": 1701.3333333333333
+  },
+  {
+   "name": "Mfolozi",
+   "length_deg": 22.070089171299404,
+   "on_track": 0,
+   "controls": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "control_mean": 0.0
+  },
+  {
+   "name": "Yahara",
+   "length_deg": 7.071767288086844,
+   "on_track": 0,
+   "controls": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "control_mean": 0.0
+  },
+  {
+   "name": "Retaruke",
+   "length_deg": 18.023893321673683,
+   "on_track": 0,
+   "controls": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "control_mean": 0.0
+  },
+  {
+   "name": "Phoenix ext.",
+   "length_deg": 9.368510940900553,
+   "on_track": 0,
+   "controls": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "control_mean": 0.0
+  },
+  {
+   "name": "Ravi ext.",
+   "length_deg": 16.010018434973052,
+   "on_track": 0,
+   "controls": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "control_mean": 0.0
+  },
+  {
+   "name": "SGP-S ext.",
+   "length_deg": 14.0,
+   "on_track": 0,
+   "controls": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "control_mean": 0.0
+  },
+  {
+   "name": "Allegheny",
+   "length_deg": 7.7420154724133186,
+   "on_track": 0,
+   "controls": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "control_mean": 0.0
+  },
+  {
+   "name": "Bandon",
+   "length_deg": 6.036754666118216,
+   "on_track": 0,
+   "controls": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "control_mean": 0.0
+  },
+  {
+   "name": "Magothy",
+   "length_deg": 10.513811169494714,
+   "on_track": 0,
+   "controls": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "control_mean": 0.0
+  },
+  {
+   "name": "Spiti",
+   "length_deg": 4.566657136247717,
+   "on_track": 0,
+   "controls": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "control_mean": 0.0
+  },
+  {
+   "name": "Soan",
+   "length_deg": 18.034598166061272,
+   "on_track": 2362,
+   "controls": [
+    2038,
+    1952,
+    2712,
+    2306,
+    1690,
+    2145
+   ],
+   "control_mean": 2140.5
+  },
+  {
+   "name": "Skagit",
+   "length_deg": 10.993725065211228,
+   "on_track": 0,
+   "controls": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "control_mean": 0.0
+  },
+  {
+   "name": "Schuylkill",
+   "length_deg": 13.533894248087725,
+   "on_track": 1513,
+   "controls": [
+    1841,
+    1795,
+    1303,
+    1417,
+    1785,
+    1296
+   ],
+   "control_mean": 1572.8333333333333
+  },
+  {
+   "name": "Skykomish",
+   "length_deg": 7.0287612492332245,
+   "on_track": 0,
+   "controls": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "control_mean": 0.0
+  },
+  {
+   "name": "Mula Mutha",
+   "length_deg": 16.954543725834682,
+   "on_track": 0,
+   "controls": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "control_mean": 0.0
+  },
+  {
+   "name": "Anacostia",
+   "length_deg": 5.092040069200246,
+   "on_track": 0,
+   "controls": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "control_mean": 0.0
+  },
+  {
+   "name": "Monongahela",
+   "length_deg": 13.883321006277653,
+   "on_track": 0,
+   "controls": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "control_mean": 0.0
+  }
+ ],
+ "total_on": 11218,
+ "control_mean_total": 10738.0,
+ "covered": {
+  "n": 5,
+  "on": 11218,
+  "control_mean": 10738.0,
+  "ratio": 1.0447010616502141
+ }
+}
