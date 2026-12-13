@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-13",
+  "n_voids": 441,
+  "theta_comoving_deg_median": 4.28067938381589,
+  "design": "150 stacks x 441 NSA centres |b|>20, theta resampled, NSIDE256, seed 20261210 (v133 footprint randoms); theta x multiplier",
+  "real_design": "441 void centres, NSIDE512, theta_comoving x multiplier",
+  "note": "aperture scan only; no significance evaluation",
+  "rows": [
+    {
+      "multiplier": 0.5,
+      "theta_median_deg": 2.140339691907945,
+      "control": {
+        "centre": 6.937009526179541e-05,
+        "stack_std": 0.0005590165773831768,
+        "se_of_centre": 4.5643512411528346e-05,
+        "n_stacks": 150
+      },
+      "real_kappa": {
+        "mean": -0.0014644563322384748,
+        "jackknife_sigma": 0.000646302787363043
+      },
+      "real_minus_control_centre": -0.0015338264275002703
+    },
+    {
+      "multiplier": 0.75,
+      "theta_median_deg": 3.2105095378619177,
+      "control": {
+        "centre": 8.616260423264994e-05,
+        "stack_std": 0.0004908694287168792,
+        "se_of_centre": 4.00793210229278e-05,
+        "n_stacks": 150
+      },
+      "real_kappa": {
+        "mean": -0.0008251512419797872,
+        "jackknife_sigma": 0.000479471600820852
+      },
+      "real_minus_control_centre": -0.0009113138462124371
+    },
+    {
+      "multiplier": 1.0,
+      "theta_median_deg": 4.28067938381589,
+      "control": {
+        "centre": 0.00027152921702507695,
+        "stack_std": 0.00040241838827242765,
+        "se_of_centre": 3.285732381268833e-05,
+        "n_stacks": 150
+      },
+      "real_kappa": {
+        "mean": -0.0003704991640402801,
+        "jackknife_sigma": 0.0004385189487288699
+      },
+      "real_minus_control_centre": -0.000642028381065357
+    },
+    {
+      "multiplier": 1.25,
+      "theta_median_deg": 5.350849229769863,
+      "control": {
+        "centre": 0.00045775644883209527,
+        "stack_std": 0.0003708802043770716,
+        "se_of_centre": 3.028224188076552e-05,
+        "n_stacks": 150
+      },
+      "real_kappa": {
+        "mean": 0.00038472135507900844,
+        "jackknife_sigma": 0.0003692835071632325
+      },
+      "real_minus_control_centre": -7.303509375308683e-05,
+      "control_paired_delta_vs_mult1": {
+        "centre": 0.0001862272318070184,
+        "stack_std": 0.0002664481768164562,
+        "se_of_centre": 2.1755402536506268e-05,
+        "n_stacks": 150
+      }
+    },
+    {
+      "multiplier": 1.5,
+      "theta_median_deg": 6.4210190757238355,
+      "control": {
+        "centre": 0.0007081408617110235,
+        "stack_std": 0.0003063154286174102,
+        "se_of_centre": 2.5010550015152637e-05,
+        "n_stacks": 150
+      },
+      "real_kappa": {
+        "mean": 0.000772369493471365,
+        "jackknife_sigma": 0.0003408474445078695
+      },
+      "real_minus_control_centre": 6.422863176034146e-05,
+      "control_paired_delta_vs_mult1": {
+        "centre": 0.00043661164468594655,
+        "stack_std": 0.0003366341054262476,
+        "se_of_centre": 2.7486059610419483e-05,
+        "n_stacks": 150
+      }
+    },
+    {
+      "multiplier": 2.0,
+      "theta_median_deg": 8.56135876763178,
+      "control": {
+        "centre": 0.0014792646423734117,
+        "stack_std": 0.0003137464612368453,
+        "se_of_centre": 2.5617291287805754e-05,
+        "n_stacks": 150
+      },
+      "real_kappa": {
+        "mean": 0.0013951249621704646,
+        "jackknife_sigma": 0.00032707310156802324
+      },
+      "real_minus_control_centre": -8.413968020294714e-05,
+      "control_paired_delta_vs_mult1": {
+        "centre": 0.0012077354253483348,
+        "stack_std": 0.0004324288308376835,
+        "se_of_centre": 3.5307666187354256e-05,
+        "n_stacks": 150
+      }
+    }
+  ],
+  "gates": {
+    "recorded_control_centre_mult1": 0.0002715,
+    "recorded_real_comoving": -0.0003704991640402801
+  }
+}
