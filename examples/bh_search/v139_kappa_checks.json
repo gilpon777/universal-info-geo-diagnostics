@@ -1,0 +1,426 @@
+{
+  "date": "2026-12-14",
+  "n_voids": 441,
+  "note": "checks only; no significance evaluation",
+  "real_all_mults_nside256": {
+    "design": "real 441 voids comoving theta NSIDE256; control = v136 draws seed 20261210, 150 stacks",
+    "multipliers": [
+      0.5,
+      0.75,
+      1.0,
+      1.25,
+      1.5,
+      2.0
+    ],
+    "real": [
+      -0.001527345174887715,
+      -0.0008414317277582978,
+      -0.00040245572775126346,
+      0.00038865929982982174,
+      0.0007676583120144997,
+      0.0013904780729507014
+    ],
+    "real_jackknife_se": [
+      0.0006421503361907191,
+      0.00047929405648792107,
+      0.0004383130275691181,
+      0.00036828351269514465,
+      0.0003414226444946935,
+      0.0003275239800883379
+    ],
+    "control_centre": [
+      6.937009526179535e-05,
+      8.616260423264994e-05,
+      0.000271529217025077,
+      0.0004577564488320955,
+      0.0007081408617110237,
+      0.0014792646423734117
+    ],
+    "control_centre_se": [
+      4.5643512411528325e-05,
+      4.0079321022927805e-05,
+      3.285732381268832e-05,
+      3.0282241880765528e-05,
+      2.501055001515263e-05,
+      2.5617291287805758e-05
+    ],
+    "real_minus_centre": [
+      -0.0015967152701495105,
+      -0.0009275943319909477,
+      -0.0006739849447763405,
+      -6.909714900227374e-05,
+      5.9517450303475964e-05,
+      -8.878656942271036e-05
+    ]
+  },
+  "stratified_2d_mult1": {
+    "design": "150 stacks seed 20261215; per |b|x|beta| cell centre count = void count; centres NSA pool in cell; theta from voids in cell; NSIDE256 mult1",
+    "abs_b_bands": [
+      [
+        20,
+        30
+      ],
+      [
+        30,
+        45
+      ],
+      [
+        45,
+        60
+      ],
+      [
+        60,
+        90
+      ]
+    ],
+    "abs_beta_bands": [
+      [
+        0,
+        20
+      ],
+      [
+        20,
+        40
+      ],
+      [
+        40,
+        60
+      ],
+      [
+        60,
+        90
+      ]
+    ],
+    "void_cell_counts": [
+      [
+        31,
+        1,
+        0,
+        0
+      ],
+      [
+        53,
+        35,
+        25,
+        2
+      ],
+      [
+        47,
+        28,
+        31,
+        19
+      ],
+      [
+        58,
+        65,
+        46,
+        0
+      ]
+    ],
+    "band_table_from_v136_draws": [
+      [
+        {
+          "abs_b": [
+            20,
+            30
+          ],
+          "abs_beta": [
+            0,
+            20
+          ],
+          "mean_centres_per_stack": 21.32,
+          "centre": 0.001729661907771383,
+          "stack_std": 0.002154529076419095,
+          "se_of_centre": 0.00017591656244055626,
+          "n_stacks": 150
+        },
+        {
+          "abs_b": [
+            20,
+            30
+          ],
+          "abs_beta": [
+            20,
+            40
+          ],
+          "mean_centres_per_stack": 2.3733333333333335,
+          "centre": 9.095251465606513e-05,
+          "stack_std": 0.005110896667702784,
+          "se_of_centre": 0.00042889692077168444,
+          "n_stacks": 142
+        },
+        {
+          "abs_b": [
+            20,
+            30
+          ],
+          "abs_beta": [
+            40,
+            60
+          ],
+          "mean_centres_per_stack": 0.0,
+          "centre": null
+        },
+        {
+          "abs_b": [
+            20,
+            30
+          ],
+          "abs_beta": [
+            60,
+            90
+          ],
+          "mean_centres_per_stack": 0.0,
+          "centre": null
+        }
+      ],
+      [
+        {
+          "abs_b": [
+            30,
+            45
+          ],
+          "abs_beta": [
+            0,
+            20
+          ],
+          "mean_centres_per_stack": 37.22,
+          "centre": 0.000767492486476749,
+          "stack_std": 0.0014466089475998706,
+          "se_of_centre": 0.00011811512596547503,
+          "n_stacks": 150
+        },
+        {
+          "abs_b": [
+            30,
+            45
+          ],
+          "abs_beta": [
+            20,
+            40
+          ],
+          "mean_centres_per_stack": 25.96,
+          "centre": 0.0009153612164990173,
+          "stack_std": 0.0016422989043478795,
+          "se_of_centre": 0.0001340931440261394,
+          "n_stacks": 150
+        },
+        {
+          "abs_b": [
+            30,
+            45
+          ],
+          "abs_beta": [
+            40,
+            60
+          ],
+          "mean_centres_per_stack": 18.266666666666666,
+          "centre": -0.0006381777277859553,
+          "stack_std": 0.0016685799385784228,
+          "se_of_centre": 0.00013623898148538773,
+          "n_stacks": 150
+        },
+        {
+          "abs_b": [
+            30,
+            45
+          ],
+          "abs_beta": [
+            60,
+            90
+          ],
+          "mean_centres_per_stack": 4.173333333333333,
+          "centre": 0.0031416621018206786,
+          "stack_std": 0.003753698231006575,
+          "se_of_centre": 0.00030751494108364417,
+          "n_stacks": 149
+        }
+      ],
+      [
+        {
+          "abs_b": [
+            45,
+            60
+          ],
+          "abs_beta": [
+            0,
+            20
+          ],
+          "mean_centres_per_stack": 58.846666666666664,
+          "centre": 0.0004097128410563525,
+          "stack_std": 0.0011182545093279483,
+          "se_of_centre": 9.130509834732817e-05,
+          "n_stacks": 150
+        },
+        {
+          "abs_b": [
+            45,
+            60
+          ],
+          "abs_beta": [
+            20,
+            40
+          ],
+          "mean_centres_per_stack": 38.03333333333333,
+          "centre": 0.0020895537490434276,
+          "stack_std": 0.001308931762161956,
+          "se_of_centre": 0.00010687383084729406,
+          "n_stacks": 150
+        },
+        {
+          "abs_b": [
+            45,
+            60
+          ],
+          "abs_beta": [
+            40,
+            60
+          ],
+          "mean_centres_per_stack": 41.406666666666666,
+          "centre": 0.0006992717303463879,
+          "stack_std": 0.0009747227330786502,
+          "se_of_centre": 7.958577789112465e-05,
+          "n_stacks": 150
+        },
+        {
+          "abs_b": [
+            45,
+            60
+          ],
+          "abs_beta": [
+            60,
+            90
+          ],
+          "mean_centres_per_stack": 18.886666666666667,
+          "centre": -0.00021545169982862189,
+          "stack_std": 0.0014385087636489629,
+          "se_of_centre": 0.00011745374871539486,
+          "n_stacks": 150
+        }
+      ],
+      [
+        {
+          "abs_b": [
+            60,
+            90
+          ],
+          "abs_beta": [
+            0,
+            20
+          ],
+          "mean_centres_per_stack": 62.486666666666665,
+          "centre": -0.0014257674451547452,
+          "stack_std": 0.001497451270011683,
+          "se_of_centre": 0.00012226638420704202,
+          "n_stacks": 150
+        },
+        {
+          "abs_b": [
+            60,
+            90
+          ],
+          "abs_beta": [
+            20,
+            40
+          ],
+          "mean_centres_per_stack": 73.75333333333333,
+          "centre": 4.4534721129315344e-05,
+          "stack_std": 0.0008331322454253412,
+          "se_of_centre": 6.802496298504302e-05,
+          "n_stacks": 150
+        },
+        {
+          "abs_b": [
+            60,
+            90
+          ],
+          "abs_beta": [
+            40,
+            60
+          ],
+          "mean_centres_per_stack": 38.27333333333333,
+          "centre": -0.0003125150676787926,
+          "stack_std": 0.0011076113048791348,
+          "se_of_centre": 9.043608434307107e-05,
+          "n_stacks": 150
+        },
+        {
+          "abs_b": [
+            60,
+            90
+          ],
+          "abs_beta": [
+            60,
+            90
+          ],
+          "mean_centres_per_stack": 0.0,
+          "centre": null
+        }
+      ]
+    ],
+    "stratified_2d_centre": {
+      "centre": 0.00013435762334325192,
+      "stack_std": 0.00039628435285048695,
+      "se_of_centre": 3.235648191775792e-05,
+      "n_stacks": 150
+    },
+    "real_kappa_nside256_mult1": -0.00040245572775126346,
+    "real_minus_stratified_2d_centre": -0.0005368133510945154,
+    "unstratified_centre": 0.000271529217025077
+  },
+  "factorial_2x2_mult1": {
+    "design": "150 stacks seed 20261214 common random numbers; mult1 NSIDE256; stratified = |b| band counts/theta pools as v137",
+    "conditions": {
+      "A_global_centre_global_theta": {
+        "centre": 0.00022686567329191832,
+        "stack_std": 0.00041200837691368847,
+        "se_of_centre": 3.364034310636085e-05,
+        "n_stacks": 150
+      },
+      "B_strat_centre_global_theta": {
+        "centre": 0.00018689890965576495,
+        "stack_std": 0.00039438867708955236,
+        "se_of_centre": 3.220170064002285e-05,
+        "n_stacks": 150
+      },
+      "C_global_centre_strat_theta": {
+        "centre": 0.00018311112011588283,
+        "stack_std": 0.0003759130593006791,
+        "se_of_centre": 3.06931727645086e-05,
+        "n_stacks": 150
+      },
+      "D_strat_centre_strat_theta": {
+        "centre": 0.00018638362064953676,
+        "stack_std": 0.0003823378983566018,
+        "se_of_centre": 3.121775867672578e-05,
+        "n_stacks": 150
+      }
+    },
+    "paired_effects": {
+      "centre_stratification_effect": {
+        "centre": -1.8347131551249714e-05,
+        "stack_std": 0.00045108704391022634,
+        "se_of_centre": 3.6831102905349484e-05,
+        "n_stacks": 150
+      },
+      "theta_stratification_effect": {
+        "centre": -2.2134921091131842e-05,
+        "stack_std": 0.0002848395431895867,
+        "se_of_centre": 2.3257051312731287e-05,
+        "n_stacks": 150
+      },
+      "interaction": {
+        "centre": 4.3239264169807276e-05,
+        "stack_std": 0.0006111687205248851,
+        "se_of_centre": 4.9901717067854166e-05,
+        "n_stacks": 150
+      },
+      "D_minus_A_total": {
+        "centre": -4.048205264238155e-05,
+        "stack_std": 0.0005472376106388776,
+        "se_of_centre": 4.4681763804170175e-05,
+        "n_stacks": 150
+      }
+    }
+  }
+}
