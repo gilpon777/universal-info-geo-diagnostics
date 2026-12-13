@@ -1,0 +1,317 @@
+{
+  "date": "2026-12-14",
+  "n_voids": 441,
+  "note": "checks only; no significance evaluation",
+  "local_offset_control_mult1": {
+    "design": "150 realizations seed 20261216; per void random azimuth, area-uniform radius 8-15 deg; theta = void comoving theta; mult1 NSIDE256; no footprint/|b| restriction on offset centres",
+    "centre": {
+      "centre": 0.00048189567486567065,
+      "stack_std": 0.00034948254105792196,
+      "se_of_centre": 2.8535129986772692e-05,
+      "n_stacks": 150
+    },
+    "real_kappa_nside256_mult1": -0.0004024557277512641,
+    "real_minus_centre": -0.0008843514026169348,
+    "paired_diff_per_realization": {
+      "centre": -0.0008843514026169345,
+      "stack_std": 0.000349482541057922,
+      "se_of_centre": 2.8535129986772696e-05,
+      "n_stacks": 150
+    },
+    "mean_fraction_offset_centres_abs_b_le_20": 0.02678760393046107,
+    "reference_centres": {
+      "unstratified": 0.000272,
+      "stratified_b": 0.000226,
+      "stratified_2d": 0.000134
+    }
+  },
+  "cell_pool_audit_2d": {
+    "design": "replicates v139 stratified-2D draws seed 20261215, 150 stacks; duplicate_rate = 1 - mean_unique/void_count per stack",
+    "abs_b_bands": [
+      [
+        20,
+        30
+      ],
+      [
+        30,
+        45
+      ],
+      [
+        45,
+        60
+      ],
+      [
+        60,
+        90
+      ]
+    ],
+    "abs_beta_bands": [
+      [
+        0,
+        20
+      ],
+      [
+        20,
+        40
+      ],
+      [
+        40,
+        60
+      ],
+      [
+        60,
+        90
+      ]
+    ],
+    "cells": [
+      [
+        {
+          "abs_b": [
+            20,
+            30
+          ],
+          "abs_beta": [
+            0,
+            20
+          ],
+          "void_count": 31,
+          "nsa_pool_size": 24637,
+          "mean_unique_drawn_per_stack": 30.986666666666668,
+          "duplicate_rate_per_stack": 0.0004301075268816623,
+          "unique_over_150_stacks": 4214
+        },
+        {
+          "abs_b": [
+            20,
+            30
+          ],
+          "abs_beta": [
+            20,
+            40
+          ],
+          "void_count": 1,
+          "nsa_pool_size": 2783,
+          "mean_unique_drawn_per_stack": 1.0,
+          "duplicate_rate_per_stack": 0.0,
+          "unique_over_150_stacks": 147
+        },
+        {
+          "abs_b": [
+            20,
+            30
+          ],
+          "abs_beta": [
+            40,
+            60
+          ],
+          "void_count": 0,
+          "nsa_pool_size": 5,
+          "mean_unique_drawn_per_stack": null,
+          "duplicate_rate_per_stack": null,
+          "unique_over_150_stacks": 0
+        },
+        {
+          "abs_b": [
+            20,
+            30
+          ],
+          "abs_beta": [
+            60,
+            90
+          ],
+          "void_count": 0,
+          "nsa_pool_size": 0,
+          "mean_unique_drawn_per_stack": null,
+          "duplicate_rate_per_stack": null,
+          "unique_over_150_stacks": 0
+        }
+      ],
+      [
+        {
+          "abs_b": [
+            30,
+            45
+          ],
+          "abs_beta": [
+            0,
+            20
+          ],
+          "void_count": 53,
+          "nsa_pool_size": 43521,
+          "mean_unique_drawn_per_stack": 52.973333333333336,
+          "duplicate_rate_per_stack": 0.0005031446540879614,
+          "unique_over_150_stacks": 7262
+        },
+        {
+          "abs_b": [
+            30,
+            45
+          ],
+          "abs_beta": [
+            20,
+            40
+          ],
+          "void_count": 35,
+          "nsa_pool_size": 31362,
+          "mean_unique_drawn_per_stack": 34.96666666666667,
+          "duplicate_rate_per_stack": 0.0009523809523809268,
+          "unique_over_150_stacks": 4839
+        },
+        {
+          "abs_b": [
+            30,
+            45
+          ],
+          "abs_beta": [
+            40,
+            60
+          ],
+          "void_count": 25,
+          "nsa_pool_size": 21787,
+          "mean_unique_drawn_per_stack": 24.986666666666668,
+          "duplicate_rate_per_stack": 0.0005333333333332746,
+          "unique_over_150_stacks": 3454
+        },
+        {
+          "abs_b": [
+            30,
+            45
+          ],
+          "abs_beta": [
+            60,
+            90
+          ],
+          "void_count": 2,
+          "nsa_pool_size": 4756,
+          "mean_unique_drawn_per_stack": 2.0,
+          "duplicate_rate_per_stack": 0.0,
+          "unique_over_150_stacks": 293
+        }
+      ],
+      [
+        {
+          "abs_b": [
+            45,
+            60
+          ],
+          "abs_beta": [
+            0,
+            20
+          ],
+          "void_count": 47,
+          "nsa_pool_size": 67053,
+          "mean_unique_drawn_per_stack": 46.973333333333336,
+          "duplicate_rate_per_stack": 0.0005673758865247791,
+          "unique_over_150_stacks": 6703
+        },
+        {
+          "abs_b": [
+            45,
+            60
+          ],
+          "abs_beta": [
+            20,
+            40
+          ],
+          "void_count": 28,
+          "nsa_pool_size": 44979,
+          "mean_unique_drawn_per_stack": 28.0,
+          "duplicate_rate_per_stack": 0.0,
+          "unique_over_150_stacks": 4026
+        },
+        {
+          "abs_b": [
+            45,
+            60
+          ],
+          "abs_beta": [
+            40,
+            60
+          ],
+          "void_count": 31,
+          "nsa_pool_size": 48189,
+          "mean_unique_drawn_per_stack": 30.986666666666668,
+          "duplicate_rate_per_stack": 0.0004301075268816623,
+          "unique_over_150_stacks": 4399
+        },
+        {
+          "abs_b": [
+            45,
+            60
+          ],
+          "abs_beta": [
+            60,
+            90
+          ],
+          "void_count": 19,
+          "nsa_pool_size": 22114,
+          "mean_unique_drawn_per_stack": 18.993333333333332,
+          "duplicate_rate_per_stack": 0.00035087719298254605,
+          "unique_over_150_stacks": 2672
+        }
+      ],
+      [
+        {
+          "abs_b": [
+            60,
+            90
+          ],
+          "abs_beta": [
+            0,
+            20
+          ],
+          "void_count": 58,
+          "nsa_pool_size": 72307,
+          "mean_unique_drawn_per_stack": 57.986666666666665,
+          "duplicate_rate_per_stack": 0.00022988505747134624,
+          "unique_over_150_stacks": 8199
+        },
+        {
+          "abs_b": [
+            60,
+            90
+          ],
+          "abs_beta": [
+            20,
+            40
+          ],
+          "void_count": 65,
+          "nsa_pool_size": 86256,
+          "mean_unique_drawn_per_stack": 64.98,
+          "duplicate_rate_per_stack": 0.0003076923076922311,
+          "unique_over_150_stacks": 9262
+        },
+        {
+          "abs_b": [
+            60,
+            90
+          ],
+          "abs_beta": [
+            40,
+            60
+          ],
+          "void_count": 46,
+          "nsa_pool_size": 44141,
+          "mean_unique_drawn_per_stack": 45.99333333333333,
+          "duplicate_rate_per_stack": 0.00014492753623185362,
+          "unique_over_150_stacks": 6397
+        },
+        {
+          "abs_b": [
+            60,
+            90
+          ],
+          "abs_beta": [
+            60,
+            90
+          ],
+          "void_count": 0,
+          "nsa_pool_size": 0,
+          "mean_unique_drawn_per_stack": null,
+          "duplicate_rate_per_stack": null,
+          "unique_over_150_stacks": 0
+        }
+      ]
+    ]
+  }
+}
