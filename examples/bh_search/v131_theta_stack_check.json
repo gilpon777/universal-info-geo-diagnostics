@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-13",
+  "n_voids": 441,
+  "theta_deg": {
+    "current_median": 4.676083411820783,
+    "comoving_median": 4.28067938381589,
+    "ratio_comoving_over_current": {
+      "median": 0.9192538220923991,
+      "min": 0.9013289747430975,
+      "max": 0.9787485527415811
+    },
+    "z_median": 0.08834582443315775
+  },
+  "estimators": {
+    "kappa": "disc r<1 theta minus annulus 1.4-1.8 theta, Planck MV kappa NSIDE512, 0.5deg smoothing",
+    "gamma": "mean gamma_t annulus 0.8-1.2 theta, E-mode from same kappa map",
+    "isw": "disc r<1 theta minus annulus 1.4-1.8 theta, SMICA NSIDE256, 1deg smoothing, uK"
+  },
+  "kappa_comp": {
+    "current": {
+      "mean": -2.5554077119204184e-05,
+      "jackknife_sigma": 0.000415636228251027,
+      "per_void_std": 0.008728360793271566
+    },
+    "comoving": {
+      "mean": -0.0003704991640402801,
+      "jackknife_sigma": 0.0004385189487288699,
+      "per_void_std": 0.009208897923306269
+    },
+    "delta_comoving_minus_current": -0.0003449450869210759,
+    "delta_over_current_sigma": -0.8299206456871786,
+    "ratio_comoving_over_current": 14.49863214828626,
+    "paired_delta_jackknife": {
+      "mean": -0.0003449450869210759,
+      "sigma": 0.00016738283999672614
+    }
+  },
+  "gamma_ann_t": {
+    "current": {
+      "mean": -0.0005703207026272063,
+      "jackknife_sigma": 0.00027024494141932894,
+      "per_void_std": 0.005675143769805908
+    },
+    "comoving": {
+      "mean": -0.0006370751598753764,
+      "jackknife_sigma": 0.0002763297301368395,
+      "per_void_std": 0.005802924332873631
+    },
+    "delta_comoving_minus_current": -6.675445724817002e-05,
+    "delta_over_current_sigma": -0.24701464122723257,
+    "ratio_comoving_over_current": 1.1170472278854033,
+    "paired_delta_jackknife": {
+      "mean": -6.675445724817002e-05,
+      "sigma": 0.00012698654191493238
+    }
+  },
+  "gamma_ann_x": {
+    "current": {
+      "mean": 3.0120835801859577e-06,
+      "jackknife_sigma": 3.453387652293276e-06,
+      "per_void_std": 7.25211406981588e-05
+    },
+    "comoving": {
+      "mean": 8.482631674098323e-07,
+      "jackknife_sigma": 4.186035652069765e-06,
+      "per_void_std": 8.790674869346508e-05
+    }
+  },
+  "gamma_profile_bins": [
+    0.0,
+    0.3,
+    0.5,
+    0.7,
+    0.9,
+    1.1,
+    1.3,
+    1.5,
+    1.75
+  ],
+  "gamma_profile_t": {
+    "current": [
+      -0.00034789045737009764,
+      -0.0006120402617551594,
+      -0.0008933470922660715,
+      -0.0006413937399442485,
+      -0.0007023137794891062,
+      -0.00014462294453328523,
+      -0.0004134884806744207,
+      0.00010990112991803955
+    ],
+    "comoving": [
+      -0.00036436274606441594,
+      -0.00041440123743931697,
+      -0.0010571063086399783,
+      -0.0006225046810484016,
+      -0.0008203803361456921,
+      -0.0003425560390344822,
+      -0.00015529288608523892,
+      -0.000282212294971947
+    ]
+  },
+  "isw_comp_uK": {
+    "current": {
+      "mean": 0.23156715166477781,
+      "jackknife_sigma": 1.1665397761307386,
+      "per_void_std": 24.49733529874551,
+      "random_mean_uK": 0.24827439686780306,
+      "random_std_uK": 1.1071486929788605,
+      "profile_uK": [
+        3.5357509531094866,
+        3.1107089583915637,
+        2.6887751007517027,
+        3.435677314531176,
+        3.1356966547821874,
+        3.3779198758755156,
+        3.1532555481675115,
+        2.8321334928639605
+      ]
+    },
+    "comoving": {
+      "mean": 0.11296384746938996,
+      "jackknife_sigma": 1.1762740121688078,
+      "per_void_std": 24.70175425554496,
+      "random_mean_uK": 0.1976176774451885,
+      "random_std_uK": 1.1667660779926872,
+      "profile_uK": [
+        3.6044068960374376,
+        3.3237441885751613,
+        2.5283951562438114,
+        3.3680228514327393,
+        3.2948462428724996,
+        3.089119015649117,
+        3.336809475273041,
+        2.886379116230751
+      ]
+    },
+    "delta_comoving_minus_current": -0.11860330419538785,
+    "delta_over_current_sigma": -0.10712500041550645,
+    "ratio_comoving_over_current": 0.4878232800173625,
+    "paired_delta_jackknife": {
+      "mean": -0.11860330419538753,
+      "sigma": 0.28419924079552616
+    }
+  },
+  "recorded_current_values": {
+    "kappa_comp_mean": -2.5554077119204184e-05,
+    "kappa_jackknife_sigma": 0.000415636228251027,
+    "gamma_ann_t_mean": -0.0005703207026272063,
+    "gamma_jackknife_sigma": 0.00027024494141932894,
+    "isw_comp_uK": 0.23156715166477781,
+    "isw_random_std_uK": 1.1071486929788605,
+    "isw_random_mean_uK": 0.24827439686780306
+  }
+}
