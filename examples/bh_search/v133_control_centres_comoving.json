@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-13",
+  "n_voids": 441,
+  "theta_deg_median": {
+    "current": 4.676083411820783,
+    "comoving": 4.28067938381589
+  },
+  "note": "control centres only; no significance or common amplitude",
+  "kappa_controlA2": {
+    "design": "200 stacks x 441 saved centres (kappa_controls_corrected.py), NSIDE512",
+    "current": {
+      "centre": 0.0003251936653734584,
+      "stack_std": 0.00029548725482185853,
+      "se_of_centre": 2.089410416387335e-05,
+      "n_stacks": 200
+    },
+    "comoving": {
+      "centre": 0.00026603060439149405,
+      "stack_std": 0.00030654090090475965,
+      "se_of_centre": 2.1675714974078902e-05,
+      "n_stacks": 200
+    },
+    "paired_stack_delta": {
+      "centre": -5.916306098196443e-05,
+      "stack_std": 0.00016032137117132206,
+      "se_of_centre": 1.1336432872436729e-05,
+      "n_stacks": 200
+    },
+    "spot_check_max_abs_diff_vs_saved": 0.0,
+    "recorded_current_centre": 0.0003251936653734584,
+    "delta_comoving_minus_current": -5.916306098196437e-05
+  },
+  "kappa_local_shift": {
+    "design": "200 stacks, offset 2-4 theta (theta definition applied to offset too), seed 20261113, NSIDE512",
+    "current": {
+      "centre": 0.0003218928604099777,
+      "stack_std": 0.000335179542327764,
+      "se_of_centre": 2.3700772729496533e-05,
+      "n_stacks": 200,
+      "n_per_stack_mean": 440.76
+    },
+    "comoving": {
+      "centre": 0.00020989612307886424,
+      "stack_std": 0.0003855872974571958,
+      "se_of_centre": 2.7265139277137756e-05,
+      "n_stacks": 200,
+      "n_per_stack_mean": 440.845
+    },
+    "recorded_current": {
+      "centre": 0.0003218928604099777,
+      "stack_std": 0.000335179542327764
+    },
+    "delta_comoving_minus_current": -0.00011199673733111346
+  },
+  "gamma_footprint_randoms": {
+    "design": "150 stacks x 441 NSA-galaxy centres |b|>20, theta resampled with replacement, NSIDE256, seed 20261210",
+    "centres_identical_between_definitions": true,
+    "kappa_comp": {
+      "current": {
+        "centre": 0.00032341356658614566,
+        "stack_std": 0.00038825463755436,
+        "se_of_centre": 3.170085840924684e-05,
+        "n_stacks": 150
+      },
+      "comoving": {
+        "centre": 0.0002715292170250769,
+        "stack_std": 0.0004024183882724276,
+        "se_of_centre": 3.285732381268833e-05,
+        "n_stacks": 150
+      },
+      "paired_stack_delta": {
+        "centre": -5.1884349561068784e-05,
+        "stack_std": 0.0001634249960422532,
+        "se_of_centre": 1.3343595050662689e-05,
+        "n_stacks": 150
+      },
+      "delta_comoving_minus_current": -5.1884349561068764e-05
+    },
+    "gamma_ann_t": {
+      "current": {
+        "centre": -2.0800340815369915e-05,
+        "stack_std": 0.00027580762912689504,
+        "se_of_centre": 2.251959861758921e-05,
+        "n_stacks": 150
+      },
+      "comoving": {
+        "centre": -1.9646416843701017e-05,
+        "stack_std": 0.0002989940996366983,
+        "se_of_centre": 2.4412766007092805e-05,
+        "n_stacks": 150
+      },
+      "paired_stack_delta": {
+        "centre": 1.1539239716688955e-06,
+        "stack_std": 0.00011997170725251833,
+        "se_of_centre": 9.795648877974328e-06,
+        "n_stacks": 150
+      },
+      "delta_comoving_minus_current": 1.1539239716688976e-06
+    },
+    "gamma_ann_x": {
+      "current": {
+        "centre": 1.0712714655468933e-06,
+        "stack_std": 9.954648616228198e-06,
+        "se_of_centre": 8.127936559487243e-07,
+        "n_stacks": 150
+      },
+      "comoving": {
+        "centre": -4.988629813971636e-07,
+        "stack_std": 1.1765367396205149e-05,
+        "se_of_centre": 9.606382252360046e-07,
+        "n_stacks": 150
+      },
+      "paired_stack_delta": {
+        "centre": -1.5701344469440568e-06,
+        "stack_std": 1.5422454276315088e-05,
+        "se_of_centre": 1.2592381186125456e-06,
+        "n_stacks": 150
+      },
+      "delta_comoving_minus_current": -1.570134446944057e-06
+    },
+    "recorded_current": {
+      "kappa_comp_centre": 0.0003234135665861458,
+      "gamma_ann_t_centre": -2.080034081536992e-05,
+      "gamma_ann_t_stack_std": 0.000275807629126895
+    }
+  },
+  "gamma_ra_shift": {
+    "design": "RA+2deg single stack, NSIDE512",
+    "n": 441,
+    "current": {
+      "kappa_comp": 1.8772685637374647e-05,
+      "gamma_ann_t": 0.00017738869338174252,
+      "gamma_ann_x": -3.881979737709726e-06
+    },
+    "comoving": {
+      "kappa_comp": -8.613770727115948e-06,
+      "gamma_ann_t": 3.2515874196348655e-05,
+      "gamma_ann_x": -2.927016195760348e-06
+    },
+    "recorded_current": {
+      "kappa_comp": 1.8772685637374647e-05,
+      "gamma_ann_t": 0.00017738869338174252
+    }
+  }
+}
