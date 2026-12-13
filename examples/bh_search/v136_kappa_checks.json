@@ -1,0 +1,270 @@
+{
+  "date": "2026-12-13",
+  "n_voids": 441,
+  "note": "checks only; no significance evaluation",
+  "aperture_m2_fit": {
+    "model": "centre = A * mult^2, weighted by 1/SE^2 (SE = 150-stack standard error)",
+    "A": 0.00034813199373229665,
+    "A_se": 5.249371746981642e-06,
+    "chi2": 41.66817598299621,
+    "dof": 5,
+    "with_intercept": {
+      "intercept": -0.0001325906481781522,
+      "A": 0.00039487166996040327,
+      "chi2": 11.215011512008763,
+      "dof": 4
+    },
+    "rows": [
+      {
+        "multiplier": 0.5,
+        "centre": 6.937009526179541e-05,
+        "se": 4.5643512411528346e-05,
+        "pred_A_mult2": 8.703299843307416e-05,
+        "residual": -1.7662903171278754e-05,
+        "residual_over_se": -0.3869751085768231
+      },
+      {
+        "multiplier": 0.75,
+        "centre": 8.616260423264994e-05,
+        "se": 4.00793210229278e-05,
+        "pred_A_mult2": 0.00019582424647441685,
+        "residual": -0.00010966164224176691,
+        "residual_over_se": -2.736115269493558
+      },
+      {
+        "multiplier": 1.0,
+        "centre": 0.00027152921702507695,
+        "se": 3.285732381268833e-05,
+        "pred_A_mult2": 0.00034813199373229665,
+        "residual": -7.66027767072197e-05,
+        "residual_over_se": -2.3313760166200277
+      },
+      {
+        "multiplier": 1.25,
+        "centre": 0.00045775644883209527,
+        "se": 3.028224188076552e-05,
+        "pred_A_mult2": 0.0005439562402067135,
+        "residual": -8.619979137461825e-05,
+        "residual_over_se": -2.84654589689973
+      },
+      {
+        "multiplier": 1.5,
+        "centre": 0.0007081408617110235,
+        "se": 2.5010550015152637e-05,
+        "pred_A_mult2": 0.0007832969858976674,
+        "residual": -7.515612418664388e-05,
+        "residual_over_se": -3.00497686540722
+      },
+      {
+        "multiplier": 2.0,
+        "centre": 0.0014792646423734117,
+        "se": 2.5617291287805754e-05,
+        "pred_A_mult2": 0.0013925279749291866,
+        "residual": 8.673666744422512e-05,
+        "residual_over_se": 3.385864120829714
+      }
+    ]
+  },
+  "latitude_stratified_control": {
+    "design": "same 150x441 draws seed 20261210, NSIDE256; per-stack band mean, centre/SE over 150 stacks",
+    "by_multiplier": {
+      "0.5": {
+        "all": {
+          "centre": 6.937009526179541e-05,
+          "stack_std": 0.0005590165773831768,
+          "se_of_centre": 4.5643512411528346e-05,
+          "n_stacks": 150
+        },
+        "bands": [
+          {
+            "abs_b_range_deg": [
+              20,
+              30
+            ],
+            "mean_centres_per_stack": 23.69333333333333,
+            "centre": 0.0004991901731468625,
+            "stack_std": 0.0027652942891982202,
+            "se_of_centre": 0.00022578533323893132,
+            "n_stacks": 150
+          },
+          {
+            "abs_b_range_deg": [
+              30,
+              45
+            ],
+            "mean_centres_per_stack": 85.62,
+            "centre": 0.00018592467853261436,
+            "stack_std": 0.001254104063799242,
+            "se_of_centre": 0.00010239716802196479,
+            "n_stacks": 150
+          },
+          {
+            "abs_b_range_deg": [
+              45,
+              60
+            ],
+            "mean_centres_per_stack": 157.17333333333335,
+            "centre": 0.00043148760703488675,
+            "stack_std": 0.000951761163675062,
+            "se_of_centre": 7.77109736000482e-05,
+            "n_stacks": 150
+          },
+          {
+            "abs_b_range_deg": [
+              60,
+              90
+            ],
+            "mean_centres_per_stack": 174.51333333333332,
+            "centre": -0.00037224518293260943,
+            "stack_std": 0.0010871848804085598,
+            "se_of_centre": 8.876827376899078e-05,
+            "n_stacks": 150
+          }
+        ]
+      },
+      "1.0": {
+        "all": {
+          "centre": 0.00027152921702507695,
+          "stack_std": 0.00040241838827242765,
+          "se_of_centre": 3.285732381268833e-05,
+          "n_stacks": 150
+        },
+        "bands": [
+          {
+            "abs_b_range_deg": [
+              20,
+              30
+            ],
+            "mean_centres_per_stack": 23.69333333333333,
+            "centre": 0.0015800107825734296,
+            "stack_std": 0.0020087199937077215,
+            "se_of_centre": 0.0001640113006903518,
+            "n_stacks": 150
+          },
+          {
+            "abs_b_range_deg": [
+              30,
+              45
+            ],
+            "mean_centres_per_stack": 85.62,
+            "centre": 0.0006242701841037483,
+            "stack_std": 0.0008749873646449925,
+            "se_of_centre": 7.144241915875978e-05,
+            "n_stacks": 150
+          },
+          {
+            "abs_b_range_deg": [
+              45,
+              60
+            ],
+            "mean_centres_per_stack": 157.17333333333335,
+            "centre": 0.0008224111270637242,
+            "stack_std": 0.0005705553173203712,
+            "se_of_centre": 4.6585646582221685e-05,
+            "n_stacks": 150
+          },
+          {
+            "abs_b_range_deg": [
+              60,
+              90
+            ],
+            "mean_centres_per_stack": 174.51333333333332,
+            "centre": -0.0005614216830210101,
+            "stack_std": 0.0007020781107322372,
+            "se_of_centre": 5.732443769570691e-05,
+            "n_stacks": 150
+          }
+        ]
+      },
+      "2.0": {
+        "all": {
+          "centre": 0.0014792646423734117,
+          "stack_std": 0.0003137464612368453,
+          "se_of_centre": 2.5617291287805754e-05,
+          "n_stacks": 150
+        },
+        "bands": [
+          {
+            "abs_b_range_deg": [
+              20,
+              30
+            ],
+            "mean_centres_per_stack": 23.69333333333333,
+            "centre": 0.006675307597380268,
+            "stack_std": 0.0017504451070707294,
+            "se_of_centre": 0.00014292324450249178,
+            "n_stacks": 150
+          },
+          {
+            "abs_b_range_deg": [
+              30,
+              45
+            ],
+            "mean_centres_per_stack": 85.62,
+            "centre": 0.002873506692372693,
+            "stack_std": 0.0007772165579838195,
+            "se_of_centre": 6.345946622342043e-05,
+            "n_stacks": 150
+          },
+          {
+            "abs_b_range_deg": [
+              45,
+              60
+            ],
+            "mean_centres_per_stack": 157.17333333333335,
+            "centre": 0.0019091989222438529,
+            "stack_std": 0.0004530997735487534,
+            "se_of_centre": 3.699544159216841e-05,
+            "n_stacks": 150
+          },
+          {
+            "abs_b_range_deg": [
+              60,
+              90
+            ],
+            "mean_centres_per_stack": 174.51333333333332,
+            "centre": -0.00030549474305207496,
+            "stack_std": 0.0004937158111830243,
+            "se_of_centre": 4.031172717808981e-05,
+            "n_stacks": 150
+          }
+        ]
+      }
+    }
+  },
+  "resolution_4series": {
+    "design": "comoving theta mult 1.0; map smoothed 0.5deg FWHM at NSIDE512, ud_grade to 256; real=441 voids, control=150 stacks seed 20261210",
+    "by_nside": {
+      "256": {
+        "real": {
+          "mean": -0.0004024557277512641,
+          "jackknife_sigma": 0.00043781579198356085
+        },
+        "control": {
+          "centre": 0.00027152921702507695,
+          "stack_std": 0.00040241838827242765,
+          "se_of_centre": 3.285732381268833e-05,
+          "n_stacks": 150
+        },
+        "real_minus_centre": -0.000673984944776341
+      },
+      "512": {
+        "real": {
+          "mean": -0.0003704991640402801,
+          "jackknife_sigma": 0.0004385189487288699
+        },
+        "control": {
+          "centre": 0.0002719414076343437,
+          "stack_std": 0.0004018203380802101,
+          "se_of_centre": 3.280849321897145e-05,
+          "n_stacks": 150
+        },
+        "real_minus_centre": -0.0006424405716746239
+      }
+    },
+    "gates_recorded": {
+      "real_512": -0.0003704991640402801,
+      "control_256_centre": 0.00027152921702507695
+    }
+  }
+}
