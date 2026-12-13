@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-14",
+  "n_voids": 441,
+  "note": "checks only; no significance evaluation",
+  "reference_v140_8_15deg_centre": 0.000482,
+  "theta_median_deg": 4.28067938381589,
+  "real_kappa_nside256_mult1": -0.0004024557277512641,
+  "delta_2deg": {
+    "design": "d_min=2.8theta+2.0deg; radius area-uniform [d_min,d_min+7]deg; |b|>20 enforced by resampling; 150 realizations seed 20261217; mult1 NSIDE256",
+    "dmin_median_deg": 13.985902274684491,
+    "centre": {
+      "centre": 0.0006010054312588993,
+      "stack_std": 0.0003774739155375487,
+      "se_of_centre": 3.082061614258097e-05,
+      "n_stacks": 150
+    },
+    "real_minus_centre": -0.0010034611590101633,
+    "paired_diff_per_realization": {
+      "centre": -0.0010034611590101635,
+      "stack_std": 0.0003774739155375487,
+      "se_of_centre": 3.082061614258097e-05,
+      "n_stacks": 150
+    },
+    "valid_controls_per_stack": 441,
+    "abs_b_first_attempt_pass_rate": 0.9306424792139077,
+    "mean_attempts_per_control": 1.1055328798185942
+  },
+  "delta_5deg": {
+    "design": "d_min=2.8theta+5.0deg; radius area-uniform [d_min,d_min+7]deg; |b|>20 enforced by resampling; 150 realizations seed 20261217; mult1 NSIDE256",
+    "dmin_median_deg": 16.98590227468449,
+    "centre": {
+      "centre": 0.0006618479857052127,
+      "stack_std": 0.0003965171015145736,
+      "se_of_centre": 3.237548576660214e-05,
+      "n_stacks": 150
+    },
+    "real_minus_centre": -0.0010643037134564768,
+    "paired_diff_per_realization": {
+      "centre": -0.001064303713456477,
+      "stack_std": 0.0003965171015145736,
+      "se_of_centre": 3.237548576660214e-05,
+      "n_stacks": 150
+    },
+    "valid_controls_per_stack": 441,
+    "abs_b_first_attempt_pass_rate": 0.9129856386999244,
+    "mean_attempts_per_control": 1.1354346182917612
+  },
+  "delta_10deg": {
+    "design": "d_min=2.8theta+10.0deg; radius area-uniform [d_min,d_min+7]deg; |b|>20 enforced by resampling; 150 realizations seed 20261217; mult1 NSIDE256",
+    "dmin_median_deg": 21.98590227468449,
+    "centre": {
+      "centre": 0.0006379586282848016,
+      "stack_std": 0.000379020421461474,
+      "se_of_centre": 3.0946887822507926e-05,
+      "n_stacks": 150
+    },
+    "real_minus_centre": -0.0010404143560360656,
+    "paired_diff_per_realization": {
+      "centre": -0.0010404143560360658,
+      "stack_std": 0.00037902042146147394,
+      "se_of_centre": 3.094688782250792e-05,
+      "n_stacks": 150
+    },
+    "valid_controls_per_stack": 441,
+    "abs_b_first_attempt_pass_rate": 0.8786243386243386,
+    "mean_attempts_per_control": 1.1902191987906274
+  }
+}
