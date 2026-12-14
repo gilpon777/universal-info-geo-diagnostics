@@ -1,0 +1,146 @@
+{
+  "date": "2026-12-14",
+  "n_voids": 441,
+  "note": "checks only; no significance evaluation",
+  "footprint_approx": "NSIDE64 pixels containing NSA galaxies with |b|>20",
+  "real_mult1": {
+    "mean_all": -0.0004024557277512641,
+    "jackknife_se": 0.00043781579198356096,
+    "largest_void": {
+      "index": 270,
+      "theta_deg": 20.49537049462809,
+      "b_deg": 81.39484603569123,
+      "real_value": -0.0025550560840272712
+    },
+    "mean_excluding_largest": -0.0003975634542142732,
+    "leave_one_out_mean_min": -0.00046988505437428,
+    "leave_one_out_mean_max": -0.0002691776179659466,
+    "leave_one_out_argmin_index": 382,
+    "leave_one_out_argmax_index": 215
+  },
+  "local_offset": {
+    "delta_2deg": {
+      "design": "v142 design d_min=3.6theta+2.0deg seed 20261218",
+      "centre_all": {
+        "centre": 0.0006453356480867878,
+        "se_of_centre": 3.1528156882974893e-05,
+        "stack_std": 0.0003861394844685293,
+        "n_stacks": 150
+      },
+      "centre_inside_footprint": {
+        "centre": 0.00017134309621968518,
+        "se_of_centre": 3.469399932937255e-05,
+        "stack_std": 0.0004249129774671226,
+        "n_stacks": 150
+      },
+      "centre_outside_footprint": {
+        "centre": 0.002126797184083796,
+        "se_of_centre": 6.276904822628956e-05,
+        "stack_std": 0.0007687606989727945,
+        "n_stacks": 150
+      },
+      "footprint_inside_fraction_mean": 0.7576870748299319,
+      "real_minus_centre_all": -0.0010477913758380518,
+      "real_minus_centre_inside_only": -0.0005737988239709493,
+      "paired_diff": {
+        "centre": -0.0010477913758380518,
+        "se_of_centre": 3.152815688297489e-05,
+        "stack_std": 0.00038613948446852923,
+        "n_stacks": 150
+      },
+      "paired_diff_excluding_largest_void": {
+        "centre": -0.0010427393049106267,
+        "se_of_centre": 3.159648593425051e-05,
+        "stack_std": 0.00038697634101969786,
+        "n_stacks": 150
+      },
+      "nonoverlap_violation_fraction_by_mult": {
+        "1.25": 0.5758881330309902,
+        "1.5": 0.9058352229780802,
+        "2.0": 1.0
+      }
+    },
+    "delta_5deg": {
+      "design": "v142 design d_min=3.6theta+5.0deg seed 20261218",
+      "centre_all": {
+        "centre": 0.000635544144841719,
+        "se_of_centre": 3.192559150325537e-05,
+        "stack_std": 0.00039100704459754903,
+        "n_stacks": 150
+      },
+      "centre_inside_footprint": {
+        "centre": 6.722020576729465e-05,
+        "se_of_centre": 3.719403643109176e-05,
+        "stack_std": 0.0004555320536533156,
+        "n_stacks": 150
+      },
+      "centre_outside_footprint": {
+        "centre": 0.0021935635291377566,
+        "se_of_centre": 6.971044469362949e-05,
+        "stack_std": 0.0008537750962094973,
+        "n_stacks": 150
+      },
+      "footprint_inside_fraction_mean": 0.7329545454545454,
+      "real_minus_centre_all": -0.001037999872592983,
+      "real_minus_centre_inside_only": -0.00046967593351855875,
+      "paired_diff": {
+        "centre": -0.0010331075990559924,
+        "se_of_centre": 3.192559150325537e-05,
+        "stack_std": 0.00039100704459754903,
+        "n_stacks": 150
+      },
+      "paired_diff_excluding_largest_void": {
+        "centre": -0.0010331075990559924,
+        "se_of_centre": 3.192559150325537e-05,
+        "stack_std": 0.00039100704459754903,
+        "n_stacks": 150
+      },
+      "nonoverlap_violation_fraction_by_mult": {
+        "1.25": 0.5818787878787879,
+        "1.5": 0.9077878787878788,
+        "2.0": 1.0
+      }
+    },
+    "delta_10deg": {
+      "design": "v142 design d_min=3.6theta+10.0deg seed 20261218",
+      "centre_all": {
+        "centre": 0.0006732441165412717,
+        "se_of_centre": 3.426248227929913e-05,
+        "stack_std": 0.0004196279945271681,
+        "n_stacks": 150
+      },
+      "centre_inside_footprint": {
+        "centre": 6.247185741833261e-05,
+        "se_of_centre": 3.884662184444252e-05,
+        "stack_std": 0.0004757720087486945,
+        "n_stacks": 150
+      },
+      "centre_outside_footprint": {
+        "centre": 0.002076781769035118,
+        "se_of_centre": 6.884010664516482e-05,
+        "stack_std": 0.0008431156755971567,
+        "n_stacks": 150
+      },
+      "footprint_inside_fraction_mean": 0.6963484848484848,
+      "real_minus_centre_all": -0.001075699844292536,
+      "real_minus_centre_inside_only": -0.0004649275851695967,
+      "paired_diff": {
+        "centre": -0.001070807570755545,
+        "se_of_centre": 3.426248227929913e-05,
+        "stack_std": 0.0004196279945271681,
+        "n_stacks": 150
+      },
+      "paired_diff_excluding_largest_void": {
+        "centre": -0.001070807570755545,
+        "se_of_centre": 3.426248227929913e-05,
+        "stack_std": 0.0004196279945271681,
+        "n_stacks": 150
+      },
+      "nonoverlap_violation_fraction_by_mult": {
+        "1.25": 0.588590909090909,
+        "1.5": 0.9107727272727273,
+        "2.0": 1.0
+      }
+    }
+  }
+}
