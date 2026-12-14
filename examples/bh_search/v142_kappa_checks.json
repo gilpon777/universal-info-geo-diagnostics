@@ -1,0 +1,349 @@
+{
+  "date": "2026-12-14",
+  "n_voids": 441,
+  "multipliers": [
+    0.5,
+    0.75,
+    1.0,
+    1.25,
+    1.5,
+    2.0
+  ],
+  "note": "checks only; no significance evaluation",
+  "theta_median_deg": 4.28067938381589,
+  "footprint_approx": "NSIDE64 pixels containing NSA galaxies with |b|>20",
+  "footprint_f_sky": 0.17999267578125,
+  "reference_v141_2p8theta_centres_x1e4": {
+    "delta_2": 6.01,
+    "delta_5": 6.62,
+    "delta_10": 6.38
+  },
+  "real": {
+    "centre": [
+      -0.001527345174887715,
+      -0.0008414317277582978,
+      -0.00040245572775126346,
+      0.00038865929982982174,
+      0.0007676583120144997,
+      0.0013904780729507014
+    ],
+    "jackknife_se": [
+      0.0006414218613831083,
+      0.0004787503307808533,
+      0.00043781579198356064,
+      0.0003678657207141449,
+      0.00034103532429684426,
+      0.0003271524269567173
+    ],
+    "design": "441 voids comoving theta NSIDE256"
+  },
+  "local_offset_3p6theta": {
+    "delta_2deg": {
+      "design": "d_min=3.6theta+2.0deg; radius cos-uniform [d_min,d_min+7]deg; |b|>20 enforced by resampling; 150 realizations seed 20261218; NSIDE256",
+      "dmin_median_deg": 17.410445781737206,
+      "centre_mult1": {
+        "centre": 0.0006453356480867878,
+        "stack_std": 0.00038613948446852923,
+        "se_of_centre": 3.152815688297489e-05,
+        "n_stacks": 150
+      },
+      "real_minus_centre_mult1": -0.0010477913758380514,
+      "paired_diff_mult1": {
+        "centre": -0.0010477913758380518,
+        "stack_std": 0.00038613948446852923,
+        "se_of_centre": 3.152815688297489e-05,
+        "n_stacks": 150
+      },
+      "valid_controls_per_stack_mean": 441.0,
+      "valid_controls_per_stack_min": 441,
+      "infeasible_voids": [],
+      "note_infeasible": "centres failing |b|>20 within 500 tries are excluded from that stack; paired diff uses the same valid subset; real_minus_centre uses full 441-void real mean",
+      "abs_b_first_attempt_pass_rate": 0.9044444444444445,
+      "mean_attempts_per_control": 1.176674225245654,
+      "footprint_centre_fraction_mean": 0.7576870748299319,
+      "footprint_centre_fraction_std": 0.0182461591818288
+    },
+    "delta_5deg": {
+      "design": "d_min=3.6theta+5.0deg; radius cos-uniform [d_min,d_min+7]deg; |b|>20 enforced by resampling; 150 realizations seed 20261218; NSIDE256",
+      "dmin_median_deg": 20.410445781737206,
+      "centre_mult1": {
+        "centre": 0.0006355441448417191,
+        "stack_std": 0.00039100704459754903,
+        "se_of_centre": 3.192559150325537e-05,
+        "n_stacks": 150
+      },
+      "real_minus_centre_mult1": -0.0010379998725929826,
+      "paired_diff_mult1": {
+        "centre": -0.0010331075990559924,
+        "stack_std": 0.00039100704459754903,
+        "se_of_centre": 3.192559150325537e-05,
+        "n_stacks": 150
+      },
+      "valid_controls_per_stack_mean": 440.0,
+      "valid_controls_per_stack_min": 440,
+      "infeasible_voids": [
+        {
+          "index": 270,
+          "theta_deg": 20.49537049462809,
+          "b_deg": 81.39484603569123,
+          "realizations_failed": 150
+        }
+      ],
+      "note_infeasible": "centres failing |b|>20 within 500 tries are excluded from that stack; paired diff uses the same valid subset; real_minus_centre uses full 441-void real mean",
+      "abs_b_first_attempt_pass_rate": 0.8838699924414211,
+      "mean_attempts_per_control": 2.3117762660619805,
+      "footprint_centre_fraction_mean": 0.7329545454545454,
+      "footprint_centre_fraction_std": 0.018825262172617107
+    },
+    "delta_10deg": {
+      "design": "d_min=3.6theta+10.0deg; radius cos-uniform [d_min,d_min+7]deg; |b|>20 enforced by resampling; 150 realizations seed 20261218; NSIDE256",
+      "dmin_median_deg": 25.410445781737206,
+      "centre_mult1": {
+        "centre": 0.0006732441165412717,
+        "stack_std": 0.0004196279945271681,
+        "se_of_centre": 3.426248227929913e-05,
+        "n_stacks": 150
+      },
+      "real_minus_centre_mult1": -0.001075699844292535,
+      "paired_diff_mult1": {
+        "centre": -0.001070807570755545,
+        "stack_std": 0.0004196279945271681,
+        "se_of_centre": 3.426248227929913e-05,
+        "n_stacks": 150
+      },
+      "valid_controls_per_stack_mean": 440.0,
+      "valid_controls_per_stack_min": 440,
+      "infeasible_voids": [
+        {
+          "index": 270,
+          "theta_deg": 20.49537049462809,
+          "b_deg": 81.39484603569123,
+          "realizations_failed": 150
+        }
+      ],
+      "note_infeasible": "centres failing |b|>20 within 500 tries are excluded from that stack; paired diff uses the same valid subset; real_minus_centre uses full 441-void real mean",
+      "abs_b_first_attempt_pass_rate": 0.844625850340136,
+      "mean_attempts_per_control": 2.378034769463341,
+      "footprint_centre_fraction_mean": 0.6963484848484848,
+      "footprint_centre_fraction_std": 0.02086110545596306
+    }
+  },
+  "difference_vectors": {
+    "unstratified": {
+      "design": "150 stacks x 441 NSA centres |b|>20, theta resampled, seed 20261210",
+      "control_centre": [
+        6.937009526179535e-05,
+        8.616260423264994e-05,
+        0.000271529217025077,
+        0.0004577564488320955,
+        0.0007081408617110237,
+        0.0014792646423734117
+      ],
+      "control_centre_se": [
+        4.5643512411528325e-05,
+        4.0079321022927805e-05,
+        3.285732381268832e-05,
+        3.0282241880765528e-05,
+        2.501055001515263e-05,
+        2.5617291287805758e-05
+      ],
+      "control_stack_std": [
+        0.0005590165773831766,
+        0.0004908694287168793,
+        0.00040241838827242754,
+        0.00037088020437707166,
+        0.00030631542861741016,
+        0.0003137464612368454
+      ],
+      "real_minus_centre": [
+        -0.0015967152701495105,
+        -0.0009275943319909477,
+        -0.0006739849447763405,
+        -6.909714900227374e-05,
+        5.9517450303475964e-05,
+        -8.878656942271036e-05
+      ],
+      "n_stacks": 150
+    },
+    "abs_b_stratified": {
+      "design": "150 stacks seed 20261213; per |b| band counts/theta pools as v137",
+      "control_centre": [
+        7.532941393840001e-06,
+        5.434452018629639e-05,
+        0.0002264676775243977,
+        0.000442333319916363,
+        0.0007403770456259815,
+        0.0015628689311867048
+      ],
+      "control_centre_se": [
+        5.484362333215927e-05,
+        3.746898752280299e-05,
+        3.214165584299054e-05,
+        2.828563300768714e-05,
+        2.7186846054949817e-05,
+        2.5652184196387304e-05
+      ],
+      "control_stack_std": [
+        0.0006716944640459416,
+        0.0004588995030478841,
+        0.00039365328151736166,
+        0.0003464268396022947,
+        0.00033296950275112444,
+        0.0003141738103451772
+      ],
+      "real_minus_centre": [
+        -0.001534878116281555,
+        -0.0008957762479445941,
+        -0.0006289234052756611,
+        -5.367402008654124e-05,
+        2.7281266388518217e-05,
+        -0.00017239085823600345
+      ],
+      "n_stacks": 150
+    },
+    "stratified_2d": {
+      "design": "150 stacks seed 20261215; per |b|x|beta| cell counts/theta pools as v139",
+      "control_centre": [
+        1.4931985421048402e-05,
+        6.0623671097324886e-05,
+        0.00013435762334325187,
+        0.0003541255790830976,
+        0.0006461252422092973,
+        0.0014914588759453386
+      ],
+      "control_centre_se": [
+        5.4865822870911456e-05,
+        3.609230964286033e-05,
+        3.235648191775791e-05,
+        2.7546606946636684e-05,
+        2.6371789409133296e-05,
+        2.4138342832362977e-05
+      ],
+      "control_stack_std": [
+        0.0006719663517582815,
+        0.0004420387113177038,
+        0.00039628435285048684,
+        0.000337375655821332,
+        0.0003229871382825503,
+        0.0002956331158782848
+      ],
+      "real_minus_centre": [
+        -0.0015422771603087635,
+        -0.0009020553988556226,
+        -0.0005368133510945154,
+        3.4533720746724133e-05,
+        0.00012153306980520237,
+        -0.00010098080299463723
+      ],
+      "n_stacks": 150
+    },
+    "local_offset_delta_2": {
+      "design": "from (1) Delta=2deg",
+      "control_centre": [
+        8.767268686821704e-05,
+        0.0003540354194097234,
+        0.0006453356480867878,
+        0.0009173951060788369,
+        0.0012340710527336933,
+        0.0019551463562358386
+      ],
+      "control_centre_se": [
+        5.706120953935606e-05,
+        3.748144274976831e-05,
+        3.152815688297489e-05,
+        2.9228952817608726e-05,
+        2.6160527037551808e-05,
+        2.401788994559878e-05
+      ],
+      "control_stack_std": [
+        0.0006988542373872716,
+        0.00045905204780136193,
+        0.0003861394844685292,
+        0.00035798010059513025,
+        0.0003203997132214258,
+        0.00029415787532519717
+      ],
+      "real_minus_centre": [
+        -0.001615017861755932,
+        -0.0011954671471680212,
+        -0.0010477913758380514,
+        -0.0005287358062490152,
+        -0.0004664127407191936,
+        -0.0005646682832851373
+      ],
+      "n_stacks": 150
+    },
+    "local_offset_delta_5": {
+      "design": "from (1) Delta=5deg",
+      "control_centre": [
+        0.00022646535933937433,
+        0.00037542286188581975,
+        0.0006355441448417188,
+        0.0009168750525292481,
+        0.001236860445665659,
+        0.0020419454738006197
+      ],
+      "control_centre_se": [
+        5.167427171300169e-05,
+        3.462590075536918e-05,
+        3.192559150325537e-05,
+        2.8098604877100536e-05,
+        2.8506241171074594e-05,
+        2.853370886232275e-05
+      ],
+      "control_stack_std": [
+        0.0006328779926339428,
+        0.00042407894367452555,
+        0.0003910070445975491,
+        0.00034413622216487573,
+        0.00034912872676925376,
+        0.0003494651359091052
+      ],
+      "real_minus_centre": [
+        -0.0017538105342270894,
+        -0.0012168545896441175,
+        -0.0010379998725929822,
+        -0.0005282157526994264,
+        -0.0004692021336511594,
+        -0.0006514674008499183
+      ],
+      "n_stacks": 150
+    },
+    "local_offset_delta_10": {
+      "design": "from (1) Delta=10deg",
+      "control_centre": [
+        0.00020288337684963443,
+        0.00043765591223591415,
+        0.0006732441165412716,
+        0.0009564699696084955,
+        0.0013173870888074056,
+        0.0021223632183602734
+      ],
+      "control_centre_se": [
+        5.520543338182729e-05,
+        3.682773693561224e-05,
+        3.426248227929913e-05,
+        2.9226482553538524e-05,
+        2.6077570269506735e-05,
+        2.59459534815946e-05
+      ],
+      "control_stack_std": [
+        0.00067612571407343,
+        0.0004510458193684969,
+        0.00041962799452716814,
+        0.0003579498461626206,
+        0.0003193837044593215,
+        0.0003177717345994773
+      ],
+      "real_minus_centre": [
+        -0.0017302285517373495,
+        -0.0012790876399942119,
+        -0.001075699844292535,
+        -0.0005678106697786738,
+        -0.0005497287767929059,
+        -0.000731885145409572
+      ],
+      "n_stacks": 150
+    }
+  }
+}
