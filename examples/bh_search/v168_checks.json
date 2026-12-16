@@ -1,0 +1,315 @@
+{
+ "note": "sensitivity forecast only; no kappa read; no significance; frozen v4/labels unchanged; not shared",
+ "catalogue_sha256": "50b0e18d6e9c070611632eea2fdaa7631e42e5c852816c85a33a03906556c017",
+ "boss_all1228": {
+  "z": {
+   "median": 0.48,
+   "q10": 0.279,
+   "q90": 0.6363,
+   "mean": 0.4646693811074919
+  },
+  "reff_mpc_h": {
+   "median": 54.060500000000005,
+   "q10": 32.2644,
+   "q90": 82.76469999999999,
+   "mean": 57.531271172638434
+  },
+  "theta_deg": {
+   "median": 2.438894684706042,
+   "q10": 1.4833962299549928,
+   "q90": 4.719090842283953,
+   "mean": 2.9042377862618443
+  },
+  "delmin": {
+   "median": -0.818,
+   "q10": -0.879,
+   "q90": -0.675,
+   "mean": -0.7959763843648209
+  },
+  "by_sample_n": {
+   "CMASS North": 584,
+   "CMASS South": 190,
+   "LOWZ North": 319,
+   "LOWZ South": 135
+  }
+ },
+ "nsa441": {
+  "z": {
+   "median": 0.08834582443315775,
+   "q10": 0.0506348101918351,
+   "q90": 0.10723618808087983,
+   "mean": 0.08335424733275715
+  },
+  "reff_mpc_h": {
+   "median": 17.612805272776793,
+   "q10": 13.283354714712065,
+   "q90": 27.97058054779262,
+   "mean": 19.63367572111355
+  },
+  "theta_deg": {
+   "median": 4.28067938381589,
+   "q10": 2.771540855905925,
+   "q90": 8.357404331704076,
+   "mean": 5.051625054615574
+  }
+ },
+ "per_void_weight_w_eq_1pz_R2": {
+  "median_ratio_boss_over_nsa": 12.74633768107219,
+  "rms_ratio_boss_over_nsa": 19.89445512732455,
+  "depth_bias_factor_range_b1p8_2p2": [
+   0.3204247917238853,
+   0.3916303009958599
+  ],
+  "median_ratio_depth_corrected_range": [
+   4.084242596699868,
+   4.991852062633172
+  ],
+  "rms_ratio_depth_corrected_range": [
+   6.374676640633152,
+   7.791271449662742
+  ]
+ },
+ "signal_prefactor_ratio_median_boss_over_nsa": 18.10825341665296,
+ "subsets": [
+  {
+   "name": "all1228",
+   "n": 1228,
+   "z": {
+    "median": 0.48,
+    "q10": 0.279,
+    "q90": 0.6363,
+    "mean": 0.4646693811074919
+   },
+   "reff_mpc_h": {
+    "median": 54.060500000000005,
+    "q10": 32.2644,
+    "q90": 82.76469999999999,
+    "mean": 57.531271172638434
+   },
+   "theta_deg": {
+    "median": 2.438894684706042,
+    "q10": 1.4833962299549928,
+    "q90": 4.719090842283953,
+    "mean": 2.9042377862618443
+   },
+   "w_fisher_ratio_vs_all1228": 1.0,
+   "sigma_A_naive_white_anchor_nsa1p5": 0.04518344299782094,
+   "sigma_A_count_scaling_from_all_range": [
+    0.4664928838372657,
+    0.621990511783021
+   ],
+   "sigma_A_depth_bias_corrected_white_range": [
+    0.11537269430615023,
+    0.14101107081862807
+   ],
+   "sigma_A_wfisher_scaling_from_all_range": [
+    0.4664928838372657,
+    0.621990511783021
+   ]
+  },
+  {
+   "name": "act_centre_valid",
+   "n": 408,
+   "z": {
+    "median": 0.485,
+    "q10": 0.2787,
+    "q90": 0.6306,
+    "mean": 0.46252696078431377
+   },
+   "reff_mpc_h": {
+    "median": 50.8855,
+    "q10": 30.8333,
+    "q90": 79.01480000000002,
+    "mean": 53.29033088235295
+   },
+   "theta_deg": {
+    "median": 2.360740303960208,
+    "q10": 1.4868644294891855,
+    "q90": 4.1827235766576365,
+    "mean": 2.664741088710943
+   },
+   "w_fisher_ratio_vs_all1228": 0.3009079243172943,
+   "sigma_A_naive_white_anchor_nsa1p5": 0.15015703923495535,
+   "sigma_A_count_scaling_from_all_range": [
+    0.8093085433822824,
+    1.0790780578430432
+   ],
+   "sigma_A_depth_bias_corrected_white_range": [
+    0.383415274183656,
+    0.46861866844669076
+   ],
+   "sigma_A_wfisher_scaling_from_all_range": [
+    1.55028447620864,
+    2.067045968278187
+   ]
+  },
+  {
+   "name": "act_bands0_6_cov_ge_0p9_nside256",
+   "n": 243,
+   "z": {
+    "median": 0.502,
+    "q10": 0.28559999999999997,
+    "q90": 0.6316,
+    "mean": 0.4777654320987655
+   },
+   "reff_mpc_h": {
+    "median": 45.704,
+    "q10": 29.244000000000003,
+    "q90": 66.95620000000001,
+    "mean": 48.03843621399177
+   },
+   "theta_deg": {
+    "median": 2.1761617695952236,
+    "q10": 1.3925625477398893,
+    "q90": 3.333023597104493,
+    "mean": 2.2794532421565297
+   },
+   "w_fisher_ratio_vs_all1228": 0.1750976681302428,
+   "sigma_A_naive_white_anchor_nsa1p5": 0.25804708583675806,
+   "sigma_A_count_scaling_from_all_range": [
+    1.0486753743443131,
+    1.3982338324590844
+   ],
+   "sigma_A_depth_bias_corrected_white_range": [
+    0.6589048017494591,
+    0.8053280910271168
+   ],
+   "sigma_A_wfisher_scaling_from_all_range": [
+    2.664186729718608,
+    3.5522489729581443
+   ]
+  },
+  {
+   "name": "act_all11_cov_ge_0p9_nside256",
+   "n": 51,
+   "z": {
+    "median": 0.549,
+    "q10": 0.359,
+    "q90": 0.638,
+    "mean": 0.5152745098039215
+   },
+   "reff_mpc_h": {
+    "median": 42.283,
+    "q10": 28.064,
+    "q90": 56.221,
+    "mean": 41.94758823529411
+   },
+   "theta_deg": {
+    "median": 1.8800519954620392,
+    "q10": 1.2004070207135027,
+    "q90": 2.297413110660836,
+    "mean": 1.809699225881739
+   },
+   "w_fisher_ratio_vs_all1228": 0.05792195729990171,
+   "sigma_A_naive_white_anchor_nsa1p5": 0.7800745193031938,
+   "sigma_A_count_scaling_from_all_range": [
+    2.289070236391276,
+    3.052093648521702
+   ],
+   "sigma_A_depth_bias_corrected_white_range": [
+    1.9918645654321838,
+    2.434501135528225
+   ],
+   "sigma_A_wfisher_scaling_from_all_range": [
+    8.053817681296785,
+    10.738423575062379
+   ]
+  },
+  {
+   "name": "cmass_only",
+   "n": 774,
+   "z": {
+    "median": 0.538,
+    "q10": 0.462,
+    "q90": 0.6487,
+    "mean": 0.5467131782945737
+   },
+   "reff_mpc_h": {
+    "median": 53.150000000000006,
+    "q10": 33.1808,
+    "q90": 74.1354,
+    "mean": 53.39460465116279
+   },
+   "theta_deg": {
+    "median": 2.150480106928577,
+    "q10": 1.3663177721082231,
+    "q90": 2.9573962370313116,
+    "mean": 2.1572296322690248
+   },
+   "w_fisher_ratio_vs_all1228": 0.39330976510738097,
+   "sigma_A_naive_white_anchor_nsa1p5": 0.11488004368639312,
+   "sigma_A_count_scaling_from_all_range": [
+    0.5875890936939732,
+    0.7834521249252977
+   ],
+   "sigma_A_depth_bias_corrected_white_range": [
+    0.2933379858357987,
+    0.35852420491042064
+   ],
+   "sigma_A_wfisher_scaling_from_all_range": [
+    1.1860699255964429,
+    1.5814265674619237
+   ]
+  },
+  {
+   "name": "lowz_only",
+   "n": 454,
+   "z": {
+    "median": 0.332,
+    "q10": 0.23629999999999998,
+    "q90": 0.396,
+    "mean": 0.32479735682819383
+   },
+   "reff_mpc_h": {
+    "median": 56.548500000000004,
+    "q10": 31.6634,
+    "q90": 104.31819999999999,
+    "mean": 64.5836497797357
+   },
+   "theta_deg": {
+    "median": 3.6921263005110196,
+    "q10": 2.0489900972575934,
+    "q90": 6.577274649985827,
+    "mean": 4.177771511350923
+   },
+   "w_fisher_ratio_vs_all1228": 0.9194060194882219,
+   "sigma_A_naive_white_anchor_nsa1p5": 0.049144167038379684,
+   "sigma_A_count_scaling_from_all_range": [
+    0.7672135776932086,
+    1.0229514369242783
+   ],
+   "sigma_A_depth_bias_corrected_white_range": [
+    0.12548612023485695,
+    0.15337192473149183
+   ],
+   "sigma_A_wfisher_scaling_from_all_range": [
+    0.5073850659547936,
+    0.6765134212730582
+   ]
+  }
+ ],
+ "literature_anchor": {
+  "source": "Raghunathan et al. 2020 (arXiv:1911.08475): 7378 CMASS voids, median rv=41 Mpc/h, z=0.55, Planck 2018 matched-filter sigma_A=0.21",
+  "fisher_ratio_boss1228_over_lit_median_weight_approx": 0.6752514580905944,
+  "sigma_A_matched_filter_equivalent": 0.3109952558915105,
+  "assumed_simple_stack_inefficiency_factor": [
+   1.5,
+   2.0
+  ],
+  "sigma_A_planck_all1228_adopted_range": [
+   0.4664928838372657,
+   0.621990511783021
+  ]
+ },
+ "overlap": {
+  "neighbours_within_Ri_plus_Rj_median": 1.0,
+  "mean": 2.6091205211726383,
+  "frac_with_at_least_one": 0.7671009771986971
+ },
+ "warnings": [
+  "white-noise w=(1+z)R^2 scaling anchored to NSA sigma_A=1.5 gives sigma_A~0.045 for all 1228: not credible (correlated kappa noise, profile shape/depth, background degeneracy, estimator, overlap)",
+  "depth correction uses central densities only; volume-mean profile shape for BOSS quality voids is not yet built",
+  "ACT sigma ranges are Planck-equivalent; ACT reconstruction-noise factor not included (not yet measured)",
+  "A normalisation differs by template; NSA masked A (v164: 2.25-3.47) is not the pre-mask ~4 and is not directly the BOSS A=1 target unless both templates are LCDM-normalised"
+ ]
+}
