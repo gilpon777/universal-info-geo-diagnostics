@@ -1,0 +1,476 @@
+{
+ "note": "coverage resolution convergence only; no kappa read; frozen v4/labels unchanged; not shared",
+ "definitions": {
+  "strict_valid": "frac of 4096 subpixels mask>=0.99 is >=0.99 (4096: mask>=0.99)",
+  "band_coverage": "pixel-centre assignment, valid/geometric pixels",
+  "area_weighted_coverage": "mean subpixel valid fraction over band pixels",
+  "theta": "atan(Reff[Mpc/h]/Dc[Mpc/h]) deg",
+  "band_edges_theta": [
+   0.0,
+   0.125,
+   0.25,
+   0.375,
+   0.5,
+   1.0,
+   1.4,
+   1.8,
+   2.5,
+   3.6,
+   5.0,
+   7.0
+  ],
+  "act_area_note": "8715 deg2 is the strict mask>=0.99 valid256 area, not the ACT DR6 usable area (~9400 deg2 in paper)"
+ },
+ "provenance": {
+  "catalogue": {
+   "name": "Mao et al. 2017 BOSS DR12 ZOBOV quality-cut (1228)",
+   "file": "boss_voids/mao2017_mrt.txt",
+   "source": "IOP MRT apjaa508et1_mrt.txt",
+   "sha256": "50b0e18d6e9c070611632eea2fdaa7631e42e5c852816c85a33a03906556c017",
+   "size_bytes": 132199,
+   "columns": "Sample(A11) ID RAdeg DEdeg z NGal V Reff nmin delmin r P Dbound; parsed fields: Sample=token0-1, ID=token2, RAdeg=token3, DEdeg=token4, z=token5, Reff=token8",
+   "units": "RAdeg/DEdeg deg J2000 weighted centre; z dimensionless; Reff Mpc/h; V (Mpc/h)^3; Dbound Mpc/h",
+   "full_10643_retrieved": false,
+   "nadathur_dr11_8956_retrieved": false
+  },
+  "act_mask": {
+   "file": "act_dr6_lensing_v1/mask_act_dr6_lensing_v1_healpix_nside_4096_baseline.fits",
+   "url": "https://portal.nersc.gov/project/act/dr6_lensing_v1/maps/baseline/mask_act_dr6_lensing_v1_healpix_nside_4096_baseline.fits",
+   "version": "ACT DR6 lensing v1 baseline",
+   "nside": 4096,
+   "ordering": "RING",
+   "coords": "equatorial",
+   "sha256": "2bca9299511222433b5db2f3bae29bbe042ba2e9a23578d603c26ad992f6f18a",
+   "size_bytes": 1610619840
+  },
+  "act_npz256": {
+   "file": "act_dr6_lensing_v1/mask_act_dr6_baseline_nside256_equatorial.npz",
+   "sha256": "735340870cbc925e690fc7621bccb5742862205a0acf59a0dacf76919347cbbd",
+   "size_bytes": 122056,
+   "derived_from": "mask4096 ud_grade (v162); frac256 re-derived in v166, max abs diff vs npz recorded below",
+   "frac256_rederived_max_abs_diff": 0.0
+  },
+  "cosmology": {
+   "model": "flat LCDM Om=0.315, Dc=(c/100) int dz/E(z) Mpc/h, trapezoid dz grid 20001 pts z=0..1",
+   "dc_check_z": [
+    0.2,
+    0.4,
+    0.6,
+    0.8
+   ],
+   "dc_grid_mpc_h": [
+    570.4453822222948,
+    1081.489432816077,
+    1535.2007291453958,
+    1936.747816743833
+   ],
+   "dc_astropy_flat_lcdm_h0_100_mpc": [
+    570.44538223896,
+    1081.4894328208868,
+    1535.2007291224288,
+    1936.7478166874444
+   ],
+   "dc_max_abs_diff_mpc_h": 5.638867150992155e-08
+  },
+  "environment": {
+   "python": "3.12.3",
+   "platform": "Linux-7.0.0-57-generic-x86_64-with-glibc2.39",
+   "numpy": "2.5.5",
+   "healpy": "1.20.1",
+   "astropy": "8.0.3"
+  }
+ },
+ "mask_areas_deg2": {
+  "mask4096_ge_0p99": 8806.638489452203,
+  "mask4096_ge_0p95": 8958.28835537831,
+  "mask4096_gt_0p5": 9646.181684348583,
+  "mask4096_gt_0": 10632.996320838132,
+  "mask4096_mean_x_fullsky": 9648.365122792999,
+  "strict_valid_256": 8715.120036214192,
+  "strict_valid_512": 8763.248279724121,
+  "strict_valid_1024": 8787.899251314799
+ },
+ "per_nside": {
+  "256": {
+   "n_centre_bands0_3_ge_0p9": 361,
+   "n_bands0_6_ge_0p9": 243,
+   "n_all11_ge_0p9": 51,
+   "n_all11_ge_0p5": 190,
+   "n_centre_valid": 408,
+   "area_weighted_selection": {
+    "n_centre_bands0_3_ge_0p9": 368,
+    "n_bands0_6_ge_0p9": 251,
+    "n_all11_ge_0p9": 56,
+    "n_all11_ge_0p5": 197
+   },
+   "mean_band_coverage": [
+    0.32676618605439545,
+    0.32793494543589385,
+    0.3284311159014716,
+    0.32907164764896507,
+    0.33230654443594154,
+    0.33177766587344765,
+    0.3295677968575231,
+    0.32056524881542914,
+    0.3017372002571524,
+    0.2804927502417902,
+    0.2596888096032077
+   ],
+   "mean_band_coverage_area_weighted": [
+    0.3308642809462363,
+    0.33214817134703983,
+    0.3333267326075448,
+    0.3343315308731045,
+    0.3374049629823605,
+    0.33738514964539096,
+    0.3348741800057599,
+    0.3256471466948464,
+    0.3064086383840671,
+    0.28470065924519844,
+    0.2634843186116204
+   ],
+   "band_pixel_count_median": [
+    6.0,
+    16.0,
+    28.0,
+    39.0,
+    268.0,
+    341.5,
+    455.0,
+    1068.5,
+    2384.5,
+    4267.5,
+    8445.0
+   ],
+   "band_pixel_count_min": [
+    0.0,
+    0.0,
+    0.0,
+    3.0,
+    18.0,
+    24.0,
+    31.0,
+    77.0,
+    166.0,
+    298.0,
+    602.0
+   ],
+   "max_abs_binary_minus_area_weighted_cov": 0.640625,
+   "rms_binary_minus_area_weighted_cov": 0.01894426309645396
+  },
+  "512": {
+   "n_centre_bands0_3_ge_0p9": 367,
+   "n_bands0_6_ge_0p9": 250,
+   "n_all11_ge_0p9": 55,
+   "n_all11_ge_0p5": 196,
+   "n_centre_valid": 409,
+   "area_weighted_selection": {
+    "n_centre_bands0_3_ge_0p9": 370,
+    "n_bands0_6_ge_0p9": 253,
+    "n_all11_ge_0p9": 56,
+    "n_all11_ge_0p5": 200
+   },
+   "mean_band_coverage": [
+    0.3312607016179386,
+    0.3304346159539499,
+    0.33086148356138745,
+    0.33163134004028333,
+    0.33481375120851237,
+    0.33480497759747796,
+    0.33242243578337943,
+    0.3232380466381271,
+    0.3042426153356779,
+    0.28274479154961024,
+    0.26170952912415146
+   ],
+   "mean_band_coverage_area_weighted": [
+    0.33313528274438303,
+    0.33262257599384526,
+    0.333049186997185,
+    0.33427220662024615,
+    0.3373289782776551,
+    0.33749638300746915,
+    0.3348872639503908,
+    0.3256200536531898,
+    0.3064160890378018,
+    0.28468973583220264,
+    0.2634974108765859
+   ],
+   "band_pixel_count_median": [
+    22.0,
+    66.0,
+    111.0,
+    155.0,
+    1067.5,
+    1368.0,
+    1819.5,
+    4281.5,
+    9532.5,
+    17062.5,
+    33812.0
+   ],
+   "band_pixel_count_min": [
+    1.0,
+    5.0,
+    7.0,
+    9.0,
+    77.0,
+    94.0,
+    131.0,
+    296.0,
+    667.0,
+    1200.0,
+    2376.0
+   ],
+   "max_abs_binary_minus_area_weighted_cov": 0.26302083333333337,
+   "rms_binary_minus_area_weighted_cov": 0.008982233442814647
+  },
+  "1024": {
+   "n_centre_bands0_3_ge_0p9": 369,
+   "n_bands0_6_ge_0p9": 252,
+   "n_all11_ge_0p9": 56,
+   "n_all11_ge_0p5": 200,
+   "n_centre_valid": 410,
+   "area_weighted_selection": {
+    "n_centre_bands0_3_ge_0p9": 370,
+    "n_bands0_6_ge_0p9": 253,
+    "n_all11_ge_0p9": 56,
+    "n_all11_ge_0p5": 200
+   },
+   "mean_band_coverage": [
+    0.3321056557198634,
+    0.33151563941413303,
+    0.3321050207226395,
+    0.3330236008562445,
+    0.33623867026305565,
+    0.3362754133977272,
+    0.33381117886965495,
+    0.3245553559284078,
+    0.305453273092421,
+    0.2838243907760991,
+    0.2627074821299593
+   ],
+   "mean_band_coverage_area_weighted": [
+    0.3330314691084909,
+    0.3325386791232003,
+    0.33306642531750147,
+    0.334239253119692,
+    0.3373472451102622,
+    0.33749098081470236,
+    0.3349034736901418,
+    0.32561761488332847,
+    0.3064184003978246,
+    0.2846905418445867,
+    0.26350228974542683
+   ],
+   "band_pixel_count_median": [
+    89.0,
+    267.0,
+    445.5,
+    625.0,
+    4271.0,
+    5473.0,
+    7280.0,
+    17132.5,
+    38135.5,
+    68227.0,
+    135282.0
+   ],
+   "band_pixel_count_min": [
+    6.0,
+    18.0,
+    31.0,
+    46.0,
+    297.0,
+    385.0,
+    504.0,
+    1202.0,
+    2659.0,
+    4787.0,
+    9543.0
+   ],
+   "max_abs_binary_minus_area_weighted_cov": 0.1517857142857143,
+   "rms_binary_minus_area_weighted_cov": 0.0042081894422346545
+  }
+ },
+ "selection_stability": {
+  "bands0_6_ge_0p9": {
+   "256_vs_512": {
+    "n_a": 243,
+    "n_b": 250,
+    "n_both": 243,
+    "n_a_only": 0,
+    "n_b_only": 7,
+    "jaccard": 0.972
+   },
+   "512_vs_1024": {
+    "n_a": 250,
+    "n_b": 252,
+    "n_both": 250,
+    "n_a_only": 0,
+    "n_b_only": 2,
+    "jaccard": 0.9920634920634921
+   },
+   "256_vs_1024": {
+    "n_a": 243,
+    "n_b": 252,
+    "n_both": 243,
+    "n_a_only": 0,
+    "n_b_only": 9,
+    "jaccard": 0.9642857142857143
+   }
+  },
+  "all11_ge_0p9": {
+   "256_vs_512": {
+    "n_a": 51,
+    "n_b": 55,
+    "n_both": 51,
+    "n_a_only": 0,
+    "n_b_only": 4,
+    "jaccard": 0.9272727272727272
+   },
+   "512_vs_1024": {
+    "n_a": 55,
+    "n_b": 56,
+    "n_both": 55,
+    "n_a_only": 0,
+    "n_b_only": 1,
+    "jaccard": 0.9821428571428571
+   },
+   "256_vs_1024": {
+    "n_a": 51,
+    "n_b": 56,
+    "n_both": 51,
+    "n_a_only": 0,
+    "n_b_only": 5,
+    "jaccard": 0.9107142857142857
+   }
+  },
+  "all11_ge_0p5": {
+   "256_vs_512": {
+    "n_a": 190,
+    "n_b": 196,
+    "n_both": 190,
+    "n_a_only": 0,
+    "n_b_only": 6,
+    "jaccard": 0.9693877551020408
+   },
+   "512_vs_1024": {
+    "n_a": 196,
+    "n_b": 200,
+    "n_both": 196,
+    "n_a_only": 0,
+    "n_b_only": 4,
+    "jaccard": 0.98
+   },
+   "256_vs_1024": {
+    "n_a": 190,
+    "n_b": 200,
+    "n_both": 190,
+    "n_a_only": 0,
+    "n_b_only": 10,
+    "jaccard": 0.95
+   }
+  }
+ },
+ "coverage_differences": {
+  "256_vs_512": {
+   "max_abs_per_band": [
+    1.0,
+    0.7142857142857143,
+    0.5555555555555556,
+    0.19841269841269843,
+    0.07045454545454549,
+    0.05946994182288301,
+    0.06114508060033352,
+    0.048205771643663714,
+    0.023933813687453065,
+    0.024695282831166343,
+    0.01953315661389088
+   ],
+   "rms_per_band": [
+    0.05006919698570389,
+    0.025437571493211734,
+    0.021289734395090725,
+    0.014476089851077177,
+    0.007703290846028194,
+    0.008213086435690657,
+    0.006955431428796473,
+    0.005497583908475575,
+    0.004483763316943254,
+    0.0036445975521082643,
+    0.0030235197774355137
+   ],
+   "max_abs_overall": 1.0
+  },
+  "512_vs_1024": {
+   "max_abs_per_band": [
+    0.17708333333333337,
+    0.08625792811839324,
+    0.17251461988304095,
+    0.15853658536585366,
+    0.03275291588915752,
+    0.03789314134141719,
+    0.02529182879377434,
+    0.02005730659025784,
+    0.01353424696839034,
+    0.007914911404924174,
+    0.009581225545569116
+   ],
+   "rms_per_band": [
+    0.0092160398729744,
+    0.00713396540551498,
+    0.008701176315011747,
+    0.00805795877334666,
+    0.004197404581016859,
+    0.003709457868843017,
+    0.0032506455422980913,
+    0.0026000590354631494,
+    0.0021021559450497248,
+    0.0016899900491735296,
+    0.0014758273829942367
+   ],
+   "max_abs_overall": 0.17708333333333337
+  },
+  "256_vs_1024": {
+   "max_abs_per_band": [
+    1.0,
+    0.6909090909090909,
+    0.5942028985507246,
+    0.18536726431463274,
+    0.08304843304843307,
+    0.0973630831643002,
+    0.08643690939410786,
+    0.053048973143759864,
+    0.030741785595751747,
+    0.02963144476939006,
+    0.025108287965765086
+   ],
+   "rms_per_band": [
+    0.052239660500072914,
+    0.02799062332772141,
+    0.02583032587025459,
+    0.017527000956529978,
+    0.010985456683863696,
+    0.011063507073775257,
+    0.009552961522423102,
+    0.007675196423424901,
+    0.006343764880519308,
+    0.005185863383579667,
+    0.004408204734907313
+   ],
+   "max_abs_overall": 1.0
+  }
+ },
+ "nside4096_candidates": {
+  "candidate_rule": "min coverage at 1024 >= 0.70 for relevant bands",
+  "n_candidates_bands0_6": 310,
+  "n_candidates_all11": 84,
+  "n_bands0_6_ge_0p9_at_4096": 253,
+  "n_all11_ge_0p9_at_4096": 56,
+  "max_abs_cov_diff_1024_vs_4096_bands0_6_candidates": 0.08110375560861782,
+  "max_abs_cov_diff_1024_vs_4096_all11_candidates": 0.004224234235932767,
+  "note": "non-candidates (<0.70 at 1024) counted not selected; candidate max diff bounds the plausible jump"
+ },
+ "gate_v163_256_reproduced": true
+}
