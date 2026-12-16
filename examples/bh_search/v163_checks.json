@@ -1,0 +1,186 @@
+{
+ "note": "overlap counts only; no kappa read; frozen v4/labels unchanged",
+ "catalogues": {
+  "mao2017_dr12_quality_cut": {
+   "n": 1228,
+   "source": "IOP MRT apjaa508et1_mrt.txt",
+   "sha256": "50b0e18d6e9c070611632eea2fdaa7631e42e5c852816c85a33a03906556c017",
+   "full_10643_retrieved": false,
+   "full_note": "Vanderbilt host unreachable; CDS VizieR bot-blocked (2026-12-16)"
+  },
+  "nadathur2016_dr11": {
+   "n_published": 8956,
+   "retrieved": false,
+   "note": "icg.port.ac.uk/stable/nadathur/voids unreachable (2026-12-16)"
+  }
+ },
+ "act_valid256_definition": "frac of 4096-subpixels mask>=0.99, ud_grade 256, >=0.99 (v162)",
+ "act_area_deg2_valid256": 8715.120036214192,
+ "theta_definition": "atan(Reff[Mpc/h]/Dc[Mpc/h]), flat LCDM Om=0.315",
+ "band_edges_theta": [
+  0,
+  0.125,
+  0.25,
+  0.375,
+  0.5,
+  1.0,
+  1.4,
+  1.8,
+  2.5,
+  3.6,
+  5.0,
+  7.0
+ ],
+ "all": {
+  "n": 1228,
+  "n_centre_valid": 408,
+  "frac_centre_valid": 0.3322475570032573,
+  "mean_band_coverage": [
+   0.32676618605439545,
+   0.32793494543589385,
+   0.3284311159014716,
+   0.32907164764896507,
+   0.33230654443594154,
+   0.33177766587344765,
+   0.3295677968575231,
+   0.32056524881542914,
+   0.3017372002571524,
+   0.2804927502417902,
+   0.2596888096032077
+  ],
+  "n_centre_bands0_3_cov_ge_0p9": 361,
+  "n_bands0_6_cov_ge_0p9": 243,
+  "n_all11_cov_ge_0p9": 51,
+  "n_all11_cov_ge_0p5": 190,
+  "n_all11_cov_gt_0": 409,
+  "theta_deg_median": 2.438894684706042,
+  "theta_deg_q10_q90": [
+   1.4833962299549928,
+   4.719090842283953
+  ],
+  "z_median": 0.48,
+  "reff_mpc_h_median": 54.060500000000005
+ },
+ "by_sample": {
+  "CMASS North": {
+   "n": 584,
+   "n_centre_valid": 136,
+   "frac_centre_valid": 0.2328767123287671,
+   "mean_band_coverage": [
+    0.2254799329285631,
+    0.2265342366490743,
+    0.2273591087381407,
+    0.22735803215003195,
+    0.22946763375812593,
+    0.22812603675460238,
+    0.2301349325257037,
+    0.22637405700364027,
+    0.21348388280124095,
+    0.19614510979969454,
+    0.17830801515471392
+   ],
+   "n_centre_bands0_3_cov_ge_0p9": 113,
+   "n_bands0_6_cov_ge_0p9": 66,
+   "n_all11_cov_ge_0p9": 0,
+   "n_all11_cov_ge_0p5": 17,
+   "n_all11_cov_gt_0": 135,
+   "theta_deg_median": 2.1538670127895383,
+   "theta_deg_q10_q90": [
+    1.3663177721082231,
+    2.8821138952099195
+   ],
+   "z_median": 0.537,
+   "reff_mpc_h_median": 53.150000000000006
+  },
+  "CMASS South": {
+   "n": 190,
+   "n_centre_valid": 116,
+   "frac_centre_valid": 0.6105263157894737,
+   "mean_band_coverage": [
+    0.6011695906432749,
+    0.6076518218623482,
+    0.6072299817887723,
+    0.609410534074603,
+    0.6091869376148369,
+    0.6103316130776989,
+    0.6081318296792871,
+    0.6042823427651881,
+    0.5909535854373078,
+    0.568733326271791,
+    0.5486210371663425
+   ],
+   "n_centre_bands0_3_cov_ge_0p9": 110,
+   "n_bands0_6_cov_ge_0p9": 97,
+   "n_all11_cov_ge_0p9": 39,
+   "n_all11_cov_ge_0p5": 106,
+   "n_all11_cov_gt_0": 115,
+   "theta_deg_median": 2.116719593765083,
+   "theta_deg_q10_q90": [
+    1.3705474831579632,
+    3.126493106953548
+   ],
+   "z_median": 0.5415000000000001,
+   "reff_mpc_h_median": 53.292500000000004
+  },
+  "LOWZ North": {
+   "n": 319,
+   "n_centre_valid": 71,
+   "frac_centre_valid": 0.2225705329153605,
+   "mean_band_coverage": [
+    0.2203883179382272,
+    0.2196833733703713,
+    0.22032603416350066,
+    0.22155658902933165,
+    0.23223014243643864,
+    0.2338440273875028,
+    0.22568038292098058,
+    0.2052925566162944,
+    0.17840758396173306,
+    0.15535775463813953,
+    0.13230137071338993
+   ],
+   "n_centre_bands0_3_cov_ge_0p9": 60,
+   "n_bands0_6_cov_ge_0p9": 21,
+   "n_all11_cov_ge_0p9": 0,
+   "n_all11_cov_ge_0p5": 1,
+   "n_all11_cov_gt_0": 73,
+   "theta_deg_median": 3.8695922387163497,
+   "theta_deg_q10_q90": [
+    2.2486500132288607,
+    6.879377770664659
+   ],
+   "z_median": 0.332,
+   "reff_mpc_h_median": 59.855
+  },
+  "LOWZ South": {
+   "n": 135,
+   "n_centre_valid": 85,
+   "frac_centre_valid": 0.6296296296296297,
+   "mean_band_coverage": [
+    0.6300925925925925,
+    0.6287057520979537,
+    0.6287258473030329,
+    0.6285802900946589,
+    0.6239733693966508,
+    0.6195416074557761,
+    0.6131360307790364,
+    0.6011089301424979,
+    0.567892546985015,
+    0.5353918329828891,
+    0.5061025409126626
+   ],
+   "n_centre_bands0_3_cov_ge_0p9": 78,
+   "n_bands0_6_cov_ge_0p9": 59,
+   "n_all11_cov_ge_0p9": 12,
+   "n_all11_cov_ge_0p5": 66,
+   "n_all11_cov_gt_0": 86,
+   "theta_deg_median": 3.3304962559349653,
+   "theta_deg_q10_q90": [
+    1.7927700635292023,
+    5.6479269225551825
+   ],
+   "z_median": 0.333,
+   "reff_mpc_h_median": 48.793
+  }
+ }
+}
