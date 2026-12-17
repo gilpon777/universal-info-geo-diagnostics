@@ -1,0 +1,543 @@
+{
+  "note": "no sharing; frozen v4/13 labels unchanged; sigma = 101s-baseline repeatability",
+  "epoch1": {
+    "file": "r0105404007001001019_0001_wfi11_f158_cal.asdf",
+    "size_bytes": 205920936,
+    "sha256": "47735b8ba9f4487d7bb93c7e8bd384bf618b3a80c0cfedecec56e1fd389099b1",
+    "shape": [
+      4088,
+      4088
+    ],
+    "data_dtype": "float32",
+    "dq_eq0_fraction": 0.9739499958831347,
+    "dq2_eq0_fraction": 1.0,
+    "dq2_nonzero_count": 0,
+    "dq2_top_values_count_value": [
+      [
+        16711744,
+        0
+      ]
+    ],
+    "finite_fraction": 0.999316887573194,
+    "data_median": 9.475808143615723,
+    "data_mean": 21.320568582133394,
+    "data_p99": 199.55632995605515,
+    "data_max": 12292.3974609375,
+    "err_median": 0.31298828125,
+    "pixels_gt_4000_fraction": 0.00014109837967838664,
+    "pixels_gt_10000_fraction": 3.530451399925705e-06,
+    "peaks_above_30": 140557,
+    "sources_snr_gt_10": 104489,
+    "sources_snr_gt_100": 64681
+  },
+  "epoch2": {
+    "file": "r0105404007001001019_0002_wfi11_f158_cal.asdf",
+    "size_bytes": 205932263,
+    "sha256": "fd2e682fae66b2c777b873f1d52407d0fa6ab0ef52081b96c92e37f3b2b9e1aa",
+    "shape": [
+      4088,
+      4088
+    ],
+    "data_dtype": "float32",
+    "dq_eq0_fraction": 0.9741392639810662,
+    "dq2_eq0_fraction": 1.0,
+    "dq2_nonzero_count": 0,
+    "dq2_top_values_count_value": [
+      [
+        16711744,
+        0
+      ]
+    ],
+    "finite_fraction": 0.999232934635667,
+    "data_median": 10.021852493286133,
+    "data_mean": 22.321083538822272,
+    "data_p99": 213.02893859863272,
+    "data_max": 10460.4033203125,
+    "err_median": 0.31982421875,
+    "pixels_gt_4000_fraction": 0.0001447485073969539,
+    "pixels_gt_10000_fraction": 2.3935263728309865e-07,
+    "peaks_above_30": 149612,
+    "sources_snr_gt_10": 111424,
+    "sources_snr_gt_100": 69815
+  },
+  "mast": {
+    "proposal": 1054,
+    "t_min_mjd_epoch1": 61325.31042,
+    "t_min_mjd_epoch2": 61325.31159,
+    "dt_s_approx": 101,
+    "centre_offset_deg": 0.0658,
+    "centre_offset_px_at_0p1076": 2201.4869888475837
+  },
+  "gate_vs_v174_epoch1": {
+    "peaks_v174": 140557,
+    "peaks_v176": 140557,
+    "snr10_v174": 104489,
+    "snr10_v176": 104489,
+    "snr100_v174": 64681,
+    "snr100_v176": 64681
+  },
+  "alignment": {
+    "pair_difference_mode_shift_dy_dx_px": [
+      -1583.0,
+      1523.0
+    ],
+    "pair_difference_mode_count": 10,
+    "pure_translation_insufficient": true,
+    "affine_matrix_A": [
+      [
+        1.0075603179796493,
+        -0.00210795296675259
+      ],
+      [
+        -0.002220710239179811,
+        1.0018150392327867
+      ]
+    ],
+    "affine_t_dy_dx_px": [
+      -1596.3865891069547,
+      1526.752996367914
+    ],
+    "affine_det": 1.0093843983334443,
+    "affine_fit_bright_peak_n": 3162,
+    "centroid_matched_n": 220,
+    "centroid_residual_mad_sigma_dy_dx_px": [
+      0.16046720228661346,
+      0.11409856873801788
+    ],
+    "shift_at_frame_centre_dy_dx_px": [
+      -1585.2446812031005,
+      1525.9240076663496
+    ],
+    "shift_magnitude_px": 2200.328333784586,
+    "shift_magnitude_arcsec": 236.75532871522145,
+    "shift_magnitude_deg": 0.06576536908756152,
+    "overlap_epoch1_bbox_y_range": [
+      1581,
+      4088
+    ],
+    "overlap_epoch1_bbox_x_range": [
+      0,
+      2570
+    ],
+    "overlap_fraction_of_frame_grid": 0.3835463252668303,
+    "mast_centre_offset_deg": 0.0658,
+    "note": "epoch2 = A@epoch1 + t; sign/axes depend on roll/WCS; magnitude compared only"
+  },
+  "matched_counts": {
+    "epoch1_peaks": 140557,
+    "in_overlap_margin15": 74892,
+    "matched_epoch2_peak_within2px": 67970,
+    "after_flux_positive_goodfrac0p9": 38720,
+    "saturated_core_pv_gt4000_either": 0,
+    "main_sample": 38720
+  },
+  "differential_photometry": {
+    "definitions": "a=affine-predicted position rounded; b=per-epoch centroid rounded; sigma=MAD((f2-f1)/mean)/sqrt2",
+    "by_flux_bin_a": [
+      {
+        "flux_range": [
+          100,
+          300
+        ],
+        "n": 11052,
+        "median_ratio_f2_over_f1": 1.0180675048957446,
+        "sigma_eff_per_epoch_mad": 0.09054213153370133,
+        "sigma_eff_per_epoch_mad_ratio_corrected": 0.09058441316409141,
+        "median_errprop_sigma_per_epoch": 0.014849436617567508,
+        "measured_over_errprop": 6.097344556936671,
+        "outlier_fraction_abs_d_gt_5mad": 0.04976474846181687,
+        "outlier_fraction_abs_d_gt_0p1": 0.46444082519001084
+      },
+      {
+        "flux_range": [
+          300,
+          1000
+        ],
+        "n": 14117,
+        "median_ratio_f2_over_f1": 1.0144448175071774,
+        "sigma_eff_per_epoch_mad": 0.049790567124610635,
+        "sigma_eff_per_epoch_mad_ratio_corrected": 0.049793982257178175,
+        "median_errprop_sigma_per_epoch": 0.006429646364376155,
+        "measured_over_errprop": 7.7439044549134595,
+        "outlier_fraction_abs_d_gt_5mad": 0.04278529432598994,
+        "outlier_fraction_abs_d_gt_0p1": 0.27789190337890485
+      },
+      {
+        "flux_range": [
+          1000,
+          3000
+        ],
+        "n": 6735,
+        "median_ratio_f2_over_f1": 1.0133146811736804,
+        "sigma_eff_per_epoch_mad": 0.0297219605847461,
+        "sigma_eff_per_epoch_mad_ratio_corrected": 0.029724888954346277,
+        "median_errprop_sigma_per_epoch": 0.003039630312776167,
+        "measured_over_errprop": 9.778149816383534,
+        "outlier_fraction_abs_d_gt_5mad": 0.0400890868596882,
+        "outlier_fraction_abs_d_gt_0p1": 0.14164810690423163
+      },
+      {
+        "flux_range": [
+          3000,
+          10000
+        ],
+        "n": 1210,
+        "median_ratio_f2_over_f1": 1.0115502122990927,
+        "sigma_eff_per_epoch_mad": 0.021787124772604655,
+        "sigma_eff_per_epoch_mad_ratio_corrected": 0.021787844245204215,
+        "median_errprop_sigma_per_epoch": 0.001784511243015173,
+        "measured_over_errprop": 12.209015133909922,
+        "outlier_fraction_abs_d_gt_5mad": 0.023140495867768594,
+        "outlier_fraction_abs_d_gt_0p1": 0.0628099173553719
+      },
+      {
+        "flux_range": [
+          10000,
+          null
+        ],
+        "n": 0,
+        "median_ratio_f2_over_f1": null,
+        "sigma_eff_per_epoch_mad": null,
+        "sigma_eff_per_epoch_mad_ratio_corrected": null,
+        "median_errprop_sigma_per_epoch": null,
+        "measured_over_errprop": null,
+        "outlier_fraction_abs_d_gt_5mad": null,
+        "outlier_fraction_abs_d_gt_0p1": null
+      }
+    ],
+    "by_flux_bin_b": [
+      {
+        "flux_range": [
+          100,
+          300
+        ],
+        "n": 11052,
+        "median_ratio_f2_over_f1": 1.0224405885384935,
+        "sigma_eff_per_epoch_mad": 0.08874504084940636,
+        "sigma_eff_per_epoch_mad_ratio_corrected": 0.08879794209144087,
+        "median_errprop_sigma_per_epoch": 0.012065086947945542,
+        "measured_over_errprop": 7.355524351568637,
+        "outlier_fraction_abs_d_gt_5mad": 0.058541440463264566,
+        "outlier_fraction_abs_d_gt_0p1": 0.46245023525153817
+      },
+      {
+        "flux_range": [
+          300,
+          1000
+        ],
+        "n": 14117,
+        "median_ratio_f2_over_f1": 1.0199393351296047,
+        "sigma_eff_per_epoch_mad": 0.04575919464988872,
+        "sigma_eff_per_epoch_mad_ratio_corrected": 0.045765259413306114,
+        "median_errprop_sigma_per_epoch": 0.005689727903060304,
+        "measured_over_errprop": 8.042422314303723,
+        "outlier_fraction_abs_d_gt_5mad": 0.06141531486859814,
+        "outlier_fraction_abs_d_gt_0p1": 0.27406672805836935
+      },
+      {
+        "flux_range": [
+          1000,
+          3000
+        ],
+        "n": 6735,
+        "median_ratio_f2_over_f1": 1.0204371452938275,
+        "sigma_eff_per_epoch_mad": 0.024979786616689006,
+        "sigma_eff_per_epoch_mad_ratio_corrected": 0.024980388299498574,
+        "median_errprop_sigma_per_epoch": 0.0028924877544410457,
+        "measured_over_errprop": 8.636090707155367,
+        "outlier_fraction_abs_d_gt_5mad": 0.05612472160356347,
+        "outlier_fraction_abs_d_gt_0p1": 0.12828507795100222
+      },
+      {
+        "flux_range": [
+          3000,
+          10000
+        ],
+        "n": 1210,
+        "median_ratio_f2_over_f1": 1.0202083113785398,
+        "sigma_eff_per_epoch_mad": 0.016831540681529367,
+        "sigma_eff_per_epoch_mad_ratio_corrected": 0.0168332240892793,
+        "median_errprop_sigma_per_epoch": 0.001757544839100087,
+        "measured_over_errprop": 9.576734719409831,
+        "outlier_fraction_abs_d_gt_5mad": 0.0371900826446281,
+        "outlier_fraction_abs_d_gt_0p1": 0.05950413223140496
+      },
+      {
+        "flux_range": [
+          10000,
+          null
+        ],
+        "n": 0,
+        "median_ratio_f2_over_f1": null,
+        "sigma_eff_per_epoch_mad": null,
+        "sigma_eff_per_epoch_mad_ratio_corrected": null,
+        "median_errprop_sigma_per_epoch": null,
+        "measured_over_errprop": null,
+        "outlier_fraction_abs_d_gt_5mad": null,
+        "outlier_fraction_abs_d_gt_0p1": null
+      }
+    ],
+    "by_flux_bin_c": [
+      {
+        "flux_range": [
+          100,
+          300
+        ],
+        "n": 11052,
+        "median_ratio_f2_over_f1": 1.02315222000151,
+        "sigma_eff_per_epoch_mad": 0.0542777467940094,
+        "sigma_eff_per_epoch_mad_ratio_corrected": 0.05428832875043752,
+        "median_errprop_sigma_per_epoch": 0.011980372714277245,
+        "measured_over_errprop": 4.5305557755582635,
+        "outlier_fraction_abs_d_gt_5mad": 0.085323923271806,
+        "outlier_fraction_abs_d_gt_0p1": 0.3416576185305827
+      },
+      {
+        "flux_range": [
+          300,
+          1000
+        ],
+        "n": 14117,
+        "median_ratio_f2_over_f1": 1.021065175320558,
+        "sigma_eff_per_epoch_mad": 0.027956274952767392,
+        "sigma_eff_per_epoch_mad_ratio_corrected": 0.027963057236801946,
+        "median_errprop_sigma_per_epoch": 0.0056199273774333635,
+        "measured_over_errprop": 4.974490429364783,
+        "outlier_fraction_abs_d_gt_5mad": 0.09584189275341787,
+        "outlier_fraction_abs_d_gt_0p1": 0.19288800736700432
+      },
+      {
+        "flux_range": [
+          1000,
+          3000
+        ],
+        "n": 6735,
+        "median_ratio_f2_over_f1": 1.0200930976590428,
+        "sigma_eff_per_epoch_mad": 0.01597026395387023,
+        "sigma_eff_per_epoch_mad_ratio_corrected": 0.015970634053095442,
+        "median_errprop_sigma_per_epoch": 0.0028645251631891125,
+        "measured_over_errprop": 5.575187175556291,
+        "outlier_fraction_abs_d_gt_5mad": 0.07869339272457312,
+        "outlier_fraction_abs_d_gt_0p1": 0.09101707498144024
+      },
+      {
+        "flux_range": [
+          3000,
+          10000
+        ],
+        "n": 1210,
+        "median_ratio_f2_over_f1": 1.0198301069562747,
+        "sigma_eff_per_epoch_mad": 0.011454456255002847,
+        "sigma_eff_per_epoch_mad_ratio_corrected": 0.011455560351145514,
+        "median_errprop_sigma_per_epoch": 0.00175342265363941,
+        "measured_over_errprop": 6.532627048719792,
+        "outlier_fraction_abs_d_gt_5mad": 0.0603305785123967,
+        "outlier_fraction_abs_d_gt_0p1": 0.043801652892561986
+      },
+      {
+        "flux_range": [
+          10000,
+          null
+        ],
+        "n": 0,
+        "median_ratio_f2_over_f1": null,
+        "sigma_eff_per_epoch_mad": null,
+        "sigma_eff_per_epoch_mad_ratio_corrected": null,
+        "median_errprop_sigma_per_epoch": null,
+        "measured_over_errprop": null,
+        "outlier_fraction_abs_d_gt_5mad": null,
+        "outlier_fraction_abs_d_gt_0p1": null
+      }
+    ],
+    "bright_crowding_a": {
+      "nn_lt5px": {
+        "n": 2282,
+        "median_ratio_f2_over_f1": 1.0158297766485487,
+        "sigma_eff_per_epoch_mad": 0.04232600335197799,
+        "sigma_eff_per_epoch_mad_ratio_corrected": 0.042321904202556535,
+        "median_errprop_sigma_per_epoch": 0.003221845034766197,
+        "measured_over_errprop": 13.13719402865368,
+        "outlier_fraction_abs_d_gt_5mad": 0.02497808939526731,
+        "outlier_fraction_abs_d_gt_0p1": 0.2151621384750219
+      },
+      "nn_5to10px": {
+        "n": 4179,
+        "median_ratio_f2_over_f1": 1.0129740641217133,
+        "sigma_eff_per_epoch_mad": 0.026043276740145317,
+        "sigma_eff_per_epoch_mad_ratio_corrected": 0.02604644390944232,
+        "median_errprop_sigma_per_epoch": 0.002962906297790774,
+        "measured_over_errprop": 8.789773999793349,
+        "outlier_fraction_abs_d_gt_5mad": 0.04044029672170376,
+        "outlier_fraction_abs_d_gt_0p1": 0.10959559703278296
+      },
+      "nn_ge10px": {
+        "n": 274,
+        "median_ratio_f2_over_f1": 1.0106070356164056,
+        "sigma_eff_per_epoch_mad": 0.016005079014150107,
+        "sigma_eff_per_epoch_mad_ratio_corrected": 0.016006169093225334,
+        "median_errprop_sigma_per_epoch": 0.002753867253021828,
+        "measured_over_errprop": 5.8118556719056365,
+        "outlier_fraction_abs_d_gt_5mad": 0.0072992700729927005,
+        "outlier_fraction_abs_d_gt_0p1": 0.01824817518248175
+      },
+      "annulus_bg_quartile1": {
+        "n": 1684,
+        "median_ratio_f2_over_f1": 1.0131769378670326,
+        "sigma_eff_per_epoch_mad": 0.019262911406350065,
+        "sigma_eff_per_epoch_mad_ratio_corrected": 0.019264895205990853,
+        "median_errprop_sigma_per_epoch": 0.0028377537066477205,
+        "measured_over_errprop": 6.788084308100727,
+        "outlier_fraction_abs_d_gt_5mad": 0.027315914489311165,
+        "outlier_fraction_abs_d_gt_0p1": 0.050475059382422804
+      },
+      "annulus_bg_quartile2": {
+        "n": 1683,
+        "median_ratio_f2_over_f1": 1.0120514994786096,
+        "sigma_eff_per_epoch_mad": 0.02466114046039733,
+        "sigma_eff_per_epoch_mad_ratio_corrected": 0.0246637628402224,
+        "median_errprop_sigma_per_epoch": 0.0029499361553851694,
+        "measured_over_errprop": 8.359889557398695,
+        "outlier_fraction_abs_d_gt_5mad": 0.030897207367795602,
+        "outlier_fraction_abs_d_gt_0p1": 0.08080808080808081
+      },
+      "annulus_bg_quartile3": {
+        "n": 1684,
+        "median_ratio_f2_over_f1": 1.0149154019017033,
+        "sigma_eff_per_epoch_mad": 0.03448250466003693,
+        "sigma_eff_per_epoch_mad_ratio_corrected": 0.03448438522467535,
+        "median_errprop_sigma_per_epoch": 0.003078466361649865,
+        "measured_over_errprop": 11.20119585830279,
+        "outlier_fraction_abs_d_gt_5mad": 0.022565320665083134,
+        "outlier_fraction_abs_d_gt_0p1": 0.14311163895486936
+      },
+      "annulus_bg_quartile4": {
+        "n": 1684,
+        "median_ratio_f2_over_f1": 1.0137210170346405,
+        "sigma_eff_per_epoch_mad": 0.05585614326958623,
+        "sigma_eff_per_epoch_mad_ratio_corrected": 0.055848598652986636,
+        "median_errprop_sigma_per_epoch": 0.0034496980797972705,
+        "measured_over_errprop": 16.19160343239915,
+        "outlier_fraction_abs_d_gt_5mad": 0.021971496437054632,
+        "outlier_fraction_abs_d_gt_0p1": 0.2921615201900237
+      }
+    },
+    "bright_crowding_c": {
+      "nn_lt5px": {
+        "n": 2282,
+        "median_ratio_f2_over_f1": 1.017498061255615,
+        "sigma_eff_per_epoch_mad": 0.024042173525790956,
+        "sigma_eff_per_epoch_mad_ratio_corrected": 0.024046282433792227,
+        "median_errprop_sigma_per_epoch": 0.0028282687513380665,
+        "measured_over_errprop": 8.500667949047097,
+        "outlier_fraction_abs_d_gt_5mad": 0.07624890446976336,
+        "outlier_fraction_abs_d_gt_0p1": 0.1520595968448729
+      },
+      "nn_5to10px": {
+        "n": 4179,
+        "median_ratio_f2_over_f1": 1.0211920454499193,
+        "sigma_eff_per_epoch_mad": 0.013915937286148341,
+        "sigma_eff_per_epoch_mad_ratio_corrected": 0.01391649874630696,
+        "median_errprop_sigma_per_epoch": 0.0028944517903699927,
+        "measured_over_errprop": 4.807797225176617,
+        "outlier_fraction_abs_d_gt_5mad": 0.06365159128978225,
+        "outlier_fraction_abs_d_gt_0p1": 0.06293371620004785
+      },
+      "nn_ge10px": {
+        "n": 274,
+        "median_ratio_f2_over_f1": 1.0188395108574797,
+        "sigma_eff_per_epoch_mad": 0.010457305220445736,
+        "sigma_eff_per_epoch_mad_ratio_corrected": 0.010458702769569964,
+        "median_errprop_sigma_per_epoch": 0.002723940371265588,
+        "measured_over_errprop": 3.8390360269109336,
+        "outlier_fraction_abs_d_gt_5mad": 0.014598540145985401,
+        "outlier_fraction_abs_d_gt_0p1": 0.010948905109489052
+      }
+    },
+    "saturated_included_sensitivity_flux_ge1000": {
+      "n": 0,
+      "median_ratio_f2_over_f1": null,
+      "sigma_eff_per_epoch_mad": null,
+      "sigma_eff_per_epoch_mad_ratio_corrected": null,
+      "median_errprop_sigma_per_epoch": null,
+      "measured_over_errprop": null,
+      "outlier_fraction_abs_d_gt_5mad": null,
+      "outlier_fraction_abs_d_gt_0p1": null
+    },
+    "main_flux_ge1000": {
+      "n": 7945,
+      "median_ratio_f2_over_f1": 1.0130478452053473,
+      "sigma_eff_per_epoch_mad": 0.028307717403178344,
+      "sigma_eff_per_epoch_mad_ratio_corrected": 0.028311384298791563,
+      "median_errprop_sigma_per_epoch": 0.0028603168890883783,
+      "measured_over_errprop": 9.896706728952818,
+      "outlier_fraction_abs_d_gt_5mad": 0.039647577092511016,
+      "outlier_fraction_abs_d_gt_0p1": 0.12964128382630585
+    },
+    "bright_annulus_bg_quartile_edges": [
+      432.3023168388107,
+      636.0546538498667,
+      954.0753305530737
+    ]
+  },
+  "psf_stamp": {
+    "n_stacked": 400,
+    "method": "bright isolated, centroid-subpixel-shifted (order1), median, clip>=0, sum-normalised",
+    "aperture_r3_fraction_of_stamp": 0.8666103956941911,
+    "peak_fraction": 0.1523402419154222
+  },
+  "artificial_star_injection": {
+    "flux_1000": {
+      "n_positions": 1200,
+      "recovered_over_input_epoch1_median": 0.8458335047730077,
+      "recovered_over_input_epoch1_mad_sigma": 0.011118644490973556,
+      "recovered_over_input_epoch2_median": 0.8468596695025357,
+      "recovered_over_input_epoch2_mad_sigma": 0.01243676032758792,
+      "epoch_difference_sigma_per_epoch_mad": 0.013758196717227767,
+      "median_ratio_rec2_over_rec1": 1.000527810014909
+    },
+    "flux_3000": {
+      "n_positions": 1200,
+      "recovered_over_input_epoch1_median": 0.8458335047730073,
+      "recovered_over_input_epoch1_mad_sigma": 0.011118644490973228,
+      "recovered_over_input_epoch2_median": 0.8468596695025357,
+      "recovered_over_input_epoch2_mad_sigma": 0.012436760327587672,
+      "epoch_difference_sigma_per_epoch_mad": 0.01375819671722864,
+      "median_ratio_rec2_over_rec1": 1.0005278100149095
+    }
+  },
+  "interpretation": {
+    "v174_bounds_bright_1000_3000": {
+      "errprop_lower": 0.0032209112470183284,
+      "assumed_1pct": 0.01,
+      "confusion_upper": 0.0944227226044992
+    },
+    "measured_sigma_eff_bright_ratio_corrected": 0.029724888954346277,
+    "measured_over_errprop_lower": 9.228720282765721,
+    "measured_over_assumed_1pct": 2.9724888954346276,
+    "measured_sigma_eff_bright_method_c_fractional_centroid": 0.015970634053095442,
+    "measured_sigma_eff_bright_nn_ge10_method_c": 0.010458702769569964,
+    "injection_epoch_difference_sigma_per_epoch": 0.013758196717227767,
+    "reading": "sigma is aperture-method and crowding dominated; errprop lower bound not reached with r<=3px aperture; isolated fractional-centroid ~1% level",
+    "rescaled_sn_at_measured_sigma_scenario": {
+      "M10_u0_0p5": 57.38513348205629,
+      "M10_u0_1p0": 5.876541615693587,
+      "note": "S/N scales 1/sigma at fixed toy model; rank/r_eff unchanged; no event-rate claim"
+    }
+  },
+  "input_sha256": {
+    "r0105404007001001019_0001_wfi11_f158_cal.asdf": "47735b8ba9f4487d7bb93c7e8bd384bf618b3a80c0cfedecec56e1fd389099b1",
+    "r0105404007001001019_0002_wfi11_f158_cal.asdf": "fd2e682fae66b2c777b873f1d52407d0fa6ab0ef52081b96c92e37f3b2b9e1aa",
+    "v174_checks.json": "e3a4257357d968dbfbe8486821857db7f1322ea229016291b6aff3b2f4ba3d9b"
+  },
+  "warnings": [
+    "101 s baseline: short-term repeatability only, not season-long stability",
+    "same detector/filter/exposure; dither pixel-phase and flat-field sampling differences are included",
+    "variable stars and cosmic rays inflate tails; robust MAD and outlier fractions reported",
+    "own peak catalogue (local maxima >30), not pipeline source catalogue",
+    "aperture positions are integer-rounded; centroid variant is sensitivity only",
+    "saturated-core cut peak pixel >4000 either epoch (v174 PSF cut); sensitivity reported",
+    "injection PSF stamp sum-normalised over 21x21; aperture captures only part, recovered/input <1 expected",
+    "no event-rate claim; rescaled S/N is a toy scenario at bright-bin sigma"
+  ],
+  "runtime_s": 28.640788555145264
+}
