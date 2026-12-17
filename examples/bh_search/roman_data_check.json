@@ -1,0 +1,177 @@
+{
+  "source": {
+    "archive": "MAST",
+    "collection": "ROMAN",
+    "proposal_id": 1054,
+    "proposal_pi": "Barclay, Thomas",
+    "title": "CAR-910 Early GBTDS observations",
+    "obs_id": "r0105404007001001019_0001_wfi11_f158",
+    "data_uri": "mast:ROMAN/product/r0105404007001001019_0001_wfi11_f158_cal.asdf",
+    "download_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AROMAN%2Fproduct%2Fr0105404007001001019_0001_wfi11_f158_cal.asdf",
+    "selection": "Sgr A* (RA 266.41681662, Dec -29.00782497) cone search; F158 L2 single SCA whose footprint contains Sgr A*, detector centre 1.13 arcmin from Sgr A*",
+    "full_download": false,
+    "scope": "1 detector (WFI11), 1 exposure, 1 filter; mosaic/programme not downloaded"
+  },
+  "file": {
+    "local_path": "~/workspace/bh_search/roman_data/r0105404007001001019_0001_wfi11_f158_cal.asdf",
+    "format": "ASDF 1.0.0 (ASDF_STANDARD 1.6.0), LZ4-compressed blocks",
+    "size_bytes": 205920936,
+    "size_MB": 205.920936,
+    "mast_listed_size_bytes": 208911336,
+    "sha256": "47735b8ba9f4487d7bb93c7e8bd384bf618b3a80c0cfedecec56e1fd389099b1"
+  },
+  "arrays": {
+    "data": {
+      "shape": [
+        4088,
+        4088
+      ],
+      "dtype": "float32"
+    },
+    "dq": {
+      "shape": [
+        4088,
+        4088
+      ],
+      "dtype": "uint32"
+    },
+    "dq2": {
+      "shape": [
+        4088,
+        4088
+      ],
+      "dtype": "uint32"
+    },
+    "err": {
+      "shape": [
+        4088,
+        4088
+      ],
+      "dtype": "float16"
+    },
+    "var_poisson": {
+      "shape": [
+        4088,
+        4088
+      ],
+      "dtype": "float16"
+    },
+    "chisq": {
+      "shape": [
+        4088,
+        4088
+      ],
+      "dtype": "float16"
+    }
+  },
+  "instrument": {
+    "name": "WFI",
+    "detector": "WFI11",
+    "filter": "F158",
+    "filter_wave_range_nm_mast": [
+      1380,
+      1774
+    ]
+  },
+  "exposure": {
+    "start_time": "2026-10-12T07:26:59.909",
+    "end_time": "2026-10-12T07:28:03.159",
+    "exposure_time_s": 60.08694,
+    "effective_exposure_time_s": 60.08694,
+    "frame_time_s": 3.16247,
+    "ma_table": "IM_60_5",
+    "nresultants": 5,
+    "read_pattern": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      [
+        19
+      ]
+    ]
+  },
+  "wcs": {
+    "reference_frame": "ICRS",
+    "aperture_name": "WFI11_FULL",
+    "ra_ref_deg": 266.42379664420014,
+    "dec_ref_deg": -28.989954170829947,
+    "roll_ref_deg": 270.89966933069974,
+    "v2_ref_arcsec": 2153.968,
+    "v3_ref_arcsec": -1001.631,
+    "v3yangle_deg": -59.86944596047621,
+    "vparity": -1,
+    "s_region": "POLYGON ICRS  266.398046716 -28.907478056 266.326850414 -29.010063488 266.449540651 -29.073535754 266.519865748 -28.970352598",
+    "pixel_scale_arcsec_per_px_pipeline_log": 0.1076,
+    "pixel_area_sr": 2.7209481954885983e-13,
+    "pixel_scale_from_area_arcsec": 0.10759331036085397,
+    "field_side_arcmin": 7.331146666666667,
+    "field_area_arcmin2": 53.74571144817779,
+    "note": "GWCS transform in file; wcsinfo summary extracted. Sgr A* inside s_region polygon."
+  },
+  "photometry": {
+    "conversion_megajanskys": 0.5758349895477295,
+    "conversion_uncertainty": 0.02974264696240425
+  },
+  "image_stats": {
+    "data_median": 9.475808143615723,
+    "data_mean": 21.320568084716797,
+    "data_percentiles": {
+      "1": 3.490060567855835,
+      "50": 9.475808143615723,
+      "90": 29.732839584350586,
+      "99": 199.55633544921875,
+      "99.9": 1271.9437255859375,
+      "100": 12292.3974609375
+    },
+    "err_median": 0.31298828125,
+    "finite_fraction": 0.999316887573194,
+    "dq_zero_fraction": 0.9739499958831347,
+    "good_pixel_fraction_meta": 0.9937127447620069,
+    "image_median_meta": 9.478506088256836,
+    "image_rms_meta": 5.452918529510498,
+    "saturated_pixels_pipeline_log": 116013,
+    "ad_floor_pixels_pipeline_log": 696,
+    "frac_pixels_above": {
+      "20": 0.17423022995086568,
+      "50": 0.05129111599603249,
+      "100": 0.0226697464968348,
+      "500": 0.003368409664485047,
+      "1000": 0.0013766965314930626
+    }
+  },
+  "crowding": {
+    "pipeline_detected_sources": 104495,
+    "pipeline_detection": "romancal source_catalog log in file: 104495 sources after deblending (SNR threshold 5, npixels 9, PSF kernel FWHM 0.2 arcsec = 1.86 px); tweakreg catalog 98794 sources",
+    "source_density_per_arcmin2": 1944.2481490035766,
+    "source_density_per_arcsec2": 0.5400689302787712,
+    "mean_source_separation_arcsec": 1.360740789278719,
+    "mean_source_separation_px": 12.646289863185121,
+    "sources_per_psf_fwhm_disc_0p2arcsec": 0.016966765837958864,
+    "own_peak_count_local_max_5px_tile256_median_subtracted": {
+      "mad_sigma": 3.3611576557159424,
+      "thresholds_sigma": {
+        "5": 141768,
+        "10": 103359,
+        "20": 71873,
+        "50": 35375,
+        "100": 17988
+      }
+    },
+    "note": "Own peak count is a crude crowding diagnostic (tile-median background, 5px local maxima), not a source catalog; pipeline count is primary."
+  },
+  "caveats": [
+    "Single SCA/exposure/filter only; no mosaic, no other detectors, no uncal/segm/catalog products downloaded.",
+    "Crowding numbers are for this F158 60s exposure near Sgr A*; density varies strongly across the field (dust/extinction).",
+    "No further calculation performed per task instruction."
+  ]
+}

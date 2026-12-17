@@ -1,0 +1,282 @@
+{
+  "source_file": "r0105404007001001019_0001_wfi11_f158_cal.asdf",
+  "exposure_s": 60.08694,
+  "pixel_scale_arcsec": 0.1076,
+  "peaks_above_30": 140557,
+  "photometry_by_flux": [
+    {
+      "flux_range": [
+        100,
+        300
+      ],
+      "n": 28436,
+      "median_rel_sigma_errprop": 0.014043077112768247,
+      "median_snr": 71.20946442040963,
+      "median_nn_px": 5.830951894845301
+    },
+    {
+      "flux_range": [
+        300,
+        1000
+      ],
+      "n": 38505,
+      "median_rel_sigma_errprop": 0.0062015593961570635,
+      "median_snr": 161.2497657637001,
+      "median_nn_px": 5.0
+    },
+    {
+      "flux_range": [
+        1000,
+        3000
+      ],
+      "n": 21500,
+      "median_rel_sigma_errprop": 0.0032209112470183284,
+      "median_snr": 310.47114413680686,
+      "median_nn_px": 5.0
+    },
+    {
+      "flux_range": [
+        3000,
+        10000
+      ],
+      "n": 3332,
+      "median_rel_sigma_errprop": 0.001752998526910154,
+      "median_snr": 570.4511373860914,
+      "median_nn_px": 6.0
+    }
+  ],
+  "sources_snr_gt_10": 104489,
+  "sources_snr_gt_100": 64681,
+  "nn_distance_px_percentiles": {
+    "10": 3.605551275463989,
+    "25": 4.123105625617661,
+    "50": 5.0990195135927845,
+    "75": 7.0710678118654755,
+    "90": 9.219544457292887
+  },
+  "frac_nn_within_5px": 0.37889966348171916,
+  "frac_nn_within_10px": 0.9180545970673819,
+  "blend_proxy_bright_flux_gt_1000": {
+    "n": 24834,
+    "median_bg_over_total": 0.24792835203626212,
+    "p90": 0.4720206907633883
+  },
+  "random_aperture_crowding": [
+    {
+      "annulus_bg_quartile": 1,
+      "n": 5000,
+      "median_annulus_bg_in_aperture": 186.1724039349407,
+      "empirical_flux_scatter_mad": 36.446897022183904,
+      "median_errprop_sigma": 1.5305839974504065,
+      "crowding_factor_empirical_over_errprop": 23.812412179204717
+    },
+    {
+      "annulus_bg_quartile": 2,
+      "n": 5000,
+      "median_annulus_bg_in_aperture": 300.6632612103615,
+      "empirical_flux_scatter_mad": 80.37428884184312,
+      "median_errprop_sigma": 1.8258286456809172,
+      "crowding_factor_empirical_over_errprop": 44.02071850059547
+    },
+    {
+      "annulus_bg_quartile": 3,
+      "n": 5000,
+      "median_annulus_bg_in_aperture": 467.65491143473383,
+      "empirical_flux_scatter_mad": 145.24824592052306,
+      "median_errprop_sigma": 2.1590782823285126,
+      "crowding_factor_empirical_over_errprop": 67.27326522124821
+    },
+    {
+      "annulus_bg_quartile": 4,
+      "n": 5000,
+      "median_annulus_bg_in_aperture": 837.7550605216693,
+      "empirical_flux_scatter_mad": 339.1369066885134,
+      "median_errprop_sigma": 2.815749511157303,
+      "crowding_factor_empirical_over_errprop": 120.44285379246129
+    }
+  ],
+  "random_aperture_overall": {
+    "empirical_flux_scatter_mad": 139.1221833284205,
+    "median_errprop_sigma": 2.0209273654884203,
+    "crowding_factor": 68.84076375243565
+  },
+  "psf": {
+    "n_stacked": 400,
+    "radial_profile_norm": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        1.0,
+        0.23258471602925432
+      ],
+      [
+        2.0,
+        0.06700022781376593
+      ],
+      [
+        3.0,
+        0.022746596487465014
+      ],
+      [
+        4.0,
+        0.00502029047691826
+      ],
+      [
+        5.0,
+        0.002425601336604881
+      ],
+      [
+        6.0,
+        0.0017007145532117328
+      ],
+      [
+        7.0,
+        0.0008259317705214557
+      ],
+      [
+        8.0,
+        0.00022547946264548768
+      ],
+      [
+        9.0,
+        4.009106226872356e-05
+      ]
+    ],
+    "half_max_radius_px": 0.651537714251545,
+    "fwhm_px": 1.30307542850309,
+    "fwhm_arcsec": 0.1402109161069325
+  },
+  "sigma_rel_bright_measured_errprop": 0.0032209112470183284,
+  "typical_bright_flux": 1473.3972871249466,
+  "sigma_rel_confusion_floor_upper": 0.0944227226044992,
+  "sigma_scenarios": {
+    "errprop_lower": 0.0032209112470183284,
+    "assumed_1pct": 0.01,
+    "confusion_upper": 0.0944227226044992
+  },
+  "fim": {
+    "params": [
+      "lnM",
+      "lnpi_rel",
+      "lnmu",
+      "u0",
+      "t0/tE",
+      "lnFs",
+      "lnFb"
+    ],
+    "tE_days_ref": 52.11696434463544,
+    "blend_fraction_used": 0.24792835203626212,
+    "static_1epoch": {
+      "eigenvalues": [
+        60435.909229560115,
+        6.4517715014442114e-12,
+        2.0220412720218764e-12,
+        5.357276026806154e-14,
+        2.681661181838573e-14,
+        -4.546335001138733e-14,
+        -2.449998359428791e-12
+      ],
+      "nonzero_eigenvalues": 1,
+      "null_dimension": 6,
+      "r_eff": 1.0
+    },
+    "stack_10h": {
+      "eigenvalues": [
+        2983624.3615357378,
+        96.90046147650968,
+        0.0010588704740842575,
+        7.995843232576812e-10,
+        3.994740949673726e-10,
+        2.5072868865834402e-11,
+        2.0816734705139818e-12
+      ],
+      "nonzero_eigenvalues": 3,
+      "null_dimension": 4,
+      "r_eff": 1.0003681949886765
+    },
+    "season_72d_12min": {
+      "eigenvalues": [
+        273572535.7287679,
+        89708302.79928061,
+        25999075.397335544,
+        59692.411341596395,
+        33.77521502509153,
+        -6.044238806347856e-09,
+        -1.0438021014244954e-08
+      ],
+      "nonzero_eigenvalues": 5,
+      "null_dimension": 2,
+      "r_eff": 2.1559890978834133
+    },
+    "season_marginal_sigma_pinv": {
+      "lnM": 0.016959512709424262,
+      "lnpi_rel": 0.016959512502327703,
+      "lnmu": 0.03391902506401397,
+      "u0": 0.016873410885701285,
+      "t0/tE": 0.00010558049638887245,
+      "lnFs": 0.06701501830944373,
+      "lnFb": 0.15206192522792064
+    },
+    "note": "pinv marginals hide the null space; null_dimension>=2 means lnM/lnpi/lnmu are not individually identifiable from photometry alone"
+  },
+  "bh_sensitivity_sigma_1pct": [
+    {
+      "M_msun": 3,
+      "sn_u0_0.5": 498.8444629373921,
+      "sn_u0_1.0": 55.871070526226234,
+      "sn_u0_1.5": 12.194589112251615,
+      "sn_u0_2.0": 3.5934602828196276,
+      "tE_days": 127.6599695871811
+    },
+    {
+      "M_msun": 10,
+      "sn_u0_0.5": 170.57667203844616,
+      "sn_u0_1.0": 17.467954696208654,
+      "sn_u0_1.5": 3.7369194353446296,
+      "sn_u0_2.0": 1.0924462419105987,
+      "tE_days": 233.07415011107517
+    },
+    {
+      "M_msun": 30,
+      "sn_u0_0.5": 59.253565878673086,
+      "sn_u0_1.0": 5.893649203995215,
+      "sn_u0_1.5": 1.2533184222939822,
+      "sn_u0_2.0": 0.3655430025512371,
+      "tE_days": 403.69626992331746
+    }
+  ],
+  "bh_sensitivity_sigma_scenarios": {
+    "errprop_lower": {
+      "M3_u00.5": 1548.7681115062821,
+      "M3_u01.0": 173.4635518999394,
+      "M10_u00.5": 529.5913452950712,
+      "M10_u01.0": 54.23295880126825,
+      "M30_u00.5": 183.96522392079407,
+      "M30_u01.0": 18.29808011459832
+    },
+    "assumed_1pct": {
+      "M3_u00.5": 498.8444629373921,
+      "M3_u01.0": 55.871070526226234,
+      "M10_u00.5": 170.57667203844616,
+      "M10_u01.0": 17.467954696208654,
+      "M30_u00.5": 59.253565878673086,
+      "M30_u01.0": 5.893649203995215
+    },
+    "confusion_upper": {
+      "M3_u00.5": 52.83097639821946,
+      "M3_u01.0": 5.917121322613081,
+      "M10_u00.5": 18.065214318477857,
+      "M10_u01.0": 1.849973630751494,
+      "M30_u00.5": 6.275350280553092,
+      "M30_u01.0": 0.6241770033132242
+    }
+  },
+  "caveats": [
+    "err-propagated sigma is a lower bound; crowding factor from random apertures is empirical but includes real unresolved source flux variance.",
+    "Peak catalogue is own detection (local maxima >30), not the pipeline source catalog (104,495 sources).",
+    "FIM toy: point-source point-lens, no finite source/parallax/systematics; cadence/season assumed as in v144.",
+    "Blend proxy = annulus background fraction, an upper-side proxy for neighbour light, not a fitted blend."
+  ]
+}
