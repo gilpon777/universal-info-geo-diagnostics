@@ -1,0 +1,102 @@
+{
+ "version": "v183",
+ "date": "2026-12-19",
+ "status": "未固定・設計案",
+ "supersedes": "boss_design_v182.md",
+ "real_kappa_read_in_this_revision": false,
+ "act_sims_fetched": false,
+ "disclosure_addendum": "Planck探索A(1.227/1.120)はボイド中心対照で測定されており集団内差。確認判定に使わない。NSA Aは銀河位置/幾何対照で波及なし",
+ "changes_from_v182": [
+  "control pool: geometric random in BOSS footprint (official mask/random preferred, NSIDE32 occupied+dilated approximation fallback); void-centre controls demoted to named sensitivity",
+  "ACT wording: forward verification with unopened external map, not independent confirmation/preregistration; 131 overlap; no Planck+ACT combining",
+  "power evaluation: 400 sims x {no injection, A=1, A=2.8} recovery distributions before opening; accept no-judgement if power insufficient regardless of measured A",
+  "operator: effective lmax=1024 unified for real/injection/sims; non-finite handling before smoothing fixed; path-consistency gate",
+  "template uncertainty: judgement robustness across variants required; A conditional on assumed profile/bias"
+ ],
+ "injection_attenuation_v183": {
+  "t_geometric_x1e4": [
+   -20.402,
+   -19.52,
+   -17.698,
+   -14.897,
+   -1.277,
+   8.69,
+   4.914
+  ],
+  "t_void_centre_x1e4": [
+   9.385,
+   9.028,
+   8.371,
+   7.765,
+   11.802,
+   14.513,
+   8.565
+  ],
+  "alpha_void_vs_geo": 0.1295,
+  "note": "centre bands sign-flip; void-centre control stack deeper than real stack"
+ },
+ "controls": {
+  "pool": "geometric random",
+  "strata_absb": [
+   0,
+   20,
+   30,
+   45,
+   60,
+   90
+  ],
+  "strata_absbeta": [
+   0,
+   20,
+   40,
+   60,
+   90
+  ],
+  "theta": "pair-assigned from real void",
+  "coverage": "bands0-6 >=90% ACT mask4096 strict, rejection resample",
+  "nstack": 150,
+  "replacement": true,
+  "min_distance": null,
+  "sensitivity": [
+   "void-centre pool (集団内対照)",
+   "pair-preserving geometric"
+  ]
+ },
+ "operator": {
+  "lmax_effective": 1024,
+  "smoothing_fwhm_deg": 0.5,
+  "smoothing_lmax": 1024,
+  "nonfinite_before_smoothing": "alm l=0,1 -> 0; pixel non-finite -> 0, count recorded",
+  "mask_outside_in_smoothing": "included (boundary leakage is part of operator), same for injection/sims"
+ },
+ "power": {
+  "sims": 400,
+  "conditions": [
+   "no_injection",
+   "A1",
+   "A2.8"
+  ],
+  "report": [
+   "mean recovery",
+   "bias",
+   "sd",
+   "overlap A1 vs A2.8",
+   "misclassification rate",
+   "400-trial estimation error"
+  ],
+  "no_judgement_if": "R=1.8/s_max<2 or power insufficient, regardless of measured A"
+ },
+ "decision_points_binary": [
+  "footprint: official BOSS mask/random attempt first (recommended) / approximation",
+  "ACT sims: 400 stream (recommended) / 100",
+  "judgement: no-judgement branch (recommended) / always 3-branch",
+  "Planck exploratory: recompute with geometric controls + disclosure (recommended) / disclosure only"
+ ],
+ "warnings": [
+  "design not frozen",
+  "ACT not independent sample",
+  "sigma_A scenarios by method, do not mix columns",
+  "geometric footprint approximation is not official BOSS mask"
+ ],
+ "design_md_sha256": "059c72f98242126c9247d6ad58d22a06247e0b33946de51e974ea3e9d77e8704"
+}

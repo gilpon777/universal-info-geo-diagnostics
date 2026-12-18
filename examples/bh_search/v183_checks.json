@@ -1,0 +1,197 @@
+{
+ "version": "v183",
+ "date": "2026-12-19",
+ "real_kappa_read": false,
+ "act_sims_fetched": false,
+ "control_pool_verification": {
+  "v182_design_section5": "pool = 1228 catalogue (void centre) positions",
+  "v181_code": "draw_controls pools from catalogue indices in cell",
+  "nsa_main_control_pool": "NSA galaxy positions (gl,gb), |b|x|beta| stratified (v148 draw_2d); footprint control geometric uniform in NSA-occupied NSIDE64 pixels; unstratified also galaxy positions",
+  "nsa_implication": "NSA A was not measured against void-centre controls; main control is galaxy-position based, footprint control geometric. Galaxy positions trace overdense environments, a different (smaller, opposite-sign?) bias than void centres; v148 diffs agreed across the three controls within reported ranges."
+ },
+ "geometry_comparison": {
+  "void_pool_absb_median": 52.05755760965353,
+  "geo_cand_absb_median": 54.19311394885789,
+  "real253_absb_median": 55.971953797415836,
+  "void_pool_dec_median": 20.9745,
+  "geo_cand_dec_median": 6.328094590141845,
+  "real253_theta_median_deg": 2.1784113922834414,
+  "pool_pixels_fsky": 0.07494227091471355,
+  "geo_fallback_count": 0
+ },
+ "injection_only": {
+  "lmax1535": {
+   "real_stack_x1e4": [
+    -21.60762857120157,
+    -20.75671535910783,
+    -19.109756735356314,
+    -16.448243617191146,
+    -3.046142621161934,
+    6.658120346135053,
+    2.4857660193828344
+   ],
+   "void_centre": {
+    "control_stack_x1e4": [
+     -30.99220175730743,
+     -29.784472044520868,
+     -27.48096581001427,
+     -24.21292877338561,
+     -14.848584882163392,
+     -7.855131878417683,
+     -6.079057252538658
+    ],
+    "control_stack_sd_x1e4": [
+     2.034254761944993,
+     1.9743507912563303,
+     1.9534966184803095,
+     1.8521052155757671,
+     1.7766377396993607,
+     2.0204793232605645,
+     2.145496293675587
+    ],
+    "expected_diff_t_x1e4": [
+     9.384573186105861,
+     9.027756685413037,
+     8.371209074657957,
+     7.7646851561944645,
+     11.802442261001458,
+     14.513252224552737,
+     8.564823271921492
+    ]
+   },
+   "geometric": {
+    "control_stack_x1e4": [
+     -1.2057314136888664,
+     -1.2371548643194787,
+     -1.411546650911609,
+     -1.5516525392261766,
+     -1.76964154219995,
+     -2.0322957930089633,
+     -2.4285823860768905
+    ],
+    "control_stack_sd_x1e4": [
+     1.7777197790178703,
+     1.6484604581400815,
+     1.4857764501191888,
+     1.3400279924076914,
+     1.1599722601930766,
+     1.2461576822981097,
+     1.2681760659074235
+    ],
+    "expected_diff_t_x1e4": [
+     -20.401897157512703,
+     -19.51956049478835,
+     -17.698210084444703,
+     -14.896591077964969,
+     -1.2765010789619842,
+     8.690416139144016,
+     4.914348405459725
+    ]
+   },
+   "attenuation_alpha_void_vs_geo": 0.12946785520281184,
+   "attenuation_const_x1e4": 11.031593218092537,
+   "band_ratio_void_over_geo": [
+    -0.45998531968141637,
+    -0.4624979485487603,
+    -0.47299749718846273,
+    -0.5212390617125809,
+    -9.245932068149038,
+    1.6700296041269038,
+    1.7428197118474904
+   ]
+  },
+  "lmax1024": {
+   "real_stack_x1e4": [
+    -21.60762491841057,
+    -20.756716814152174,
+    -19.10975694316068,
+    -16.44824295186907,
+    -3.0461419025026784,
+    6.6581196880842555,
+    2.4857659694677614
+   ],
+   "void_centre": {
+    "control_stack_x1e4": [
+     -30.992201618802877,
+     -29.784472850056037,
+     -27.480967278425425,
+     -24.2129303353046,
+     -14.848585378222728,
+     -7.855132054108871,
+     -6.079057330599529
+    ],
+    "control_stack_sd_x1e4": [
+     2.0342544554130817,
+     1.9743505289179502,
+     1.9534957054630913,
+     1.8521039801639814,
+     1.7766374528846745,
+     2.0204793557985132,
+     2.145496337554825
+    ],
+    "expected_diff_t_x1e4": [
+     9.384576700392309,
+     9.027756035903861,
+     8.371210335264745,
+     7.76468738343553,
+     11.80244347572005,
+     14.513251742193127,
+     8.564823300067289
+    ]
+   },
+   "geometric": {
+    "control_stack_x1e4": [
+     -1.205731553137952,
+     -1.2371548522375797,
+     -1.4115467020387795,
+     -1.5516525435093023,
+     -1.7696415349112407,
+     -2.0322957958288725,
+     -2.4285823918131757
+    ],
+    "control_stack_sd_x1e4": [
+     1.7777198587203422,
+     1.6484604591357837,
+     1.4857765466812214,
+     1.3400279580778605,
+     1.1599722441642606,
+     1.2461576884978751,
+     1.2681760670564446
+    ],
+    "expected_diff_t_x1e4": [
+     -20.401893365272613,
+     -19.519561961914594,
+     -17.698210241121902,
+     -14.896590408359767,
+     -1.2765003675914375,
+     8.690415483913126,
+     4.914348361280937
+    ]
+   },
+   "attenuation_alpha_void_vs_geo": 0.12946779781574386,
+   "attenuation_const_x1e4": 11.031593688111645,
+   "band_ratio_void_over_geo": [
+    -0.4599855774350044,
+    -0.46249788051178,
+    -0.47299756422907585,
+    -0.5212392346558774,
+    -9.245938172340264,
+    1.6700296745372742,
+    1.7428197332422821
+   ]
+  }
+ },
+ "warnings": [
+  "injection map is simultaneous template only; no real kappa read",
+  "geometric footprint is NSIDE32 occupied+dilated approximation, not official BOSS mask/random catalogue",
+  "control stacks 20 (not 150) for attenuation estimate; stack sd reported",
+  "theta pair-assigned from real voids in both control types",
+  "ACT mask applied only via pool pixel selection; band coverage>=90% per-centre rejection not applied in this injection test",
+  "attenuation alpha is unweighted descriptive fit over 7 bands"
+ ],
+ "input_sha256": {
+  "boss_design_v182.md": "862f0cfe36745b3488b48feb4984d9595e4f028617232249b444be8e457a3dea",
+  "catalogue": "50b0e18d6e9c070611632eea2fdaa7631e42e5c852816c85a33a03906556c017"
+ },
+ "runtime_s": 16.4
+}
