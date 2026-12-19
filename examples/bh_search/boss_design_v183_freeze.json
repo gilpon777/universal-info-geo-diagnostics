@@ -1,0 +1,40 @@
+{
+ "design": "boss_design_v183.md",
+ "frozen_at_jst": "2026-12-19T09:56:36.931655+09:00",
+ "decisions": {
+  "footprint": "official BOSS DR12 random catalogues",
+  "act_sims": 400,
+  "no_judgement_branch": true,
+  "planck_exploratory_recalc_geometric_controls": true
+ },
+ "sha256": {
+  "boss_design_v183.md": "059c72f98242126c9247d6ad58d22a06247e0b33946de51e974ea3e9d77e8704",
+  "boss_design_v183.json": "0703d617b0d58d27e1eec6dddf14e719347815fd72b79ca14a71b67c2c7e2039",
+  "v184_checks.py": "f3c8a1fbb121faa7a25e705fe3273026c9405366079c255ba23de049ca7780be",
+  "catalogue_mao2017": "50b0e18d6e9c070611632eea2fdaa7631e42e5c852816c85a33a03906556c017",
+  "random0_DR12v5_CMASS_North.fits.gz": "dc8a37e1310d47c6ba696744ad30cf2fae506a42d2ec50040bb2f775ab06d8b6",
+  "random0_DR12v5_CMASS_South.fits.gz": "a503816e56e3e4148f596ffb5e1c8e943a535f548fd654ab778d96cb02a482a7",
+  "random0_DR12v5_LOWZ_North.fits.gz": "555d36eae84318648824f077bd96fc911ff8d1c6da51279d0d86c35ae8ba2151",
+  "random0_DR12v5_LOWZ_South.fits.gz": "0a56098563a346fe4e7a55434ef4250f0159249c66d9ca4ac8d5e4778657627f",
+  "geometry/allsky_bright_star_mask_pix.ply": "8db5fd66d6ac08480c67ff7a2c49a6181d6148a122c26bfe28054686d2923d1a",
+  "geometry/badfield_mask_postprocess_pixs8.ply": "fb852c109626f3faaa02769152c9c7d96ac796c780cbe95f08abea483e46361f",
+  "geometry/badfield_mask_unphot_seeing_extinction_pixs8_dr12.ply": "b3b3f675a06d79552e37b5b085d64a5e25d23204a78e850d06f939de91943641",
+  "geometry/boss_geometry_2014_05_28.ply": "bddbb1238c7faeb14cd9e60aabaea20a46e4441eba617b8a4c6546db5c5e5b8e",
+  "geometry/boss_survey.ply": "c4e6cef052ec65928cdd3486c66441b8cc4cc850b8c33503f4745ef97801fc80",
+  "geometry/bright_object_mask_rykoff_pix.ply": "f64a6f4b5f4cccd49d24d929f895def688574c154a202c7aa0e089f9bf68f9fb",
+  "geometry/centerpost_mask_dr12.ply": "70ce9dc177819acb983f7cf1818e2229da813dbaacf92088887ecfa9de3e478f",
+  "geometry/collision_priority_mask_dr12.ply": "7439a408695501dbc23e9f3e1f01d11302b7de9f62b2e10699ad13591bb3c239"
+ },
+ "seeds": {
+  "act_controls": 20261241,
+  "planck_controls": 20261242,
+  "candidates": 20261243,
+  "approx_controls": 20261244
+ },
+ "control_centres_sha256": {
+  "act253_150stacks": "d1d203c677f21235875b11e64507a0526274106fadaa889b550a6255bd83e076",
+  "planck673_150stacks": "b6f13be316c6341f20da8400f3e51a5a78d0588a6dadec812432ad261f86c464"
+ },
+ "act_kappa_opened": false,
+ "note": "ACT forward validation; design chosen after Planck exploratory value seen; not independent confirmation"
+}

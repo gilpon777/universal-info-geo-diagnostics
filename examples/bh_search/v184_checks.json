@@ -1,0 +1,455 @@
+{
+ "version": "v184",
+ "date": "2026-12-19",
+ "act_kappa_opened": false,
+ "decisions_approved": {
+  "footprint": "official BOSS DR12 random catalogues",
+  "act_sims": 400,
+  "no_judgement_branch": true,
+  "planck_exploratory_recalc_geometric_controls": true
+ },
+ "official_randoms": {
+  "random0_DR12v5_CMASS_North": {
+   "url": "https://portal.nersc.gov/project/cosmo/data/sdss/dr12/boss/lss/random0_DR12v5_CMASS_North.fits.gz",
+   "bytes": 3239878693,
+   "sha256": "dc8a37e1310d47c6ba696744ad30cf2fae506a42d2ec50040bb2f775ab06d8b6",
+   "columns": [
+    "RA",
+    "DEC",
+    "Z",
+    "WEIGHT_FKP",
+    "NZ",
+    "IPOLY",
+    "ISECT",
+    "ZINDX",
+    "SKYFLUX",
+    "IMAGE_DEPTH",
+    "AIRMASS",
+    "EB_MINUS_V",
+    "PSF_FWHM"
+   ],
+   "rows": 32151741,
+   "occupied_pix256": 142640
+  },
+  "random0_DR12v5_CMASS_South": {
+   "url": "https://portal.nersc.gov/project/cosmo/data/sdss/dr12/boss/lss/random0_DR12v5_CMASS_South.fits.gz",
+   "bytes": 1172229517,
+   "sha256": "a503816e56e3e4148f596ffb5e1c8e943a535f548fd654ab778d96cb02a482a7",
+   "columns": [
+    "RA",
+    "DEC",
+    "Z",
+    "WEIGHT_FKP",
+    "NZ",
+    "IPOLY",
+    "ISECT",
+    "ZINDX",
+    "SKYFLUX",
+    "IMAGE_DEPTH",
+    "AIRMASS",
+    "EB_MINUS_V",
+    "PSF_FWHM"
+   ],
+   "rows": 11636252,
+   "occupied_pix256": 53694
+  },
+  "random0_DR12v5_LOWZ_North": {
+   "url": "https://portal.nersc.gov/project/cosmo/data/sdss/dr12/boss/lss/random0_DR12v5_LOWZ_North.fits.gz",
+   "bytes": 1578615321,
+   "sha256": "555d36eae84318648824f077bd96fc911ff8d1c6da51279d0d86c35ae8ba2151",
+   "columns": [
+    "RA",
+    "DEC",
+    "Z",
+    "WEIGHT_FKP",
+    "NZ",
+    "IPOLY",
+    "ISECT",
+    "SKYFLUX",
+    "IMAGE_DEPTH",
+    "AIRMASS",
+    "EB_MINUS_V",
+    "PSF_FWHM",
+    "ZINDX"
+   ],
+   "rows": 15678814,
+   "occupied_pix256": 124152
+  },
+  "random0_DR12v5_LOWZ_South": {
+   "url": "https://portal.nersc.gov/project/cosmo/data/sdss/dr12/boss/lss/random0_DR12v5_LOWZ_South.fits.gz",
+   "bytes": 713300258,
+   "sha256": "0a56098563a346fe4e7a55434ef4250f0159249c66d9ca4ac8d5e4778657627f",
+   "columns": [
+    "RA",
+    "DEC",
+    "Z",
+    "WEIGHT_FKP",
+    "NZ",
+    "IPOLY",
+    "ISECT",
+    "SKYFLUX",
+    "IMAGE_DEPTH",
+    "AIRMASS",
+    "EB_MINUS_V",
+    "PSF_FWHM",
+    "ZINDX"
+   ],
+   "rows": 7084128,
+   "occupied_pix256": 53645
+  }
+ },
+ "geometry_masks": {
+  "allsky_bright_star_mask_pix.ply": {
+   "bytes": 29659136,
+   "sha256": "8db5fd66d6ac08480c67ff7a2c49a6181d6148a122c26bfe28054686d2923d1a",
+   "url": "https://portal.nersc.gov/project/cosmo/data/sdss/dr12/boss/lss/geometry/allsky_bright_star_mask_pix.ply"
+  },
+  "badfield_mask_postprocess_pixs8.ply": {
+   "bytes": 1830912,
+   "sha256": "fb852c109626f3faaa02769152c9c7d96ac796c780cbe95f08abea483e46361f",
+   "url": "https://portal.nersc.gov/project/cosmo/data/sdss/dr12/boss/lss/geometry/badfield_mask_postprocess_pixs8.ply"
+  },
+  "badfield_mask_unphot_seeing_extinction_pixs8_dr12.ply": {
+   "bytes": 473778577,
+   "sha256": "b3b3f675a06d79552e37b5b085d64a5e25d23204a78e850d06f939de91943641",
+   "url": "https://portal.nersc.gov/project/cosmo/data/sdss/dr12/boss/lss/geometry/badfield_mask_unphot_seeing_extinction_pixs8_dr12.ply"
+  },
+  "boss_geometry_2014_05_28.ply": {
+   "bytes": 18147135,
+   "sha256": "bddbb1238c7faeb14cd9e60aabaea20a46e4441eba617b8a4c6546db5c5e5b8e",
+   "url": "https://portal.nersc.gov/project/cosmo/data/sdss/dr12/boss/lss/geometry/boss_geometry_2014_05_28.ply"
+  },
+  "boss_survey.ply": {
+   "bytes": 6661,
+   "sha256": "c4e6cef052ec65928cdd3486c66441b8cc4cc850b8c33503f4745ef97801fc80",
+   "url": "https://portal.nersc.gov/project/cosmo/data/sdss/dr12/boss/lss/geometry/boss_survey.ply"
+  },
+  "bright_object_mask_rykoff_pix.ply": {
+   "bytes": 112899,
+   "sha256": "f64a6f4b5f4cccd49d24d929f895def688574c154a202c7aa0e089f9bf68f9fb",
+   "url": "https://portal.nersc.gov/project/cosmo/data/sdss/dr12/boss/lss/geometry/bright_object_mask_rykoff_pix.ply"
+  },
+  "centerpost_mask_dr12.ply": {
+   "bytes": 787265,
+   "sha256": "70ce9dc177819acb983f7cf1818e2229da813dbaacf92088887ecfa9de3e478f",
+   "url": "https://portal.nersc.gov/project/cosmo/data/sdss/dr12/boss/lss/geometry/centerpost_mask_dr12.ply"
+  },
+  "collision_priority_mask_dr12.ply": {
+   "bytes": 30347264,
+   "sha256": "7439a408695501dbc23e9f3e1f01d11302b7de9f62b2e10699ad13591bb3c239",
+   "url": "https://portal.nersc.gov/project/cosmo/data/sdss/dr12/boss/lss/geometry/collision_priority_mask_dr12.ply"
+  }
+ },
+ "footprint": {
+  "pix256_union": 196395,
+  "fsky": 0.24972915649414062,
+  "pix256_ge10": 195764,
+  "approx_fsky_v183": 0.24503580729166666,
+  "voids_in_union": 1222,
+  "sample_footprint": {
+   "CMASS North": {
+    "n": 584,
+    "in_own_footprint": 584,
+    "in_union": 584
+   },
+   "CMASS South": {
+    "n": 190,
+    "in_own_footprint": 185,
+    "in_union": 185
+   },
+   "LOWZ North": {
+    "n": 319,
+    "in_own_footprint": 319,
+    "in_union": 319
+   },
+   "LOWZ South": {
+    "n": 135,
+    "in_own_footprint": 134,
+    "in_union": 134
+   }
+  }
+ },
+ "catalogue_counts": {
+  "CMASS North": 584,
+  "CMASS South": 190,
+  "LOWZ North": 319,
+  "LOWZ South": 135
+ },
+ "act253_counts": {
+  "CMASS North": 72,
+  "CMASS South": 99,
+  "LOWZ North": 22,
+  "LOWZ South": 60
+ },
+ "main673_counts": {
+  "CMASS North": 362,
+  "CMASS South": 75,
+  "LOWZ North": 188,
+  "LOWZ South": 48
+ },
+ "candidates": {
+  "n": 199164,
+  "post_jitter_keep_frac": 0.99582
+ },
+ "control_draw": {
+  "act": {
+   "rejects": 112404,
+   "fallback_cell": 0,
+   "reject_rate": 0.7475956742088671
+  },
+  "planck": {
+   "rejects": 83218,
+   "fallback_cell": 0,
+   "reject_rate": 0.4518591720602928
+  },
+  "approx": {
+   "rejects": 3328,
+   "fallback_cell": 0,
+   "reject_rate": 0.39675727229375296
+  }
+ },
+ "distribution_comparison": {
+  "act253": {
+   "real_absb": {
+    "n": 253,
+    "median": 55.971953797415836,
+    "q16_q84": [
+     39.24142621207119,
+     65.82972769204794
+    ],
+    "mean": 53.639031274037684
+   },
+   "ctrl_absb": {
+    "n": 5060,
+    "median": 56.056783180507104,
+    "q16_q84": [
+     39.53125898184073,
+     66.12438678789012
+    ],
+    "mean": 53.770945127304806
+   },
+   "real_beta": {
+    "n": 253,
+    "median": 9.563326005815567,
+    "q16_q84": [
+     3.799081410478612,
+     19.108571352152545
+    ],
+    "mean": 10.97314066275169
+   },
+   "ctrl_beta": {
+    "n": 5060,
+    "median": 9.371441961235218,
+    "q16_q84": [
+     3.0065651564009617,
+     19.42300849460183
+    ],
+    "mean": 10.80482754792381
+   },
+   "real_theta": {
+    "n": 253,
+    "median": 2.1784113922834414,
+    "q16_q84": [
+     1.547626683218454,
+     3.0080003328073155
+    ],
+    "mean": 2.2771841962238457
+   }
+  },
+  "planck673": {
+   "real_absb": {
+    "n": 673,
+    "median": 52.813219013079,
+    "q16_q84": [
+     35.33522814416835,
+     67.803111504923
+    ],
+    "mean": 52.147249744157975
+   },
+   "ctrl_absb": {
+    "n": 13460,
+    "median": 52.92884798560248,
+    "q16_q84": [
+     34.42066621381806,
+     68.4384116295781
+    ],
+    "mean": 52.102988853940964
+   },
+   "real_beta": {
+    "n": 673,
+    "median": 23.09626217795978,
+    "q16_q84": [
+     6.386931818488929,
+     48.76451141393398
+    ],
+    "mean": 25.901884001982502
+   },
+   "ctrl_beta": {
+    "n": 13460,
+    "median": 23.090863227075708,
+    "q16_q84": [
+     6.399452406811927,
+     46.42436704549716
+    ],
+    "mean": 25.836965521488153
+   },
+   "real_theta": {
+    "n": 673,
+    "median": 2.4550857049403603,
+    "q16_q84": [
+     1.6976745146163563,
+     4.030193522178351
+    ],
+    "mean": 2.9492310382942426
+   }
+  }
+ },
+ "injection_t_act253_x1e4": {
+  "official_footprint": [
+   -20.557127740542175,
+   -19.707367008352,
+   -18.05640568395137,
+   -15.597181192183259,
+   -1.8947119416370124,
+   7.963971649645255,
+   3.910235626903685
+  ],
+  "approx_footprint": [
+   -17.81308099434178,
+   -17.103778908002592,
+   -15.601140980996055,
+   -13.222465337853082,
+   -0.16653736623827736,
+   8.811216366841604,
+   4.217287845148276
+  ],
+  "real_stack": [
+   -20.911298230539693,
+   -20.08780679186369,
+   -18.51469300758699,
+   -16.013188295855404,
+   -2.4208071475525643,
+   7.186966653993496,
+   2.860834211643395
+  ]
+ },
+ "freeze": {
+  "file": "boss_design_v183_freeze.json",
+  "sha256": "61e4baeae77ff2fdd885ac7b8f92cbec36853d7b71877ef6f7b46e7153ea1610",
+  "frozen_at_jst": "2026-12-19T09:56:36.931655+09:00"
+ },
+ "planck_exploratory_geometric_controls": {
+  "label": "exploratory/post-hoc; not confirmation",
+  "d_x1e4": [
+   -13.386209915489355,
+   -20.726988095453937,
+   -6.890483769564429,
+   1.8457725954570612,
+   9.3443759368627,
+   11.749110096127314,
+   4.295633641981031
+  ],
+  "t_x1e4": [
+   -26.89540397534993,
+   -26.04707113043324,
+   -24.033717451920662,
+   -21.074233795730407,
+   -5.542142848428151,
+   6.288224328124381,
+   2.83129384778396
+  ],
+  "real_stack_x1e4": [
+   197.7357329253343,
+   188.56388972131072,
+   201.14712258086215,
+   209.19118026740065,
+   216.48468866949835,
+   219.87858924755136,
+   212.70369090325764
+  ],
+  "ctrl_stack_x1e4": [
+   211.12194284082366,
+   209.29087781676466,
+   208.03760635042659,
+   207.3454076719436,
+   207.14031273263566,
+   208.12947915142405,
+   208.4080572612766
+  ],
+  "gls_current": {
+   "A": 0.4040706509753367,
+   "c_x1e4": 6.785060532975536,
+   "formal_se_A": 0.24999090759057846,
+   "cond_C": 60.04006505417022,
+   "min_eig_C": 7.502099813778551e-08
+  },
+  "gls_separated": {
+   "A": 0.47150257054565936,
+   "c_x1e4": 6.875714207648094,
+   "formal_se_A": 0.23494354500824693,
+   "cond_C": 47.18114828827196,
+   "min_eig_C": 7.640216964554169e-08
+  },
+  "void_centre_A_v181": {
+   "current": 1.227,
+   "separated": 1.12
+  },
+  "weight_gate_max_diff": 0.0,
+  "empty_band_real": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "act_sims_power_design_addendum": {
+  "paired_conditions": "same 400 sims x {no injection, A=1, A=2.8}",
+  "report": [
+   "sim ids/seeds",
+   "recovery mean/bias/sd per condition",
+   "distribution overlap",
+   "no-judgement rate separate from misclassification rate",
+   "finite-400 estimation error"
+  ],
+  "response": "input->reconstruction response applied exactly once; verify sim content before processing",
+  "accept_no_judgement_if_power_insufficient": true
+ },
+ "warnings": [
+  "geometric uniform = uniform in NSIDE256 pixels containing >=1 official random point; sub-pixel exclusions (bright stars etc.) not resolved at this pixel scale; mangle .ply masks downloaded but not parsed in v184",
+  "official random point density is completeness-weighted; used here only for footprint occupancy, not as control positions directly",
+  "ACT control coverage uses 4096-mask coverage fraction downsampled to 256, band-mean >=0.9",
+  "Planck recalc exploratory/post-hoc with geometric controls; A conditional on assumed profile/bias",
+  "ACT kappa not opened; ACT sims not yet downloaded (probe separate)"
+ ],
+ "runtime_s": 228.7,
+ "act_sims_probe": {
+  "head_sizes_bytes": {
+   "0001": 160128000,
+   "0200": 160128000,
+   "0400": 160128000
+  },
+  "total_400_bytes": 64051200000,
+  "probe_file": "boss_random/act_sims/kappa_alm_sim_act_dr6_lensing_v1_baseline_0001.fits",
+  "probe_url": "https://portal.nersc.gov/project/act/dr6_lensing_v1/maps/baseline/simulations/kappa_alm_sim_act_dr6_lensing_v1_baseline_0001.fits",
+  "probe_sha256": "670bb9149d13222763ee408f86e19a9decc216d9f5f4020020e18dad25b6eaf2",
+  "probe_download_s": 64.7,
+  "probe_throughput_MB_s": 2.4749304482225654,
+  "est_400_sequential_hours": 7.188888888888889,
+  "alm_lmax": 4000,
+  "alm_len": 8006001,
+  "finite_frac": 1.0,
+  "cl_samples": {
+   "2": 2.78e-08,
+   "100": 5.02e-08,
+   "500": 6.07e-08,
+   "1000": 7.31e-08,
+   "2000": 1.4e-07,
+   "3000": 5.17e-07
+  },
+  "content_reading": "reconstruction alm incl noise (Cl rises at high l); kappa_filter is separate bandpass file (0/1, transition to check) to apply exactly once to sims/data/template equivalently; input-sky alm not in this file",
+  "act_kappa_opened": false
+ }
+}

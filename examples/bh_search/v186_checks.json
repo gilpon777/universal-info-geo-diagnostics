@@ -1,0 +1,148 @@
+{
+ "version": "v186",
+ "date": "2026-12-19",
+ "real_kappa_read": false,
+ "t_column": {
+  "definition_in_code": "expected_diff_t_x1e4 = (real_stack - control_stack)*1e4 (v183_checks.py line 198)",
+  "is_test_statistic": false,
+  "diff_over_t_void": [
+   1.0,
+   1.0000000000000002,
+   0.9999999999999998,
+   0.9999999999999999,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "diff_over_t_geo": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   0.9999999999999998,
+   1.0,
+   1.0
+  ],
+  "max_abs_deviation_from_1": 2.220446049250313e-16,
+  "control_sd_x1e4_void": [
+   2.034254761944993,
+   1.9743507912563303,
+   1.9534966184803095,
+   1.8521052155757671,
+   1.7766377396993607,
+   2.0204793232605645,
+   2.145496293675587
+  ],
+  "control_sd_x1e4_geo": [
+   1.7777197790178703,
+   1.6484604581400815,
+   1.4857764501191888,
+   1.3400279924076914,
+   1.1599722601930766,
+   1.2461576822981097,
+   1.2681760659074235
+  ],
+  "rename_recommendation": "表見出しは t（幾何）/t（ボイド中心）→ 期待差 Δ_inj（幾何対照）/Δ_inj（ボイド中心対照）[×10^-4]。設計書の t（同時注入期待差、d=A·t+c）と同一量であり、検定統計量ではない旨を注記。JSONキー expected_diff_t_x1e4 は自己説明的なので維持可。",
+  "sign_flip_unaffected": true,
+  "sign_flip_centre_band": {
+   "t_geo": -20.401897157512703,
+   "t_void": 9.384573186105861
+  }
+ },
+ "mechanism": {
+  "ratio_void_over_real_by_band": [
+   1.4343175908999808,
+   1.434931853582111,
+   1.4380594264274327,
+   1.4720677378634566,
+   4.8745534037075,
+   -1.17978220129011,
+   -2.4455468475862285
+  ],
+  "inner_bands0_3_ratio_min": 1.4343175908999808,
+  "inner_bands0_3_ratio_max": 1.4720677378634566,
+  "inner_bands0_3_ratio_mean": 1.4448441521932454,
+  "residual_real_minus_void_over_1p45": [
+   -0.23369632478265245,
+   -0.21570015598998893,
+   -0.15736652155337083,
+   0.2503279506609992,
+   7.194260745847302,
+   12.075452676078282,
+   6.678219296995703
+  ],
+  "residual_inner_range": [
+   -0.23369632478265245,
+   0.2503279506609992
+  ],
+  "outer_bands4_6_ratio": [
+   4.8745534037075,
+   -1.17978220129011,
+   -2.4455468475862285
+  ],
+  "note": "内側は振幅約1.45倍の写し、外側は符号・形が崩れる（θ割当てずれ＋壁位置ずれ）。"
+ },
+ "precompute_ratio": {
+  "amplitude_definition": "中心帯振幅 ∝ pref（LOS中心値は全ボイド共通因子のため比では消える）。prefはv183式（Ωm=0.315,H0=67.4,χs=9346/0.674Mpc,dc・rはMpc/h）。",
+  "pref_mean_pool1228": 0.004704008970093052,
+  "pref_mean_act253": 0.004216808761529582,
+  "ratio_pool_over_act253_unweighted": 1.1155376580053267,
+  "pref_expected_drawn_strata_matched_mean": 0.004600666783207804,
+  "ratio_strata_matched_over_act253": 1.0910304553481773,
+  "theta_median_pool_deg": 2.438894684706042,
+  "theta_median_act253_deg": 2.1784113922834414,
+  "observed_stack_ratio_inner_mean": 1.4448441521932454,
+  "variants": {
+   "pref": {
+    "pool_over_act": 1.1155376580053267,
+    "strata_over_act": 1.0910304553481773
+   },
+   "pref_x_theta": {
+    "pool_over_act": 1.5523973964053204,
+    "strata_over_act": 1.3859087618754802
+   },
+   "pref_x_theta2": {
+    "pool_over_act": 3.3163205064665537,
+    "strata_over_act": 2.3420765370246808
+   },
+   "pref_beam_dilution": {
+    "pool_over_act": 1.1303868838165505,
+    "strata_over_act": 1.101743607479329
+   }
+  },
+  "note": "prefのみでは1.09–1.12で観測1.43–1.47に届かない。pref×θ（層別）で1.39と近づく。対照中心ボイド自身のθが割当てθより大きい（プールθ中央値2.44°対ACT253 2.18°）ため、注入プロファイル幅が広く平滑化希釈が弱いことが主因とみられる。pref単独の事前計算では機構を説明しきれない。"
+ },
+ "outer_leakage": {
+  "geo_control_bands4_6_x1e4": [
+   -1.76964154219995,
+   -2.0322957930089633,
+   -2.4285823860768905
+  ],
+  "real_bands4_6_x1e4": [
+   -3.046142621161934,
+   6.658120346135053,
+   2.4857660193828344
+  ],
+  "t_geo_bands4_6_x1e4": [
+   -1.2765010789619842,
+   8.690416139144016,
+   4.914348405459725
+  ],
+  "leakage_over_abs_t_geo": [
+   1.3863220105062302,
+   0.2338548304787093,
+   0.4941819719942511
+  ],
+  "note": "壁帯（帯5）でも漏れ−2.03はt_geo+8.69の23%。帯4はt自体が−1.28と小さく漏れが支配的。壁帯判定はフットプリント定義による漏れ量の不確かさに敏感。"
+ },
+ "warnings": [
+  "injection/geometry only; no real kappa read",
+  "pref ratio ignores theta-assignment disc-averaging differences and neighbour leakage"
+ ],
+ "input_sha256": {
+  "v183_checks.json": "f14e26bc2b2da1c32b4ea3c426a46a0fa271ab482144b351ff7bcf210105642c",
+  "v183_checks.md": "bcbba784ac931d6a7643d17550f5e298434f40b408d86bd36aabdbfe3d74e259",
+  "boss_design_v183.md": "059c72f98242126c9247d6ad58d22a06247e0b33946de51e974ea3e9d77e8704"
+ },
+ "runtime_s": 0.03
+}
