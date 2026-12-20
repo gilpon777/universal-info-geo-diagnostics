@@ -1,0 +1,176 @@
+{
+ "version": "v187",
+ "date": "2026-12-20",
+ "operator_code": {
+  "v187_checks.py_sha256": "093869ce8792b180160f84b212c62959f1944db9ddfcbe36d0c98f7bde94f42e",
+  "kernel_source": "extracted from v184_checks.py SRC"
+ },
+ "seeds": {
+  "candidates_union": 20261243,
+  "candidates_per_system": 20261260,
+  "act_union": [
+   20261241,
+   20261251,
+   20261252
+  ],
+  "act_approx": [
+   20261244,
+   20261253,
+   20261254
+  ],
+  "act_separate": 20261261,
+  "planck_union": 20261242,
+  "planck_separate": 20261262,
+  "act_mangle_reject": 20261241,
+  "act_mangle_weighted": 20261263,
+  "void_centre": 20261264,
+  "phase_mc": 20261265
+ },
+ "environment": {
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "platform": "Linux-7.0.0-58-generic-x86_64-with-glibc2.39",
+  "numpy": "2.5.5",
+  "healpy": "1.20.1",
+  "astropy": "8.0.3",
+  "scipy": "1.18.1"
+ },
+ "inputs": {
+  "catalogue_mao2017": {
+   "path": "/home/hatch/workspace/info_geo_diag/void_validation/data/boss_voids/mao2017_mrt.txt",
+   "bytes": 132199,
+   "sha256": "50b0e18d6e9c070611632eea2fdaa7631e42e5c852816c85a33a03906556c017"
+  },
+  "design_v180_json": {
+   "path": "/home/hatch/workspace/bh_search/boss_prefix_design_v180.json",
+   "bytes": 49999,
+   "sha256": "1328cdf3b751271a183f588724f1fe776b6c84e4a511d27907e0a17e7dd73982"
+  },
+  "random_occupancy_cache": {
+   "path": "/home/hatch/workspace/bh_search/boss_random/random_occupancy256.npz",
+   "bytes": 11464606,
+   "sha256": "1148d6547809e24c3779d41eacc08d1d9cca1cb21219946df7428e5745f66879"
+  },
+  "act_mask4096": {
+   "path": "/home/hatch/workspace/info_geo_diag/void_validation/data/act_dr6_lensing_v1/mask_act_dr6_lensing_v1_healpix_nside_4096_baseline.fits",
+   "bytes": 1610619840,
+   "sha256": "2bca9299511222433b5db2f3bae29bbe042ba2e9a23578d603c26ad992f6f18a"
+  },
+  "act_mask256_npz": {
+   "path": "/home/hatch/workspace/info_geo_diag/void_validation/data/act_dr6_lensing_v1/mask_act_dr6_baseline_nside256_equatorial.npz",
+   "bytes": 122056,
+   "sha256": "735340870cbc925e690fc7621bccb5742862205a0acf59a0dacf76919347cbbd"
+  },
+  "pr3_mask2048": {
+   "path": "/home/hatch/workspace/info_geo_diag/void_validation/data/lensing/COM_Lensing_4096_R3.00/mask.fits.gz",
+   "bytes": 433911,
+   "sha256": "d6af4384ec71f2ca0ab973a2fb04a2b99b9fb78734cc59aaa90cfc7a8ce16592"
+  },
+  "pr4_mask2048": {
+   "path": "/home/hatch/workspace/info_geo_diag/void_validation/data/planck_pr4_lensing/PR4_variations/mask.fits.gz",
+   "bytes": 248810,
+   "sha256": "efa07353ff637e3b21c12b9b9a4cc3ae03d5c0b703b442fd5b263e304bb49fe6"
+  },
+  "pr3_mv_dat_klm": {
+   "path": "/home/hatch/workspace/info_geo_diag/void_validation/data/lensing/COM_Lensing_4096_R3.00/MV/dat_klm.fits",
+   "bytes": 167901120,
+   "sha256": "aa85a14a23443ea06c2157f297586d005e42a9c590562fd97729974a762da044"
+  },
+  "pr3_mv_mf_klm": {
+   "path": "/home/hatch/workspace/info_geo_diag/void_validation/data/lensing/COM_Lensing_4096_R3.00/MV/mf_klm.fits",
+   "bytes": 167901120,
+   "sha256": "4cb2a903d2bcd9f488ff92e173407e3bfd09312eb29e669e8cbca7acabda1c85"
+  },
+  "pr4_mv_dat_klm": {
+   "path": "/home/hatch/workspace/info_geo_diag/void_validation/data/planck_pr4_lensing/PR4_variations/PR42018like_klm_dat_MV.fits",
+   "bytes": 42010560,
+   "sha256": "00edb4c2ec67f15396a6d0be896158f4bd20923000bdaab67ada7d4aa52f0f22"
+  },
+  "pr4_mv_mf_klm": {
+   "path": "/home/hatch/workspace/info_geo_diag/void_validation/data/planck_pr4_lensing/PR4_variations/PR42018like_klm_mf_MV.fits",
+   "bytes": 42010560,
+   "sha256": "4b7a42bb5516ba22cbf54b595ee5a41a9e0ff2cca10423637166fd16688271aa"
+  },
+  "nsa_void_catalogue": {
+   "path": "/home/hatch/workspace/info_geo_diag/void_validation/data/V2_VIDE-nsa_v1_0_1_zobovoids.dat",
+   "bytes": 160914,
+   "sha256": "b26f6d81873fd7fd489767669fb48c133999b54a7335b77627273d1a1cf7a3ff"
+  },
+  "v184_json": {
+   "path": "/home/hatch/workspace/bh_search/v184_checks.json",
+   "bytes": 11892,
+   "sha256": "1f6e42284b93d24207bd1d3a7e57d77937d07eb029926d57165666c5b6673eb6"
+  },
+  "v185_json": {
+   "path": "/home/hatch/workspace/bh_search/v185_checks.json",
+   "bytes": 20986,
+   "sha256": "11f227805dbb30fb8e96a791f1746b2288f8afd33b7dc41f9887e1161d2de22a"
+  },
+  "v186_json": {
+   "path": "/home/hatch/workspace/bh_search/v186_checks.json",
+   "bytes": 4885,
+   "sha256": "d0f9d161bb44eb74f918411ca148a7c8498044ae8246242ac5c352b85d1ccef9"
+  },
+  "random0_DR12v5_CMASS_North.fits.gz": {
+   "path": "/home/hatch/workspace/bh_search/boss_random/random0_DR12v5_CMASS_North.fits.gz",
+   "bytes": 3239878693,
+   "sha256": "dc8a37e1310d47c6ba696744ad30cf2fae506a42d2ec50040bb2f775ab06d8b6"
+  },
+  "random0_DR12v5_CMASS_South.fits.gz": {
+   "path": "/home/hatch/workspace/bh_search/boss_random/random0_DR12v5_CMASS_South.fits.gz",
+   "bytes": 1172229517,
+   "sha256": "a503816e56e3e4148f596ffb5e1c8e943a535f548fd654ab778d96cb02a482a7"
+  },
+  "random0_DR12v5_LOWZ_North.fits.gz": {
+   "path": "/home/hatch/workspace/bh_search/boss_random/random0_DR12v5_LOWZ_North.fits.gz",
+   "bytes": 1578615321,
+   "sha256": "555d36eae84318648824f077bd96fc911ff8d1c6da51279d0d86c35ae8ba2151"
+  },
+  "random0_DR12v5_LOWZ_South.fits.gz": {
+   "path": "/home/hatch/workspace/bh_search/boss_random/random0_DR12v5_LOWZ_South.fits.gz",
+   "bytes": 713300258,
+   "sha256": "0a56098563a346fe4e7a55434ef4250f0159249c66d9ca4ac8d5e4778657627f"
+  },
+  "geometry/allsky_bright_star_mask_pix.ply": {
+   "path": "/home/hatch/workspace/bh_search/boss_random/geometry/allsky_bright_star_mask_pix.ply",
+   "bytes": 29659136,
+   "sha256": "8db5fd66d6ac08480c67ff7a2c49a6181d6148a122c26bfe28054686d2923d1a"
+  },
+  "geometry/badfield_mask_postprocess_pixs8.ply": {
+   "path": "/home/hatch/workspace/bh_search/boss_random/geometry/badfield_mask_postprocess_pixs8.ply",
+   "bytes": 1830912,
+   "sha256": "fb852c109626f3faaa02769152c9c7d96ac796c780cbe95f08abea483e46361f"
+  },
+  "geometry/badfield_mask_unphot_seeing_extinction_pixs8_dr12.ply": {
+   "path": "/home/hatch/workspace/bh_search/boss_random/geometry/badfield_mask_unphot_seeing_extinction_pixs8_dr12.ply",
+   "bytes": 473778577,
+   "sha256": "b3b3f675a06d79552e37b5b085d64a5e25d23204a78e850d06f939de91943641"
+  },
+  "geometry/boss_geometry_2014_05_28.ply": {
+   "path": "/home/hatch/workspace/bh_search/boss_random/geometry/boss_geometry_2014_05_28.ply",
+   "bytes": 18147135,
+   "sha256": "bddbb1238c7faeb14cd9e60aabaea20a46e4441eba617b8a4c6546db5c5e5b8e"
+  },
+  "geometry/boss_survey.ply": {
+   "path": "/home/hatch/workspace/bh_search/boss_random/geometry/boss_survey.ply",
+   "bytes": 6661,
+   "sha256": "c4e6cef052ec65928cdd3486c66441b8cc4cc850b8c33503f4745ef97801fc80"
+  },
+  "geometry/bright_object_mask_rykoff_pix.ply": {
+   "path": "/home/hatch/workspace/bh_search/boss_random/geometry/bright_object_mask_rykoff_pix.ply",
+   "bytes": 112899,
+   "sha256": "f64a6f4b5f4cccd49d24d929f895def688574c154a202c7aa0e089f9bf68f9fb"
+  },
+  "geometry/centerpost_mask_dr12.ply": {
+   "path": "/home/hatch/workspace/bh_search/boss_random/geometry/centerpost_mask_dr12.ply",
+   "bytes": 787265,
+   "sha256": "70ce9dc177819acb983f7cf1818e2229da813dbaacf92088887ecfa9de3e478f"
+  },
+  "geometry/collision_priority_mask_dr12.ply": {
+   "path": "/home/hatch/workspace/bh_search/boss_random/geometry/collision_priority_mask_dr12.ply",
+   "bytes": 30347264,
+   "sha256": "7439a408695501dbc23e9f3e1f01d11302b7de9f62b2e10699ad13591bb3c239"
+  }
+ },
+ "act_kappa_opened": false,
+ "note": "execution manifest per ChatGPT v184-186 review; v183 freeze record unchanged"
+}
