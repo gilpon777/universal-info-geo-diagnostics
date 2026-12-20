@@ -1,0 +1,1139 @@
+{
+ "version": "v188",
+ "date": "2026-12-21",
+ "act_kappa_opened": false,
+ "act_sims_downloaded": false,
+ "ply_truncation_verdict": {
+  "allsky_bright_star_mask_pix.ply": {
+   "local_bytes": 423410444,
+   "source_bytes_head": 423410444,
+   "size_matches_source": true,
+   "header_polygons": 2340757,
+   "polygon_lines": 2340757,
+   "count_matches_header": true,
+   "sha256": "b26da69903ec233817ca135b53d68b8e96d594a7119e34f3f528a34c431f7b2f",
+   "truncated_copy_bytes_v187": 29659136,
+   "was_truncated_in_v187": true
+  },
+  "badfield_mask_postprocess_pixs8.ply": {
+   "local_bytes": 58570872,
+   "source_bytes_head": 58570872,
+   "size_matches_source": true,
+   "header_polygons": 113334,
+   "polygon_lines": 113334,
+   "count_matches_header": true,
+   "sha256": "381fd877163fe5cc87d86151bee706bf491b9e001000e6c95fa6b14970cb16e7",
+   "truncated_copy_bytes_v187": 1830912,
+   "was_truncated_in_v187": true
+  },
+  "badfield_mask_unphot_seeing_extinction_pixs8_dr12.ply": {
+   "local_bytes": 473778577,
+   "source_bytes_head": 473778577,
+   "size_matches_source": true,
+   "header_polygons": 1292937,
+   "polygon_lines": 1292937,
+   "count_matches_header": true,
+   "sha256": "b3b3f675a06d79552e37b5b085d64a5e25d23204a78e850d06f939de91943641",
+   "truncated_copy_bytes_v187": null,
+   "was_truncated_in_v187": false
+  },
+  "boss_geometry_2014_05_28.ply": {
+   "local_bytes": 18147135,
+   "source_bytes_head": 18147135,
+   "size_matches_source": true,
+   "header_polygons": 33072,
+   "polygon_lines": 33072,
+   "count_matches_header": true,
+   "sha256": "bddbb1238c7faeb14cd9e60aabaea20a46e4441eba617b8a4c6546db5c5e5b8e",
+   "truncated_copy_bytes_v187": null,
+   "was_truncated_in_v187": false
+  },
+  "boss_survey.ply": {
+   "local_bytes": 6661,
+   "source_bytes_head": 6661,
+   "size_matches_source": true,
+   "header_polygons": 19,
+   "polygon_lines": 19,
+   "count_matches_header": true,
+   "sha256": "c4e6cef052ec65928cdd3486c66441b8cc4cc850b8c33503f4745ef97801fc80",
+   "truncated_copy_bytes_v187": null,
+   "was_truncated_in_v187": false
+  },
+  "bright_object_mask_rykoff_pix.ply": {
+   "local_bytes": 112899,
+   "source_bytes_head": 112899,
+   "size_matches_source": true,
+   "header_polygons": 425,
+   "polygon_lines": 425,
+   "count_matches_header": true,
+   "sha256": "f64a6f4b5f4cccd49d24d929f895def688574c154a202c7aa0e089f9bf68f9fb",
+   "truncated_copy_bytes_v187": null,
+   "was_truncated_in_v187": false
+  },
+  "centerpost_mask_dr12.ply": {
+   "local_bytes": 787265,
+   "source_bytes_head": 787265,
+   "size_matches_source": true,
+   "header_polygons": 3003,
+   "polygon_lines": 3003,
+   "count_matches_header": true,
+   "sha256": "70ce9dc177819acb983f7cf1818e2229da813dbaacf92088887ecfa9de3e478f",
+   "truncated_copy_bytes_v187": null,
+   "was_truncated_in_v187": false
+  },
+  "collision_priority_mask_dr12.ply": {
+   "local_bytes": 46030141,
+   "source_bytes_head": 46030141,
+   "size_matches_source": true,
+   "header_polygons": 191269,
+   "polygon_lines": 191269,
+   "count_matches_header": true,
+   "sha256": "8623a2b0c55207766d08964e3954871eb224d1ddb8b000cbd37a56886914af1a",
+   "truncated_copy_bytes_v187": 30347264,
+   "was_truncated_in_v187": true
+  }
+ },
+ "results": {
+  "mangle": {
+   "acceptance_boss_geometry": {
+    "n_polygons": 33072,
+    "n_caps": 145420,
+    "candidate_polygon_pairs": 782396,
+    "method": "hybrid smallest-cap/vertex bounding-cap KDTree index + exact cap test (tol 1e-12)",
+    "file": "boss_geometry_2014_05_28.ply",
+    "bytes": 18147135,
+    "candidate_inside_frac": 0.9916154898082976,
+    "void_centre_inside_frac": 1.0
+   },
+   "excl_centerpost": {
+    "n_polygons": 3003,
+    "n_caps": 4539,
+    "candidate_polygon_pairs": 192,
+    "method": "hybrid smallest-cap/vertex bounding-cap KDTree index + exact cap test (tol 1e-12)",
+    "file": "centerpost_mask_dr12.ply",
+    "bytes": 787265,
+    "candidate_inside_frac": 0.000531210405981142,
+    "void_centre_inside_frac": 0.0024429967426710096
+   },
+   "excl_bright_object": {
+    "n_polygons": 425,
+    "n_caps": 1148,
+    "candidate_polygon_pairs": 1439,
+    "method": "hybrid smallest-cap/vertex bounding-cap KDTree index + exact cap test (tol 1e-12)",
+    "file": "bright_object_mask_rykoff_pix.ply",
+    "bytes": 112899,
+    "candidate_inside_frac": 0.0018807719779332325,
+    "void_centre_inside_frac": 0.0008143322475570033
+   },
+   "excl_badfield_postprocess": {
+    "n_polygons": 113334,
+    "n_caps": 461041,
+    "candidate_polygon_pairs": 8915,
+    "method": "hybrid smallest-cap/vertex bounding-cap KDTree index + exact cap test (tol 1e-12)",
+    "file": "badfield_mask_postprocess_pixs8.ply",
+    "bytes": 58570872,
+    "candidate_inside_frac": 0.006489381175769627,
+    "void_centre_inside_frac": 0.012214983713355049
+   },
+   "excl_collision_priority": {
+    "n_polygons": 191269,
+    "n_caps": 249905,
+    "candidate_polygon_pairs": 4154,
+    "method": "hybrid smallest-cap/vertex bounding-cap KDTree index + exact cap test (tol 1e-12)",
+    "file": "collision_priority_mask_dr12.ply",
+    "bytes": 46030141,
+    "candidate_inside_frac": 0.013409473491523964,
+    "void_centre_inside_frac": 0.013843648208469055
+   },
+   "excl_allsky_bright_star": {
+    "n_polygons": 2340757,
+    "n_caps": 3208453,
+    "candidate_polygon_pairs": 6123,
+    "method": "hybrid smallest-cap/vertex bounding-cap KDTree index + exact cap test (tol 1e-12)",
+    "file": "allsky_bright_star_mask_pix.ply",
+    "bytes": 423410444,
+    "candidate_inside_frac": 0.02056286767477002,
+    "void_centre_inside_frac": 0.021172638436482084
+   },
+   "not_parsed": {
+    "badfield_mask_unphot_seeing_extinction_pixs8_dr12.ply": {
+     "polygons_header": 1292937,
+     "bytes": 473778577,
+     "file_complete": true
+    },
+    "reason": "complete file (size=HEAD, lines=header) but 1.29M polygons not parsed in this design; exclusion set partial, acceptance is an upper bound"
+   },
+   "candidate_acceptance_frac_partial_mask": 0.9495386006912914,
+   "candidate_n_before": 278609,
+   "candidate_n_after": 264550
+  },
+  "draw_act253": {
+   "rejects": 108391,
+   "reject_rate": 0.7406741788015662,
+   "tries_by_system": {
+    "CMASS North": 68410,
+    "CMASS South": 33817,
+    "LOWZ North": 26830,
+    "LOWZ South": 17284
+   },
+   "rejects_by_system": {
+    "CMASS North": 57610,
+    "CMASS South": 18967,
+    "LOWZ North": 23530,
+    "LOWZ South": 8284
+   },
+   "reject_rate_by_system": {
+    "CMASS North": 0.8421283438093846,
+    "CMASS South": 0.5608717508945205,
+    "LOWZ North": 0.8770033544539695,
+    "LOWZ South": 0.4792872020365656
+   },
+   "min_needed_pool_size": 755,
+   "fallback_cell": 0
+  },
+  "draw_planck673": {
+   "rejects": 79862,
+   "reject_rate": 0.44168528637479815,
+   "tries_by_system": {
+    "CMASS North": 89873,
+    "CMASS South": 24029,
+    "LOWZ North": 47769,
+    "LOWZ South": 19141
+   },
+   "rejects_by_system": {
+    "CMASS North": 35573,
+    "CMASS South": 12779,
+    "LOWZ North": 19569,
+    "LOWZ South": 11941
+   },
+   "reject_rate_by_system": {
+    "CMASS North": 0.39581409322043326,
+    "CMASS South": 0.5318157226684423,
+    "LOWZ North": 0.4096589838598254,
+    "LOWZ South": 0.6238441042787733
+   },
+   "min_needed_pool_size": 346,
+   "fallback_cell": 0
+  },
+  "act253": {
+   "nan_info": {
+    "real_nan_per_band": [
+     16,
+     13,
+     12,
+     10,
+     7,
+     3,
+     2
+    ],
+    "ctrl_nan_per_band_mean": [
+     12.06,
+     6.613333333333333,
+     4.953333333333333,
+     3.993333333333333,
+     1.7933333333333332,
+     0.88,
+     0.4066666666666667
+    ],
+    "note": "measurement valid set is Planck common mask (v187 convention); ACT253 voids/controls outside it give NaN band values, so nanmean denominators differ per system and composition-weighted delta differs from direct pooled delta. Composition-weighted is the design main value; direct pooled is reported for v187 comparison."
+   },
+   "real_stack_x1e4": [
+    -20.911298230539693,
+    -20.08780679186369,
+    -18.51469300758699,
+    -16.013188295855404,
+    -2.4208071475525643,
+    7.186966653993496,
+    2.860834211643395
+   ],
+   "ctrl_stack_x1e4": [
+    -1.6797656020622682,
+    -1.6435699241188897,
+    -1.6404319352144647,
+    -1.5937191331327467,
+    -1.4801634193048572,
+    -1.2821945848736345,
+    -1.225819494954387
+   ],
+   "delta_inj_x1e4": [
+    -19.231532628477424,
+    -18.4442368677448,
+    -16.874261072372526,
+    -14.41946916272266,
+    -0.9406437282477071,
+    8.46916123886713,
+    4.086653706597781
+   ],
+   "ctrl_stack_sd_x1e4": [
+    2.023721862740801,
+    1.9453949829457953,
+    1.8174863489653112,
+    1.6851234074400194,
+    1.3235225055371034,
+    1.0848663599846637,
+    0.9874109563374045
+   ],
+   "n_stacks": 150,
+   "per_system": {
+    "CMASS North": {
+     "n": 72,
+     "weight": 0.2845849802371542,
+     "real_stack_x1e4": [
+      -9.042280096572448,
+      -8.091007527205985,
+      -6.500819738836191,
+      -3.662157681851526,
+      9.845287202934696,
+      18.283143328749482,
+      11.120783997274108
+     ],
+     "ctrl_stack_x1e4": [
+      4.834523404479952,
+      4.925653737251413,
+      5.006039751332899,
+      5.115453449637692,
+      5.438209000616882,
+      5.561621278540762,
+      5.230861442784903
+     ],
+     "delta_inj_x1e4": [
+      -13.8768035010524,
+      -13.016661264457397,
+      -11.506859490169091,
+      -8.777611131489218,
+      4.4070782023178126,
+      12.721522050208721,
+      5.889922554489205
+     ]
+    },
+    "CMASS South": {
+     "n": 99,
+     "weight": 0.391304347826087,
+     "real_stack_x1e4": [
+      -33.4365695893864,
+      -32.48635198858722,
+      -30.095473452564516,
+      -26.983182956940215,
+      -10.832514712189244,
+      0.7719399776710864,
+      -2.7030863178075486
+     ],
+     "ctrl_stack_x1e4": [
+      -5.718643122428377,
+      -5.7300419256128485,
+      -5.707939603867984,
+      -5.61863477427233,
+      -5.506538597394325,
+      -5.395703193792255,
+      -5.222384046420317
+     ],
+     "delta_inj_x1e4": [
+      -27.717926466958026,
+      -26.756310062974364,
+      -24.38753384869653,
+      -21.36454818266789,
+      -5.325976114794919,
+      6.167643171463341,
+      2.519297728612769
+     ]
+    },
+    "LOWZ North": {
+     "n": 22,
+     "weight": 0.08695652173913043,
+     "real_stack_x1e4": [
+      -1.6596555206321273,
+      -1.61311870264571,
+      -1.211920184239911,
+      -0.59018850205821,
+      7.601766396336505,
+      15.074930053179152,
+      11.27370379300595
+     ],
+     "ctrl_stack_x1e4": [
+      1.6989183572144484,
+      1.9019780458792566,
+      1.7339932335620754,
+      1.6996475857779,
+      2.109704249347881,
+      3.129742395240907,
+      3.3276584247026477
+     ],
+     "delta_inj_x1e4": [
+      -3.3585738778465757,
+      -3.5150967485249667,
+      -2.9459134178019863,
+      -2.28983608783611,
+      5.492062146988625,
+      11.945187657938245,
+      7.946045368303301
+     ]
+    },
+    "LOWZ South": {
+     "n": 60,
+     "weight": 0.23715415019762845,
+     "real_stack_x1e4": [
+      -23.152512966054598,
+      -22.585119389203555,
+      -21.81427514805193,
+      -19.581975541338313,
+      -7.816581287635221,
+      1.243344080034089,
+      -1.1408195216673702
+     ],
+     "ctrl_stack_x1e4": [
+      -4.213931748856848,
+      -4.237536705007207,
+      -4.302829671966403,
+      -4.357068416687616,
+      -4.533162581020413,
+      -4.369834828625742,
+      -4.07063635406991
+     ],
+     "delta_inj_x1e4": [
+      -18.93858121719775,
+      -18.347582684196347,
+      -17.511445476085527,
+      -15.224907124650697,
+      -3.2834187066148073,
+      5.613178908659831,
+      2.9298168324025395
+     ]
+    }
+   },
+   "per_system_contribution_x1e4": {
+    "CMASS North": [
+     -3.949129850101869,
+     -3.704346288699339,
+     -3.274679380601481,
+     -2.4979762903842837,
+     1.2541882631102077,
+     3.62035410124517,
+     1.676183493767679
+    ],
+    "CMASS South": [
+     -10.846145139244445,
+     -10.469860459424751,
+     -9.542948027750818,
+     -8.36004059321787,
+     -2.0840776101371423,
+     2.4134255888334817,
+     0.9858121546745618
+    ],
+    "LOWZ North": [
+     -0.29204990242144135,
+     -0.305660586828258,
+     -0.25616638415669446,
+     -0.19911618155096608,
+     0.4775706214772717,
+     1.0387119702554994,
+     0.6909604668089827
+    ],
+    "LOWZ South": [
+     -4.491363134513301,
+     -4.351205379651307,
+     -4.152911970613168,
+     -3.610649910984355,
+     -0.778676373110231,
+     1.3311886739904737,
+     0.6948182211231319
+    ]
+   },
+   "composition_weighted_delta_inj_x1e4": [
+    -19.578688026281057,
+    -18.831072714603657,
+    -17.226705763122162,
+    -14.667782976137474,
+    -1.130995098659894,
+    8.403680334324624,
+    4.0477743363743555
+   ],
+   "leave_one_system_out_delta_inj_x1e4": {
+    "CMASS North": [
+     -21.84684098659301,
+     -21.143987766595536,
+     -19.50200372805377,
+     -17.010834759643963,
+     -3.3339855830267164,
+     6.6860858396083,
+     3.3149860949143046
+    ],
+    "CMASS South": [
+     -14.346320457274432,
+     -13.73627727636534,
+     -12.623316279538635,
+     -10.362719629082207,
+     1.5657784117126223,
+     9.84113279616402,
+     5.030366441363946
+    ],
+    "LOWZ North": [
+     -21.123460802322434,
+     -20.28973709232543,
+     -18.586781224581223,
+     -15.846635060737603,
+     -1.761762455388324,
+     8.066393922551898,
+     3.6765104285715986
+    ],
+    "LOWZ South": [
+     -19.77768496174737,
+     -18.98138049607743,
+     -17.13818564510246,
+     -14.494583758983103,
+     -0.46184786302624203,
+     9.271193730904352,
+     4.395325892013262
+    ]
+   }
+  },
+  "planck673_injection_reference": {
+   "nan_info": {
+    "real_nan_per_band": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ctrl_nan_per_band_mean": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "note": "measurement valid set is Planck common mask (v187 convention); ACT253 voids/controls outside it give NaN band values, so nanmean denominators differ per system and composition-weighted delta differs from direct pooled delta. Composition-weighted is the design main value; direct pooled is reported for v187 comparison."
+   },
+   "real_stack_x1e4": [
+    -49.12098071672731,
+    -48.26387861602368,
+    -46.231731421223024,
+    -43.21618494360698,
+    -27.474011844268677,
+    -15.410412881531965,
+    -18.733162559501046
+   ],
+   "ctrl_stack_x1e4": [
+    -23.461632999295336,
+    -23.419882573882283,
+    -23.356926157000597,
+    -23.286618325049204,
+    -23.042219374101457,
+    -22.66505572725998,
+    -22.351072138861525
+   ],
+   "delta_inj_x1e4": [
+    -25.659347717431977,
+    -24.843996042141395,
+    -22.874805264222424,
+    -19.92956661855778,
+    -4.431792470167223,
+    7.254642845728014,
+    3.6179095793604783
+   ],
+   "ctrl_stack_sd_x1e4": [
+    2.087994379432364,
+    2.049441965681186,
+    1.994601849740126,
+    1.9343675483493386,
+    1.7856418203895887,
+    1.6314228990497275,
+    1.481347756355385
+   ],
+   "n_stacks": 150,
+   "per_system": {
+    "CMASS North": {
+     "n": 362,
+     "weight": 0.537890044576523,
+     "real_stack_x1e4": [
+      -48.570308601223125,
+      -47.78063747789478,
+      -45.76466926240895,
+      -42.81315821418073,
+      -27.107868814998042,
+      -15.862268132522399,
+      -19.79340247946352
+     ],
+     "ctrl_stack_x1e4": [
+      -24.126395120895058,
+      -24.081417031877887,
+      -24.014492664451776,
+      -23.91048898451119,
+      -23.6649548452834,
+      -23.38383264493554,
+      -23.188386457336595
+     ],
+     "delta_inj_x1e4": [
+      -24.44391348032807,
+      -23.69922044601689,
+      -21.750176597957175,
+      -18.902669229669545,
+      -3.442913969714644,
+      7.521564512413142,
+      3.3949839778730757
+     ]
+    },
+    "CMASS South": {
+     "n": 75,
+     "weight": 0.11144130757800892,
+     "real_stack_x1e4": [
+      -38.035356410044734,
+      -36.98614963616992,
+      -34.1737588397334,
+      -30.621562305639454,
+      -13.129436540769404,
+      0.7313180442482997,
+      -2.241275066001638
+     ],
+     "ctrl_stack_x1e4": [
+      -9.453924722640828,
+      -9.44468659150294,
+      -9.414048100853439,
+      -9.389769835257697,
+      -9.450389056792286,
+      -9.532561712592278,
+      -9.523123736483882
+     ],
+     "delta_inj_x1e4": [
+      -28.581431687403906,
+      -27.541463044666983,
+      -24.759710738879967,
+      -21.23179247038176,
+      -3.679047483977118,
+      10.263879756840577,
+      7.281848670482243
+     ]
+    },
+    "LOWZ North": {
+     "n": 188,
+     "weight": 0.27934621099554235,
+     "real_stack_x1e4": [
+      -61.021023930894714,
+      -59.92319745004314,
+      -57.635492938372444,
+      -54.09913654749141,
+      -38.28034873959477,
+      -24.709461193616093,
+      -26.62402238954413
+     ],
+     "ctrl_stack_x1e4": [
+      -31.602052600872824,
+      -31.50425863321187,
+      -31.320271543983235,
+      -31.142580202875447,
+      -30.469781296583026,
+      -29.60526387939534,
+      -28.995904876713617
+     ],
+     "delta_inj_x1e4": [
+      -29.41897133002189,
+      -28.418938816831268,
+      -26.31522139438921,
+      -22.95655634461596,
+      -7.810567443011745,
+      4.895802685779246,
+      2.371882487169487
+     ]
+    },
+    "LOWZ South": {
+     "n": 48,
+     "weight": 0.0713224368499257,
+     "real_stack_x1e4": [
+      -23.986751644857314,
+      -23.864108297191493,
+      -23.930008085354356,
+      -23.309882284639944,
+      -10.323919928375243,
+      -0.8028532128480061,
+      -5.599893037374779
+     ],
+     "ctrl_stack_x1e4": [
+      -8.45195274165834,
+      -8.603247693258997,
+      -8.993756277021001,
+      -9.52623551208662,
+      -10.491706703347075,
+      -10.581319775178155,
+      -10.054401142489809
+     ],
+     "delta_inj_x1e4": [
+      -15.534798903198972,
+      -15.260860603932493,
+      -14.936251808333353,
+      -13.783646772553324,
+      0.167786774971832,
+      9.778466562330149,
+      4.454508105115031
+     ]
+    }
+   },
+   "per_system_contribution_x1e4": {
+    "CMASS North": [
+     -13.148137711558338,
+     -12.747574742136871,
+     -11.699203459822433,
+     -10.167557594562222,
+     -1.8519091486429438,
+     4.0457746708670985,
+     1.8261280831947302
+    ],
+    "CMASS South": [
+     -3.1851521196958292,
+     -3.0692566543090996,
+     -2.759254539994053,
+     -2.3660987151242674,
+     -0.4099978622559939,
+     1.1438201809257702,
+     0.811498737423727
+    ],
+    "LOWZ North": [
+     -8.218078172428106,
+     -7.938722878995956,
+     -7.3510573880314585,
+     -6.412827032374147,
+     -2.181852420930473,
+     1.367623930054232,
+     0.6625763857174792
+    ],
+    "LOWZ South": [
+     -1.1079797137497038,
+     -1.088441766699494,
+     -1.065289876374444,
+     -0.9830832764971167,
+     0.011966961662181183,
+     0.6974240638809021,
+     0.317706373024549
+    ]
+   },
+   "composition_weighted_delta_inj_x1e4": [
+    -25.659347717431974,
+    -24.84399604214142,
+    -22.87480526422239,
+    -19.92956661855775,
+    -4.431792470167229,
+    7.254642845728003,
+    3.6179095793604854
+   ],
+   "leave_one_system_out_delta_inj_x1e4": {
+    "CMASS North": [
+     -27.07409753682623,
+     -26.176500112228496,
+     -24.183858567077717,
+     -21.12486197154017,
+     -5.582834325999499,
+     6.943949458782599,
+     3.8773921122815214
+    ],
+    "CMASS South": [
+     -25.292865614174627,
+     -24.50568496322935,
+     -22.638404075929213,
+     -19.766243978278823,
+     -4.5262002861609725,
+     6.877230189652011,
+     3.1583854458585927
+    ],
+    "LOWZ North": [
+     -24.20200907997444,
+     -23.45824502844721,
+     -21.541200661188654,
+     -18.75621802371457,
+     -3.122081759043994,
+     8.168997381955563,
+     4.100905648086068
+    ],
+    "LOWZ South": [
+     -26.43691306636507,
+     -25.579980843795866,
+     -23.484486169634668,
+     -20.401573262730892,
+     -4.785040156193909,
+     7.060813184292957,
+     3.5536588125825364
+    ]
+   }
+  },
+  "act253_coverage_weighted_alternative": {
+   "draw": {
+    "rejects": 103857,
+    "reject_rate": 0.7323827455626309,
+    "tries_by_system": {
+     "CMASS North": 66294,
+     "CMASS South": 33255,
+     "LOWZ North": 24990,
+     "LOWZ South": 17268
+    },
+    "rejects_by_system": {
+     "CMASS North": 55494,
+     "CMASS South": 18405,
+     "LOWZ North": 21690,
+     "LOWZ South": 8268
+    },
+    "reject_rate_by_system": {
+     "CMASS North": 0.8370893293510725,
+     "CMASS South": 0.5534506089309879,
+     "LOWZ North": 0.8679471788715486,
+     "LOWZ South": 0.4788047255038221
+    },
+    "min_needed_pool_size": 755,
+    "fallback_cell": 0
+   },
+   "nan_info": {
+    "real_nan_per_band": [
+     16,
+     13,
+     12,
+     10,
+     7,
+     3,
+     2
+    ],
+    "ctrl_nan_per_band_mean": [
+     12.04,
+     6.76,
+     4.9,
+     3.8133333333333335,
+     1.6466666666666667,
+     0.8466666666666667,
+     0.37333333333333335
+    ],
+    "note": "measurement valid set is Planck common mask (v187 convention); ACT253 voids/controls outside it give NaN band values, so nanmean denominators differ per system and composition-weighted delta differs from direct pooled delta. Composition-weighted is the design main value; direct pooled is reported for v187 comparison."
+   },
+   "real_stack_x1e4": [
+    -20.911298230539693,
+    -20.08780679186369,
+    -18.51469300758699,
+    -16.013188295855404,
+    -2.4208071475525643,
+    7.186966653993496,
+    2.860834211643395
+   ],
+   "ctrl_stack_x1e4": [
+    -1.652665571876707,
+    -1.6819792587515623,
+    -1.654684285099273,
+    -1.5960126055562995,
+    -1.5183466667913776,
+    -1.3535400587085091,
+    -1.2844369832259135
+   ],
+   "delta_inj_x1e4": [
+    -19.258632658662986,
+    -18.405827533112127,
+    -16.86000872248772,
+    -14.417175690299105,
+    -0.9024604807611868,
+    8.540506712702005,
+    4.145271194869308
+   ],
+   "ctrl_stack_sd_x1e4": [
+    2.0019905392509134,
+    1.9410271797621523,
+    1.7922656456190973,
+    1.7059620326876836,
+    1.4494249234222245,
+    1.1731526729386172,
+    0.9484669947065397
+   ],
+   "n_stacks": 150,
+   "per_system": {
+    "CMASS North": {
+     "n": 72,
+     "weight": 0.2845849802371542,
+     "real_stack_x1e4": [
+      -9.042280096572448,
+      -8.091007527205985,
+      -6.500819738836191,
+      -3.662157681851526,
+      9.845287202934696,
+      18.283143328749482,
+      11.120783997274108
+     ],
+     "ctrl_stack_x1e4": [
+      4.826848450810347,
+      4.681410628087174,
+      4.814542351194661,
+      4.93286746409097,
+      5.206896718715123,
+      5.396879758422272,
+      5.064060396449962
+     ],
+     "delta_inj_x1e4": [
+      -13.869128547382797,
+      -12.772418155293156,
+      -11.31536209003085,
+      -8.595025145942497,
+      4.638390484219571,
+      12.88626357032721,
+      6.056723600824145
+     ]
+    },
+    "CMASS South": {
+     "n": 99,
+     "weight": 0.391304347826087,
+     "real_stack_x1e4": [
+      -33.4365695893864,
+      -32.48635198858722,
+      -30.095473452564516,
+      -26.983182956940215,
+      -10.832514712189244,
+      0.7719399776710864,
+      -2.7030863178075486
+     ],
+     "ctrl_stack_x1e4": [
+      -5.429061897293285,
+      -5.377178024830838,
+      -5.412020080458342,
+      -5.374292512127639,
+      -5.42860871067379,
+      -5.376606954169022,
+      -5.153991719246327
+     ],
+     "delta_inj_x1e4": [
+      -28.00750769209312,
+      -27.109173963756373,
+      -24.68345337210617,
+      -21.608890444812577,
+      -5.403906001515455,
+      6.148546931840108,
+      2.4509054014387783
+     ]
+    },
+    "LOWZ North": {
+     "n": 22,
+     "weight": 0.08695652173913043,
+     "real_stack_x1e4": [
+      -1.6596555206321273,
+      -1.61311870264571,
+      -1.211920184239911,
+      -0.59018850205821,
+      7.601766396336505,
+      15.074930053179152,
+      11.27370379300595
+     ],
+     "ctrl_stack_x1e4": [
+      1.2567736746409397,
+      1.3118512367844877,
+      1.2259239844622687,
+      1.366046373627218,
+      2.1517598855852222,
+      3.1900497835464177,
+      3.471617344516858
+     ],
+     "delta_inj_x1e4": [
+      -2.9164291952730665,
+      -2.9249699394301976,
+      -2.4378441687021795,
+      -1.956234875685428,
+      5.450006510751283,
+      11.884880269632733,
+      7.802086448489092
+     ]
+    },
+    "LOWZ South": {
+     "n": 60,
+     "weight": 0.23715415019762845,
+     "real_stack_x1e4": [
+      -23.152512966054598,
+      -22.585119389203555,
+      -21.81427514805193,
+      -19.581975541338313,
+      -7.816581287635221,
+      1.243344080034089,
+      -1.1408195216673702
+     ],
+     "ctrl_stack_x1e4": [
+      -4.387824370128546,
+      -4.43672360149677,
+      -4.377222931681018,
+      -4.38784210349432,
+      -4.549677632863834,
+      -4.524189162698205,
+      -4.28201033355747
+     ],
+     "delta_inj_x1e4": [
+      -18.76468859592605,
+      -18.148395787706786,
+      -17.43705221637091,
+      -15.194133437843993,
+      -3.266903654771386,
+      5.767533242732294,
+      3.1411908118901
+     ]
+    }
+   },
+   "per_system_contribution_x1e4": {
+    "CMASS North": [
+     -3.946945673563484,
+     -3.634838368304772,
+     -3.2201820967676733,
+     -2.4460150612958884,
+     1.3200162642838307,
+     3.6672370634923293,
+     1.7236525662424445
+    ],
+    "CMASS South": [
+     -10.959459531688614,
+     -10.607937637991624,
+     -9.658742623867633,
+     -8.455652782752749,
+     -2.1145719136364827,
+     2.405953147241781,
+     0.959049939693435
+    ],
+    "LOWZ North": [
+     -0.2536025387193971,
+     -0.254345212124365,
+     -0.21198644945236342,
+     -0.17010738049438504,
+     0.47391360963054635,
+     1.0334678495332812,
+     0.6784422998686167
+    ],
+    "LOWZ South": [
+     -4.450123777689972,
+     -4.303967380483822,
+     -4.135269300325117,
+     -3.603351803441263,
+     -0.7747597600248346,
+     1.3677944449167496,
+     0.7449464376023952
+    ]
+   },
+   "composition_weighted_delta_inj_x1e4": [
+    -19.610131521661465,
+    -18.801088598904585,
+    -17.226180470412785,
+    -14.675127027984285,
+    -1.0954017997469403,
+    8.474452505184141,
+    4.106091243406891
+   ],
+   "leave_one_system_out_delta_inj_x1e4": {
+    "CMASS North": [
+     -21.893845411982262,
+     -21.199233747744486,
+     -19.57744524050947,
+     -17.09373109155892,
+     -3.376247349170083,
+     6.719477937834411,
+     3.3301490901801385
+    ],
+    "CMASS South": [
+     -14.211818269241114,
+     -13.460176578642718,
+     -12.432219319324181,
+     -10.217707688594666,
+     1.6743509013899625,
+     9.96967751661959,
+     5.170139284672106
+    ],
+    "LOWZ North": [
+     -21.200007933698455,
+     -20.313099899806904,
+     -18.634593451528083,
+     -15.886450090107983,
+     -1.71877401979439,
+     8.149649860950941,
+     3.7540917000657292
+    ],
+    "LOWZ South": [
+     -19.872963519299418,
+     -19.00399828114224,
+     -17.16062448721337,
+     -14.513777885022716,
+     -0.42032350284814884,
+     9.315981809573316,
+     4.406060289474287
+    ]
+   }
+  },
+  "comparison_v187": {
+   "act253_separate_truncated_mangle_not_applied": [
+    -19.18589042364339,
+    -18.448114249609528,
+    -16.895235142709335,
+    -14.452596418087522,
+    -1.068406774366462,
+    8.23687437003593,
+    3.815832745718965
+   ],
+   "act253_union_mangle_rejection_truncated": [
+    -19.154320240441578,
+    -18.353484735425518,
+    -16.83462373050905,
+    -14.371291431915902,
+    -0.9707993984383559,
+    8.38923185574147,
+    4.060284280571839
+   ],
+   "act253_union_occupancy": [
+    -19.61508329196449,
+    -18.7582727048016,
+    -17.17886045530948,
+    -14.679798344738114,
+    -1.1645202118127325,
+    8.303840528021867,
+    3.9466365298178325
+   ],
+   "planck673_separate": [
+    -26.09709707620553,
+    -25.260426745023626,
+    -23.244993188680997,
+    -20.28412267191539,
+    -4.755978092815388,
+    6.922312534008326,
+    3.3132467726428136
+   ],
+   "note": "v187 MANGLE values used truncated .ply files; v187 separate controls had no MANGLE rejection. Seeds differ; differences include Monte Carlo stack noise (ctrl sd/sqrt(150))."
+  },
+  "gates": {
+   "ply_all_complete_size_and_count": true,
+   "acceptance_void_centre_inside_frac_1": true,
+   "no_empty_needed_pools_act": true,
+   "no_empty_needed_pools_planck": true,
+   "fallback_cell_zero": true,
+   "delta_inj_centre_negative_act": true,
+   "delta_inj_wall_positive_act_band5": true,
+   "composition_weighted_vs_direct_act_centre_diff_x1e4": -0.3471553978036326,
+   "composition_weighted_equals_direct_planck": true,
+   "act_kappa_opened": false,
+   "act_sims_downloaded": false
+  }
+ },
+ "manifest": {
+  "seeds": {
+   "candidates_per_system": 2026122101,
+   "act_draw": 2026122102,
+   "planck_draw": 2026122103,
+   "act_coverage_weighted_draw": 2026122104
+  },
+  "kernel_c_sha256": "cfc4c52df142142ae5c3383f6d80b59fe25d7f3db1a1a3bad71ea308e3806dda",
+  "controls_sha256": "bf13488845f81003c38332da1b8d508822edf7385a4824d036150da417e8ca9e",
+  "freeze_sha256": "7bdbf0836c07e68f576f29898b47ca58227507e864c144dd6a7b976774babc33",
+  "design_md_sha256": "7620fc08ad41fd4670adec2d72c6fb7490764f44c7c323e01f4e3f069d7efd80",
+  "design_json_sha256": "3bc15a6c0d374af978baad1e10dd43d5b41b26e1432ba70f8dd0f2d7b0545eb1",
+  "environment": {
+   "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+   "platform": "Linux-7.0.0-58-generic-x86_64-with-glibc2.39",
+   "numpy": "2.5.5",
+   "healpy": "1.20.1",
+   "astropy": "8.0.3",
+   "scipy": "1.18.1"
+  }
+ },
+ "warnings": [
+  "TRUNCATION: 3 .ply files in v187 were truncated; v188 uses complete refetched files (see ply_truncation_verdict)",
+  "MANGLE exclusion partial: badfield unphot complete but unparsed; acceptance upper bound",
+  "occupancy-pixel footprint is not exact MANGLE acceptance geometry",
+  "delta_inj = injection expected diff (real-control), not a test statistic; do not call it t",
+  "wall bands 4-6 not judgement-primary; leakage footprint-sensitive",
+  "ACT forward verification, not independent confirmation; Planck exploratory A not re-measured here",
+  "coverage-weighted alternative weights by official random counts per NSIDE256 pixel (completeness-weighted sensitivity, not main)"
+ ],
+ "runtime_s": 452.0806064605713
+}

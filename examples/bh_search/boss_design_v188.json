@@ -1,0 +1,102 @@
+{
+ "act_positioning": "forward verification with unopened external ACT map after disclosed Planck exploratory result; not independent confirmation or full preregistration; 131/253 overlap with Planck main; never combine Planck+ACT as independent",
+ "act_sims_fetched": false,
+ "controls": {
+  "combination": "composition-weighted by real sample counts (ACT253 72/99/22/60; Planck673 362/75/188/48), per-system values always reported alongside",
+  "control_centres_file": "boss_controls_v188.json",
+  "coverage": "bands0-6 >=90% rejection resample; ACT253 vs ACT mask coverage (NSIDE256 from 4096, equatorial), Planck673 vs Planck common mask PR3&PR4 (galactic); rejection rate per system recorded",
+  "jitter": "gaussian sigma 0.11 deg tangent-plane from pixel centre; footprint and MANGLE rechecked post-jitter",
+  "mangle": "acceptance (boss_geometry) inside AND outside all 5 parsed exclusions (centerpost, bright_object, badfield_postprocess, collision_priority, allsky_bright_star), applied to post-jitter coordinates",
+  "mangle_caveat": "badfield unphot (473778577B, 1292937 polygons, file complete) unparsed; acceptance is an upper bound, exclusion set partial",
+  "min_distance": null,
+  "nstack": 150,
+  "pool": "geometric random, per-system footprint (official random catalogue NSIDE256 occupancy pixels of the void's own CMASS/LOWZ x North/South system; union not used)",
+  "pool_key": "system x strata cell; empty pool stops (no fallback)",
+  "replacement": true,
+  "sensitivity": [
+   "void-centre pool (集団内対照)",
+   "pair-preserving geometric"
+  ],
+  "strata_absb": [
+   0,
+   20,
+   30,
+   45,
+   60,
+   90
+  ],
+  "strata_absbeta": [
+   0,
+   20,
+   40,
+   60,
+   90
+  ],
+  "theta": "pair-assigned from real void"
+ },
+ "date": "2026-12-21",
+ "design_md_sha256": "7620fc08ad41fd4670adec2d72c6fb7490764f44c7c323e01f4e3f069d7efd80",
+ "disclosure": "Planck exploratory A=0.404/0.472 (v184, union geometric controls), exploratory/post-hoc, not for confirmatory judgement; no Planck re-measurement with v188 controls in this stage",
+ "freeze": {
+  "hashes": "design md/json, catalogue, randoms x4, geometry, control centre lists, seeds, operator code, masks",
+  "record": "boss_design_v188_freeze.json",
+  "sharing_order": "freeze record uploaded alone first, separate commit/time from result files"
+ },
+ "judgement": {
+  "A_meaning": "amplitude ratio conditional on assumed profile (NSA shape renormalised to central density 0.30) and bias b=2.0; judgement robustness across template variants required",
+  "R": "1.8/s_max; R<2 => no-judgement, regardless of measured A if power insufficient",
+  "descriptive_width": "[A-s_max, A+s_max], not a confidence interval",
+  "wall_bands": "bands4-6 not judgement-primary; leakage comparable to expected diff, footprint-sensitive; no physical wall conclusion from wall sign"
+ },
+ "operator": {
+  "delta_inj_naming": "injection expected diff (real-control stack, x1e-4) is not a test statistic; do not call it t",
+  "lmax_effective": 1024,
+  "smoothing_fwhm_deg": 0.5
+ },
+ "power": {
+  "filter_response": "applied exactly once, equally to all conditions; no double application",
+  "gate": "power evaluation + injection recovery complete before opening ACT kappa; opening approval by user",
+  "paired_conditions": [
+   "no_injection",
+   "A1",
+   "A2.8"
+  ],
+  "report": [
+   "sim ids/seeds",
+   "mean recovery",
+   "bias",
+   "sd",
+   "overlap A1 vs A2.8",
+   "no-judgement rate separate from misclassification rate",
+   "400-trial estimation error"
+  ],
+  "same_sims_same_operator_same_controls": true,
+  "sims": 400
+ },
+ "real_kappa_read_in_this_revision": false,
+ "status": "固定（本人承認 2026-12-21、ACT sims前、ACT kappa未開封）",
+ "supersedes": "boss_design_v183.md section 5 (control generation) only; all other v183/v182 sections inherited unchanged",
+ "version": "v188",
+ "warnings": [
+  "ACT not independent sample",
+  "MANGLE exclusion partial (badfield unphot unparsed); acceptance upper bound",
+  "occupancy-pixel footprint is not exact MANGLE acceptance geometry",
+  "sigma_A scenarios by method, do not mix columns"
+ ],
+ "ply_truncation_verdict": {
+  "truncated_in_v187": [
+   "allsky_bright_star_mask_pix.ply (29659136B local vs 423410444B source; header 2340757 vs 170042 polygon lines)",
+   "badfield_mask_postprocess_pixs8.ply (1830912B vs 58570872B; header 113334 vs 3512 lines)",
+   "collision_priority_mask_dr12.ply (30347264B vs 46030141B; header 191269 vs 125673 lines)"
+  ],
+  "complete_in_v187": [
+   "boss_geometry_2014_05_28.ply",
+   "boss_survey.ply",
+   "bright_object_mask_rykoff_pix.ply",
+   "centerpost_mask_dr12.ply",
+   "badfield_mask_unphot_seeing_extinction_pixs8_dr12.ply"
+  ],
+  "resolution": "HEAD at NERSC portal mirror, local prefix hash-identical to remote prefix, resumed; all 8 files now size=Content-Length and polygon lines=header count; truncated copies kept in boss_random/geometry_truncated_v187/",
+  "consequence": "v187 MANGLE-rejection values (t centre -19.15, acceptance 97.87%) used truncated masks; v188 controls regenerated with complete files"
+ }
+}
