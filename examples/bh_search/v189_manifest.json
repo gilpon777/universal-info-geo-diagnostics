@@ -1,0 +1,23 @@
+{
+ "version": "v189",
+ "timestamp_jst": "2026-12-21T15:25:32.059739+09:00",
+ "python": "3.12.3",
+ "numpy": "2.5.5",
+ "healpy": "1.20.1",
+ "inputs": {
+  "bh_search/boss_design_v188.md": "7620fc08ad41fd4670adec2d72c6fb7490764f44c7c323e01f4e3f069d7efd80",
+  "bh_search/boss_design_v188.json": "3bc15a6c0d374af978baad1e10dd43d5b41b26e1432ba70f8dd0f2d7b0545eb1",
+  "bh_search/boss_design_v188_freeze.json": "7bdbf0836c07e68f576f29898b47ca58227507e864c144dd6a7b976774babc33",
+  "bh_search/boss_controls_v188.json": "bf13488845f81003c38332da1b8d508822edf7385a4824d036150da417e8ca9e",
+  "bh_search/v189_checks.py": "0e8365f7b5d5a217459d2024b734f8ae55bda84b771d765702ff72cdc5593d89",
+  "info_geo_diag/void_validation/data/act_dr6_lensing_v1/kappa_filter_act_dr6_lensing_v1_baseline.txt": "4b343856e2ba1879e30a4e38352d3fb8bd647ae90ed611c21969958d2e2f4569",
+  "info_geo_diag/void_validation/data/act_dr6_lensing_v1/mask_act_dr6_baseline_nside256_equatorial.npz": "735340870cbc925e690fc7621bccb5742862205a0acf59a0dacf76919347cbbd",
+  "info_geo_diag/void_validation/data/boss_voids/mao2017_mrt.txt": "50b0e18d6e9c070611632eea2fdaa7631e42e5c852816c85a33a03906556c017"
+ },
+ "sims_url_base": "https://portal.nersc.gov/project/act/dr6_lensing_v1/maps/baseline/simulations/",
+ "sim_bytes_each": 160128000,
+ "checkpoint": "act_sims_power_checkpoint.jsonl",
+ "checkpoint_sha256": "be957bc0edaba588fbaf002387b8e3509beba5de79a6e5f71434118401e1bd3f",
+ "n_sims": 400,
+ "act_kappa_opened": false
+}
