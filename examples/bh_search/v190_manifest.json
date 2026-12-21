@@ -1,0 +1,19 @@
+{
+ "version": "v190",
+ "timestamp_jst": "2026-12-21T20:18:02.871317+09:00",
+ "python": "3.12.3",
+ "numpy": "2.5.5",
+ "healpy": "1.20.1",
+ "inputs": {
+  "bh_search/v190_checks.py": "2db9f362e0a7dc865caea4749c1f288317ed105a8c7e1d311678e1157d32b6f4",
+  "bh_search/boss_controls_v188.json": "bf13488845f81003c38332da1b8d508822edf7385a4824d036150da417e8ca9e",
+  "bh_search/act_sims_power_checkpoint.jsonl": "be957bc0edaba588fbaf002387b8e3509beba5de79a6e5f71434118401e1bd3f",
+  "info_geo_diag/void_validation/data/act_dr6_lensing_v1/kappa_filter_act_dr6_lensing_v1_baseline.txt": "4b343856e2ba1879e30a4e38352d3fb8bd647ae90ed611c21969958d2e2f4569",
+  "info_geo_diag/void_validation/data/act_dr6_lensing_v1/kappa_alm_data_act_dr6_lensing_v1_baseline.fits": "caf923c0c4ef74f8e498309a948f7291ed62c5e4071756d98caaf82c58498797",
+  "bh_search/boss_random/geometry/badfield_mask_unphot_seeing_extinction_pixs8_dr12.ply": "b3b3f675a06d79552e37b5b085d64a5e25d23204a78e850d06f939de91943641"
+ },
+ "sim_input_url_base": "https://portal.nersc.gov/project/act/dr6_lensing_v1/sim_inputs/kappa_alm/",
+ "sim_output_url_base": "https://portal.nersc.gov/project/act/dr6_lensing_v1/maps/baseline/simulations/",
+ "n_pairs": 20,
+ "act_kappa_void_stack_opened": false
+}

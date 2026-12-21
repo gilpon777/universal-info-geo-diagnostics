@@ -1,0 +1,267 @@
+{
+ "version": "v190",
+ "date": "2026-12-21T20:18:02.870002+09:00",
+ "act_kappa_void_stack_opened": false,
+ "filter_check": {
+  "filter_file_ones_L_range": [
+   2,
+   3000
+  ],
+  "filter_file_values_unique": [
+   0.0,
+   1.0
+  ],
+  "data_Cl_bins": {
+   "L2-9": {
+    "mean_Cl": 6.566179504665511e-08,
+    "mean_DL": 3.5009735708677957e-07
+   },
+   "L10-19": {
+    "mean_Cl": 8.171579896611572e-08,
+    "mean_DL": 3.016717244656225e-06
+   },
+   "L20-39": {
+    "mean_Cl": 7.016588641867167e-08,
+    "mean_DL": 1.083317696391903e-05
+   },
+   "L40-59": {
+    "mean_Cl": 6.767312908106344e-08,
+    "mean_DL": 2.7272389539083945e-05
+   },
+   "L60-79": {
+    "mean_Cl": 6.8146838216585e-08,
+    "mean_DL": 5.2469932889489625e-05
+   }
+  },
+  "sim0001_Cl_bins": {
+   "L2-9": {
+    "mean_Cl": 6.27943430692132e-08,
+    "mean_DL": 5.341854311151416e-07
+   },
+   "L10-19": {
+    "mean_Cl": 5.9002927803180724e-08,
+    "mean_DL": 2.2745383584813333e-06
+   },
+   "L20-39": {
+    "mean_Cl": 6.949520120515e-08,
+    "mean_DL": 1.050411466055965e-05
+   },
+   "L40-59": {
+    "mean_Cl": 6.844630876418453e-08,
+    "mean_DL": 2.7844575177819432e-05
+   },
+   "L60-79": {
+    "mean_Cl": 5.7164744077286026e-08,
+    "mean_DL": 4.500656793746443e-05
+   }
+  },
+  "data_Cl_L2_39_mean": 7.22571073265219e-08,
+  "data_Cl_L40_59_mean": 6.767312908106344e-08,
+  "ratio_Llt40_over_L40_59_data": 1.067737051732416,
+  "verdict": "map alm is NOT zero for L<40 (C_L flat, noise-dominated, data~sim); filter file ones are 2<=L<=3000 per release README. The 40<L<3000 top-hat is the likelihood analysis range, not a filter already applied to the map alm. v189 operator (filter once, zeroes l=0,1 within lmax1024) matches the released filter file.",
+  "template_power_frac_L2_39_raw": 0.8399947282242259,
+  "template_power_frac_L2_39_smoothed": 0.8513468999665245,
+  "template_power_frac_L2_9_smoothed": 0.43297891582478565,
+  "t_Lge40_x1e4": [
+   -18.78778328038605,
+   -17.97526179970968,
+   -16.672443260731537,
+   -14.129337357618272,
+   -1.826908979167709,
+   6.507759562173315,
+   1.5795720950025083
+  ],
+  "A_scale_if_data_Llt40_zeroed_model_full": 0.9103859025419072
+ },
+ "transfer": {
+  "n_pairs": 20,
+  "bins": [
+   {
+    "L_lo": 2,
+    "L_hi": 9,
+    "pooled_slope": 0.26587552598987524,
+    "per_sim_slope_mean": 0.26694338026040026,
+    "per_sim_slope_sd": 0.07484670816715149,
+    "slope_se_mean": 0.01673623273538394,
+    "slope_over_fsky": 1.1367886991712701
+   },
+   {
+    "L_lo": 10,
+    "L_hi": 19,
+    "pooled_slope": 0.24147675752889028,
+    "per_sim_slope_mean": 0.2406411356532124,
+    "per_sim_slope_sd": 0.04818790231845643,
+    "slope_se_mean": 0.01077514252771883,
+    "slope_over_fsky": 1.0324682877423508
+   },
+   {
+    "L_lo": 20,
+    "L_hi": 39,
+    "pooled_slope": 0.23781379504031283,
+    "per_sim_slope_mean": 0.23783709178047613,
+    "per_sim_slope_sd": 0.018551051467671605,
+    "slope_se_mean": 0.004148141213581095,
+    "slope_over_fsky": 1.016806769642856
+   },
+   {
+    "L_lo": 40,
+    "L_hi": 59,
+    "pooled_slope": 0.23241711103090734,
+    "per_sim_slope_mean": 0.23231337870690508,
+    "per_sim_slope_sd": 0.009749660188429154,
+    "slope_se_mean": 0.0021800902938851,
+    "slope_over_fsky": 0.9937324781222289
+   },
+   {
+    "L_lo": 60,
+    "L_hi": 99,
+    "pooled_slope": 0.22608767268804597,
+    "per_sim_slope_mean": 0.2260801239620275,
+    "per_sim_slope_sd": 0.004784221040611659,
+    "slope_se_mean": 0.001069784346619245,
+    "slope_over_fsky": 0.9666700625295273
+   },
+   {
+    "L_lo": 100,
+    "L_hi": 149,
+    "pooled_slope": 0.2271353987953476,
+    "per_sim_slope_mean": 0.227103910639046,
+    "per_sim_slope_sd": 0.004513090660127508,
+    "slope_se_mean": 0.0010091577504664508,
+    "slope_over_fsky": 0.9711497648043902
+   },
+   {
+    "L_lo": 150,
+    "L_hi": 199,
+    "pooled_slope": 0.22945826482417944,
+    "per_sim_slope_mean": 0.22945282904485084,
+    "per_sim_slope_sd": 0.005681229196126453,
+    "slope_se_mean": 0.0012703614678295234,
+    "slope_over_fsky": 0.9810815095237797
+   },
+   {
+    "L_lo": 200,
+    "L_hi": 299,
+    "pooled_slope": 0.22853727687575998,
+    "per_sim_slope_mean": 0.22854054707052457,
+    "per_sim_slope_sd": 0.004182420958612542,
+    "slope_se_mean": 0.0009352177573977477,
+    "slope_over_fsky": 0.9771436943076622
+   },
+   {
+    "L_lo": 300,
+    "L_hi": 399,
+    "pooled_slope": 0.2288452204146019,
+    "per_sim_slope_mean": 0.22884392198557388,
+    "per_sim_slope_sd": 0.004401927002222203,
+    "slope_se_mean": 0.0009843008008960715,
+    "slope_over_fsky": 0.9784603507905596
+   },
+   {
+    "L_lo": 400,
+    "L_hi": 599,
+    "pooled_slope": 0.2279503865507689,
+    "per_sim_slope_mean": 0.22794627342953291,
+    "per_sim_slope_sd": 0.0031836877334389378,
+    "slope_se_mean": 0.0007118942191101695,
+    "slope_over_fsky": 0.9746343610901016
+   },
+   {
+    "L_lo": 600,
+    "L_hi": 799,
+    "pooled_slope": 0.22816207657124413,
+    "per_sim_slope_mean": 0.2281632152676018,
+    "per_sim_slope_sd": 0.0024872705381538585,
+    "slope_se_mean": 0.0005561706001744512,
+    "slope_over_fsky": 0.9755394719389006
+   },
+   {
+    "L_lo": 800,
+    "L_hi": 1024,
+    "pooled_slope": 0.22791564157578978,
+    "per_sim_slope_mean": 0.22791150485374706,
+    "per_sim_slope_sd": 0.00330509007211124,
+    "slope_se_mean": 0.0007390406073000414,
+    "slope_over_fsky": 0.9744858039983489
+   }
+  ],
+  "template_power_weighted_T": 0.2497164980905295,
+  "t_transfer_x1e4": [
+   -4.47844287879298,
+   -4.222811120132374,
+   -3.874614005657057,
+   -3.2487475061378754,
+   -0.22768818816751507,
+   1.9398121700587716,
+   0.9958217481844281
+  ],
+  "A_scale_if_transfer_applied_model_untransferred": 0.22892465357092293,
+  "fsky_mask_mean256": 0.23388297771054645,
+  "template_power_weighted_T_over_fsky": 1.0676984726933767,
+  "A_scale_transfer_normalized_by_fsky": 0.9787999785697947,
+  "t_masked_template_x1e4": [
+   -19.702993174914326,
+   -18.60243288712752,
+   -17.076148810427693,
+   -14.328216765093838,
+   -1.1426737482642173,
+   8.24861930652604,
+   4.0841656804025375
+  ],
+  "A_scale_masked_template_response": 0.9962367427897748,
+  "note": "slope = sum Re(out conj(in))/sum|in|^2 per L bin, full-sky alm. Slope ~0.23 flat = <mask> factor of masked-map alm, NOT stack signal attenuation. slope/fsky and masked-template operator response are the relevant A-scale diagnostics."
+ },
+ "s_max_robustness": {
+  "sim_sd_400": 0.41741715800529927,
+  "bootstrap_sd_of_sd_q95": 0.44158535025267065,
+  "bootstrap_sd_upper95_value": 0.44158535025267065,
+  "formal_se_median_400": 0.39790699374431393,
+  "subset20_A_sd_fixedcov": 0.46632528330332307,
+  "subset20_A_lge10_sd": 0.4663378423459553,
+  "lge10_to_full_sd_ratio_subset": 1.0000269319358868,
+  "analytic_lge10_sd_scaled_to_400": 0.4174283998574367,
+  "rotation_A_sd_20x4": 0.1584998876115151,
+  "rotation_A_mean": 0.018468452923081406,
+  "block_jackknife_sd_median_20sims": 0.4211964226758741,
+  "block_jackknife_sd_q84_20sims": 0.565250880122977,
+  "threshold_smax_R2": 0.9,
+  "margin_factor_threshold_over_sim_sd": 2.15611644787389,
+  "worst_proxy": 0.565250880122977,
+  "R_at_worst_proxy": 3.1844267090895797
+ },
+ "badfield_unphot": {
+  "polygons": 1292937,
+  "caps": 5359744,
+  "bytes": 473778577,
+  "brute_force_validation_30pts_agree": true,
+  "control_centres_inside_frac": 0.01868247694334651,
+  "control_centres_inside_count": 709,
+  "control_centres_total": 37950,
+  "void_centres_1228_inside_frac": 0.03013029315960912,
+  "void253_inside_frac": 0.019762845849802372,
+  "per_system_control_inside_frac": [
+   0.012222222222222223,
+   0.021616161616161617,
+   0.010606060606060607,
+   0.024555555555555556
+  ],
+  "stack_retained_frac_min_median": [
+   0.9565217391304348,
+   0.9802371541501976
+  ],
+  "candidate_pairs_tested": 2663,
+  "note": "exact cap test, vertex bounding-cap KDTree index (smallest-cap radius ~90deg for 92% of polygons); if unphot had been applied in v188 control generation, this fraction of control centres would have been rejected and redrawn. Coverage-weight alternative in v188 differed in Delta by <=0.07 x1e-4 all bands (indirect bound)."
+ },
+ "checkpoint_share": {
+  "file": "act_sims_checkpoint_v190.jsonl",
+  "n": 400,
+  "sha256": "46f9361c21550dd9ff353d5bb642f7f264870a310218630cf12f83aa03c092e4"
+ },
+ "warnings": [
+  "data alm used only for aggregate C_L L=2..80 filter diagnostic",
+  "transfer slope full-sky alm, no mask correction",
+  "rotation sd via NSIDE256 map interpolation (attenuated, lower-bound proxy only), subset 20 sims x4",
+  "A scale projections use C_sims GLS, constant marginalized"
+ ],
+ "runtime_s": 52.0
+}
