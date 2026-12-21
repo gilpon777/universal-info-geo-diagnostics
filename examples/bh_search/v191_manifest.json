@@ -1,0 +1,23 @@
+{
+ "round": "v191",
+ "timestamp_jst": "2026-12-21T20:26:03.444898+09:00",
+ "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+ "platform": "Linux-7.0.0-58-generic-x86_64-with-glibc2.39",
+ "numpy": "2.5.5",
+ "healpy": "1.20.1",
+ "inputs": {
+  "bh_search/boss_design_v188.md": "7620fc08ad41fd4670adec2d72c6fb7490764f44c7c323e01f4e3f069d7efd80",
+  "bh_search/boss_design_v188.json": "3bc15a6c0d374af978baad1e10dd43d5b41b26e1432ba70f8dd0f2d7b0545eb1",
+  "bh_search/boss_design_v188_freeze.json": "7bdbf0836c07e68f576f29898b47ca58227507e864c144dd6a7b976774babc33",
+  "bh_search/boss_controls_v188.json": "bf13488845f81003c38332da1b8d508822edf7385a4824d036150da417e8ca9e",
+  "bh_search/v189_checks.json": "0d800868dba2362ba37ba1bb3276e268af99f93db88dca754ca7539e18a73de3",
+  "bh_search/v190_checks.json": "7bf04d114a1ff0ba9ed49635490e8c9aeb7b43e6661d1002405700800e834d1d",
+  "bh_search/v191_checks.py": "3315eea1457a1302a9c6af18ed7c08fcb300b0a83488933e337a58302ed28825",
+  "bh_search/act_sims_weights_v189.npz": "29c4065b8110fb7aafab3339c7a64b087d940b128349ed87fb07d20774eb927b",
+  "bh_search/act_sims_power_checkpoint.jsonl": "be957bc0edaba588fbaf002387b8e3509beba5de79a6e5f71434118401e1bd3f",
+  "info_geo_diag/void_validation/data/act_dr6_lensing_v1/kappa_filter_act_dr6_lensing_v1_baseline.txt": "4b343856e2ba1879e30a4e38352d3fb8bd647ae90ed611c21969958d2e2f4569",
+  "info_geo_diag/void_validation/data/act_dr6_lensing_v1/mask_act_dr6_baseline_nside256_equatorial.npz": "735340870cbc925e690fc7621bccb5742862205a0acf59a0dacf76919347cbbd",
+  "info_geo_diag/void_validation/data/act_dr6_lensing_v1/kappa_alm_data_act_dr6_lensing_v1_baseline.fits": "caf923c0c4ef74f8e498309a948f7291ed62c5e4071756d98caaf82c58498797"
+ },
+ "elapsed_s": 112.4
+}
