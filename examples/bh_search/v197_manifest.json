@@ -20,8 +20,15 @@
   "bh_search/boss_prefix_design_v180.json": "1328cdf3b751271a183f588724f1fe776b6c84e4a511d27907e0a17e7dd73982",
   "info_geo_diag/void_validation/data/boss_voids/mao2017_mrt.txt": "50b0e18d6e9c070611632eea2fdaa7631e42e5c852816c85a33a03906556c017",
   "info_geo_diag/void_validation/data/act_dr6_lensing_v1/kappa_filter_act_dr6_lensing_v1_baseline.txt": "4b343856e2ba1879e30a4e38352d3fb8bd647ae90ed611c21969958d2e2f4569",
-  "info_geo_diag/void_validation/data/act_dr6_lensing_v1/mask_act_dr6_baseline_nside256_equatorial.npz": "735340870cbc925e690fc7621bccb5742862205a0acf59a0dacf76919347cbbd"
+  "info_geo_diag/void_validation/data/act_dr6_lensing_v1/mask_act_dr6_baseline_nside256_equatorial.npz": "735340870cbc925e690fc7621bccb5742862205a0acf59a0dacf76919347cbbd",
+  "info_geo_diag/void_validation/data/lensing/COM_Lensing_4096_R3.00/mask.fits.gz": "d6af4384ec71f2ca0ab973a2fb04a2b99b9fb78734cc59aaa90cfc7a8ce16592",
+  "info_geo_diag/void_validation/data/planck_pr4_lensing/PR4_variations/mask.fits.gz": "efa07353ff637e3b21c12b9b9a4cc3ae03d5c0b703b442fd5b263e304bb49fe6",
+  "info_geo_diag/void_validation/data/lensing/COM_Lensing_4096_R3.00/MV/dat_klm.fits": "aa85a14a23443ea06c2157f297586d005e42a9c590562fd97729974a762da044",
+  "info_geo_diag/void_validation/data/lensing/COM_Lensing_4096_R3.00/MV/mf_klm.fits": "4cb2a903d2bcd9f488ff92e173407e3bfd09312eb29e669e8cbca7acabda1c85",
+  "info_geo_diag/void_validation/data/act_dr6_lensing_v1/kappa_alm_data_act_dr6_lensing_v1_baseline.fits": "caf923c0c4ef74f8e498309a948f7291ed62c5e4071756d98caaf82c58498797",
+  "bh_search/v197_manifest_inputs_supplement.json": "0d77158c319f31abb9a8037edf975c277dc38edd9608a84df27014d302d6ca06"
  },
  "sample_id_sha256_planck673": "502fa5b6a664616c62a6b376654f29b58a58f645b335227234e5db5239bc95a2",
- "elapsed_s": 282.4
+ "elapsed_s": 282.4,
+ "manifest_inputs_completed_post_run": "2026-12-23: supplement integrated; v197_checks.py manifest input list patched post-run (no calculation change), script hash now differs from script_sha256_at_start"
 }

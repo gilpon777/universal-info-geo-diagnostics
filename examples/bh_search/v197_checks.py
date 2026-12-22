@@ -766,7 +766,12 @@ manifest = {"round": "v197", "timestamp_jst": now_jst(),
         BH / "boss_prefix_design_v180.json",
         DATA / "boss_voids/mao2017_mrt.txt",
         ACT / "kappa_filter_act_dr6_lensing_v1_baseline.txt",
-        ACT / "mask_act_dr6_baseline_nside256_equatorial.npz"]},
+        ACT / "mask_act_dr6_baseline_nside256_equatorial.npz",
+        ACT / "kappa_alm_data_act_dr6_lensing_v1_baseline.fits",
+        DATA / "lensing/COM_Lensing_4096_R3.00/MV/dat_klm.fits",
+        DATA / "lensing/COM_Lensing_4096_R3.00/MV/mf_klm.fits",
+        DATA / "lensing/COM_Lensing_4096_R3.00/mask.fits.gz",
+        DATA / "planck_pr4_lensing/PR4_variations/mask.fits.gz"]},
     "sample_id_sha256_planck673": sha_bytes(",".join(
         f"{sys673[i]}|{b_bid[p673[i]]}" for i in range(673)).encode()),
     "elapsed_s": round(time.time() - t0, 1)}
