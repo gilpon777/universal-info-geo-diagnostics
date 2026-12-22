@@ -1,0 +1,29 @@
+{
+ "note": "v197 manifest input hash supplement (ChatGPT review)",
+ "inputs": {
+  "/home/hatch/workspace/info_geo_diag/void_validation/data/lensing/COM_Lensing_4096_R3.00/mask.fits.gz": {
+   "sha256": "d6af4384ec71f2ca0ab973a2fb04a2b99b9fb78734cc59aaa90cfc7a8ce16592",
+   "bytes": 433911
+  },
+  "/home/hatch/workspace/info_geo_diag/void_validation/data/planck_pr4_lensing/PR4_variations/mask.fits.gz": {
+   "sha256": "efa07353ff637e3b21c12b9b9a4cc3ae03d5c0b703b442fd5b263e304bb49fe6",
+   "bytes": 248810
+  },
+  "/home/hatch/workspace/info_geo_diag/void_validation/data/lensing/COM_Lensing_4096_R3.00/MV/dat_klm.fits": {
+   "sha256": "aa85a14a23443ea06c2157f297586d005e42a9c590562fd97729974a762da044",
+   "bytes": 167901120
+  },
+  "/home/hatch/workspace/info_geo_diag/void_validation/data/lensing/COM_Lensing_4096_R3.00/MV/mf_klm.fits": {
+   "sha256": "4cb2a903d2bcd9f488ff92e173407e3bfd09312eb29e669e8cbca7acabda1c85",
+   "bytes": 167901120
+  },
+  "/home/hatch/workspace/info_geo_diag/void_validation/data/act_dr6_lensing_v1/kappa_alm_data_act_dr6_lensing_v1_baseline.fits": {
+   "sha256": "caf923c0c4ef74f8e498309a948f7291ed62c5e4071756d98caaf82c58498797",
+   "bytes": 96079680
+  },
+  "/home/hatch/workspace/info_geo_diag/void_validation/data/act_dr6_lensing_v1/mask_act_dr6_baseline_nside256_equatorial.npz": {
+   "sha256": "735340870cbc925e690fc7621bccb5742862205a0acf59a0dacf76919347cbbd",
+   "bytes": 122056
+  }
+ }
+}
