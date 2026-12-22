@@ -1,0 +1,88 @@
+{
+ "round": "v194",
+ "timestamp_jst": "2026-12-22T14:03:12.833185+09:00",
+ "original": {
+  "file": "act_sims_power_checkpoint.jsonl",
+  "sha256": "be957bc0edaba588fbaf002387b8e3509beba5de79a6e5f71434118401e1bd3f",
+  "bytes": 847003,
+  "n_rows": 400,
+  "row_order": "processing-completion order"
+ },
+ "derived_shared": {
+  "file": "act_sims_checkpoint_v190.jsonl",
+  "sha256": "46f9361c21550dd9ff353d5bb642f7f264870a310218630cf12f83aa03c092e4",
+  "bytes": 163211,
+  "n_rows": 400,
+  "row_order": "sim_id ascending 1..400"
+ },
+ "sim_id_sets_equal": true,
+ "sim_id_unique_both": true,
+ "columns": {
+  "sim_id": {
+   "match": 400,
+   "mismatch": 0,
+   "examples": []
+  },
+  "sha256": {
+   "match": 400,
+   "mismatch": 0,
+   "examples": []
+  },
+  "bytes": {
+   "match": 400,
+   "mismatch": 0,
+   "examples": []
+  },
+  "A0_current": {
+   "match": 400,
+   "mismatch": 0,
+   "examples": []
+  },
+  "A1_current": {
+   "match": 400,
+   "mismatch": 0,
+   "examples": []
+  },
+  "A2p8_current": {
+   "match": 400,
+   "mismatch": 0,
+   "examples": []
+  },
+  "A0_separated": {
+   "match": 400,
+   "mismatch": 0,
+   "examples": []
+  },
+  "d0_x1e4": {
+   "match": 400,
+   "mismatch": 0,
+   "examples": []
+  }
+ },
+ "order_differing_positions_count": 18,
+ "order_differing_positions_0based": [
+  1,
+  2,
+  3,
+  4,
+  6,
+  7,
+  34,
+  35,
+  42,
+  43,
+  44,
+  47,
+  48,
+  182,
+  183,
+  184,
+  287,
+  288
+ ],
+ "regenerated_from_original_sha256": "46f9361c21550dd9ff353d5bb642f7f264870a310218630cf12f83aa03c092e4",
+ "regenerated_byte_identical_to_shared": true,
+ "conversion_script": "checkpoint_convert_v194.py",
+ "conversion_script_sha256": "eb9f76e55449415ca2f947e211b862497eda89e268a2cde7ba761d278d79cbf4",
+ "note": "derived = 8 columns extracted, sorted by sim_id; no values changed"
+}
