@@ -1,0 +1,28 @@
+{
+ "round": "v193",
+ "timestamp_jst": "2026-12-22T09:36:46.090046+09:00",
+ "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+ "platform": "Linux-7.0.0-58-generic-x86_64-with-glibc2.39",
+ "numpy": "2.5.5",
+ "healpy": "1.20.1",
+ "seeds": {
+  "nsa_geo": 19311,
+  "nsa_gal": 19312,
+  "nsa_void": 19313,
+  "boss_geo": 19321,
+  "boss_rand": 19322,
+  "boss_void": 19323,
+  "overlap_planck_geo": 19331
+ },
+ "inputs": {
+  "bh_search/v193_checks.py": "5dd8a02b0c06f1a8ee0ef399961b2fe6581c02f1309bd8ce70eaaf1c53f2bb32",
+  "bh_search/boss_measure_kernel.c": "cfc4c52df142142ae5c3383f6d80b59fe25d7f3db1a1a3bad71ea308e3806dda",
+  "bh_search/boss_controls_v188.json": "bf13488845f81003c38332da1b8d508822edf7385a4824d036150da417e8ca9e",
+  "bh_search/v191_checks.json": "e9d71a1fe93d481b5596a4ac4e5bbca678039a9b255e1ec93e8fa068f8f615f6",
+  "bh_search/v192_checks.json": "a85a44a44e5557be1188c82ec9f768e95fb20cf139e1761cdef57b9da0b21356",
+  "bh_search/boss_random/random_occupancy256.npz": "1148d6547809e24c3779d41eacc08d1d9cca1cb21219946df7428e5745f66879",
+  "info_geo_diag/void_validation/data/V2_VIDE-nsa_v1_0_1_zobovoids.dat": "b26f6d81873fd7fd489767669fb48c133999b54a7335b77627273d1a1cf7a3ff",
+  "info_geo_diag/void_validation/data/boss_voids/mao2017_mrt.txt": "50b0e18d6e9c070611632eea2fdaa7631e42e5c852816c85a33a03906556c017"
+ },
+ "elapsed_s": 858.9
+}
