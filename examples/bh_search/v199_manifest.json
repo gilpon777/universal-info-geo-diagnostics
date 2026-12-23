@@ -1,0 +1,29 @@
+{
+ "round": "v199",
+ "timestamp_jst": "2026-12-23T19:03:48.991261+09:00",
+ "script_sha256_at_start": "393a5546025eb32b7d1230a009b0564686dfc4220124d58836686adf3cec9073",
+ "design_file": "v199_design.md",
+ "design_sha256": "6fbe95b0e7b3e4a8571cb3ce3b1395f40968d7f1ac36aa19589f4def4d4fbc8f",
+ "design_shared_alone_before_calculation": "Drive AI共有 (id 1pLiO19JeG9J_6kp00-Yh686eLZ0V-nC-)",
+ "seed": 20261225,
+ "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+ "platform": "Linux-7.0.0-58-generic-x86_64-with-glibc2.39",
+ "numpy": "2.5.5",
+ "healpy": "1.20.1",
+ "cache_used": false,
+ "inputs": {
+  "bh_search/v199_checks.py": "393a5546025eb32b7d1230a009b0564686dfc4220124d58836686adf3cec9073",
+  "bh_search/v199_design.md": "6fbe95b0e7b3e4a8571cb3ce3b1395f40968d7f1ac36aa19589f4def4d4fbc8f",
+  "bh_search/v198_checks.json": "941ef17d566478257ba5652d6e95d2ebd40b31c68786b932b3d959a7a568ccb8",
+  "bh_search/boss_measure_kernel.c": "cfc4c52df142142ae5c3383f6d80b59fe25d7f3db1a1a3bad71ea308e3806dda",
+  "bh_search/boss_controls_v188.json": "bf13488845f81003c38332da1b8d508822edf7385a4824d036150da417e8ca9e",
+  "bh_search/boss_prefix_design_v180.json": "1328cdf3b751271a183f588724f1fe776b6c84e4a511d27907e0a17e7dd73982",
+  "info_geo_diag/void_validation/data/boss_voids/mao2017_mrt.txt": "50b0e18d6e9c070611632eea2fdaa7631e42e5c852816c85a33a03906556c017",
+  "info_geo_diag/void_validation/data/lensing/COM_Lensing_4096_R3.00/MV/dat_klm.fits": "aa85a14a23443ea06c2157f297586d005e42a9c590562fd97729974a762da044",
+  "info_geo_diag/void_validation/data/lensing/COM_Lensing_4096_R3.00/MV/mf_klm.fits": "4cb2a903d2bcd9f488ff92e173407e3bfd09312eb29e669e8cbca7acabda1c85",
+  "info_geo_diag/void_validation/data/lensing/COM_Lensing_4096_R3.00/mask.fits.gz": "d6af4384ec71f2ca0ab973a2fb04a2b99b9fb78734cc59aaa90cfc7a8ce16592",
+  "info_geo_diag/void_validation/data/planck_pr4_lensing/PR4_variations/mask.fits.gz": "efa07353ff637e3b21c12b9b9a4cc3ae03d5c0b703b442fd5b263e304bb49fe6"
+ },
+ "sample_id_sha256_planck673": "502fa5b6a664616c62a6b376654f29b58a58f645b335227234e5db5239bc95a2",
+ "elapsed_s": 32.6
+}
