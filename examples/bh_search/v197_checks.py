@@ -771,7 +771,8 @@ manifest = {"round": "v197", "timestamp_jst": now_jst(),
         DATA / "lensing/COM_Lensing_4096_R3.00/MV/dat_klm.fits",
         DATA / "lensing/COM_Lensing_4096_R3.00/MV/mf_klm.fits",
         DATA / "lensing/COM_Lensing_4096_R3.00/mask.fits.gz",
-        DATA / "planck_pr4_lensing/PR4_variations/mask.fits.gz"]},
+        DATA / "planck_pr4_lensing/PR4_variations/mask.fits.gz",
+        BH / "v197_manifest_inputs_supplement.json"]},
     "sample_id_sha256_planck673": sha_bytes(",".join(
         f"{sys673[i]}|{b_bid[p673[i]]}" for i in range(673)).encode()),
     "elapsed_s": round(time.time() - t0, 1)}

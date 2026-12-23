@@ -30,5 +30,7 @@
  },
  "sample_id_sha256_planck673": "502fa5b6a664616c62a6b376654f29b58a58f645b335227234e5db5239bc95a2",
  "elapsed_s": 282.4,
- "manifest_inputs_completed_post_run": "2026-12-23: supplement integrated; v197_checks.py manifest input list patched post-run (no calculation change), script hash now differs from script_sha256_at_start"
+ "manifest_inputs_completed_post_run": "2026-12-23: supplement integrated; v197_checks.py manifest input list patched post-run (no calculation change), script hash now differs from script_sha256_at_start",
+ "script_sha256_current_post_run_patch": "e682ef85d1ad3261a93d053b594efa356948a7930af606dc6b2daa2417a0c5aa",
+ "inputs_script_hash_note": "inputs['bh_search/v197_checks.py'] is the as-run script hash (= script_sha256_at_start); the patched script now in the repo is script_sha256_current_post_run_patch"
 }
