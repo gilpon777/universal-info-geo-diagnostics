@@ -1,0 +1,710 @@
+{
+ "round": "v203",
+ "timestamp_jst": "2026-12-24T08:04:57.836069+09:00",
+ "label": "exploratory/post-hoc; frozen v191 no-judgement unchanged; descriptive only",
+ "design_file": "v203_design.md",
+ "design_sha256": "9ef5cbb3b697d4299052b68c5905879a304c213e928a1bda52c743f140cde1b1",
+ "design_drive_id": "1y0Pm4fLUQ-m6tgGO98-u2z-cRmgZXClo",
+ "seed": 20261224,
+ "fix_summary": "v202 joint bootstrap added full-14 stack fluctuation to block-resampled paired difference (approx); v203 exact recomputes control from stack_grids[stack,void,y,x] with identical block idxs and stack pick_s",
+ "ids14": [
+  11396,
+  11153,
+  8791,
+  8535,
+  12177,
+  11410,
+  7410,
+  8630,
+  8584,
+  12522,
+  8579,
+  11659,
+  7316,
+  11543
+ ],
+ "blocks3_sizes": [
+  3,
+  3,
+  2,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1
+ ],
+ "base_plane_fit_paired": {
+  "const_x1e4": 67.1457170445072,
+  "d_dra_per_deg": -16.076821835335714,
+  "d_ddec_per_deg": -1.1858462530830074,
+  "n_grid_used": 49,
+  "resid_rms_x1e4": 135.46218925930305
+ },
+ "joint_bootstrap": {
+  "method_exact": "stack_grids[stack,void,y,x] retained; per iteration same block idxs for real and control, same stack pick_s; control = nanmean over stacks of (nanmean over selected voids)",
+  "method_approx_v202": "paired difference minus full-14 stack-mean fluctuation nanmean(smg14[pick_s]) - ctrl_v202_14",
+  "same_draws_both_methods": true,
+  "draw_sequence": "rng_ctrl=default_rng(20261225); control-stack bootstrap 1000x150 consumed first (v202 order), then joint pick_b/pick_s",
+  "identity_draw_check_const_x1e4": 67.271981833212,
+  "base_paired_const_x1e4": 67.1457170445072,
+  "base_stackmean_first_const_x1e4": 67.271981833212,
+  "nan_averaging_order_note": "exact/v201 order (void-nanmean within stack, then stack nanmean) base const differs from v202 paired order (per-void 150-mean, then void nanmean) only through NaN cells in control grids",
+  "control_stack_bootstrap_1000_const_x1e4": {
+   "mean": 67.29834820851036,
+   "sd": 1.982737024376235,
+   "p5": 64.08496410270874,
+   "p50": 67.2903880425083,
+   "p95": 70.76695032292935,
+   "min": 61.24791166067934,
+   "max": 74.45944983464416
+  },
+  "block_joint_1000_const_x1e4": {
+   "approx_v202method": {
+    "mean": 68.5494946793835,
+    "sd": 29.28993679887955,
+    "p5": 24.323692404251997,
+    "p50": 66.86332442794338,
+    "p95": 120.38764424510299,
+    "min": -4.681323821020019,
+    "max": 177.14774221475247
+   },
+   "exact_v203": {
+    "mean": 68.61451770836804,
+    "sd": 29.459869094179115,
+    "p5": 23.92531873774257,
+    "p50": 67.2856532676644,
+    "p95": 120.36519555656096,
+    "min": -2.2089710432000853,
+    "max": 185.14210403305606
+   },
+   "exact_minus_approx_per_draw": {
+    "mean": 0.06502302898455611,
+    "sd": 2.0110372910250898,
+    "p5": -3.2792791183030623,
+    "p50": 8.228989190328662e-05,
+    "p95": 3.3273546448243634,
+    "min": -8.903363011020481,
+    "max": 7.994361818303588
+   },
+   "corr_approx_exact": 0.9976732542845345
+  },
+  "void_joint_1000_const_x1e4_sensitivity": {
+   "approx_v202method": {
+    "mean": 66.3207652550737,
+    "sd": 23.539840901376117,
+    "p5": 29.046014876812873,
+    "p50": 66.5659036759053,
+    "p95": 106.12148116959986,
+    "min": 0.4992763897960909,
+    "max": 148.30756326383937
+   },
+   "exact_v203": {
+    "mean": 66.40732882561758,
+    "sd": 23.617416861793863,
+    "p5": 28.23977274987016,
+    "p50": 66.10132671021648,
+    "p95": 106.41098181464521,
+    "min": 0.5147897393977503,
+    "max": 146.89888571589498
+   },
+   "exact_minus_approx_per_draw": {
+    "mean": 0.08656357054387062,
+    "sd": 1.8545549946868034,
+    "p5": -2.881917404834959,
+    "p50": 0.1012728647840575,
+    "p95": 3.018782938932553,
+    "min": -6.585026185444768,
+    "max": 9.245893145884892
+   }
+  },
+  "v202_reported_joint_sd": 29.29,
+  "v202_reported_block_paired_sd": 29.26
+ },
+ "galaxy_catalogue_quality": {
+  "files": {
+   "galaxy_DR12v5_LOWZ_North": {
+    "path": "bh_search/boss_galaxy/galaxy_DR12v5_LOWZ_North.fits.gz",
+    "bytes": 73432436,
+    "sha256": "823063434d1335c6c6807e24cf35092c876425edcdd160135f4d4c7e659a6e46",
+    "declared_rows": 317780,
+    "read_rows": 317780,
+    "rows_match": true,
+    "n_columns": 42,
+    "columns": [
+     "RA",
+     "DEC",
+     "RUN",
+     "RERUN",
+     "CAMCOL",
+     "FIELD",
+     "ID",
+     "ICHUNK",
+     "IPOLY",
+     "ISECT",
+     "FRACPSF",
+     "EXPFLUX",
+     "DEVFLUX",
+     "PSFFLUX",
+     "MODELFLUX",
+     "FIBER2FLUX",
+     "R_DEV",
+     "EXTINCTION",
+     "PSF_FWHM",
+     "AIRMASS",
+     "SKYFLUX",
+     "EB_MINUS_V",
+     "IMAGE_DEPTH",
+     "IMATCH",
+     "Z",
+     "WEIGHT_FKP",
+     "WEIGHT_CP",
+     "WEIGHT_NOZ",
+     "WEIGHT_STAR",
+     "WEIGHT_SEEING",
+     "WEIGHT_SYSTOT",
+     "NZ",
+     "COMP",
+     "PLATE",
+     "FIBERID",
+     "MJD",
+     "FINALN",
+     "TILE",
+     "SPECTILE",
+     "ICOLLIDED",
+     "INGROUP",
+     "MULTGROUP"
+    ],
+    "inventory_n": 317780,
+    "inventory_n_match": true,
+    "inventory_cols_match": true,
+    "z": {
+     "min": -0.00012146283552283421,
+     "median": 0.308459997177124,
+     "max": 0.9872328639030457,
+     "n_negative": 2,
+     "n_above_1": 0,
+     "n_nonfinite": 0,
+     "standard_range": [
+      0.15,
+      0.43
+     ],
+     "n_in_standard_range": 248237,
+     "frac_in_standard_range": 0.7811599219585877,
+     "inventory_z_median": 0.308459997177124,
+     "inventory_z_median_match": true
+    },
+    "ra_deg": {
+     "min": 111.89804443595214,
+     "max": 263.7743856636,
+     "n_nonfinite": 0
+    },
+    "dec_deg": {
+     "min": -3.6281203026551636,
+     "max": 68.73581719298485,
+     "n_nonfinite": 0
+    },
+    "weights": {
+     "WEIGHT_FKP": {
+      "min": 0.038256775587797165,
+      "max": 1.0,
+      "mean": 0.25177823045750014,
+      "n_nonfinite": 0,
+      "n_nonpositive": 0
+     },
+     "WEIGHT_CP": {
+      "min": 1.0,
+      "max": 5.0,
+      "mean": 1.0138743785008497,
+      "n_nonfinite": 0,
+      "n_nonpositive": 0
+     },
+     "WEIGHT_NOZ": {
+      "min": 1.0,
+      "max": 5.0,
+      "mean": 1.0027975328843854,
+      "n_nonfinite": 0,
+      "n_nonpositive": 0
+     },
+     "WEIGHT_SYSTOT": {
+      "min": 1.0,
+      "max": 1.0,
+      "mean": 1.0,
+      "n_nonfinite": 0,
+      "n_nonpositive": 0
+     }
+    },
+    "weight_combo_systot_x_cp_plus_noz": {
+     "min": 2.0,
+     "max": 6.0,
+     "mean": 2.016671911385235,
+     "n_nonfinite": 0,
+     "n_nonpositive": 0
+    }
+   },
+   "galaxy_DR12v5_LOWZ_South": {
+    "path": "bh_search/boss_galaxy/galaxy_DR12v5_LOWZ_South.fits.gz",
+    "bytes": 32341613,
+    "sha256": "92dfbdb6117a0670041e20c717366a4a13711e189b70a4324ff684395d995359",
+    "declared_rows": 145264,
+    "read_rows": 145264,
+    "rows_match": true,
+    "n_columns": 42,
+    "columns": [
+     "RA",
+     "DEC",
+     "RUN",
+     "RERUN",
+     "CAMCOL",
+     "FIELD",
+     "ID",
+     "ICHUNK",
+     "IPOLY",
+     "ISECT",
+     "FRACPSF",
+     "EXPFLUX",
+     "DEVFLUX",
+     "PSFFLUX",
+     "MODELFLUX",
+     "FIBER2FLUX",
+     "R_DEV",
+     "EXTINCTION",
+     "PSF_FWHM",
+     "AIRMASS",
+     "SKYFLUX",
+     "EB_MINUS_V",
+     "IMAGE_DEPTH",
+     "IMATCH",
+     "Z",
+     "WEIGHT_FKP",
+     "WEIGHT_CP",
+     "WEIGHT_NOZ",
+     "WEIGHT_STAR",
+     "WEIGHT_SEEING",
+     "WEIGHT_SYSTOT",
+     "NZ",
+     "COMP",
+     "PLATE",
+     "FIBERID",
+     "MJD",
+     "FINALN",
+     "TILE",
+     "SPECTILE",
+     "ICOLLIDED",
+     "INGROUP",
+     "MULTGROUP"
+    ],
+    "inventory_n": 145264,
+    "inventory_n_match": true,
+    "inventory_cols_match": true,
+    "z": {
+     "min": -0.00021057107369415462,
+     "median": 0.30450378358364105,
+     "max": 0.9979763031005859,
+     "n_negative": 4,
+     "n_above_1": 0,
+     "n_nonfinite": 0,
+     "standard_range": [
+      0.15,
+      0.43
+     ],
+     "n_in_standard_range": 113525,
+     "frac_in_standard_range": 0.7815081506773873,
+     "inventory_z_median": 0.30450378358364105,
+     "inventory_z_median_match": true
+    },
+    "ra_deg": {
+     "min": 0.0005587283299064438,
+     "max": 359.99860814891485,
+     "n_nonfinite": 0
+    },
+    "dec_deg": {
+     "min": -10.995383804523302,
+     "max": 36.23525622894318,
+     "n_nonfinite": 0
+    },
+    "weights": {
+     "WEIGHT_FKP": {
+      "min": 0.04087819531559944,
+      "max": 1.0,
+      "mean": 0.23900961623315178,
+      "n_nonfinite": 0,
+      "n_nonpositive": 0
+     },
+     "WEIGHT_CP": {
+      "min": 1.0,
+      "max": 6.0,
+      "mean": 1.0301175790285273,
+      "n_nonfinite": 0,
+      "n_nonpositive": 0
+     },
+     "WEIGHT_NOZ": {
+      "min": 1.0,
+      "max": 4.0,
+      "mean": 1.004316279325917,
+      "n_nonfinite": 0,
+      "n_nonpositive": 0
+     },
+     "WEIGHT_SYSTOT": {
+      "min": 1.0,
+      "max": 1.0,
+      "mean": 1.0,
+      "n_nonfinite": 0,
+      "n_nonpositive": 0
+     }
+    },
+    "weight_combo_systot_x_cp_plus_noz": {
+     "min": 2.0,
+     "max": 7.0,
+     "mean": 2.0344338583544443,
+     "n_nonfinite": 0,
+     "n_nonpositive": 0
+    }
+   },
+   "galaxy_DR12v5_CMASS_North": {
+    "path": "bh_search/boss_galaxy/galaxy_DR12v5_CMASS_North.fits.gz",
+    "bytes": 138873951,
+    "sha256": "ee2d5a11c9a046f59e96cdb67d7dcb026d07f9f3119d4cf34deaf6e2908a7294",
+    "declared_rows": 618806,
+    "read_rows": 618806,
+    "rows_match": true,
+    "n_columns": 42,
+    "columns": [
+     "RA",
+     "DEC",
+     "RUN",
+     "RERUN",
+     "CAMCOL",
+     "FIELD",
+     "ID",
+     "ICHUNK",
+     "IPOLY",
+     "ISECT",
+     "FRACPSF",
+     "EXPFLUX",
+     "DEVFLUX",
+     "PSFFLUX",
+     "MODELFLUX",
+     "FIBER2FLUX",
+     "R_DEV",
+     "EXTINCTION",
+     "PSF_FWHM",
+     "AIRMASS",
+     "SKYFLUX",
+     "EB_MINUS_V",
+     "IMAGE_DEPTH",
+     "IMATCH",
+     "Z",
+     "WEIGHT_FKP",
+     "WEIGHT_CP",
+     "WEIGHT_NOZ",
+     "WEIGHT_STAR",
+     "WEIGHT_SEEING",
+     "WEIGHT_SYSTOT",
+     "NZ",
+     "COMP",
+     "PLATE",
+     "FIBERID",
+     "MJD",
+     "FINALN",
+     "TILE",
+     "SPECTILE",
+     "ICOLLIDED",
+     "INGROUP",
+     "MULTGROUP"
+    ],
+    "inventory_n": 618806,
+    "inventory_n_match": true,
+    "inventory_cols_match": true,
+    "z": {
+     "min": -0.011446905322372913,
+     "median": 0.5406225323677063,
+     "max": 1.002165675163269,
+     "n_negative": 60,
+     "n_above_1": 7,
+     "n_nonfinite": 0,
+     "standard_range": [
+      0.43,
+      0.7
+     ],
+     "n_in_standard_range": 568776,
+     "frac_in_standard_range": 0.9191507516087433,
+     "inventory_z_median": 0.5406225323677063,
+     "inventory_z_median_match": true
+    },
+    "ra_deg": {
+     "min": 108.93713069095938,
+     "max": 263.90750667151144,
+     "n_nonfinite": 0
+    },
+    "dec_deg": {
+     "min": -3.6193179122860255,
+     "max": 68.73769854149388,
+     "n_nonfinite": 0
+    },
+    "weights": {
+     "WEIGHT_FKP": {
+      "min": 0.004616219084709883,
+      "max": 1.0,
+      "mean": 0.3191604155897027,
+      "n_nonfinite": 0,
+      "n_nonpositive": 0
+     },
+     "WEIGHT_CP": {
+      "min": 1.0,
+      "max": 9.0,
+      "mean": 1.0537502868427262,
+      "n_nonfinite": 0,
+      "n_nonpositive": 0
+     },
+     "WEIGHT_NOZ": {
+      "min": 1.0,
+      "max": 16.92375373840332,
+      "mean": 1.0168121486639952,
+      "n_nonfinite": 0,
+      "n_nonpositive": 0
+     },
+     "WEIGHT_SYSTOT": {
+      "min": 0.7252740859985352,
+      "max": 1.628982663154602,
+      "mean": 0.9943837931353325,
+      "n_nonfinite": 0,
+      "n_nonpositive": 0
+     }
+    },
+    "weight_combo_systot_x_cp_plus_noz": {
+     "min": 1.4505481719970703,
+     "max": 19.454617252016078,
+     "mean": 2.059002467082014,
+     "n_nonfinite": 0,
+     "n_nonpositive": 0
+    }
+   },
+   "galaxy_DR12v5_CMASS_South": {
+    "path": "bh_search/boss_galaxy/galaxy_DR12v5_CMASS_South.fits.gz",
+    "bytes": 51580500,
+    "sha256": "6bc9e5c698f03c8217058e42add904892aa88bb83cc414383249a8278be835a3",
+    "declared_rows": 230831,
+    "read_rows": 230831,
+    "rows_match": true,
+    "n_columns": 42,
+    "columns": [
+     "RA",
+     "DEC",
+     "RUN",
+     "RERUN",
+     "CAMCOL",
+     "FIELD",
+     "ID",
+     "ICHUNK",
+     "IPOLY",
+     "ISECT",
+     "FRACPSF",
+     "EXPFLUX",
+     "DEVFLUX",
+     "PSFFLUX",
+     "MODELFLUX",
+     "FIBER2FLUX",
+     "R_DEV",
+     "EXTINCTION",
+     "PSF_FWHM",
+     "AIRMASS",
+     "SKYFLUX",
+     "EB_MINUS_V",
+     "IMAGE_DEPTH",
+     "IMATCH",
+     "Z",
+     "WEIGHT_FKP",
+     "WEIGHT_CP",
+     "WEIGHT_NOZ",
+     "WEIGHT_STAR",
+     "WEIGHT_SEEING",
+     "WEIGHT_SYSTOT",
+     "NZ",
+     "COMP",
+     "PLATE",
+     "FIBERID",
+     "MJD",
+     "FINALN",
+     "TILE",
+     "SPECTILE",
+     "ICOLLIDED",
+     "INGROUP",
+     "MULTGROUP"
+    ],
+    "inventory_n": 230831,
+    "inventory_n_match": true,
+    "inventory_cols_match": true,
+    "z": {
+     "min": -0.00037980746128596365,
+     "median": 0.5402283668518066,
+     "max": 1.1365858316421509,
+     "n_negative": 55,
+     "n_above_1": 2,
+     "n_nonfinite": 0,
+     "standard_range": [
+      0.43,
+      0.7
+     ],
+     "n_in_standard_range": 208426,
+     "frac_in_standard_range": 0.9029376470231468,
+     "inventory_z_median": 0.5402283668518066,
+     "inventory_z_median_match": true
+    },
+    "ra_deg": {
+     "min": 9.090665651001473e-05,
+     "max": 359.9981667713886,
+     "n_nonfinite": 0
+    },
+    "dec_deg": {
+     "min": -10.9925876282706,
+     "max": 36.2367537699138,
+     "n_nonfinite": 0
+    },
+    "weights": {
+     "WEIGHT_FKP": {
+      "min": 0.006032112520188093,
+      "max": 1.0,
+      "mean": 0.3260778143378256,
+      "n_nonfinite": 0,
+      "n_nonpositive": 0
+     },
+     "WEIGHT_CP": {
+      "min": 1.0,
+      "max": 8.0,
+      "mean": 1.046583864385633,
+      "n_nonfinite": 0,
+      "n_nonpositive": 0
+     },
+     "WEIGHT_NOZ": {
+      "min": 1.0,
+      "max": 15.849420547485352,
+      "mean": 1.0225728495559114,
+      "n_nonfinite": 0,
+      "n_nonpositive": 0
+     },
+     "WEIGHT_SYSTOT": {
+      "min": 0.6313978433609009,
+      "max": 2.9495809078216553,
+      "mean": 1.011507351524757,
+      "n_nonfinite": 0,
+      "n_nonpositive": 0
+     }
+    },
+    "weight_combo_systot_x_cp_plus_noz": {
+     "min": 1.2627956867218018,
+     "max": 16.885862875587918,
+     "mean": 2.0932579949789587,
+     "n_nonfinite": 0,
+     "n_nonpositive": 0
+    }
+   }
+  },
+  "total_galaxies": 1312681,
+  "random_catalogue_headers": {
+   "random0_DR12v5_LOWZ_North": {
+    "path": "bh_search/boss_random/random0_DR12v5_LOWZ_North.fits.gz",
+    "bytes": 1578615321,
+    "declared_rows": 15678814,
+    "columns": [
+     "RA",
+     "DEC",
+     "Z",
+     "WEIGHT_FKP",
+     "NZ",
+     "IPOLY",
+     "ISECT",
+     "SKYFLUX",
+     "IMAGE_DEPTH",
+     "AIRMASS",
+     "EB_MINUS_V",
+     "PSF_FWHM",
+     "ZINDX"
+    ],
+    "has_z_column": true
+   },
+   "random0_DR12v5_LOWZ_South": {
+    "path": "bh_search/boss_random/random0_DR12v5_LOWZ_South.fits.gz",
+    "bytes": 713300258,
+    "declared_rows": 7084128,
+    "columns": [
+     "RA",
+     "DEC",
+     "Z",
+     "WEIGHT_FKP",
+     "NZ",
+     "IPOLY",
+     "ISECT",
+     "SKYFLUX",
+     "IMAGE_DEPTH",
+     "AIRMASS",
+     "EB_MINUS_V",
+     "PSF_FWHM",
+     "ZINDX"
+    ],
+    "has_z_column": true
+   },
+   "random0_DR12v5_CMASS_North": {
+    "path": "bh_search/boss_random/random0_DR12v5_CMASS_North.fits.gz",
+    "bytes": 3239878693,
+    "declared_rows": 32151741,
+    "columns": [
+     "RA",
+     "DEC",
+     "Z",
+     "WEIGHT_FKP",
+     "NZ",
+     "IPOLY",
+     "ISECT",
+     "ZINDX",
+     "SKYFLUX",
+     "IMAGE_DEPTH",
+     "AIRMASS",
+     "EB_MINUS_V",
+     "PSF_FWHM"
+    ],
+    "has_z_column": true
+   },
+   "random0_DR12v5_CMASS_South": {
+    "path": "bh_search/boss_random/random0_DR12v5_CMASS_South.fits.gz",
+    "bytes": 1172229517,
+    "declared_rows": 11636252,
+    "columns": [
+     "RA",
+     "DEC",
+     "Z",
+     "WEIGHT_FKP",
+     "NZ",
+     "IPOLY",
+     "ISECT",
+     "ZINDX",
+     "SKYFLUX",
+     "IMAGE_DEPTH",
+     "AIRMASS",
+     "EB_MINUS_V",
+     "PSF_FWHM"
+    ],
+    "has_z_column": true
+   }
+  },
+  "z_split_measurement_executed": false,
+  "design_readiness": [
+   "fix z handling before measuring: standard range cut (LOWZ 0.15-0.43 / CMASS 0.43-0.70) vs relative split only; raw z has negative and >1 outliers",
+   "fix weight: WEIGHT_SYSTOT*(WEIGHT_CP+WEIGHT_NOZ) is the usual combination; WEIGHT_FKP usually excluded from density estimation",
+   "foreground z<z_void-0.05 / same |dz|<=0.05 / background z>z_void+0.05 widths, angular radius, target sample (14 / remaining 117 / 131) fixed before measuring; 14 is post-hoc subset, 117 is not independent validation",
+   "random catalogue correction for selection function; random Z column presence recorded above",
+   "do not interpolate unobserved z ranges; frozen v191 unchanged"
+  ]
+ },
+ "cache": {
+  "used": false
+ },
+ "warnings": [
+  "exploratory/post-hoc; 14-void subset selected after seeing results",
+  "descriptive only; no significance conversion",
+  "plane fit resid RMS large; const is not a confirmed uniform component",
+  "block definition (single-linkage <3deg) is descriptive",
+  "control stacks treated as independent draws",
+  "galaxy z-split not executed; quality/design readiness only"
+ ]
+}
