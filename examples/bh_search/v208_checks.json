@@ -1,0 +1,1882 @@
+{
+ "round": "v208",
+ "timestamp_jst": "2026-12-24T22:48:58.465462+09:00",
+ "label": "exploratory/post-hoc; frozen v191 unchanged; descriptive only",
+ "design_file": "v208_design.md",
+ "design_sha256": "99e11ba933bbebf3dc08d0fbe5c336f3ac0b2b452a10484f97891c44db978f6f",
+ "design_drive_id": "1jba8PDnidZ8VZwfgiVljlr1Ht2LH0zWc",
+ "seed": 20261224,
+ "wording": "ACT/Planck: common post-measurement conditions, not identical map operator",
+ "v206_reproduction_d14_band0_x1e4": {
+  "planck_unified": 144.828916111416,
+  "act_unified": -11.842898357816326
+ },
+ "pairwise_formula_validation_max_err_vs_direct": 5.620504062164855e-16,
+ "duplicates_14centres": {
+  "n_stack_pairs": 11175,
+  "exact_centre_pairs_lt1e-6deg": 614,
+  "stack_pairs_with_at_least_one_exact_centre_lt1e-6deg": 597,
+  "frac_stack_pairs_with_exact_centre": 0.05342281879194631,
+  "centre_pairs_lt0p01deg": 620,
+  "stack_pairs_with_centre_lt0p01deg": 603,
+  "centre_pairs_lt0p1deg": 841,
+  "same_slot_exact_pairs_lt1e-6deg": 169,
+  "exact_centre_pairs_per_affected_stack_pair": {
+   "n": 597,
+   "mean": 1.0284757118927974,
+   "median": 1.0,
+   "sd": 0.17625824221682945,
+   "p5": 1.0,
+   "p95": 1.0,
+   "min": 1.0,
+   "max": 3.0
+  },
+  "note": "v207 '597' is stack pairs containing >=1 exact centre match, not the number of exact centre pairs; the two counts are reported separately here."
+ },
+ "inter_stack_correlation": {
+  "planck_unified": {
+   "band0": {
+    "across131": {
+     "n_slots": 131,
+     "pairwise_pearson_offdiag": {
+      "n": 11175,
+      "mean": 0.008711113860614725,
+      "median": 0.008645401641616339,
+      "sd": 0.0933458721135982,
+      "p5": -0.1458160753249862,
+      "p95": 0.16197251597430218,
+      "min": -0.3453680102719241,
+      "max": 0.373710289443426
+     },
+     "frac_offdiag_gt0p3": 0.0007158836689038032,
+     "frac_offdiag_gt0p5": 0.0,
+     "zero_filled_metric_offdiag_not_pearson": {
+      "n": 11175,
+      "mean": 0.008321879547246685,
+      "median": 0.008297588263114126,
+      "sd": 0.08960816937270917,
+      "p5": -0.14022529654344645,
+      "p95": 0.15596815946998238,
+      "min": -0.3331335803470178,
+      "max": 0.3595202447448833
+     },
+     "v207_zero_filled_mean_median": {
+      "mean": 0.008321879547246685,
+      "median": 0.008297588263114126
+     },
+     "diff_pairwise_minus_zero_filled": {
+      "n": 11175,
+      "mean": 0.00038923431336804106,
+      "median": 0.0002090661499105171,
+      "sd": 0.0043961861668114005,
+      "p5": -0.00651716820225286,
+      "p95": 0.0076053670991039855,
+      "min": -0.032938393109678415,
+      "max": 0.031756516232082865
+     },
+     "max_abs_diff": 0.032938393109678415,
+     "corr_between_metrics_offdiag": 0.9996798375708658,
+     "common_finite_slots_per_pair": {
+      "n": 11175,
+      "mean": 122.25610738255034,
+      "median": 122.0,
+      "sd": 2.6299588270877106,
+      "p5": 118.0,
+      "p95": 126.0,
+      "min": 112.0,
+      "max": 131.0
+     },
+     "common_slots_value_counts": {
+      "112": 3,
+      "113": 8,
+      "114": 40,
+      "115": 64,
+      "116": 148,
+      "117": 230,
+      "118": 427,
+      "119": 707,
+      "120": 1034,
+      "121": 1388,
+      "122": 1653,
+      "123": 1785,
+      "124": 1556,
+      "125": 1072,
+      "126": 596,
+      "127": 292,
+      "128": 121,
+      "129": 39,
+      "130": 9,
+      "131": 3
+     },
+     "pairs_below_common_thresholds": {
+      "lt100": 0,
+      "lt65": 0
+     },
+     "corr_of_common_count_with_pairwise": -0.02292747419982979,
+     "corr_of_common_count_with_abs_diff": -0.29714786818793626,
+     "pairwise_matrix_eigen": {
+      "min": -0.06842160520152799,
+      "max": 4.685268594142631,
+      "participation_neff": 64.94926978747972,
+      "note": "pairwise-complete matrix need not be PSD; participation is descriptive, not an independent-stack count"
+     },
+     "finite_fraction_of_entries": 0.9648346055979644,
+     "finite_slots_per_stack": {
+      "n": 150,
+      "mean": 126.39333333333333,
+      "median": 127.0,
+      "sd": 1.9895588754836233,
+      "p5": 123.0,
+      "p95": 129.0,
+      "min": 120.0,
+      "max": 131.0
+     },
+     "finite_stacks_per_slot": {
+      "n": 131,
+      "mean": 144.72519083969465,
+      "median": 147.0,
+      "sd": 7.614816968470093,
+      "p5": 135.5,
+      "p95": 150.0,
+      "min": 101.0,
+      "max": 150.0
+     },
+     "by_common_count_ge20pairs": {
+      "114": {
+       "n_pairs": 40,
+       "mean_pairwise": 0.030284667237814894,
+       "mean_zero_filled": 0.028152162517776656,
+       "mean_abs_diff": 0.005087577138936151
+      },
+      "115": {
+       "n_pairs": 64,
+       "mean_pairwise": 0.021991725670562644,
+       "mean_zero_filled": 0.020826384325114147,
+       "mean_abs_diff": 0.005511437000855601
+      },
+      "116": {
+       "n_pairs": 148,
+       "mean_pairwise": 0.011934912447712075,
+       "mean_zero_filled": 0.010780468074350777,
+       "mean_abs_diff": 0.005005572308819119
+      },
+      "117": {
+       "n_pairs": 230,
+       "mean_pairwise": 0.013372292899705554,
+       "mean_zero_filled": 0.012750705836664922,
+       "mean_abs_diff": 0.004576685302394623
+      },
+      "118": {
+       "n_pairs": 427,
+       "mean_pairwise": 0.010015851925844926,
+       "mean_zero_filled": 0.009522711538827095,
+       "mean_abs_diff": 0.004463498959961037
+      },
+      "119": {
+       "n_pairs": 707,
+       "mean_pairwise": 0.010054324635242612,
+       "mean_zero_filled": 0.009609870810662738,
+       "mean_abs_diff": 0.004297633332936527
+      },
+      "120": {
+       "n_pairs": 1034,
+       "mean_pairwise": 0.016474994334064973,
+       "mean_zero_filled": 0.01559209607418494,
+       "mean_abs_diff": 0.0038563656126600347
+      },
+      "121": {
+       "n_pairs": 1388,
+       "mean_pairwise": 0.003988993807680241,
+       "mean_zero_filled": 0.0038121303348458133,
+       "mean_abs_diff": 0.0035426035890795083
+      },
+      "122": {
+       "n_pairs": 1653,
+       "mean_pairwise": 0.0077921442689293284,
+       "mean_zero_filled": 0.007417859122565421,
+       "mean_abs_diff": 0.003183679532778521
+      },
+      "123": {
+       "n_pairs": 1785,
+       "mean_pairwise": 0.009475226194166308,
+       "mean_zero_filled": 0.00909763137824803,
+       "mean_abs_diff": 0.002746604650076665
+      },
+      "124": {
+       "n_pairs": 1556,
+       "mean_pairwise": 0.00733550728490464,
+       "mean_zero_filled": 0.007036964831289851,
+       "mean_abs_diff": 0.002388943023536227
+      },
+      "125": {
+       "n_pairs": 1072,
+       "mean_pairwise": 0.011173522729590475,
+       "mean_zero_filled": 0.010843075288301657,
+       "mean_abs_diff": 0.0019862894980279084
+      },
+      "126": {
+       "n_pairs": 596,
+       "mean_pairwise": -0.0007061625605560759,
+       "mean_zero_filled": -0.0006736420835029747,
+       "mean_abs_diff": 0.0014945068910550794
+      },
+      "127": {
+       "n_pairs": 292,
+       "mean_pairwise": 0.006099029941522589,
+       "mean_zero_filled": 0.00591816189357058,
+       "mean_abs_diff": 0.0012490906375101688
+      },
+      "128": {
+       "n_pairs": 121,
+       "mean_pairwise": 0.003058293218817588,
+       "mean_zero_filled": 0.0030722196028929506,
+       "mean_abs_diff": 0.0008892796846206403
+      },
+      "129": {
+       "n_pairs": 39,
+       "mean_pairwise": 0.009742188623130149,
+       "mean_zero_filled": 0.009622310058042934,
+       "mean_abs_diff": 0.0004888004219760557
+      }
+     },
+     "complete_case_slots": {
+      "n_slots": 27,
+      "offdiag": {
+       "n": 11175,
+       "mean": 0.01374124861848836,
+       "median": 0.014832924634628512,
+       "sd": 0.204032797365367,
+       "p5": -0.32391828196604944,
+       "p95": 0.34672256461921885,
+       "min": -0.7346020435559838,
+       "max": 0.6881335227492176
+      }
+     },
+     "stacks_mean_coverage_ge0.9": {
+      "n_stacks": 145,
+      "offdiag_pairwise": {
+       "n": 10440,
+       "mean": 0.008766160764841551,
+       "median": 0.008697259126532218,
+       "sd": 0.09312022108220021,
+       "p5": -0.14582811044811644,
+       "p95": 0.1617515205181318,
+       "min": -0.31581628514703713,
+       "max": 0.373710289443426
+      },
+      "common_slots": {
+       "n": 10440,
+       "mean": 122.54865900383142,
+       "median": 123.0,
+       "sd": 2.3977366076658098,
+       "p5": 119.0,
+       "p95": 126.0,
+       "min": 114.0,
+       "max": 131.0
+      }
+     },
+     "stacks_mean_coverage_ge0.99": {
+      "n_stacks": 0
+     }
+    },
+    "across14": {
+     "n_slots": 14,
+     "pairwise_pearson_offdiag": {
+      "n": 11175,
+      "mean": 0.032716629606040215,
+      "median": 0.03347409976570343,
+      "sd": 0.28629655087399064,
+      "p5": -0.44343221858322096,
+      "p95": 0.5004956875948284,
+      "min": -0.8479226896288773,
+      "max": 0.9123421694374668
+     },
+     "frac_offdiag_gt0p3": 0.1880089485458613,
+     "frac_offdiag_gt0p5": 0.0502013422818792,
+     "zero_filled_metric_offdiag_not_pearson": {
+      "n": 11175,
+      "mean": 0.03231964351567548,
+      "median": 0.0331106980138316,
+      "sd": 0.2825962036622068,
+      "p5": -0.43555048771026206,
+      "p95": 0.4964889866663697,
+      "min": -0.847922689628877,
+      "max": 0.8491047421482606
+     },
+     "v207_zero_filled_mean_median": {
+      "mean": 0.03231964351567548,
+      "median": 0.0331106980138316
+     },
+     "diff_pairwise_minus_zero_filled": {
+      "n": 11175,
+      "mean": 0.00039698609036473685,
+      "median": 0.0,
+      "sd": 0.012351571998008123,
+      "p5": -0.005658182270082239,
+      "p95": 0.008550531278548806,
+      "min": -0.15334746655931364,
+      "max": 0.253229215427466
+     },
+     "max_abs_diff": 0.253229215427466,
+     "corr_between_metrics_offdiag": 0.9991417928532472,
+     "common_finite_slots_per_pair": {
+      "n": 11175,
+      "mean": 13.6848322147651,
+      "median": 14.0,
+      "sd": 0.5055605480344526,
+      "p5": 13.0,
+      "p95": 14.0,
+      "min": 12.0,
+      "max": 14.0
+     },
+     "common_slots_value_counts": {
+      "12": 222,
+      "13": 3078,
+      "14": 7875
+     },
+     "pairs_below_common_thresholds": {
+      "lt12": 0,
+      "lt10": 0,
+      "lt7": 0
+     },
+     "corr_of_common_count_with_pairwise": 0.008096720586829045,
+     "corr_of_common_count_with_abs_diff": -0.4248903391932755,
+     "pairwise_matrix_eigen": {
+      "min": -0.48548883908085955,
+      "max": 20.5027358633605,
+      "participation_neff": 11.218069197589875,
+      "note": "pairwise-complete matrix need not be PSD; participation is descriptive, not an independent-stack count"
+     },
+     "finite_fraction_of_entries": 0.9885714285714285,
+     "finite_slots_per_stack": {
+      "n": 150,
+      "mean": 13.84,
+      "median": 14.0,
+      "sd": 0.36783422002692845,
+      "p5": 13.0,
+      "p95": 14.0,
+      "min": 13.0,
+      "max": 14.0
+     },
+     "finite_stacks_per_slot": {
+      "n": 14,
+      "mean": 148.28571428571428,
+      "median": 149.5,
+      "sd": 2.643673767508198,
+      "p5": 143.6,
+      "p95": 150.0,
+      "min": 141.0,
+      "max": 150.0
+     },
+     "by_common_count_ge20pairs": {
+      "12": {
+       "n_pairs": 222,
+       "mean_pairwise": 0.01141006824689965,
+       "mean_zero_filled": 0.010376079265200715,
+       "mean_abs_diff": 0.020752149650777874
+      },
+      "13": {
+       "n_pairs": 3078,
+       "mean_pairwise": 0.031535688977433196,
+       "mean_zero_filled": 0.030168965778638944,
+       "mean_abs_diff": 0.009925860791851643
+      },
+      "14": {
+       "n_pairs": 7875,
+       "mean_pairwise": 0.03377885079671724,
+       "mean_zero_filled": 0.03377885079671723,
+       "mean_abs_diff": 9.8457313541193e-17
+      }
+     },
+     "complete_case_slots": {
+      "n_slots": 7,
+      "offdiag": {
+       "n": 11175,
+       "mean": 0.04141328659101176,
+       "median": 0.052491688651836794,
+       "sd": 0.41255214308177457,
+       "p5": -0.6470097706970159,
+       "p95": 0.6991044263280917,
+       "min": -0.972996912963805,
+       "max": 0.9771905123031545
+      }
+     },
+     "stacks_mean_coverage_ge0.9": {
+      "n_stacks": 142,
+      "offdiag_pairwise": {
+       "n": 10011,
+       "mean": 0.03287943792458269,
+       "median": 0.03353156911198095,
+       "sd": 0.2844284625717322,
+       "p5": -0.43803195715100623,
+       "p95": 0.49953112453055204,
+       "min": -0.8479226896288773,
+       "max": 0.9123421694374668
+      },
+      "common_slots": {
+       "n": 10011,
+       "mean": 13.777844371191689,
+       "median": 14.0,
+       "sd": 0.4363509894191425,
+       "p5": 13.0,
+       "p95": 14.0,
+       "min": 12.0,
+       "max": 14.0
+      }
+     },
+     "stacks_mean_coverage_ge0.99": {
+      "n_stacks": 52,
+      "offdiag_pairwise": {
+       "n": 1326,
+       "mean": 0.020352780055882196,
+       "median": 0.009052821812699875,
+       "sd": 0.2860278687413846,
+       "p5": -0.44235094074621883,
+       "p95": 0.5023206614289067,
+       "min": -0.7318186624790908,
+       "max": 0.7899641180378706
+      },
+      "common_slots": {
+       "n": 1326,
+       "mean": 14.0,
+       "median": 14.0,
+       "sd": 0.0,
+       "p5": 14.0,
+       "p95": 14.0,
+       "min": 14.0,
+       "max": 14.0
+      }
+     }
+    },
+    "stack14_mean_series": {
+     "mean_x1e4": 256.5273686091752,
+     "sd_x1e4": 133.53874197849177,
+     "finite_slots_per_stack14": {
+      "n": 150,
+      "mean": 13.84,
+      "median": 14.0,
+      "sd": 0.36783422002692845,
+      "p5": 13.0,
+      "p95": 14.0,
+      "min": 13.0,
+      "max": 14.0
+     },
+     "lag_autocorr_1_to_10": [
+      0.05456021769660981,
+      -0.11170593859717945,
+      0.005347806013548139,
+      -0.07913337663784235,
+      -0.15681623127015834,
+      -0.078659784927334,
+      -0.005328878658778038,
+      -0.15095435748333424,
+      0.12780138195493274,
+      0.12074534475965983
+     ],
+     "note": "lag autocorrelation does not prove spatial independence"
+    }
+   },
+   "aperture0p5deg": {
+    "across131": {
+     "n_slots": 131,
+     "pairwise_pearson_offdiag": {
+      "n": 11175,
+      "mean": 0.01265685373389669,
+      "median": 0.013782175728677352,
+      "sd": 0.08827364216204601,
+      "p5": -0.13338279380955279,
+      "p95": 0.1550906763199609,
+      "min": -0.3492964568625352,
+      "max": 0.33921373893433515
+     },
+     "frac_offdiag_gt0p3": 0.0001789709172259508,
+     "frac_offdiag_gt0p5": 0.0,
+     "zero_filled_metric_offdiag_not_pearson": {
+      "n": 11175,
+      "mean": 0.012489872242934918,
+      "median": 0.013610964077917677,
+      "sd": 0.08708379147873804,
+      "p5": -0.1316714104028436,
+      "p95": 0.15264901508385154,
+      "min": -0.3451746732187625,
+      "max": 0.33111276680675195
+     },
+     "v207_zero_filled_mean_median": {
+      "mean": 0.012489872242934918,
+      "median": 0.013610964077917677
+     },
+     "diff_pairwise_minus_zero_filled": {
+      "n": 11175,
+      "mean": 0.00016698149096177416,
+      "median": 2.5412011660081585e-05,
+      "sd": 0.001628709088697783,
+      "p5": -0.0021723709113683734,
+      "p95": 0.0027736935571950807,
+      "min": -0.01426392852993727,
+      "max": 0.019561827755683353
+     },
+     "max_abs_diff": 0.019561827755683353,
+     "corr_between_metrics_offdiag": 0.9999195449518444,
+     "common_finite_slots_per_pair": {
+      "n": 11175,
+      "mean": 127.52438478747203,
+      "median": 128.0,
+      "sd": 1.7770161485219875,
+      "p5": 124.0,
+      "p95": 130.0,
+      "min": 121.0,
+      "max": 131.0
+     },
+     "common_slots_value_counts": {
+      "121": 9,
+      "122": 26,
+      "123": 134,
+      "124": 405,
+      "125": 909,
+      "126": 1597,
+      "127": 2234,
+      "128": 2388,
+      "129": 1948,
+      "130": 1174,
+      "131": 351
+     },
+     "pairs_below_common_thresholds": {
+      "lt100": 0,
+      "lt65": 0
+     },
+     "corr_of_common_count_with_pairwise": -0.007567464301520319,
+     "corr_of_common_count_with_abs_diff": -0.37742426712112415,
+     "pairwise_matrix_eigen": {
+      "min": -0.02529582421825012,
+      "max": 4.62642120786739,
+      "participation_neff": 68.65590440555182,
+      "note": "pairwise-complete matrix need not be PSD; participation is descriptive, not an independent-stack count"
+     },
+     "finite_fraction_of_entries": 0.9865648854961832,
+     "finite_slots_per_stack": {
+      "n": 150,
+      "mean": 129.24,
+      "median": 129.0,
+      "sd": 1.2936603290585462,
+      "p5": 127.0,
+      "p95": 131.0,
+      "min": 125.0,
+      "max": 131.0
+     },
+     "finite_stacks_per_slot": {
+      "n": 131,
+      "mean": 147.98473282442748,
+      "median": 149.0,
+      "sd": 2.3598720070390633,
+      "p5": 144.0,
+      "p95": 150.0,
+      "min": 136.0,
+      "max": 150.0
+     },
+     "by_common_count_ge20pairs": {
+      "122": {
+       "n_pairs": 26,
+       "mean_pairwise": 0.0181595767590744,
+       "mean_zero_filled": 0.01754145253710928,
+       "mean_abs_diff": 0.0021701128486436164
+      },
+      "123": {
+       "n_pairs": 134,
+       "mean_pairwise": 0.014846178809546605,
+       "mean_zero_filled": 0.014261759020571292,
+       "mean_abs_diff": 0.002006631041813894
+      },
+      "124": {
+       "n_pairs": 405,
+       "mean_pairwise": 0.012460019400951773,
+       "mean_zero_filled": 0.012135696928011013,
+       "mean_abs_diff": 0.0020736354723580666
+      },
+      "125": {
+       "n_pairs": 909,
+       "mean_pairwise": 0.016324973896163355,
+       "mean_zero_filled": 0.015957247255426833,
+       "mean_abs_diff": 0.001730891884621103
+      },
+      "126": {
+       "n_pairs": 1597,
+       "mean_pairwise": 0.01416515271247727,
+       "mean_zero_filled": 0.013903408600697054,
+       "mean_abs_diff": 0.001400149080213346
+      },
+      "127": {
+       "n_pairs": 2234,
+       "mean_pairwise": 0.011410888870273812,
+       "mean_zero_filled": 0.011254644266317422,
+       "mean_abs_diff": 0.0010921664905184187
+      },
+      "128": {
+       "n_pairs": 2388,
+       "mean_pairwise": 0.012598658426279594,
+       "mean_zero_filled": 0.012462667420359244,
+       "mean_abs_diff": 0.0008095273636891435
+      },
+      "129": {
+       "n_pairs": 1948,
+       "mean_pairwise": 0.009840289632634168,
+       "mean_zero_filled": 0.009745144911470455,
+       "mean_abs_diff": 0.000570164899922963
+      },
+      "130": {
+       "n_pairs": 1174,
+       "mean_pairwise": 0.01223651352562268,
+       "mean_zero_filled": 0.012217167377196431,
+       "mean_abs_diff": 0.0002716946560330333
+      },
+      "131": {
+       "n_pairs": 351,
+       "mean_pairwise": 0.02031281798184087,
+       "mean_zero_filled": 0.02031281798184082,
+       "mean_abs_diff": 1.86980240219868e-16
+      }
+     },
+     "complete_case_slots": {
+      "n_slots": 46,
+      "offdiag": {
+       "n": 11175,
+       "mean": 0.021523544730615154,
+       "median": 0.021473648905995367,
+       "sd": 0.14841772895396096,
+       "p5": -0.22294482335156132,
+       "p95": 0.2642444769802247,
+       "min": -0.4652534207574807,
+       "max": 0.5747311285011759
+      }
+     },
+     "stacks_mean_coverage_ge0.9": {
+      "n_stacks": 149,
+      "offdiag_pairwise": {
+       "n": 11026,
+       "mean": 0.012524399078288463,
+       "median": 0.013649943839234062,
+       "sd": 0.08834428253360893,
+       "p5": -0.13357179500673338,
+       "p95": 0.15505729662755396,
+       "min": -0.3492964568625352,
+       "max": 0.33921373893433515
+      },
+      "common_slots": {
+       "n": 11026,
+       "mean": 127.56638853618719,
+       "median": 128.0,
+       "sd": 1.7459484318466172,
+       "p5": 125.0,
+       "p95": 130.0,
+       "min": 121.0,
+       "max": 131.0
+      }
+     },
+     "stacks_mean_coverage_ge0.99": {
+      "n_stacks": 0
+     }
+    },
+    "across14": {
+     "n_slots": 14,
+     "pairwise_pearson_offdiag": {
+      "n": 11175,
+      "mean": 0.03763427724552617,
+      "median": 0.04325229457923653,
+      "sd": 0.2786696133912658,
+      "p5": -0.4330158195919914,
+      "p95": 0.4891264886605036,
+      "min": -0.845348738439091,
+      "max": 0.8690948394971371
+     },
+     "frac_offdiag_gt0p3": 0.18353467561521253,
+     "frac_offdiag_gt0p5": 0.04483221476510067,
+     "zero_filled_metric_offdiag_not_pearson": {
+      "n": 11175,
+      "mean": 0.03746952967491901,
+      "median": 0.042804484012824884,
+      "sd": 0.2772730711343104,
+      "p5": -0.43247507196307794,
+      "p95": 0.4877862238945762,
+      "min": -0.8006143151213522,
+      "max": 0.8690948394971368
+     },
+     "v207_zero_filled_mean_median": {
+      "mean": 0.03746952967491901,
+      "median": 0.042804484012824884
+     },
+     "diff_pairwise_minus_zero_filled": {
+      "n": 11175,
+      "mean": 0.00016474757060715948,
+      "median": 0.0,
+      "sd": 0.006703643840153678,
+      "p5": -0.00036167827033119985,
+      "p95": 0.0014064156606012964,
+      "min": -0.18057865637473886,
+      "max": 0.12757816276007067
+     },
+     "max_abs_diff": 0.18057865637473886,
+     "corr_between_metrics_offdiag": 0.9997218205182697,
+     "common_finite_slots_per_pair": {
+      "n": 11175,
+      "mean": 13.856644295302013,
+      "median": 14.0,
+      "sd": 0.35501774838898603,
+      "p5": 13.0,
+      "p95": 14.0,
+      "min": 12.0,
+      "max": 14.0
+     },
+     "common_slots_value_counts": {
+      "12": 18,
+      "13": 1566,
+      "14": 9591
+     },
+     "pairs_below_common_thresholds": {
+      "lt12": 0,
+      "lt10": 0,
+      "lt7": 0
+     },
+     "corr_of_common_count_with_pairwise": -0.00777685732713964,
+     "corr_of_common_count_with_abs_diff": -0.47463266416978245,
+     "pairwise_matrix_eigen": {
+      "min": -0.39883691115680164,
+      "max": 19.450984300212593,
+      "participation_neff": 11.736303730847641,
+      "note": "pairwise-complete matrix need not be PSD; participation is descriptive, not an independent-stack count"
+     },
+     "finite_fraction_of_entries": 0.9947619047619047,
+     "finite_slots_per_stack": {
+      "n": 150,
+      "mean": 13.926666666666666,
+      "median": 14.0,
+      "sd": 0.2615561758200706,
+      "p5": 13.0,
+      "p95": 14.0,
+      "min": 13.0,
+      "max": 14.0
+     },
+     "finite_stacks_per_slot": {
+      "n": 14,
+      "mean": 149.21428571428572,
+      "median": 150.0,
+      "sd": 2.4235565546581275,
+      "p5": 145.55,
+      "p95": 150.0,
+      "min": 141.0,
+      "max": 150.0
+     },
+     "by_common_count_ge20pairs": {
+      "13": {
+       "n_pairs": 1566,
+       "mean_pairwise": 0.04260959943631452,
+       "mean_zero_filled": 0.041436436923067727,
+       "mean_abs_diff": 0.008934992020455347
+      },
+      "14": {
+       "n_pairs": 9591,
+       "mean_pairwise": 0.0367799104194088,
+       "mean_zero_filled": 0.0367799104194088,
+       "mean_abs_diff": 1.2995177745793747e-16
+      }
+     },
+     "complete_case_slots": {
+      "n_slots": 12,
+      "offdiag": {
+       "n": 11175,
+       "mean": 0.04383821411994298,
+       "median": 0.05130941238030518,
+       "sd": 0.3025593255966619,
+       "p5": -0.46405832661715407,
+       "p95": 0.5354240747144625,
+       "min": -0.8830708463314721,
+       "max": 0.8682797993343349
+      }
+     },
+     "stacks_mean_coverage_ge0.9": {
+      "n_stacks": 145,
+      "offdiag_pairwise": {
+       "n": 10440,
+       "mean": 0.03835588869792317,
+       "median": 0.044478601951626395,
+       "sd": 0.27841088364324434,
+       "p5": -0.4330539768137678,
+       "p95": 0.48911718796494896,
+       "min": -0.845348738439091,
+       "max": 0.8690948394971371
+      },
+      "common_slots": {
+       "n": 10440,
+       "mean": 13.892337164750957,
+       "median": 14.0,
+       "sd": 0.30996895375565037,
+       "p5": 13.0,
+       "p95": 14.0,
+       "min": 13.0,
+       "max": 14.0
+      }
+     },
+     "stacks_mean_coverage_ge0.99": {
+      "n_stacks": 43,
+      "offdiag_pairwise": {
+       "n": 903,
+       "mean": 0.0164422518076823,
+       "median": 0.032503089771062,
+       "sd": 0.2800332941272436,
+       "p5": -0.45066335217219156,
+       "p95": 0.46771025765017094,
+       "min": -0.7268258647553625,
+       "max": 0.8359497601224724
+      },
+      "common_slots": {
+       "n": 903,
+       "mean": 14.0,
+       "median": 14.0,
+       "sd": 0.0,
+       "p5": 14.0,
+       "p95": 14.0,
+       "min": 14.0,
+       "max": 14.0
+      }
+     }
+    },
+    "stack14_mean_series": {
+     "mean_x1e4": 248.06992658237132,
+     "sd_x1e4": 102.3551344021316,
+     "finite_slots_per_stack14": {
+      "n": 150,
+      "mean": 13.926666666666666,
+      "median": 14.0,
+      "sd": 0.2615561758200706,
+      "p5": 13.0,
+      "p95": 14.0,
+      "min": 13.0,
+      "max": 14.0
+     },
+     "lag_autocorr_1_to_10": [
+      0.05948076375042355,
+      -0.13419172683209596,
+      -0.04615474470516038,
+      -0.05371111385050013,
+      -0.06486040855778054,
+      -0.09362196787578388,
+      -0.057340767073573225,
+      -0.1418523110105591,
+      0.21233013940880094,
+      0.10342633107155026
+     ],
+     "note": "lag autocorrelation does not prove spatial independence"
+    }
+   }
+  },
+  "act_unified": {
+   "band0": {
+    "across131": {
+     "n_slots": 131,
+     "pairwise_pearson_offdiag": {
+      "n": 11175,
+      "mean": 0.00447106264089881,
+      "median": 0.005077283918385184,
+      "sd": 0.09372453259588286,
+      "p5": -0.15089927953863266,
+      "p95": 0.15837128199433598,
+      "min": -0.3266581223575805,
+      "max": 0.3505877078885143
+     },
+     "frac_offdiag_gt0p3": 0.0006263982102908277,
+     "frac_offdiag_gt0p5": 0.0,
+     "zero_filled_metric_offdiag_not_pearson": {
+      "n": 11175,
+      "mean": 0.0042460657074841045,
+      "median": 0.00493060506150212,
+      "sd": 0.09009874960210532,
+      "p5": -0.1454305477476353,
+      "p95": 0.15279082380652542,
+      "min": -0.3206373028060305,
+      "max": 0.3414256294034326
+     },
+     "v207_zero_filled_mean_median": {
+      "mean": 0.0042460657074841045,
+      "median": 0.00493060506150212
+     },
+     "diff_pairwise_minus_zero_filled": {
+      "n": 11175,
+      "mean": 0.00022499693341470524,
+      "median": 0.00010373842979212455,
+      "sd": 0.004222634464787698,
+      "p5": -0.006474459789302234,
+      "p95": 0.007329445258452055,
+      "min": -0.027910168601467,
+      "max": 0.0322941221953672
+     },
+     "max_abs_diff": 0.0322941221953672,
+     "corr_between_metrics_offdiag": 0.9997226384082877,
+     "common_finite_slots_per_pair": {
+      "n": 11175,
+      "mean": 122.25610738255034,
+      "median": 122.0,
+      "sd": 2.6299588270877106,
+      "p5": 118.0,
+      "p95": 126.0,
+      "min": 112.0,
+      "max": 131.0
+     },
+     "common_slots_value_counts": {
+      "112": 3,
+      "113": 8,
+      "114": 40,
+      "115": 64,
+      "116": 148,
+      "117": 230,
+      "118": 427,
+      "119": 707,
+      "120": 1034,
+      "121": 1388,
+      "122": 1653,
+      "123": 1785,
+      "124": 1556,
+      "125": 1072,
+      "126": 596,
+      "127": 292,
+      "128": 121,
+      "129": 39,
+      "130": 9,
+      "131": 3
+     },
+     "pairs_below_common_thresholds": {
+      "lt100": 0,
+      "lt65": 0
+     },
+     "corr_of_common_count_with_pairwise": -0.021927689069969118,
+     "corr_of_common_count_with_abs_diff": -0.3180374576855623,
+     "pairwise_matrix_eigen": {
+      "min": -0.06437920184289074,
+      "max": 4.543626863359988,
+      "participation_neff": 64.88674090087676,
+      "note": "pairwise-complete matrix need not be PSD; participation is descriptive, not an independent-stack count"
+     },
+     "finite_fraction_of_entries": 0.9648346055979644,
+     "finite_slots_per_stack": {
+      "n": 150,
+      "mean": 126.39333333333333,
+      "median": 127.0,
+      "sd": 1.9895588754836233,
+      "p5": 123.0,
+      "p95": 129.0,
+      "min": 120.0,
+      "max": 131.0
+     },
+     "finite_stacks_per_slot": {
+      "n": 131,
+      "mean": 144.72519083969465,
+      "median": 147.0,
+      "sd": 7.614816968470093,
+      "p5": 135.5,
+      "p95": 150.0,
+      "min": 101.0,
+      "max": 150.0
+     },
+     "by_common_count_ge20pairs": {
+      "114": {
+       "n_pairs": 40,
+       "mean_pairwise": 0.014749252318802444,
+       "mean_zero_filled": 0.013403861774761425,
+       "mean_abs_diff": 0.005592204317921997
+      },
+      "115": {
+       "n_pairs": 64,
+       "mean_pairwise": 0.018559614471443702,
+       "mean_zero_filled": 0.01707853825168371,
+       "mean_abs_diff": 0.0054514820864638314
+      },
+      "116": {
+       "n_pairs": 148,
+       "mean_pairwise": 0.014157754727020893,
+       "mean_zero_filled": 0.013334241320136648,
+       "mean_abs_diff": 0.005151231639778889
+      },
+      "117": {
+       "n_pairs": 230,
+       "mean_pairwise": 0.009270779191015007,
+       "mean_zero_filled": 0.008699818438629643,
+       "mean_abs_diff": 0.004864974402563463
+      },
+      "118": {
+       "n_pairs": 427,
+       "mean_pairwise": 0.010250245805876758,
+       "mean_zero_filled": 0.009727463429278955,
+       "mean_abs_diff": 0.00479967736999236
+      },
+      "119": {
+       "n_pairs": 707,
+       "mean_pairwise": 0.0067982893241673075,
+       "mean_zero_filled": 0.006481305749672875,
+       "mean_abs_diff": 0.004022105882635256
+      },
+      "120": {
+       "n_pairs": 1034,
+       "mean_pairwise": 0.003932284053731649,
+       "mean_zero_filled": 0.00374866888150937,
+       "mean_abs_diff": 0.003737031929560902
+      },
+      "121": {
+       "n_pairs": 1388,
+       "mean_pairwise": 0.00370227676199256,
+       "mean_zero_filled": 0.0035609094743579727,
+       "mean_abs_diff": 0.0033653927297371687
+      },
+      "122": {
+       "n_pairs": 1653,
+       "mean_pairwise": 0.007648899917466692,
+       "mean_zero_filled": 0.007295137457895733,
+       "mean_abs_diff": 0.00305561063459987
+      },
+      "123": {
+       "n_pairs": 1785,
+       "mean_pairwise": 0.0033244619562307056,
+       "mean_zero_filled": 0.003168159405755677,
+       "mean_abs_diff": 0.0027095118251357886
+      },
+      "124": {
+       "n_pairs": 1556,
+       "mean_pairwise": 0.001446104529113893,
+       "mean_zero_filled": 0.001335857560299524,
+       "mean_abs_diff": 0.002140005213229812
+      },
+      "125": {
+       "n_pairs": 1072,
+       "mean_pairwise": 0.0023556480012322982,
+       "mean_zero_filled": 0.0022308322911131903,
+       "mean_abs_diff": 0.001897943986052774
+      },
+      "126": {
+       "n_pairs": 596,
+       "mean_pairwise": 0.0018506598933983077,
+       "mean_zero_filled": 0.0016858411740084233,
+       "mean_abs_diff": 0.0015113087852467646
+      },
+      "127": {
+       "n_pairs": 292,
+       "mean_pairwise": 0.005549761817637626,
+       "mean_zero_filled": 0.005426053040548904,
+       "mean_abs_diff": 0.0012890803685215507
+      },
+      "128": {
+       "n_pairs": 121,
+       "mean_pairwise": -0.005556931448191954,
+       "mean_zero_filled": -0.005531594692208881,
+       "mean_abs_diff": 0.0010015913630754358
+      },
+      "129": {
+       "n_pairs": 39,
+       "mean_pairwise": 0.010468552456285408,
+       "mean_zero_filled": 0.010292498706390468,
+       "mean_abs_diff": 0.0005956317102812048
+      }
+     },
+     "complete_case_slots": {
+      "n_slots": 27,
+      "offdiag": {
+       "n": 11175,
+       "mean": 0.0035261780093395535,
+       "median": 0.0030314233960464314,
+       "sd": 0.1975312414952318,
+       "p5": -0.3219472832976151,
+       "p95": 0.33308454311675084,
+       "min": -0.6340894660675962,
+       "max": 0.6651034638804875
+      }
+     },
+     "stacks_mean_coverage_ge0.9": {
+      "n_stacks": 145,
+      "offdiag_pairwise": {
+       "n": 10440,
+       "mean": 0.004199813180266088,
+       "median": 0.004844144078488885,
+       "sd": 0.09337486171104409,
+       "p5": -0.1504581301532934,
+       "p95": 0.15766080171895194,
+       "min": -0.3266581223575805,
+       "max": 0.3505877078885143
+      },
+      "common_slots": {
+       "n": 10440,
+       "mean": 122.54865900383142,
+       "median": 123.0,
+       "sd": 2.3977366076658098,
+       "p5": 119.0,
+       "p95": 126.0,
+       "min": 114.0,
+       "max": 131.0
+      }
+     },
+     "stacks_mean_coverage_ge0.99": {
+      "n_stacks": 0
+     }
+    },
+    "across14": {
+     "n_slots": 14,
+     "pairwise_pearson_offdiag": {
+      "n": 11175,
+      "mean": 0.003070873612686162,
+      "median": 0.0036843970423357285,
+      "sd": 0.284615848000207,
+      "p5": -0.4654404129373807,
+      "p95": 0.47246152689702536,
+      "min": -0.8449642003472223,
+      "max": 0.8627962645917575
+     },
+     "frac_offdiag_gt0p3": 0.1584787472035794,
+     "frac_offdiag_gt0p5": 0.03847874720357942,
+     "zero_filled_metric_offdiag_not_pearson": {
+      "n": 11175,
+      "mean": 0.00300351921651124,
+      "median": 0.0035932394610171435,
+      "sd": 0.28072777954734074,
+      "p5": -0.4581520670784856,
+      "p95": 0.4642184001951449,
+      "min": -0.8449642003472223,
+      "max": 0.8627962645917576
+     },
+     "v207_zero_filled_mean_median": {
+      "mean": 0.00300351921651124,
+      "median": 0.0035932394610171435
+     },
+     "diff_pairwise_minus_zero_filled": {
+      "n": 11175,
+      "mean": 6.735439617492112e-05,
+      "median": 0.0,
+      "sd": 0.012492174582478064,
+      "p5": -0.008357144428955906,
+      "p95": 0.007823836958023724,
+      "min": -0.20037865624754525,
+      "max": 0.22235323343776975
+     },
+     "max_abs_diff": 0.22235323343776975,
+     "corr_between_metrics_offdiag": 0.9991180344235463,
+     "common_finite_slots_per_pair": {
+      "n": 11175,
+      "mean": 13.6848322147651,
+      "median": 14.0,
+      "sd": 0.5055605480344526,
+      "p5": 13.0,
+      "p95": 14.0,
+      "min": 12.0,
+      "max": 14.0
+     },
+     "common_slots_value_counts": {
+      "12": 222,
+      "13": 3078,
+      "14": 7875
+     },
+     "pairs_below_common_thresholds": {
+      "lt12": 0,
+      "lt10": 0,
+      "lt7": 0
+     },
+     "corr_of_common_count_with_pairwise": -0.010603052508125817,
+     "corr_of_common_count_with_abs_diff": -0.4461705458880141,
+     "pairwise_matrix_eigen": {
+      "min": -0.47643360510645566,
+      "max": 19.550433628360892,
+      "participation_neff": 11.476448121962562,
+      "note": "pairwise-complete matrix need not be PSD; participation is descriptive, not an independent-stack count"
+     },
+     "finite_fraction_of_entries": 0.9885714285714285,
+     "finite_slots_per_stack": {
+      "n": 150,
+      "mean": 13.84,
+      "median": 14.0,
+      "sd": 0.36783422002692845,
+      "p5": 13.0,
+      "p95": 14.0,
+      "min": 13.0,
+      "max": 14.0
+     },
+     "finite_stacks_per_slot": {
+      "n": 14,
+      "mean": 148.28571428571428,
+      "median": 149.5,
+      "sd": 2.643673767508198,
+      "p5": 143.6,
+      "p95": 150.0,
+      "min": 141.0,
+      "max": 150.0
+     },
+     "by_common_count_ge20pairs": {
+      "12": {
+       "n_pairs": 222,
+       "mean_pairwise": 0.015303113104379764,
+       "mean_zero_filled": 0.013247710627680983,
+       "mean_abs_diff": 0.021105343744055798
+      },
+      "13": {
+       "n_pairs": 3078,
+       "mean_pairwise": 0.006845020055090798,
+       "mean_zero_filled": 0.006748728298291706,
+       "mean_abs_diff": 0.01064482620717747
+      },
+      "14": {
+       "n_pairs": 7875,
+       "mean_pairwise": 0.0012508888613366454,
+       "mean_zero_filled": 0.0012508888613366438,
+       "mean_abs_diff": 5.3087630673189323e-17
+      }
+     },
+     "complete_case_slots": {
+      "n_slots": 7,
+      "offdiag": {
+       "n": 11175,
+       "mean": 0.010811998433897307,
+       "median": 0.008495129840646577,
+       "sd": 0.4079861509373835,
+       "p5": -0.6645140688921607,
+       "p95": 0.6809412268216287,
+       "min": -0.9642763883941382,
+       "max": 0.9686058654283205
+      }
+     },
+     "stacks_mean_coverage_ge0.9": {
+      "n_stacks": 142,
+      "offdiag_pairwise": {
+       "n": 10011,
+       "mean": 0.004073277791475544,
+       "median": 0.004774768339247266,
+       "sd": 0.28559859447935826,
+       "p5": -0.46619590156835483,
+       "p95": 0.4737674625676141,
+       "min": -0.8449642003472223,
+       "max": 0.8627962645917575
+      },
+      "common_slots": {
+       "n": 10011,
+       "mean": 13.777844371191689,
+       "median": 14.0,
+       "sd": 0.4363509894191425,
+       "p5": 13.0,
+       "p95": 14.0,
+       "min": 12.0,
+       "max": 14.0
+      }
+     },
+     "stacks_mean_coverage_ge0.99": {
+      "n_stacks": 52,
+      "offdiag_pairwise": {
+       "n": 1326,
+       "mean": 0.004319558863988821,
+       "median": 0.004842251020975515,
+       "sd": 0.28323037635831555,
+       "p5": -0.4562246317005705,
+       "p95": 0.46509815094789897,
+       "min": -0.8379543283886954,
+       "max": 0.8627962645917575
+      },
+      "common_slots": {
+       "n": 1326,
+       "mean": 14.0,
+       "median": 14.0,
+       "sd": 0.0,
+       "p5": 14.0,
+       "p95": 14.0,
+       "min": 14.0,
+       "max": 14.0
+      }
+     }
+    },
+    "stack14_mean_series": {
+     "mean_x1e4": 37.84748756597035,
+     "sd_x1e4": 82.87640268227705,
+     "finite_slots_per_stack14": {
+      "n": 150,
+      "mean": 13.84,
+      "median": 14.0,
+      "sd": 0.36783422002692845,
+      "p5": 13.0,
+      "p95": 14.0,
+      "min": 13.0,
+      "max": 14.0
+     },
+     "lag_autocorr_1_to_10": [
+      0.011462068299089266,
+      -0.05889671939274222,
+      -0.005226932642461811,
+      -0.14062834204885544,
+      -0.024419723214459996,
+      -0.04157151741210665,
+      -0.05751709177273434,
+      0.012064911579848889,
+      -0.02105302049735589,
+      -0.0704814968537926
+     ],
+     "note": "lag autocorrelation does not prove spatial independence"
+    }
+   },
+   "aperture0p5deg": {
+    "across131": {
+     "n_slots": 131,
+     "pairwise_pearson_offdiag": {
+      "n": 11175,
+      "mean": 0.006717867022500284,
+      "median": 0.007032109561900132,
+      "sd": 0.09012070235919305,
+      "p5": -0.14182494707661655,
+      "p95": 0.1538366395043056,
+      "min": -0.31591636883257773,
+      "max": 0.35022287541177816
+     },
+     "frac_offdiag_gt0p3": 0.0006263982102908277,
+     "frac_offdiag_gt0p5": 0.0,
+     "zero_filled_metric_offdiag_not_pearson": {
+      "n": 11175,
+      "mean": 0.006609170887826863,
+      "median": 0.007005444592997094,
+      "sd": 0.08889949453640791,
+      "p5": -0.14032193025744893,
+      "p95": 0.1517795690857167,
+      "min": -0.30800625600912934,
+      "max": 0.3455963754083954
+     },
+     "v207_zero_filled_mean_median": {
+      "mean": 0.006609170887826863,
+      "median": 0.007005444592997094
+     },
+     "diff_pairwise_minus_zero_filled": {
+      "n": 11175,
+      "mean": 0.00010869613467342064,
+      "median": 5.211354909051558e-06,
+      "sd": 0.001653128050725866,
+      "p5": -0.002322710271750833,
+      "p95": 0.002747833766430949,
+      "min": -0.01647446170750022,
+      "max": 0.016263665351986145
+     },
+     "max_abs_diff": 0.01647446170750022,
+     "corr_between_metrics_offdiag": 0.9999225204296491,
+     "common_finite_slots_per_pair": {
+      "n": 11175,
+      "mean": 127.52438478747203,
+      "median": 128.0,
+      "sd": 1.7770161485219875,
+      "p5": 124.0,
+      "p95": 130.0,
+      "min": 121.0,
+      "max": 131.0
+     },
+     "common_slots_value_counts": {
+      "121": 9,
+      "122": 26,
+      "123": 134,
+      "124": 405,
+      "125": 909,
+      "126": 1597,
+      "127": 2234,
+      "128": 2388,
+      "129": 1948,
+      "130": 1174,
+      "131": 351
+     },
+     "pairs_below_common_thresholds": {
+      "lt100": 0,
+      "lt65": 0
+     },
+     "corr_of_common_count_with_pairwise": -0.026957890162310098,
+     "corr_of_common_count_with_abs_diff": -0.3871180338176504,
+     "pairwise_matrix_eigen": {
+      "min": -0.02549780668311118,
+      "max": 4.419520955959104,
+      "participation_neff": 67.66646274155114,
+      "note": "pairwise-complete matrix need not be PSD; participation is descriptive, not an independent-stack count"
+     },
+     "finite_fraction_of_entries": 0.9865648854961832,
+     "finite_slots_per_stack": {
+      "n": 150,
+      "mean": 129.24,
+      "median": 129.0,
+      "sd": 1.2936603290585462,
+      "p5": 127.0,
+      "p95": 131.0,
+      "min": 125.0,
+      "max": 131.0
+     },
+     "finite_stacks_per_slot": {
+      "n": 131,
+      "mean": 147.98473282442748,
+      "median": 149.0,
+      "sd": 2.3598720070390633,
+      "p5": 144.0,
+      "p95": 150.0,
+      "min": 136.0,
+      "max": 150.0
+     },
+     "by_common_count_ge20pairs": {
+      "122": {
+       "n_pairs": 26,
+       "mean_pairwise": 0.012150204748606038,
+       "mean_zero_filled": 0.011017255937196123,
+       "mean_abs_diff": 0.003330342458094192
+      },
+      "123": {
+       "n_pairs": 134,
+       "mean_pairwise": 0.01193899113608242,
+       "mean_zero_filled": 0.011754646431957113,
+       "mean_abs_diff": 0.002109303343354034
+      },
+      "124": {
+       "n_pairs": 405,
+       "mean_pairwise": 0.010364872055683183,
+       "mean_zero_filled": 0.010069508468609269,
+       "mean_abs_diff": 0.0019299507038632053
+      },
+      "125": {
+       "n_pairs": 909,
+       "mean_pairwise": 0.013898022302065893,
+       "mean_zero_filled": 0.013599808871989513,
+       "mean_abs_diff": 0.0017510489751739813
+      },
+      "126": {
+       "n_pairs": 1597,
+       "mean_pairwise": 0.008256471724155959,
+       "mean_zero_filled": 0.008084142733737754,
+       "mean_abs_diff": 0.0014055350563514353
+      },
+      "127": {
+       "n_pairs": 2234,
+       "mean_pairwise": 0.0073446112832021675,
+       "mean_zero_filled": 0.007214942924000763,
+       "mean_abs_diff": 0.0011564484669154425
+      },
+      "128": {
+       "n_pairs": 2388,
+       "mean_pairwise": 0.0055122470797090905,
+       "mean_zero_filled": 0.005459604850121118,
+       "mean_abs_diff": 0.0008436372516762823
+      },
+      "129": {
+       "n_pairs": 1948,
+       "mean_pairwise": 0.0019368806814928832,
+       "mean_zero_filled": 0.0019052502079789928,
+       "mean_abs_diff": 0.000545756930621357
+      },
+      "130": {
+       "n_pairs": 1174,
+       "mean_pairwise": 0.00651390240802985,
+       "mean_zero_filled": 0.006503232083133028,
+       "mean_abs_diff": 0.00027777910068342863
+      },
+      "131": {
+       "n_pairs": 351,
+       "mean_pairwise": 0.005523984213228201,
+       "mean_zero_filled": 0.005523984213228199,
+       "mean_abs_diff": 3.683750631367656e-17
+      }
+     },
+     "complete_case_slots": {
+      "n_slots": 46,
+      "offdiag": {
+       "n": 11175,
+       "mean": 0.009136174047367872,
+       "median": 0.008466505304673787,
+       "sd": 0.14852949084086756,
+       "p5": -0.23697893990775937,
+       "p95": 0.2515507874481074,
+       "min": -0.4838518488934386,
+       "max": 0.5596548142954882
+      }
+     },
+     "stacks_mean_coverage_ge0.9": {
+      "n_stacks": 149,
+      "offdiag_pairwise": {
+       "n": 11026,
+       "mean": 0.006517921520333575,
+       "median": 0.006970353200034536,
+       "sd": 0.09016774621356284,
+       "p5": -0.14207251101705856,
+       "p95": 0.1536595999211541,
+       "min": -0.31591636883257773,
+       "max": 0.35022287541177816
+      },
+      "common_slots": {
+       "n": 11026,
+       "mean": 127.56638853618719,
+       "median": 128.0,
+       "sd": 1.7459484318466172,
+       "p5": 125.0,
+       "p95": 130.0,
+       "min": 121.0,
+       "max": 131.0
+      }
+     },
+     "stacks_mean_coverage_ge0.99": {
+      "n_stacks": 0
+     }
+    },
+    "across14": {
+     "n_slots": 14,
+     "pairwise_pearson_offdiag": {
+      "n": 11175,
+      "mean": 0.0027500565191001707,
+      "median": 0.0038106659942037336,
+      "sd": 0.2838468752611463,
+      "p5": -0.4667711318646596,
+      "p95": 0.4664421852782388,
+      "min": -0.8798832775810984,
+      "max": 0.8634162435324877
+     },
+     "frac_offdiag_gt0p3": 0.15686800894854586,
+     "frac_offdiag_gt0p5": 0.03651006711409396,
+     "zero_filled_metric_offdiag_not_pearson": {
+      "n": 11175,
+      "mean": 0.0027311589307666517,
+      "median": 0.0038106659942036963,
+      "sd": 0.28201084287340916,
+      "p5": -0.46483639336875865,
+      "p95": 0.46361609397728426,
+      "min": -0.8798832775810982,
+      "max": 0.8634162435324877
+     },
+     "v207_zero_filled_mean_median": {
+      "mean": 0.0027311589307666517,
+      "median": 0.0038106659942036963
+     },
+     "diff_pairwise_minus_zero_filled": {
+      "n": 11175,
+      "mean": 1.889758833351832e-05,
+      "median": 0.0,
+      "sd": 0.0088889811773147,
+      "p5": -0.0009846639294385034,
+      "p95": 0.0008551807938677187,
+      "min": -0.16946743968285166,
+      "max": 0.19551446913823411
+     },
+     "max_abs_diff": 0.19551446913823411,
+     "corr_between_metrics_offdiag": 0.9995275143088576,
+     "common_finite_slots_per_pair": {
+      "n": 11175,
+      "mean": 13.856644295302013,
+      "median": 14.0,
+      "sd": 0.35501774838898603,
+      "p5": 13.0,
+      "p95": 14.0,
+      "min": 12.0,
+      "max": 14.0
+     },
+     "common_slots_value_counts": {
+      "12": 18,
+      "13": 1566,
+      "14": 9591
+     },
+     "pairs_below_common_thresholds": {
+      "lt12": 0,
+      "lt10": 0,
+      "lt7": 0
+     },
+     "corr_of_common_count_with_pairwise": -0.00011543993004567303,
+     "corr_of_common_count_with_abs_diff": -0.45448012147159184,
+     "pairwise_matrix_eigen": {
+      "min": -0.4774006541878023,
+      "max": 19.538262085770185,
+      "participation_neff": 11.534166529313007,
+      "note": "pairwise-complete matrix need not be PSD; participation is descriptive, not an independent-stack count"
+     },
+     "finite_fraction_of_entries": 0.9947619047619047,
+     "finite_slots_per_stack": {
+      "n": 150,
+      "mean": 13.926666666666666,
+      "median": 14.0,
+      "sd": 0.2615561758200706,
+      "p5": 13.0,
+      "p95": 14.0,
+      "min": 13.0,
+      "max": 14.0
+     },
+     "finite_stacks_per_slot": {
+      "n": 14,
+      "mean": 149.21428571428572,
+      "median": 150.0,
+      "sd": 2.4235565546581275,
+      "p5": 145.55,
+      "p95": 150.0,
+      "min": 141.0,
+      "max": 150.0
+     },
+     "by_common_count_ge20pairs": {
+      "13": {
+       "n_pairs": 1566,
+       "mean_pairwise": 0.0027526324679005448,
+       "mean_zero_filled": 0.0024492347753669545,
+       "mean_abs_diff": 0.010971175788585044
+      },
+      "14": {
+       "n_pairs": 9591,
+       "mean_pairwise": 0.0027430697277450898,
+       "mean_zero_filled": 0.0027430697277450867,
+       "mean_abs_diff": 5.572572231338159e-17
+      }
+     },
+     "complete_case_slots": {
+      "n_slots": 12,
+      "offdiag": {
+       "n": 11175,
+       "mean": 0.004692995964739234,
+       "median": 0.004931178871117904,
+       "sd": 0.30529272118054723,
+       "p5": -0.49582837835967697,
+       "p95": 0.50505464777464,
+       "min": -0.9138618456176563,
+       "max": 0.8571318615750471
+      }
+     },
+     "stacks_mean_coverage_ge0.9": {
+      "n_stacks": 145,
+      "offdiag_pairwise": {
+       "n": 10440,
+       "mean": 0.0035322737944390617,
+       "median": 0.004274660066448097,
+       "sd": 0.28425327370726083,
+       "p5": -0.4676331059707764,
+       "p95": 0.468415446472855,
+       "min": -0.8798832775810984,
+       "max": 0.8634162435324877
+      },
+      "common_slots": {
+       "n": 10440,
+       "mean": 13.892337164750957,
+       "median": 14.0,
+       "sd": 0.30996895375565037,
+       "p5": 13.0,
+       "p95": 14.0,
+       "min": 13.0,
+       "max": 14.0
+      }
+     },
+     "stacks_mean_coverage_ge0.99": {
+      "n_stacks": 43,
+      "offdiag_pairwise": {
+       "n": 903,
+       "mean": 0.0065407824233242725,
+       "median": 0.014743790448250957,
+       "sd": 0.2779391787092838,
+       "p5": -0.42862560650103304,
+       "p95": 0.4439875083180819,
+       "min": -0.7808447946451159,
+       "max": 0.7687663624689698
+      },
+      "common_slots": {
+       "n": 903,
+       "mean": 14.0,
+       "median": 14.0,
+       "sd": 0.0,
+       "p5": 14.0,
+       "p95": 14.0,
+       "min": 14.0,
+       "max": 14.0
+      }
+     }
+    },
+    "stack14_mean_series": {
+     "mean_x1e4": 31.82844053641172,
+     "sd_x1e4": 69.16422955642493,
+     "finite_slots_per_stack14": {
+      "n": 150,
+      "mean": 13.926666666666666,
+      "median": 14.0,
+      "sd": 0.2615561758200706,
+      "p5": 13.0,
+      "p95": 14.0,
+      "min": 13.0,
+      "max": 14.0
+     },
+     "lag_autocorr_1_to_10": [
+      0.044058042737251245,
+      -0.03400726973983433,
+      -0.02921606376636183,
+      -0.1698779575405369,
+      0.012604968090719667,
+      -0.09680575908575775,
+      -0.05442524163811217,
+      0.019002663822889582,
+      -0.004880071802229263,
+      -0.03448295188448372
+     ],
+     "note": "lag autocorrelation does not prove spatial independence"
+    }
+   }
+  }
+ },
+ "coverage": {
+  "real14_band0": {
+   "summary": {
+    "n": 14,
+    "mean": 1.0,
+    "median": 1.0,
+    "sd": 0.0,
+    "p5": 1.0,
+    "p95": 1.0,
+    "min": 1.0,
+    "max": 1.0
+   },
+   "frac_eq0": 0.0,
+   "frac_lt0p5": 0.0,
+   "frac_lt0p9": 0.0,
+   "frac_eq1": 1.0
+  },
+  "real131_band0": {
+   "summary": {
+    "n": 131,
+    "mean": 0.998434135838716,
+    "median": 1.0,
+    "sd": 0.014919235083951545,
+    "p5": 1.0,
+    "p95": 1.0,
+    "min": 0.8333333333333334,
+    "max": 1.0
+   },
+   "frac_eq0": 0.0,
+   "frac_lt0p5": 0.0,
+   "frac_lt0p9": 0.007633587786259542,
+   "frac_eq1": 0.9847328244274809
+  },
+  "ctrl14_band0": {
+   "summary": {
+    "n": 2100,
+    "mean": 0.9675733525733524,
+    "median": 1.0,
+    "sd": 0.14209256097384224,
+    "p5": 0.7682692307692308,
+    "p95": 1.0,
+    "min": 0.0,
+    "max": 1.0
+   },
+   "frac_eq0": 0.011428571428571429,
+   "frac_lt0p5": 0.021904761904761906,
+   "frac_lt0p9": 0.06952380952380953,
+   "frac_eq1": 0.9280952380952381
+  },
+  "ctrl131_band0": {
+   "summary": {
+    "n": 19650,
+    "mean": 0.9414719680715793,
+    "median": 1.0,
+    "sd": 0.20567834783811678,
+    "p5": 0.5,
+    "p95": 1.0,
+    "min": 0.0,
+    "max": 1.0
+   },
+   "frac_eq0": 0.03516539440203562,
+   "frac_lt0p5": 0.04539440203562341,
+   "frac_lt0p9": 0.10015267175572519,
+   "frac_eq1": 0.8944529262086514
+  },
+  "real14_aperture0p5": {
+   "summary": {
+    "n": 14,
+    "mean": 1.0,
+    "median": 1.0,
+    "sd": 0.0,
+    "p5": 1.0,
+    "p95": 1.0,
+    "min": 1.0,
+    "max": 1.0
+   },
+   "frac_eq0": 0.0,
+   "frac_lt0p5": 0.0,
+   "frac_lt0p9": 0.0,
+   "frac_eq1": 1.0
+  },
+  "ctrl14_aperture0p5": {
+   "summary": {
+    "n": 2100,
+    "mean": 0.9691042070674424,
+    "median": 1.0,
+    "sd": 0.1141713604038034,
+    "p5": 0.75,
+    "p95": 1.0,
+    "min": 0.0,
+    "max": 1.0
+   },
+   "frac_eq0": 0.005238095238095238,
+   "frac_lt0p5": 0.011428571428571429,
+   "frac_lt0p9": 0.09333333333333334,
+   "frac_eq1": 0.8857142857142857
+  },
+  "ctrl131_aperture0p5": {
+   "summary": {
+    "n": 19650,
+    "mean": 0.9487346041176308,
+    "median": 1.0,
+    "sd": 0.15881327126022468,
+    "p5": 0.6875,
+    "p95": 1.0,
+    "min": 0.0,
+    "max": 1.0
+   },
+   "frac_eq0": 0.013435114503816794,
+   "frac_lt0p5": 0.02737913486005089,
+   "frac_lt0p9": 0.13501272264631042,
+   "frac_eq1": 0.8292111959287531
+  },
+  "ctrl14_band0_per_stack_mean": {
+   "n": 150,
+   "mean": 0.9675733525733524,
+   "median": 0.979591836734694,
+   "sd": 0.03684884284063073,
+   "p5": 0.8989599686028258,
+   "p95": 1.0,
+   "min": 0.8333333333333333,
+   "max": 1.0
+  },
+  "ctrl131_band0_per_stack_mean": {
+   "n": 150,
+   "mean": 0.9414719680715793,
+   "median": 0.94273031966235,
+   "sd": 0.017376947423183887,
+   "p5": 0.9079989094874591,
+   "p95": 0.9648385909397359,
+   "min": 0.8874045801526718,
+   "max": 0.9868744698897371
+  },
+  "selection_unit_note": "v188 controls are drawn per centre (per system, geometric footprint draw with MANGLE acceptance/exclusion rejection, |b|x|beta| strata, theta pair-assigned per slot, bands0-6 coverage>=90% rejection at generation, post-jitter recheck; draw_act253 rejects=108391, reject_rate=0.741). Selection/rejection acts on individual centres, not whole stacks. The generation-time bands0-6 >=90% condition is not the v206/v207/v208 common-mask (PR3 cap PR4 cap ACT) band0/aperture coverage reported here, so common-mask coverage below 0.9, including 0, can occur. Real14 are LOWZ North voids inside ACT coverage, post-selected; exchangeability with control centres is not established.",
+  "control_method": "per-system footprint + MANGLE acceptance/exclusion rejection (5 parsed exclusions, complete files; badfield unphot unparsed caveat), |b|x|beta| strata, theta pair-assigned, bands0-6 coverage>=90% rejection, post-jitter recheck",
+  "draw_act253": {
+   "rejects": 108391,
+   "reject_rate": 0.7406741788015662,
+   "tries_by_system": {
+    "CMASS North": 68410,
+    "CMASS South": 33817,
+    "LOWZ North": 26830,
+    "LOWZ South": 17284
+   },
+   "rejects_by_system": {
+    "CMASS North": 57610,
+    "CMASS South": 18967,
+    "LOWZ North": 23530,
+    "LOWZ South": 8284
+   },
+   "reject_rate_by_system": {
+    "CMASS North": 0.8421283438093846,
+    "CMASS South": 0.5608717508945205,
+    "LOWZ North": 0.8770033544539695,
+    "LOWZ South": 0.4792872020365656
+   },
+   "min_needed_pool_size": 755,
+   "fallback_cell": 0
+  }
+ },
+ "void_z_representation": {
+  "decimal_places_all1228": {
+   "3": 1228
+  },
+  "representation_half_width_if_nearest_rounding": 0.0005,
+  "note": "+-0.0005 is the representation width implied by 3-decimal text under nearest rounding; it is not the physical redshift measurement error of the void. Galaxy/random spacing values are from v207 (not recomputed here). v206 tol=1e-4 counts are boundary-neighbourhood counts, not boundary-equality counts."
+ },
+ "null_construction_note": "d_null(s)=X_s-mean_{s'!=s}X_s' induces corr=-1/149 by construction even if X_s independent",
+ "cache": "not used",
+ "warnings": [
+  "exploratory/post-hoc; 14 post-selected, 117 remainder not independent",
+  "descriptive only; correlations are not significance/p",
+  "zero-filled metric is not Pearson; pairwise Pearson is the v208 main metric",
+  "control independence/exchangeability not proven by this round",
+  "ACT absence of centre excess is not proof of no signal",
+  "void z +-0.0005 is representation width, not physical measurement error",
+  "tol=1e-4 counts are boundary-neighbourhood, not boundary-equality"
+ ]
+}

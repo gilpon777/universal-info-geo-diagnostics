@@ -1,0 +1,31 @@
+{
+ "round": "v208",
+ "timestamp_jst": "2026-12-24T22:48:58.482422+09:00",
+ "script_sha256_at_start": "dfb752908e98f9a372f81c666fda05ac8dd505761e13869d1e982386dba936d2",
+ "design_file": "v208_design.md",
+ "design_sha256": "99e11ba933bbebf3dc08d0fbe5c336f3ac0b2b452a10484f97891c44db978f6f",
+ "design_shared_alone_before_calculation": "Drive AI共有 (id 1jba8PDnidZ8VZwfgiVljlr1Ht2LH0zWc)",
+ "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+ "platform": "Linux-7.0.0-58-generic-x86_64-with-glibc2.39",
+ "numpy": "2.5.5",
+ "healpy": "1.20.1",
+ "cache_used": false,
+ "seed": 20261224,
+ "inputs": {
+  "bh_search/v208_checks.py": "dfb752908e98f9a372f81c666fda05ac8dd505761e13869d1e982386dba936d2",
+  "bh_search/v208_design.md": "99e11ba933bbebf3dc08d0fbe5c336f3ac0b2b452a10484f97891c44db978f6f",
+  "bh_search/v207_checks.json": "1ed72cc52c41777bbb6dc70e3be31be43f0e51720eaec1a051a2d02c256234d3",
+  "bh_search/v207_manifest.json": "53e78b9021d0010ab1e0c7a68e12365229440b724240ee7edb90978371f5648a",
+  "bh_search/boss_controls_v188.json": "bf13488845f81003c38332da1b8d508822edf7385a4824d036150da417e8ca9e",
+  "bh_search/boss_prefix_design_v180.json": "1328cdf3b751271a183f588724f1fe776b6c84e4a511d27907e0a17e7dd73982",
+  "info_geo_diag/void_validation/data/boss_voids/mao2017_mrt.txt": "50b0e18d6e9c070611632eea2fdaa7631e42e5c852816c85a33a03906556c017",
+  "info_geo_diag/void_validation/data/lensing/COM_Lensing_4096_R3.00/MV/dat_klm.fits": "aa85a14a23443ea06c2157f297586d005e42a9c590562fd97729974a762da044",
+  "info_geo_diag/void_validation/data/lensing/COM_Lensing_4096_R3.00/MV/mf_klm.fits": "4cb2a903d2bcd9f488ff92e173407e3bfd09312eb29e669e8cbca7acabda1c85",
+  "info_geo_diag/void_validation/data/lensing/COM_Lensing_4096_R3.00/mask.fits.gz": "d6af4384ec71f2ca0ab973a2fb04a2b99b9fb78734cc59aaa90cfc7a8ce16592",
+  "info_geo_diag/void_validation/data/planck_pr4_lensing/PR4_variations/mask.fits.gz": "efa07353ff637e3b21c12b9b9a4cc3ae03d5c0b703b442fd5b263e304bb49fe6",
+  "info_geo_diag/void_validation/data/act_dr6_lensing_v1/kappa_alm_data_act_dr6_lensing_v1_baseline.fits": "caf923c0c4ef74f8e498309a948f7291ed62c5e4071756d98caaf82c58498797",
+  "info_geo_diag/void_validation/data/act_dr6_lensing_v1/kappa_filter_act_dr6_lensing_v1_baseline.txt": "4b343856e2ba1879e30a4e38352d3fb8bd647ae90ed611c21969958d2e2f4569",
+  "info_geo_diag/void_validation/data/act_dr6_lensing_v1/mask_act_dr6_baseline_nside256_equatorial.npz": "735340870cbc925e690fc7621bccb5742862205a0acf59a0dacf76919347cbbd"
+ },
+ "elapsed_s": 30.6
+}
