@@ -1,0 +1,55 @@
+{
+  "round": "v214",
+  "timestamp_jst": "2026-12-27T19:40:24.941958+09:00",
+  "script": "bh_search/v214_checks.py",
+  "script_sha256_at_start": "1159c4a9c16970d90211c97d89edf57c402481f730d8bb4929e7b707f907140d",
+  "script_sha256_at_manifest": "1159c4a9c16970d90211c97d89edf57c402481f730d8bb4929e7b707f907140d",
+  "design_file": "bh_search/v214_memo.md",
+  "design_sha256": "5e0806d164b10f272808b35f2c3eda2fe73721a4480ed75fdb3aa223d4eb0f36",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "platform": "Linux-7.0.0-58-generic-x86_64-with-glibc2.39",
+  "numpy": "2.5.5",
+  "healpy": "1.20.1",
+  "seed": 20261227,
+  "n_permutations": 10000,
+  "fetch_or_sim": "none; existing matrices/saved JSON only",
+  "inputs": [
+    {
+      "path": "bh_search/v214_memo.md",
+      "sha256": "5e0806d164b10f272808b35f2c3eda2fe73721a4480ed75fdb3aa223d4eb0f36"
+    },
+    {
+      "path": "bh_search/v212_matrices.npz",
+      "sha256": "348a6b992c4754dbb77643493929796502acd42ab6f5f506151cd1b488f70386"
+    },
+    {
+      "path": "bh_search/v212_checks.json",
+      "sha256": "6bd072085506bb703e582d6bb5c371706be6d726af8665a74792c1591ab8bc03"
+    },
+    {
+      "path": "bh_search/v2131_missingness_audit.json",
+      "sha256": "d4a4362257bd327f41ca1d4e1b19338153107429022edbf3d4534e76d0c82a5e"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "bh_search/v214_checks.json",
+      "sha256": "e636ed399c628bfae6bcc38b814d9cb86dc1fcd2664ddddaf00b8dcdabae6367"
+    },
+    {
+      "path": "bh_search/v214_checks.md",
+      "sha256": "0a433264970e9e39e49961c713f9f062af9a24173f3af9bafe835c107b94606c"
+    },
+    {
+      "path": "bh_search/v214_manifest.json",
+      "sha256": null,
+      "note": "manifest itself; hash not self-recorded"
+    }
+  ],
+  "generated_files": [
+    "bh_search/v214_checks.json",
+    "bh_search/v214_checks.md",
+    "bh_search/v214_manifest.json"
+  ],
+  "elapsed_s": 8.493211507797241
+}
